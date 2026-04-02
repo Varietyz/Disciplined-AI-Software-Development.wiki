@@ -10,7 +10,7 @@ Every memory file (except governance files) requires YAML frontmatter conforming
 
 ---
 
-## Required Fields
+## · 🔴 Required Fields
 
 | Field | Type | Description |
 |:------|:-----|:------------|
@@ -18,7 +18,7 @@ Every memory file (except governance files) requires YAML frontmatter conforming
 | `description` | string | One-line description for relevance matching. Max 200 chars. |
 | `type` | enum | `user` \| `feedback` \| `project` \| `reference` |
 
-## Classification Fields
+## · 🏷️ Classification Fields
 
 | Field | Type | Description |
 |:------|:-----|:------------|
@@ -26,7 +26,7 @@ Every memory file (except governance files) requires YAML frontmatter conforming
 | `keywords` | string[] | Searchable terms. 3-10 keywords. |
 | `owner` | enum | Values defined in `grammar/registries/owners.md`. |
 
-## Lifecycle Fields
+## · 🔄 Lifecycle Fields
 
 | Field | Type | Description |
 |:------|:-----|:------------|
@@ -35,13 +35,13 @@ Every memory file (except governance files) requires YAML frontmatter conforming
 | `version` | integer | Increments on meaningful content update. |
 | `staleness-days` | integer | Days after `last-verified` before flagging stale. `-1` = never stale. |
 
-## Constraint Fields
+## · 🛡️ Constraint Fields
 
 | Field | Type | Description |
 |:------|:-----|:------------|
 | `max-lines` | integer | Content line budget. Compiler warns when exceeded. |
 
-## Dependency Fields
+## · 🔗 Dependency Fields
 
 | Field | Type | Description |
 |:------|:-----|:------------|
@@ -50,7 +50,7 @@ Every memory file (except governance files) requires YAML frontmatter conforming
 
 ---
 
-## Memory Types
+## · 📂 Memory Types
 
 | Type | Stores | When to Save | Default Staleness |
 |:-----|:-------|:-------------|:------------------|
@@ -59,7 +59,7 @@ Every memory file (except governance files) requires YAML frontmatter conforming
 | `project` | Decisions, deadlines, context | When you learn project state | 14 days |
 | `reference` | External system pointers | When you learn about external resources | 30 days |
 
-## Body Structure by Type
+## · 📝 Body Structure by Type
 
 | Type | Structure |
 |:-----|:---------|
@@ -70,13 +70,13 @@ Every memory file (except governance files) requires YAML frontmatter conforming
 
 ---
 
-## File Naming
+## · 📁 File Naming
 
 Pattern: `{type}_{topic}.md`
 
 Examples: `feedback_testing.md`, `project_migration.md`, `reference_dashboard.md`
 
-## Governance-Exempt Files
+## · 🚫 Governance-Exempt Files
 
 These do not require schema frontmatter:
 
@@ -84,7 +84,7 @@ These do not require schema frontmatter:
 
 ---
 
-## Example
+## · 💡 Example
 
 ```yaml
 ---

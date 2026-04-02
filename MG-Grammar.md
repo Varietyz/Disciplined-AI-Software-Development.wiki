@@ -11,7 +11,7 @@ Every annotation starts with <kbd>@</kbd>. Every operator has exactly one meanin
 
 ---
 
-## Operators
+## · ⚙️ Operators
 
 | Operator | Name | Meaning | Arity |
 |:---------|:-----|:--------|:------|
@@ -24,9 +24,9 @@ Every annotation starts with <kbd>@</kbd>. Every operator has exactly one meanin
 
 ---
 
-## Annotations by Category
+## · 📌 Annotations by Category
 
-### Identity
+### · 🆔 Identity
 
 | Annotation | Values | Example |
 |:-----------|:-------|:--------|
@@ -34,14 +34,14 @@ Every annotation starts with <kbd>@</kbd>. Every operator has exactly one meanin
 | `@domain` | Registered values from `grammar/registries/domains.md` | `@domain ai-governance \| governance` |
 | `@owner` | Registered values from `grammar/registries/owners.md` | `@owner jay-baleine` |
 
-### Classification
+### · 🏷️ Classification
 
 | Annotation | Purpose | Example |
 |:-----------|:--------|:--------|
 | `@tag` | Searchable terms | `@tag schema \| validation \| frontmatter` |
 | `@scope` | Visibility scope | `@scope session` |
 
-### Lifecycle
+### · 🔄 Lifecycle
 
 | Annotation | Purpose | Example |
 |:-----------|:--------|:--------|
@@ -50,7 +50,7 @@ Every annotation starts with <kbd>@</kbd>. Every operator has exactly one meanin
 | `@version` | Content version | `@version 3` |
 | `@stale` | Days until stale (-1 = never) | `@stale 14` or `@stale never` |
 
-### Content
+### · 📝 Content
 
 | Annotation | Purpose | Example |
 |:-----------|:--------|:--------|
@@ -59,7 +59,7 @@ Every annotation starts with <kbd>@</kbd>. Every operator has exactly one meanin
 | `@rule` | Behavioral rule | `@rule "always validate before write"` |
 | `@note` | Free-form note | `@note "revisit after Phase 2"` |
 
-### Relations
+### · 🔗 Relations
 
 | Annotation | Purpose | Example |
 |:-----------|:--------|:--------|
@@ -68,7 +68,7 @@ Every annotation starts with <kbd>@</kbd>. Every operator has exactly one meanin
 | `@next` | Ordered sequence | `@next phase-1 >> phase-2 >> phase-3` |
 | `@blocks` | Blocking dependency | `@blocks deployment -> testing` |
 
-### Files
+### · 📁 Files
 
 | Annotation | Purpose | Example |
 |:-----------|:--------|:--------|
@@ -76,13 +76,13 @@ Every annotation starts with <kbd>@</kbd>. Every operator has exactly one meanin
 | `@modified` | File modified | `@modified src/config.js` |
 | `@removed` | File removed | `@removed src/deprecated.js` |
 
-### Notify
+### · 🔔 Notify
 
 | Annotation | Purpose | Example |
 |:-----------|:--------|:--------|
 | `@notify` | Alert owner with pipeline | `@notify jay-baleine \|> @load schema.md \|> @rule "validate"` |
 
-### Constraints
+### · 🛡️ Constraints
 
 | Annotation | Purpose | Example |
 |:-----------|:--------|:--------|
@@ -92,7 +92,7 @@ Every annotation starts with <kbd>@</kbd>. Every operator has exactly one meanin
 
 ---
 
-## Type Profiles
+## · 📋 Type Profiles
 
 Each `@type` constrains which annotations are valid.
 
@@ -105,7 +105,7 @@ Each `@type` constrains which annotations are valid.
 
 ---
 
-## Disambiguation Rules
+## · 🔍 Disambiguation Rules
 
 1. Every line starts with `@` or `|>`. No other line start is valid.
 2. `->` is always a directed relationship. Never a transition.
@@ -118,19 +118,16 @@ Each `@type` constrains which annotations are valid.
 
 ---
 
-## Compiler
+## · 🖥️ Compiler
 
 ```bash
-# Validate all memory files
 node grammar/compiler/mg-compile.js --validate
-
-# Validate and build compiled index
 node grammar/compiler/mg-compile.js --validate --compiled-index
-
-# JSON output (for CI)
 node grammar/compiler/mg-compile.js --validate --json
 ```
 
 ---
 
-_Source: [Memory governance in the repository](https://github.com/Varietyz/Disciplined-AI-Software-Development)_
+<div align="center">
+<sub>Source: <a href="https://github.com/Varietyz/Disciplined-AI-Software-Development">Memory governance in the repository</a></sub>
+</div>

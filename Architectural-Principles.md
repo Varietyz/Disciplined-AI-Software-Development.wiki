@@ -10,7 +10,7 @@ All principles organized by domain. Each principle is a **paired name** that car
 
 ---
 
-## Structural (Apply to all code)
+## · 🧱 Structural (Apply to all code)
 
 | Principle | What it means |
 |:----------|:-------------|
@@ -27,7 +27,7 @@ All principles organized by domain. Each principle is a **paired name** that car
 | Layered + Ordinal Time | Horizontal layers with logical clocks over timestamps |
 | Reflective + Observable Execution | System observes own behavior, traces as queryable data |
 
-## Computation (Stateless — pure transformations)
+## · ⚡ Computation (Stateless)
 
 | Principle | What it means |
 |:----------|:-------------|
@@ -41,7 +41,7 @@ All principles organized by domain. Each principle is a **paired name** that car
 | Explicit Invalidity | Temporary inconsistency OK if marked |
 | Errors as Language | Errors use system vocabulary, machine-processable |
 
-## Resource (Stateful — lifecycle, ownership)
+## · 📦 Resource (Stateful)
 
 | Principle | What it means |
 |:----------|:-------------|
@@ -52,7 +52,7 @@ All principles organized by domain. Each principle is a **paired name** that car
 | Structural Release | If release depends on discipline, it will leak |
 | Teardown Path | Every long-lived component needs init/run/shutdown |
 
-## Execution (Control flow and events)
+## · 🔀 Execution (Control flow)
 
 | Principle | What it means |
 |:----------|:-------------|
@@ -62,7 +62,7 @@ All principles organized by domain. Each principle is a **paired name** that car
 | Orthogonality + Backtrack by Snapshot | Changes isolated, restore via reinstantiation |
 | Fail Fast + Deterministic Correctness | Detect errors immediately, halt on resource inconsistency |
 
-## Human Factors
+## · 🧠 Human Factors
 
 | Principle | What it means |
 |:----------|:-------------|
@@ -71,7 +71,7 @@ All principles organized by domain. Each principle is a **paired name** that car
 | Loose Coupling + Computed Health | Minimize dependencies, diagnose symbolically |
 | Human-in-Loop | Human is part of computation, system explains itself |
 
-## Evolution
+## · 🌱 Evolution
 
 | Principle | What it means |
 |:----------|:-------------|
@@ -81,7 +81,7 @@ All principles organized by domain. Each principle is a **paired name** that car
 
 ---
 
-## Tension Resolutions
+## · ⚖️ Tension Resolutions
 
 | Tension | Resolution |
 |:--------|:-----------|

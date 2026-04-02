@@ -11,7 +11,7 @@ Each algorithm is a named verb chain that can be instantiated with concrete type
 
 ---
 
-## Classification Table
+## · 📊 Classification Table
 
 | Class | Verb Pattern | Use When |
 |:------|:------------|:---------|
@@ -25,9 +25,9 @@ Each algorithm is a named verb chain that can be instantiated with concrete type
 
 ---
 
-## Algorithm Inventory
+## · 📦 Algorithm Inventory
 
-### Theoretical Foundations (1960s-1980s)
+### · 🏛️ Theoretical Foundations (1960s-1980s)
 
 | Algorithm | Class | Verb Chain |
 |:----------|:------|:-----------|
@@ -44,7 +44,7 @@ Each algorithm is a named verb chain that can be instantiated with concrete type
 | Backward-Chaining-Inference | Decision | READ → FIND → ANALYZE → EXECUTE → CREATE → SET → ITERATE |
 | Marr-Three-Level-Analysis | Meta | ANALYZE → CREATE → CREATE → CREATE → ANALYZE → ITERATE |
 
-### Development Rules Algorithms
+### · ⚙️ Development Rules Algorithms
 
 | Algorithm | Class | Primary Principles |
 |:----------|:------|:-------------------|
@@ -59,7 +59,7 @@ Each algorithm is a named verb chain that can be instantiated with concrete type
 | Registry-Resolution-Protocol | Cognitive | Centralized, ISP |
 | Verification-Gate-Protocol | Hypothesis-Validation | Fail Fast |
 
-### Hypothesis-Validation Algorithms
+### · 🔬 Hypothesis-Validation Algorithms
 
 | Algorithm | Verb Chain |
 |:----------|:-----------|
@@ -72,7 +72,7 @@ Each algorithm is a named verb chain that can be instantiated with concrete type
 
 ---
 
-## Integration Protocol
+## · 🔧 Integration Protocol
 
 How to select and instantiate an algorithm:
 
@@ -83,7 +83,7 @@ How to select and instantiate an algorithm:
 4. CREATE<Directive-Block> — Instantiate the algorithm with concrete types into PAG directives
 ```
 
-## Universal Problem-Solving Chain
+## · 🧠 Universal Problem-Solving Chain
 
 Applies across all domains:
 

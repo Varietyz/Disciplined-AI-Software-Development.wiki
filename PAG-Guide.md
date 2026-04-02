@@ -10,7 +10,7 @@ Condensed from the PAG practical guide.
 
 ---
 
-## Document Structure
+## · 📄 Document Structure
 
 ```
 ---
@@ -28,7 +28,7 @@ THIS {TYPE} {VERB} {description}
   priority: high | medium | low
   recursion_limit: 3
 
-# PHASE 1: Phase Name
+PHASE 1: Phase Name
     @purpose: "What this phase achieves"
 
     DECLARE variable: type
@@ -47,7 +47,7 @@ NEVER:
 
 ---
 
-## Statement Syntax
+## · 📝 Statement Syntax
 
 ```
 VERB target PREPOSITION source [INTO destination]
@@ -65,7 +65,7 @@ VERB target PREPOSITION source [INTO destination]
 
 ---
 
-## Variable Declaration
+## · 📦 Variable Declaration
 
 ```
 DECLARE config: object
@@ -82,7 +82,7 @@ SET counter = 0
 
 ---
 
-## Control Flow
+## · 🔀 Control Flow
 
 ```
 IF condition:
@@ -114,7 +114,7 @@ Always `FOR EACH`, never `FOR` alone. Always colon after conditions.
 
 ---
 
-## Error Recovery
+## · 🔧 Error Recovery
 
 ```
 ON ERROR file_modified:
@@ -128,7 +128,7 @@ CATCH:
 
 ---
 
-## Validation Gates
+## · ✅ Validation Gates
 
 Every phase ends with a gate. 3-5 specific, verifiable conditions.
 
@@ -146,7 +146,7 @@ Bad: `✅ data looks valid`
 
 ---
 
-## Constraint Blocks
+## · 🛡️ Constraint Blocks
 
 ```
 ALWAYS:
@@ -168,9 +168,9 @@ WHEN processing_sensitive_data:
 
 ---
 
-## Advanced Constructs
+## · 🔗 Advanced Constructs
 
-### State Machine
+### · 🔄 State Machine
 
 ```
 STATE_MACHINE workflow:
@@ -183,7 +183,7 @@ STATE_MACHINE workflow:
         GUARD: all_checks_passed
 ```
 
-### DAG
+### · 📊 DAG
 
 ```
 DAG build_pipeline:
@@ -196,7 +196,7 @@ DAG build_pipeline:
     PARALLEL_GROUP: lint, typecheck
 ```
 
-### Priority Queue
+### · 📋 Priority Queue
 
 ```
 PRIORITY_QUEUE tasks COMPARE_BY priority:
@@ -207,7 +207,7 @@ PRIORITY_QUEUE tasks COMPARE_BY priority:
 
 ---
 
-## Phase Design Checklist
+## · ☑️ Phase Design Checklist
 
 - Each phase has a single objective
 - Phase boundaries align with retry/recovery points
@@ -218,7 +218,7 @@ PRIORITY_QUEUE tasks COMPARE_BY priority:
 
 ---
 
-## Document Types and Default Verbs
+## · 📄 Document Types and Default Verbs
 
 | Type | Verb | Purpose |
 |:-----|:-----|:--------|
@@ -232,4 +232,6 @@ PRIORITY_QUEUE tasks COMPARE_BY priority:
 
 ---
 
-_Source: [PAG Documentation](https://banes-lab.com/pag) · [Repository](https://github.com/Varietyz/Disciplined-AI-Software-Development)_
+<div align="center">
+<sub>Source: <a href="https://banes-lab.com/pag">PAG Documentation</a> · <a href="https://github.com/Varietyz/Disciplined-AI-Software-Development">Repository</a></sub>
+</div>

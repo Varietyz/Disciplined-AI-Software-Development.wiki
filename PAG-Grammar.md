@@ -10,7 +10,7 @@ PAG is defined by a **Context-Free Grammar** (CFG) in BNF notation. Five rule ca
 
 ---
 
-## Planning Rules
+## · 📄 Planning Rules
 
 Document structure, phases, validation gates, meta information.
 
@@ -52,7 +52,7 @@ Document structure, phases, validation gates, meta information.
 
 ---
 
-## Statement Rules
+## · 📝 Statement Rules
 
 Directives, actions, control flow, declarations.
 
@@ -99,7 +99,7 @@ Directives, actions, control flow, declarations.
 
 ---
 
-## Expression Rules
+## · 🔢 Expression Rules
 
 Operators, literals, lexical elements.
 
@@ -124,7 +124,7 @@ Operators, literals, lexical elements.
 
 ---
 
-## Coordination Rules
+## · 🔗 Coordination Rules
 
 Async, state machines, DAGs, tool invocations.
 
@@ -155,7 +155,7 @@ Async, state machines, DAGs, tool invocations.
 
 ---
 
-## Flowchart Rules
+## · 🎨 Flowchart Rules
 
 Visual flow definitions.
 
@@ -173,7 +173,7 @@ Visual flow definitions.
 
 ---
 
-## Grammar Properties
+## · 📊 Grammar Properties
 
 | Property | Value |
 |:---------|:------|
@@ -186,4 +186,6 @@ Visual flow definitions.
 
 ---
 
-_Source: [PAG Specification](https://banes-lab.com/pag) · [Repository](https://github.com/Varietyz/Disciplined-AI-Software-Development)_
+<div align="center">
+<sub>Source: <a href="https://banes-lab.com/pag">PAG Specification</a> · <a href="https://github.com/Varietyz/Disciplined-AI-Software-Development">Repository</a></sub>
+</div>

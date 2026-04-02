@@ -18,7 +18,7 @@ The full methodology lives in the repo as narrative documents.<br/>This wiki pro
 
 ---
 
-### 🔤 Language & Syntax
+## · 🔤 Language & Syntax
 
 | | Page | What it covers |
 |:--|:-----|:-------|
@@ -27,7 +27,7 @@ The full methodology lives in the repo as narrative documents.<br/>This wiki pro
 | 🧩 | **[PAG Guide](PAG-Guide)** | Syntax quick reference |
 | 📐 | **[MG Grammar](MG-Grammar)** | Memory annotation language |
 
-### 🏗️ Architecture & Rules
+## · 🏗️ Architecture & Rules
 
 | | Page | What it covers |
 |:--|:-----|:-------|
@@ -36,7 +36,7 @@ The full methodology lives in the repo as narrative documents.<br/>This wiki pro
 | 🔄 | **[Algorithm Classes](Algorithm-Classes)** | Seven loop classes with verb patterns |
 | 📋 | **[Memory Schema](Memory-Schema)** | Frontmatter field reference |
 
-### 🧭 Navigation
+## · 🧭 Navigation
 
 | | Page | What it covers |
 |:--|:-----|:-------|
