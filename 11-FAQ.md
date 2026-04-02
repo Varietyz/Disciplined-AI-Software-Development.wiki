@@ -16,7 +16,7 @@ The methodology works best with Claude Code because claude-setup, PAG, and the m
 <details open>
 <summary><b>What is PAG?</b></summary>
 
-Pattern Abstract Grammar. A structured instruction language designed from thousands of hours of Claude interactions. It uses uppercase keywords, phased document structure, validation gates, and embedded algorithmic patterns. PAG is how CLAUDE.md policies, agents, workflows, and planning templates are written. See [PAG Keywords](PAG-Keywords) and [PAG Guide](PAG-Guide).
+Pattern Abstract Grammar. A structured instruction language designed from thousands of hours of Claude interactions. It uses uppercase keywords, phased document structure, validation gates, and embedded algorithmic patterns. PAG is how CLAUDE.md policies, agents, workflows, and planning templates are written. See [PAG Keywords](05-PAG-Keywords) and [PAG Guide](07-PAG-Guide).
 
 </details>
 

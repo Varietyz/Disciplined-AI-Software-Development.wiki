@@ -63,7 +63,7 @@ One-line definitions. Follow links for full context.
 | Term | Definition |
 |:-----|:-----------|
 | **Marr Correspondence** | Computational theory, algorithm, and implementation must correspond. |
-| **Memory Grammar (MG)** | Annotation DSL for structured memory files. Validated by the MG compiler. See [MG Grammar](MG-Grammar). |
+| **Memory Grammar (MG)** | Annotation DSL for structured memory files. Validated by the MG compiler. See [MG Grammar](08-MG-Grammar). |
 | **MG Compiler** | Node.js tool that validates memory frontmatter against registries and type profiles. |
 | **META** | Self-referential surface. X-Y at rest, W in motion, Z as evaluative schema. The system models itself. |
 
@@ -77,7 +77,7 @@ One-line definitions. Follow links for full context.
 
 | Term | Definition |
 |:-----|:-----------|
-| **PAG** | Pattern Abstract Grammar. Structured instruction language for AI collaboration. See [PAG Keywords](PAG-Keywords). |
+| **PAG** | Pattern Abstract Grammar. Structured instruction language for AI collaboration. See [PAG Keywords](05-PAG-Keywords). |
 | **Phase 0** | Infrastructure before features. Validation hooks, CI/CD, config, testing. |
 
 **S**

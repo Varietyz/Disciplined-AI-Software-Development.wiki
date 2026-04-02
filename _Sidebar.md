@@ -5,21 +5,21 @@
 ---
 
 **Quick Reference**
-- 📖 [Glossary](Glossary)
-- 🔑 [PAG Keywords](PAG-Keywords)
-- 📜 [PAG Grammar](PAG-Grammar)
-- 🧩 [PAG Guide](PAG-Guide)
-- 📐 [MG Grammar](MG-Grammar)
-- 📋 [Memory Schema](Memory-Schema)
-- 🏗️ [Architectural Principles](Architectural-Principles)
-- ✍️ [Terminology Rules](Terminology-Rules)
-- 🔄 [Algorithm Classes](Algorithm-Classes)
+- 📖 [Glossary](02-Glossary)
+- 🔑 [PAG Keywords](05-PAG-Keywords)
+- 📜 [PAG Grammar](06-PAG-Grammar)
+- 🧩 [PAG Guide](07-PAG-Guide)
+- 📐 [MG Grammar](08-MG-Grammar)
+- 📋 [Memory Schema](09-Memory-Schema)
+- 🏗️ [Architectural Principles](03-Architectural-Principles)
+- ✍️ [Terminology Rules](04-Terminology-Rules)
+- 🔄 [Algorithm Classes](10-Algorithm-Classes)
 
 ---
 
 **Getting Started**
-- 🏁 [Reading Path](Reading-Path)
-- ❓ [FAQ](FAQ)
+- 🏁 [Reading Path](01-Reading-Path)
+- ❓ [FAQ](11-FAQ)
 
 ---
 

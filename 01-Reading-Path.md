@@ -23,7 +23,7 @@ Where to start depends on what you need.
 1. Architectural principles document in methodology/
 2. The avoidance ontology (what the methodology refuses and why)
 3. Development phases (how principles become practice)
-4. **Wiki:** [Architectural Principles](Architectural-Principles)
+4. **Wiki:** [Architectural Principles](03-Architectural-Principles)
 
 </details>
 
@@ -40,9 +40,9 @@ Where to start depends on what you need.
 <details>
 <summary><b>🧩 I want to write PAG</b></summary>
 
-1. **Wiki:** [PAG Guide](PAG-Guide) for syntax reference
-2. **Wiki:** [PAG Keywords](PAG-Keywords) for full ontology
-3. **Wiki:** [PAG Grammar](PAG-Grammar) for formal BNF
+1. **Wiki:** [PAG Guide](07-PAG-Guide) for syntax reference
+2. **Wiki:** [PAG Keywords](05-PAG-Keywords) for full ontology
+3. **Wiki:** [PAG Grammar](06-PAG-Grammar) for formal BNF
 4. Browse `claude-code/pag/templates/` for 10 template patterns
 5. **Spec:** [banes-lab.com/pag](https://banes-lab.com/pag)
 
@@ -51,8 +51,8 @@ Where to start depends on what you need.
 <details>
 <summary><b>🧠 I want to understand memory governance</b></summary>
 
-1. **Wiki:** [Memory Schema](Memory-Schema) for frontmatter fields
-2. **Wiki:** [MG Grammar](MG-Grammar) for the annotation language
+1. **Wiki:** [Memory Schema](09-Memory-Schema) for frontmatter fields
+2. **Wiki:** [MG Grammar](08-MG-Grammar) for the annotation language
 3. MG compiler in `grammar/compiler/` validates everything
 
 </details>
@@ -60,7 +60,7 @@ Where to start depends on what you need.
 <details>
 <summary><b>✍️ I want to understand the writing standards</b></summary>
 
-1. **Wiki:** [Terminology Rules](Terminology-Rules) for the quick-scan checklist
+1. **Wiki:** [Terminology Rules](04-Terminology-Rules) for the quick-scan checklist
 2. `methodology/reference/DOCUMENTATION-CONSTITUTION.md` for structure rules
 3. `methodology/reference/PHILOSOPHY.md` for why the rules exist
 4. `methodology/reference/EXAMPLES.md` for before/after correction pairs
@@ -70,7 +70,7 @@ Where to start depends on what you need.
 <details>
 <summary><b>🔄 I want to see the algorithms</b></summary>
 
-1. **Wiki:** [Algorithm Classes](Algorithm-Classes) for the classification table
+1. **Wiki:** [Algorithm Classes](10-Algorithm-Classes) for the classification table
 2. `.claude/_meta-intel/algorithms/` for concrete verb-chain definitions
 3. `.claude/_meta-intel/_ALGORITHMS-INFO.md` for integration and creation protocol
 
