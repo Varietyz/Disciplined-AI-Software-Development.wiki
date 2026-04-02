@@ -107,24 +107,11 @@ Every methodology document is read by two consumers: a **human** learning the me
 
 ## ⚖️ Hedging — V-09 (Conditional)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚫 Banned on deterministic facts
-
+**🚫 Banned on deterministic facts:**
 `could potentially` · `might possibly` · `somewhat` · `relatively` · `fairly` · `rather` · `quite` · `arguably`
 
-</td>
-<td width="50%" valign="top">
-
-### ✅ Permitted on AI behavior
-
+**✅ Permitted on AI behavior:**
 `tends to` · `may` · `can` · `often` · `typically`
-
-</td>
-</tr>
-</table>
 
 > **Test:** Does a tool produce it, or does the AI? Tool output → state the fact. AI behavior → hedge honestly.
 

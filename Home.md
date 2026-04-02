@@ -18,46 +18,31 @@ The full methodology lives in the repo as narrative documents.<br/>This wiki pro
 
 ---
 
-## 📚 Wiki Pages
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 🔤 Language & Syntax
-| | Page | Covers |
-|:--|:-----|:-------|
-| 🔑 | <a href="PAG-Keywords"><b>PAG Keywords</b></a> | Full keyword ontology: action, control flow, declaration, modifier, coordination, DAG, state machine |
-| 📜 | <a href="PAG-Grammar"><b>PAG Grammar</b></a> | Formal BNF: planning, statement, expression, coordination, flowchart |
-| 🧩 | <a href="PAG-Guide"><b>PAG Guide</b></a> | Syntax reference: document structure, phases, gates, tools, constraints |
-| 📐 | <a href="MG-Grammar"><b>MG Grammar</b></a> | Memory Grammar: operators, annotations, type profiles |
 
-</td>
-<td width="50%" valign="top">
+| | Page | What it covers |
+|:--|:-----|:-------|
+| 🔑 | **[PAG Keywords](PAG-Keywords)** | Full keyword ontology |
+| 📜 | **[PAG Grammar](PAG-Grammar)** | Formal BNF specification |
+| 🧩 | **[PAG Guide](PAG-Guide)** | Syntax quick reference |
+| 📐 | **[MG Grammar](MG-Grammar)** | Memory annotation language |
 
 ### 🏗️ Architecture & Rules
-| | Page | Covers |
-|:--|:-----|:-------|
-| 🏛️ | <a href="Architectural-Principles"><b>Principles</b></a> | All principles by domain with directive mappings |
-| ✍️ | <a href="Terminology-Rules"><b>Terminology Rules</b></a> | Banned vocabulary, sentence rules, narrative voice |
-| 🔄 | <a href="Algorithm-Classes"><b>Algorithm Classes</b></a> | Seven loop classes with verb patterns |
-| 📋 | <a href="Memory-Schema"><b>Memory Schema</b></a> | Frontmatter fields for memory files |
 
-</td>
-</tr>
-<tr>
-<td colspan="2">
+| | Page | What it covers |
+|:--|:-----|:-------|
+| 🏛️ | **[Principles](Architectural-Principles)** | All principles by domain |
+| ✍️ | **[Terminology Rules](Terminology-Rules)** | Banned vocabulary, sentence rules, voice |
+| 🔄 | **[Algorithm Classes](Algorithm-Classes)** | Seven loop classes with verb patterns |
+| 📋 | **[Memory Schema](Memory-Schema)** | Frontmatter field reference |
 
 ### 🧭 Navigation
-| | Page | Covers |
-|:--|:-----|:-------|
-| 📖 | <a href="Glossary"><b>Glossary</b></a> | One-line definitions of every methodology term |
-| 🏁 | <a href="Reading-Path"><b>Reading Path</b></a> | Where to start based on your experience and goals |
-| ❓ | <a href="FAQ"><b>FAQ</b></a> | Common questions with concise answers |
 
-</td>
-</tr>
-</table>
+| | Page | What it covers |
+|:--|:-----|:-------|
+| 📖 | **[Glossary](Glossary)** | One-line definitions |
+| 🏁 | **[Reading Path](Reading-Path)** | Where to start |
+| ❓ | **[FAQ](FAQ)** | Common questions |
 
 ---
 
