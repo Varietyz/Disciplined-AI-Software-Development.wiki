@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://banes-lab.com/assets/images/banes_lab/700px_Main_Animated.gif" width="80" />
+<img src="https://banes-lab.com/assets/animated_badge_logo.gif" width="80" />
 
 # Disciplined AI Software Development
 
