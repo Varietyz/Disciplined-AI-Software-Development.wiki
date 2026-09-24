@@ -1,6 +1,6 @@
 # Principles — Architecture — Bane's Lab
 
-> A principle is a typed record, never a slogan, the record a principle record types with the slots ten slots draws and the edges the five edges traces. The whole…
+> This section covers how a principle is held as a typed record rather than a slogan. The record is typed in a principle record, its slots are shown in ten slots,…
 
 Canonical: https://banes-lab.com/software-architecture/principles
 
@@ -12,39 +12,35 @@ A system as a graph, principles as typed records, and the predicate set that mak
 
 ## Principles are typed
 
-A principle is a typed record, never a slogan, the record [A1·c a principle record](#principles-are-typed-panel-c) types with the slots [A1·a ten slots](#principles-are-typed-panel-a) draws and the edges [A1·b the five edges](#principles-are-typed-panel-b) traces. The whole canon resolves by identity join, which is what turns a list of good ideas into something a check can consult, and [every record](21-Ontology.Principles) this page names can be opened and walked on the ontology page.
+This section covers how a principle is held as a typed record rather than a slogan. The record is typed in [A1·c a principle record](#principles-are-typed-panel-c), its slots are shown in [A1·a ten slots](#principles-are-typed-panel-a), and its edges are traced in [A1·b the five edges](#principles-are-typed-panel-b). The whole canon resolves by identity join, so a list of principles becomes something a check can consult, and [every record](21-Ontology.Principles) this page names can be opened and walked on the ontology page.
 
 ### Ten slots, one gate
 
-Principles are typed and related, and a canon that does not resolve by identity is refused by its gate. Architecture principles are usually a reading list, and a reading list cannot tell you which of its entries a given change just broke.
+Architecture principles are usually a reading list, and a reading list cannot tell you which of its entries a given change just broke. A review cites a principle by name, a second review cites its opposite by another name, both are in the document, and neither review can show that the two were ever meant to conflict or how the conflict resolves. Prose principles cannot be joined, so nothing can compute which principle a finding violates, which repair follows, or which two principles a design has set against each other.
 
-A review cites a principle by name, a second review cites its opposite by another name, both are in the document, and nobody can show that the two were ever meant to conflict or how the conflict resolves. Prose principles cannot be joined, so nothing can compute which principle a finding violates, which repair follows, or which two principles a design has set against each other.
+For this reason principles are typed and related, and a canon that does not resolve by identity is refused by its gate. The canon is held as data a gate resolves rather than as a document a reviewer cites. In practice, every principle has one identity that nothing else carries, a kind from a closed taxonomy and a category from the data that holds it. Its relations to the other records are recorded as names that resolve to identities, never as free prose, together with what violates it, what detects and measures a violation, the repairs that reverse it and the gates that enforce it. An exemplar with a before and an after is attached, and the gate proves the whole before anything consults it.
 
-Hold the canon as data a gate resolves rather than as a document a reviewer cites. Give every principle one identity that nothing else carries, a kind from a closed taxonomy and a category from the data that holds it. Record its relations to the other records as names that resolve to identities, never as free prose, and record what violates it, what detects and measures a violation, the repairs that reverse it and the gates that enforce it. Attach an exemplar with a before and an after, and let the gate prove the whole before anything consults it.
-
-Take a finding from any check and resolve its canonical id. It must reach the principle, the principle's severity, its repairs and its relation graph in one lookup. A finding that reaches only a message has no canon behind it.
-
-A canon is a vocabulary for reasoning, and it is the wrong home for a threshold or a path. A principle says that complexity is bounded; the number lives in the gate's config and the check reads it there. A canon that carries numbers is a second config, and a canon that carries paths is bound to one tree.
+To check this, take a finding from any check and resolve its canonical id. It must reach the principle, the principle's severity, its repairs and its relation graph in one lookup. A finding that reaches only a message has no canon behind it. A canon is a vocabulary for reasoning, and it is the wrong home for a threshold or a path. A principle says that complexity is bounded. The number lives in the gate's config and the check reads it there. A canon that carries numbers is a second config, and a canon that carries paths is bound to one tree.
 
 ### The five edges
 
 Requires says a principle cannot hold without another, so a design that adopts [modularity](21-Ontology.Principles#arch-modularity) has adopted its [whole closure](23-Ontology.Algorithms#algo-dependency-closure) whether it meant to or not. Reinforces says two principles hold more easily together, which is how an improvement [propagates](23-Ontology.Algorithms#algo-reinforcement-propagation) past the record it was made to. Enables says one makes another possible.
 
-In tension with says two records pull against each other on one construct, and every such pair carries a resolution whose mechanism follows from what the two records are. Conflicts with is the one negative edge: it points from a principle to the [anti-patterns](25-Ontology.Schema#kind-anti-pattern) that negate it, and the polarity law says it may [point nowhere else](25-Ontology.Schema#the-relation-ranges).
+In tension with says two records pull against each other on one construct, and every such pair carries a resolution whose mechanism follows from what the two records are. Conflicts with is the one negative edge, pointing from a principle to the [anti-patterns](25-Ontology.Schema#kind-anti-pattern) that negate it, and the polarity law says it may [point nowhere else](25-Ontology.Schema#the-relation-ranges).
 
 ### The five descriptors
 
-The descriptors are prose a person reads. Violated-by describes the violation, detected-by the [signals that see it](23-Ontology.Algorithms#algo-violation-detection), measured-by the numbers that size it, refactored-by the [repairs that reverse it](23-Ontology.Algorithms#algo-refactor-selection), and enforced-by the [gates that hold the line](23-Ontology.Algorithms#algo-enforcement-gate).
+The descriptors are prose a developer reads. Violated-by describes the violation, detected-by the [signals that see it](23-Ontology.Algorithms#algo-violation-detection), measured-by the numbers that size it, refactored-by the [repairs that reverse it](23-Ontology.Algorithms#algo-refactor-selection), and enforced-by the [gates that hold the line](23-Ontology.Algorithms#algo-enforcement-gate).
 
-[Severity](23-Ontology.Algorithms#algo-severity-policy) says how strictly the principle binds and, where the record states one, the condition under which it binds that strictly. It is a routing field: it decides which handler a failure reaches, a refusal, a review note or an information line, and it never ranks one principle above another. A check still answers pass or fail; severity says what happens to the answer.
+[Severity](23-Ontology.Algorithms#algo-severity-policy) says how strictly the principle binds and, where the record states one, the condition under which it binds that strictly. It is a routing field that decides which handler a failure reaches, whether a refusal, a review note or an information line, and it never ranks one principle above another. A check still answers pass or fail, and severity says what happens to the answer.
 
 ### One record, walked
 
-Modularity is a mandatory principle in the [structural core](25-Ontology.Schema#layer-structural-core). It requires [high cohesion](21-Ontology.Principles#arch-high-cohesion), [low coupling](21-Ontology.Principles#arch-low-coupling) and [explicit boundaries](21-Ontology.Principles#arch-explicit-boundaries), because a module whose insides do not belong together, or whose edges nobody drew, is not one you can replace. It reinforces [separation of concerns](21-Ontology.Principles#arch-separation-of-concerns) and [composability](21-Ontology.Principles#arch-composability), and it enables [replaceability](21-Ontology.Principles#arch-replaceability) and [plugin architecture](21-Ontology.Principles#arch-plugin-architecture).
+Modularity is a mandatory principle in the [structural core](25-Ontology.Schema#layer-structural-core). It requires [high cohesion](21-Ontology.Principles#arch-high-cohesion), [low coupling](21-Ontology.Principles#arch-low-coupling) and [explicit boundaries](21-Ontology.Principles#arch-explicit-boundaries), because a module whose insides do not belong together, or whose edges were never drawn, is not one you can replace. It reinforces [separation of concerns](21-Ontology.Principles#arch-separation-of-concerns) and [composability](21-Ontology.Principles#arch-composability), and it enables [replaceability](21-Ontology.Principles#arch-replaceability) and [plugin architecture](21-Ontology.Principles#arch-plugin-architecture).
 
 It is in tension with cross-cutting concerns, and that pair carries a recorded resolution. It conflicts with the [big ball of mud](21-Ontology.Principles#arch-big-ball-of-mud), the one anti-pattern that is its outright negation. A reading list can tell you modularity is good. The record can tell you what you have already committed to by choosing it, what you will get for free, and what it refuses.
 
-Its descriptors meet the tree. It is violated by cyclic dependencies, [shared mutable state](21-Ontology.Principles#arch-shared-mutable-state) and [boundary leakage](21-Ontology.Principles#arch-boundary-leakage). It is detected by dependency cycles and an unstable module graph, measured by a modularity score, graph density and instability, and refactored by splitting the module, introducing a boundary or inverting the dependency. It is enforced by module rules, package ownership and [fitness functions](21-Ontology.Principles#arch-fitness-functions), and that last slot is the difference between a canon and a book: a principle with an empty enforced-by is a wish.
+Its descriptors meet the tree. It is violated by cyclic dependencies, [shared mutable state](21-Ontology.Principles#arch-shared-mutable-state) and [boundary leakage](21-Ontology.Principles#arch-boundary-leakage). It is detected by dependency cycles and an unstable module graph, measured by a modularity score, graph density and instability, and refactored by splitting the module, introducing a boundary or inverting the dependency. It is enforced by module rules, package ownership and [fitness functions](21-Ontology.Principles#arch-fitness-functions). The last slot is what separates a canon from a book, because a principle with an empty enforced-by is held by nothing.
 
 A1·a ten slots
 
@@ -115,6 +111,8 @@ Principle --> Term : tensions with
 Principle --> AntiPattern : conflicts with
 Principle --> Layer : member of
 ```
+
+A1·c a principle record
 
 ```typescript
 export type Kind =
@@ -195,29 +193,25 @@ export const validate = (
 
 ## Every record has a kind
 
-Every record carries a kind from a [closed taxonomy](25-Ontology.Schema#the-kind-taxonomy). The kind is read the way [B1·a kind from definition](#every-record-has-a-kind-panel-a) draws, and the kinds are the set [B1·b the fourteen kinds](#every-record-has-a-kind-panel-b) groups and [B1·c a kind record](#every-record-has-a-kind-panel-c) types. The kind decides what may point at a record, how a tension with it resolves and whether a check can measure it, so a wrong kind is a wrong answer to every one of those questions at once.
+This section covers the kind every record carries, drawn from a [closed taxonomy](25-Ontology.Schema#the-kind-taxonomy). How a kind is read from a definition is shown in [B1·a kind from definition](#every-record-has-a-kind-panel-a), the kinds are grouped in [B1·b the fourteen kinds](#every-record-has-a-kind-panel-b), and a kind record is typed in [B1·c a kind record](#every-record-has-a-kind-panel-c). The kind decides what may point at a record, how a tension with it resolves and whether a check can measure it, so a wrong kind is a wrong answer to every one of those questions at once.
 
 ### Read the definition, not the name
 
-A record's kind follows from its definition, and the taxonomy of kinds is closed. Everything on a reading list is called a principle, so a quality, a mechanism and a technique are argued as though they were rules.
+Everything on a reading list is called a principle, so a quality, a mechanism and a technique are argued as though they were rules. A quality that a system exhibits to a degree is filed as a principle, a check is written to enforce it as a rule, and the check has nothing to return because a degree has no violation to report. Names are chosen for recognition and definitions are written for precision, so the name of a record tends to overclaim its kind, and the overclaim is only visible once the definition is read against the taxonomy.
 
-A quality that a system exhibits to a degree is filed as a principle, a check is written to enforce it as a rule, and the check has nothing to return because a degree has no violation to report. Names are chosen for recognition and definitions are written for precision, so the name of a record tends to overclaim its kind, and the overclaim is only visible once someone reads the definition against the taxonomy.
+For this reason a record's kind follows from its definition, and the taxonomy of kinds is closed. Each kind's discriminator is held as data the gate reads, rather than as a reviewer's judgement, so a record whose definition disagrees with its kind is refused rather than shipped. In practice, the definition is read and asked what it describes, whether a degree a system exhibits, a number, a rule that prescribes, a rule that must hold, a facility, a method, an arrangement, a representation, a produced thing, a convention of expression, or a condition to avoid. The kind is assigned from that reading and never from the name.
 
-Hold each kind's discriminator as data the gate reads, rather than as a reviewer's judgement, so a record whose definition disagrees with its kind is refused rather than shipped. Read the definition and ask what it describes: a degree a system exhibits, a number, a rule that prescribes, a rule that must hold, a facility, a method, an arrangement, a representation, a produced thing, a convention of expression, or a condition to avoid. Assign the kind from that reading and never from the name.
-
-Take any record and cover its name. Read the definition and name the kind from the definition alone. If it differs from the kind the record carries, the record is mis-filed, and every edge that points at it has been reasoning about the wrong thing.
-
-A kind classifies what a record is, never how important it is. Two records of the same kind can differ in severity, and a quality that a whole system depends on is still a quality rather than a rule, because the taxonomy answers one question and severity answers another.
+To check this, take any record and cover its name. Read the definition and name the kind from the definition alone. If it differs from the kind the record carries, the record is mis-filed, and every edge that points at it has been reasoning about the wrong thing. A kind classifies what a record is, never how important it is. Two records of the same kind can differ in severity, and a quality that a whole system depends on is still a quality rather than a rule, because the taxonomy answers one question and severity answers another.
 
 ### The fourteen kinds
 
-Each kind answers one question: a rule, a measure, a doing, a shape or a condition to avoid. The pairs that are most often confused sit closest: a metric is the measurement and a quality attribute is the property measured, a principle prescribes and a constraint binds, a mechanism is the facility and a technique is the method a person applies. The gate checks that every kind is in range, and for a [defined term](22-Ontology.Lexicon) it checks that the kind agrees with the definition, so a term cannot call itself a principle while defining a metric.
+Each kind answers one question, whether about a rule, a measure, a doing, a shape or a condition to avoid. The pairs most often confused sit closest together. A metric is the measurement and a quality attribute is the property measured, a principle prescribes and a constraint binds, and a mechanism is the facility while a technique is the method a developer applies. The gate checks that every kind is in range, and for a [defined term](22-Ontology.Lexicon) it checks that the kind agrees with the definition, so a term cannot call itself a principle while defining a metric.
 
 ### What a name overclaims
 
-Reading a kind off a name is the mistake the taxonomy exists to catch. [Homoiconicity](21-Ontology.Principles#arch-homoiconicity) is a quality attribute, a degree a system exhibits, whatever a reading list calls it. [Orchestration](21-Ontology.Principles#arch-orchestration) and [choreography](21-Ontology.Principles#arch-choreography) are mechanisms, facilities that do a thing. [Pure functions](21-Ontology.Principles#arch-pure-functions) are a technique a person applies. [Event sourcing](21-Ontology.Principles#arch-event-sourcing) and [CQRS](21-Ontology.Principles#arch-command-query-responsibility-segregation) are patterns, arrangements a design takes. [Fail fast](21-Ontology.Principles#arch-fail-fast) is a principle and [idempotency](21-Ontology.Principles#arch-idempotency) is a principle, because each prescribes.
+Reading a kind off a name is the mistake the taxonomy exists to catch. [Homoiconicity](21-Ontology.Principles#arch-homoiconicity) is a quality attribute, a degree a system exhibits, whatever a reading list calls it. [Orchestration](21-Ontology.Principles#arch-orchestration) and [choreography](21-Ontology.Principles#arch-choreography) are mechanisms, facilities that do a thing. [Pure functions](21-Ontology.Principles#arch-pure-functions) are a technique a developer applies. [Event sourcing](21-Ontology.Principles#arch-event-sourcing) and [CQRS](21-Ontology.Principles#arch-command-query-responsibility-segregation) are patterns, arrangements a design takes. [Fail fast](21-Ontology.Principles#arch-fail-fast) is a principle and [idempotency](21-Ontology.Principles#arch-idempotency) is a principle, because each prescribes.
 
-A check can enforce a principle and measure a metric, but it cannot enforce a quality attribute. A tension between two principles can separate by scope, while a tension between a principle and a quality attribute can only be traded, which separate, trade, or mitigate derives.
+A check can enforce a principle and measure a metric, but it cannot enforce a quality attribute. A tension between two principles can separate by scope, while a tension between a principle and a quality attribute can only be traded, as derived in [separate, trade, or mitigate](16-Architecture.Principles#separate-trade-or-mitigate).
 
 B1·a kind from definition
 
@@ -230,7 +224,7 @@ number["a measurement · metric"]
 rule["a rule that prescribes · principle"]
 bound["a rule that must hold · constraint"]
 facility["a facility that does it · mechanism"]
-method["a method a person applies · technique"]
+method["a method a developer applies · technique"]
 arrangement["a design-level arrangement · pattern"]
 avoided["a condition to avoid · anti-pattern"]
 record --> question
@@ -264,6 +258,8 @@ shape --> pattern["pattern · an arrangement"] & model["model · a representatio
 avoid --> anti["anti-pattern"]
 ```
 
+B1·c a kind record
+
 ```typescript
 export interface KindRecord {
   readonly kind: Kind;
@@ -288,25 +284,21 @@ export const kindAgrees = (
 
 ## The canon is grouped twice
 
-The canon is grouped twice, and the two groupings answer different questions. The records are held in topical categories, so a reader looking for [least privilege](21-Ontology.Principles#arch-least-privilege) finds it beside the other security records and [backpressure](21-Ontology.Principles#arch-backpressure) beside the other [resilience](21-Ontology.Principles#arch-resilience) records. Each category is then [a member of one layer](25-Ontology.Schema#the-membership), in the topology [C1·a the layers](#the-canon-is-grouped-twice-panel-a) draws, and the layers are where tensions resolve, because a layer is a scope a principle can hold whole in.
+This section covers the two groupings of the canon and the different questions they answer. The records are held in topical categories, so a reader looking for [least privilege](21-Ontology.Principles#arch-least-privilege) finds it beside the other security records and [backpressure](21-Ontology.Principles#arch-backpressure) beside the other [resilience](21-Ontology.Principles#arch-resilience) records. Each category is then [a member of one layer](25-Ontology.Schema#the-membership), in the topology shown in [C1·a the layers](#the-canon-is-grouped-twice-panel-a), and the layers are where tensions resolve, because a layer is a scope a principle can hold whole in.
 
 ### By topic for people, by layer for checks
 
-A canon is grouped by topic for people and by layer for checks, and the layer is derived from the topic rather than stated beside it. A canon organised one way answers one question, and the other question is answered from memory.
+A canon organised one way answers one question, and the other question is answered from memory. Two principles pull against each other, the reviewer looks for the domain each belongs to, and finds two topical categories that say nothing about scope, so the tension is settled by the reviewer who argues longer. One grouping cannot serve both a reader and a check, because a reader looks by topic and a check decides by scope, and a canon that picks one leaves the other question answered by guesswork.
 
-Two principles pull against each other, the reviewer looks for the domain each belongs to, and finds two topical categories that say nothing about scope, so the tension is settled by whoever argues longer. One grouping cannot serve both a reader and a check, because a reader looks by topic and a check decides by scope, and a canon that picks one leaves the other question answered by guesswork.
+For this reason a canon is grouped by topic for people and by layer for checks, and the layer is derived from the topic rather than stated beside it. Both groupings are kept rather than one being picked, at the cost of one derivation between them. In practice, records are grouped by topic for the reader looking for one, and every topical group maps to exactly one layer for the check that has to decide a scope. The two groupings are held as data with one derivation between them, so a record's layer is read from its category and never stated twice. Which layer observes, feeds or cuts across which is recorded too, because that topology is what a scope-separation between two principles is decided against.
 
-Keep both groupings rather than pick one, at the cost of one derivation between them. Group records by topic for the reader who is looking for one, and map every topical group to exactly one layer for the check that has to decide a scope. Keep the two groupings as data with one derivation between them, so a record's layer is read from its category and never stated twice. Record which layer observes, feeds or cuts across which, because that topology is what a scope-separation between two principles is decided against.
-
-Take any principle and name its layer without opening the record, from its category alone. If the category does not decide it, the grouping is a reading order and not a scope, and no tension that names this principle can be resolved by data.
-
-A grouping is a lookup structure and never a claim about a record. A principle in the security category is not more important than one in the structural category, and a layer is not a rank; the layer says only which scope a principle holds whole in.
+To check this, take any principle and name its layer without opening the record, from its category alone. If the category does not decide it, the grouping is a reading order and not a scope, and no tension that names this principle can be resolved by data. A grouping is a lookup structure and never a claim about a record. A principle in the security category is not more important than one in the structural category, and a layer is not a rank. The layer says only which scope a principle holds whole in.
 
 ### The layers
 
 Four layers form the core. [Computation](25-Ontology.Schema#layer-computation-core) is stateless and its outputs are frozen. [Resource](25-Ontology.Schema#layer-resource-core) is stateful, and every handle has one owner and a bounded lifetime. [Execution](25-Ontology.Schema#layer-execution-core) is control flow and events. [Structural](25-Ontology.Schema#layer-structural-core) applies to everything and observes itself.
 
-Beneath the core sit [human factors](25-Ontology.Schema#layer-human-factors), which bound the whole by what a person can hold, and [evolution](25-Ontology.Schema#layer-evolution-principles), which says how the whole changes over time. Around the core sit the layers that cut across it: [correctness](25-Ontology.Schema#layer-correctness-core), [security](25-Ontology.Schema#layer-security-core), [performance](25-Ontology.Schema#layer-performance-core), [contracts](25-Ontology.Schema#layer-contracts-core), [causality](25-Ontology.Schema#layer-causality-core), [declarative design](25-Ontology.Schema#layer-declarative-core), [extensibility](25-Ontology.Schema#layer-extensibility-core), [observability](25-Ontology.Schema#layer-observability), [enforcement](25-Ontology.Schema#layer-enforcement-core), the [atomic boundary](25-Ontology.Schema#layer-atomic-boundary), [domain modeling](25-Ontology.Schema#layer-domain-modeling) and [design patterns](25-Ontology.Schema#layer-design-patterns-core).
+Beneath the core sit [human factors](25-Ontology.Schema#layer-human-factors), which bound the whole by what a developer can hold, and [evolution](25-Ontology.Schema#layer-evolution-principles), which says how the whole changes over time. Around the core sit the twelve layers that cut across it, which are [correctness](25-Ontology.Schema#layer-correctness-core), [security](25-Ontology.Schema#layer-security-core), [performance](25-Ontology.Schema#layer-performance-core), [contracts](25-Ontology.Schema#layer-contracts-core), [causality](25-Ontology.Schema#layer-causality-core), [declarative design](25-Ontology.Schema#layer-declarative-core), [extensibility](25-Ontology.Schema#layer-extensibility-core), [observability](25-Ontology.Schema#layer-observability), [enforcement](25-Ontology.Schema#layer-enforcement-core), the [atomic boundary](25-Ontology.Schema#layer-atomic-boundary), [domain modeling](25-Ontology.Schema#layer-domain-modeling) and [design patterns](25-Ontology.Schema#layer-design-patterns-core).
 
 The [topology](25-Ontology.Schema#the-layer-topology) records which layer observes, feeds or cuts across which. A principle stated in one layer reaches the others by relation, never by being restated there.
 
@@ -324,7 +316,7 @@ resource["resource · stateful"]
 execution["execution · control flow and events"]
 structural["structural · applies to all, observes itself"]
 end
-human["human factors · what a person can hold"]
+human["human factors · what a developer can hold"]
 evolution["evolution · how the whole changes"]
 subgraph crosscut["Cross-cutting layers · each cuts across the structural core"]
 correctness["correctness"]
@@ -353,37 +345,33 @@ crosscut -. cross-cuts .-> structural
 
 ## Computation and resource
 
-The core of the canon is a split between what happens to data, [computation](25-Ontology.Schema#layer-computation-core), and where data lives, a [resource](25-Ontology.Schema#layer-resource-core). The split is the first question to ask of any unit, because the two halves are answered by different rules on the same question: who releases decides whether a resource leaks, as [D1·a who releases](#computation-and-resource-panel-a) draws, and a lifetime runs from one owner to one release, as [D1·b a lifetime](#computation-and-resource-panel-b) draws and [D1·c ownership as types](#computation-and-resource-panel-c) states.
+This section covers the split at the core of the canon, between what happens to data, [computation](25-Ontology.Schema#layer-computation-core), and where data lives, a [resource](25-Ontology.Schema#layer-resource-core). The split is the first question to ask of any unit, because the two halves answer the same question with different rules. Who releases a resource decides whether it leaks, as shown in [D1·a who releases](#computation-and-resource-panel-a), and a lifetime runs from one owner to one release, as shown in [D1·b a lifetime](#computation-and-resource-panel-b) and typed in [D1·c ownership as types](#computation-and-resource-panel-c).
 
 ### What happens to data, where data lives
 
-Computation is stateless and frozen, a resource has one owner and a bounded lifetime, and release is structural. Most code mixes the two, so data that should have been frozen is mutated and handles that should have been owned are shared, and the leaks are found in production.
+Most code mixes the two, so data that should have been frozen is mutated and handles that should have been owned are shared, and the leaks are found in production. A cache with no capacity grows until the process dies, a listener that is never unsubscribed fires against a component that was removed an hour ago, and both were written correctly by their authors. A stateful thing treated as stateless leaks, because nothing owns its release, and a stateless thing treated as stateful drifts, because it acquires a lifetime nothing bounds.
 
-A cache with no capacity grows until the process dies, a listener nobody unsubscribes fires against a component that was removed an hour ago, and both were written correctly by their authors. A stateful thing treated as stateless leaks, because nothing owns its release, and a stateless thing treated as stateful drifts, because it acquires a lifetime nothing bounds.
+For this reason computation is stateless and frozen, a resource has one owner and a bounded lifetime, and release is structural. Release is by structure rather than by discipline, and a unit is frozen rather than managed wherever it can be a computation. In practice, every unit is sorted into computation or resource before it is designed. What computation produces is frozen, each variable is assigned once, and a computation carries no persistent state, so it can be replayed and its [rollback](21-Ontology.Principles#arch-rollback) restores meaning rather than bytes. Every resource has one owner and a lifetime bound to that owner's, every open is paired with a close and every start with a stop, and release happens by scope or by an explicit destroy rather than by the developer or the model remembering. Every cache and pool is bounded by a declared capacity and an eviction policy, and registered where it can be seen.
 
-Release by structure rather than by discipline, and freeze rather than manage wherever a unit can be a computation. Sort every unit into computation or resource before designing it. Freeze what computation produces, assign each variable once, and let a computation carry no persistent state, so it can be replayed and its [rollback](21-Ontology.Principles#arch-rollback) restores meaning rather than bytes. Give every resource one owner, bound its lifetime to that owner's, pair every open with a close and every start with a stop, and release by scope or by an explicit destroy rather than by anyone remembering. Bound every cache and pool with a declared capacity and an eviction policy, and register it where it can be seen.
-
-Take any resource and name its owner and the structure that releases it. A resource with two owners, or with a release that depends on a person, will leak, and the only question is when.
-
-Computation and resource are answered by different rules on the same question, and the split is what stops the rules from colliding. A computation is stateless and a resource is snapshotted before mutation. Computed data is immutable and resource state is mutable but managed. A broken resource invariant halts, and computation uncertainty is marked and carried on.
+To check this, take any resource and name its owner and the structure that releases it. A resource with two owners, or with a release that depends on a developer, will leak, and the only open question is when. The split does not let one rule stand in for the other. A computation is stateless while a resource is snapshotted before mutation, computed data is immutable while resource state is mutable but managed, and a broken resource invariant halts while a computation's uncertainty is marked and carried on.
 
 ### The computation half
 
 The computation half is the canon's [computation core](25-Ontology.Schema#layer-computation-core) read as one rule. [Immutability](21-Ontology.Principles#arch-immutability) freezes what a computation produces. [Pure functions](21-Ontology.Principles#arch-pure-functions) give it no effect but its return value, and [referential transparency](21-Ontology.Principles#arch-referential-transparency) lets any call be replaced by its result. [Determinism](21-Ontology.Principles#arch-determinism) makes the same input give the same output, which is what makes [repeatability](21-Ontology.Principles#arch-repeatability) and [reproducibility](21-Ontology.Principles#arch-reproducibility) properties rather than hopes, and [testability](21-Ontology.Principles#arch-testability) follows from all of them at once.
 
-[Statelessness](21-Ontology.Principles#arch-statelessness) is the same rule seen from the outside: nothing is retained between calls, so a computation can run anywhere and be replayed. [Idempotency](21-Ontology.Principles#arch-idempotency) is its consequence at the edge, because a retry of a stateless step has one effect however many times it lands. Validation and [verification](21-Ontology.Principles#arch-verification) are then cheap, since a frozen output can be compared against an expected one without a running system around it.
+[Statelessness](21-Ontology.Principles#arch-statelessness) is the same rule seen from the outside. Nothing is retained between calls, so a computation can run anywhere and be replayed. [Idempotency](21-Ontology.Principles#arch-idempotency) is its consequence at the edge, because a retry of a stateless step has one effect however many times it lands. Validation and [verification](21-Ontology.Principles#arch-verification) are then cheap, since a frozen output can be compared against an expected one without a running system around it.
 
 ### The resource half
 
-Reachable is not useful. A collector frees what nothing reaches and keeps what something still points at, so an architectural leak survives collection because it is reachable: a cache entry nobody will read, an observer on a dead subject, a handle held by an injection container.
+Being reachable is not the same as being useful. A collector frees what nothing reaches and keeps what something still points at, so an architectural leak survives collection because it is reachable, as with a cache entry that will never be read, an observer on a dead subject, or a handle held by an injection container.
 
-That is why every non-owning reference is weak or ephemeral, why hidden retention in injection, mapping and observer machinery is made observable and bounded, and why anything that outlives a single call carries an initialise, a run and a shutdown. [Graceful shutdown](21-Ontology.Principles#arch-graceful-shutdown) is the resource rule at the scale of a process. A long-lived component with no shutdown is a leak by construction, and the leak is a hole in the contract rather than a bug in the code.
+For this reason every non-owning reference is weak or ephemeral, hidden retention in injection, mapping and observer machinery is made observable and bounded, and anything that outlives a single call carries an initialise, a run and a shutdown. [Graceful shutdown](21-Ontology.Principles#arch-graceful-shutdown) is the resource rule at the scale of a process. A long-lived component with no shutdown is a leak by construction, and the leak is a hole in the contract rather than a bug in the code.
 
 ### Where the halves meet
 
 [Caching](21-Ontology.Principles#arch-caching) is where the two halves meet most often and where the split is most often lost. A cache holds computed data, so its entries are immutable, and it is a resource, so it has one owner, a declared capacity and an eviction policy. [Cache poisoning by design](21-Ontology.Principles#arch-cache-poisoning-by-design) is what happens when the first half is forgotten, and a cache with no capacity is what happens when the second is.
 
-[Configuration externalization](21-Ontology.Principles#arch-configuration-externalization) is the same split at the boundary of the process. What the process reads at boot is a resource with one source and a validation at the door, and what it computes from that is frozen for the run. [Environment parity](21-Ontology.Principles#arch-environment-parity) follows: the same computation over a different resource behaves the same, or the difference is in the resource and can be named.
+[Configuration externalization](21-Ontology.Principles#arch-configuration-externalization) is the same split at the boundary of the process. What the process reads at boot is a resource with one source and a validation at the door, and what it computes from that is frozen for the run. [Environment parity](21-Ontology.Principles#arch-environment-parity) follows from it, because the same computation over a different resource behaves the same, or the difference is in the resource and can be named.
 
 D1·a who releases
 
@@ -391,7 +379,7 @@ D1·a who releases
 flowchart TB
 resource["A resource is acquired"]
 who{"Who releases it?"}
-discipline["A person remembering · it leaks"]
+discipline["The developer remembering · it leaks"]
 structure["The structure · scope, a finally, an explicit destroy"]
 owner{"Exactly one owner?"}
 weak["Every other reference is weak or ephemeral"]
@@ -415,6 +403,8 @@ InUse --> Halted : invariant broken · fail fast
 Halted --> Released : the owner still releases
 Released --> [*]
 ```
+
+D1·c ownership as types
 
 ```typescript
 export interface Owned<Handle> {
@@ -449,19 +439,15 @@ export interface Bounded<Item> {
 
 ## Execution joins the halves
 
-[Execution](25-Ontology.Schema#layer-execution-core) is how the two halves meet, as [E1·a the core split](#execution-joins-the-halves-panel-a) draws, and it has its own rules, each the refusal of one improvised join: the exchange [E1·b one exchange](#execution-joins-the-halves-panel-b) draws and [E1·c execution as types](#execution-joins-the-halves-panel-c) states.
+This section covers [execution](25-Ontology.Schema#layer-execution-core), the layer where the two halves meet, as shown in [E1·a the core split](#execution-joins-the-halves-panel-a). Execution has its own rules, each the refusal of one improvised join, and one exchange under those rules is shown in [E1·b one exchange](#execution-joins-the-halves-panel-b) and typed in [E1·c execution as types](#execution-joins-the-halves-panel-c).
 
 ### Events, growth, order, errors
 
-Execution joins the halves through events rather than callbacks, appends rather than retracts, and treats errors as part of the language. Control flow is usually improvised per call site, so the same two halves are joined a different way in every place they meet.
+Control flow is usually improvised per call site, so the same two halves are joined a different way in every place they meet. A child calls back into its parent, the parent is replaced, and the child keeps calling into something that no longer exists, while the error that would have said so was a string no consumer parsed. A callback couples a child to a parent it should not know, a retraction is a second path every reader must handle, a clock is a dependency on the host, and a sentence in an error is a contract no consumer can dispatch on.
 
-A child calls back into its parent, the parent is replaced, and the child keeps calling into something that no longer exists, while the error that would have said so was a string nobody parsed. A callback couples a child to a parent it should not know, a retraction is a second path every reader must handle, a clock is a dependency on the host, and a sentence in an error is a contract nobody can dispatch on.
+For this reason execution joins the halves through events rather than callbacks, appends rather than retracts, and treats errors as part of the language. The system owns the sequence and the vocabulary rather than borrowing the host's clock and prose. In practice, a child announces what happened as an event and the parent decides what to do with it, so the child never holds a reference to what reacts. A correction is appended as a new record that supersedes rather than edits history, and an earlier state is restored by reinstantiating from a snapshot rather than by patching in place. Ordering uses a monotonic sequence the system owns, never the host's clock. Every error is a typed value in the system's own vocabulary, each error is marked as halting or carried, and a guard that fails does so closed.
 
-Own the sequence and the vocabulary rather than borrow the host's clock and prose. Let a child announce what happened as an event and let the parent decide what to do with it, so the child never holds a reference to who reacts. Append a correction as a new record that supersedes rather than editing history, and restore an earlier state by reinstantiating from a snapshot rather than by patching in place. Order by a monotonic sequence the system owns, never by the host's clock. Make every error a typed value in the system's own vocabulary, decide per error whether it halts or is carried, and let a guard that fails do so closed.
-
-Follow one event from the child that emits it to every parent that reacts, and one error from where it is raised to where it is handled. A callback that runs upward, a retraction, or an error handled by string comparison is a place where execution has no rule.
-
-Execution rules govern how [computation and resources](16-Architecture.Principles#computation-and-resource) interact at runtime, and they do not decide what either half is. A resource that halts on a broken invariant is obeying the resource rule, and a computation that marks an uncertainty is obeying the computation rule; execution only carries the result between them.
+To check this, follow one event from the child that emits it to every parent that reacts, and one error from where it is raised to where it is handled. A callback that runs upward, a retraction, or an error handled by string comparison is a place where execution has no rule. Execution rules govern how [computation and resources](16-Architecture.Principles#computation-and-resource) interact at runtime, and they do not decide what either half is. A resource that halts on a broken invariant is obeying the resource rule, and a computation that marks an uncertainty is obeying the computation rule. Execution only carries the result between them.
 
 ### Events and growth
 
@@ -475,7 +461,7 @@ Ordering is by a monotonic sequence or an append-only id, never a wall clock. A 
 
 Errors are part of the language. [Error handling](21-Ontology.Principles#arch-error-handling) uses the system's own vocabulary and the errors are machine-processable, so a consumer dispatches on an error rather than parsing a sentence. An [inconsistent error model](21-Ontology.Principles#arch-inconsistent-error-model), one boundary raising and another returning a code, is the anti-pattern this rule refuses, and [exception control flow](21-Ontology.Principles#arch-exception-control-flow) is its twin.
 
-A resource invariant that breaks [fails fast](21-Ontology.Principles#arch-fail-fast) and halts, because carrying on with a corrupt handle is worse than any crash. A computation that is uncertain marks the uncertainty and carries on, because temporary inconsistency in data is acceptable exactly while it is visible. [Defensive programming](21-Ontology.Principles#arch-defensive-programming) is the wrong reflex here, and [fail at the boundary](11-Methodology.Build#fail-at-the-boundary) on the methodology page is the practice that replaces it. [Fail safe](21-Ontology.Principles#arch-fail-safe) and [fail secure](21-Ontology.Principles#arch-fail-secure) are the same decision made once for a domain rather than per call site.
+A resource invariant that breaks [fails fast](21-Ontology.Principles#arch-fail-fast) and halts, because carrying on with a corrupt handle is worse than any crash. A computation that is uncertain marks the uncertainty and carries on, because temporary inconsistency in data is acceptable exactly while it is visible. [Defensive programming](21-Ontology.Principles#arch-defensive-programming) is the wrong reflex here, and the practice that replaces it is described in [fail at the boundary](11-Methodology.Build#fail-at-the-boundary) on the methodology page. [Fail safe](21-Ontology.Principles#arch-fail-safe) and [fail secure](21-Ontology.Principles#arch-fail-secure) are the same decision made once for a domain rather than per call site.
 
 E1·a the core split
 
@@ -519,6 +505,8 @@ Parent-->>Bus: refuse · typed error, halts: false
 Note over Child,Parent: the child never calls the parent · the log only grows
 ```
 
+E1·c execution as types
+
 ```typescript
 export interface Emitted<Intent> {
   readonly ordinal: number;
@@ -542,23 +530,19 @@ export type Failure<Code extends string> =
 
 ## The structural domain
 
-The [structural](25-Ontology.Schema#layer-structural-core) domain applies to all three cores and observes itself. Its principles are the classical ones, each paired the way [F1·a principle and practice](#the-structural-domain-panel-a) draws, and this chapter says what the canon adds to each.
+This section covers the [structural](25-Ontology.Schema#layer-structural-core) domain, which applies to all three cores and observes itself. Its principles are the classical ones, each paired with the practice the canon adds to it, as shown in [F1·a principle and practice](#the-structural-domain-panel-a).
 
 ### A principle and the practice that sharpens it
 
-A structural principle is a classical principle paired with the practice that makes it recognisable. Classical principles are agreed at a level nobody can check, so what they mean in a given file is argued every time.
+Classical principles are agreed at a level no check can reach, so what they mean in a given file is argued every time. Two reviewers agree that a module should have one responsibility and disagree about whether this one does, because responsibility was never derived from anything either of them could point at. A principle stated without a shape gives a reviewer nothing to point at, so the disagreement moves to what the principle means in this file, and that is the argument the pairing settles in advance.
 
-Two reviewers agree that a module should have one responsibility and disagree about whether this one does, because responsibility was never derived from anything either of them could point at. A classical principle is stated at a level where everyone agrees and nobody can check, so the disagreement moves to what the principle means in this file, and that is the argument the pairing settles in advance.
+For this reason a structural principle is a classical principle paired with the practice that makes it recognisable. What a principle means in a file is settled in advance, as a shape, rather than at each review. In practice, each classical principle is paired with the practice that makes it recognisable in a tree, and its violation is written as a shape a check can match. Where the pairing yields no shape, the principle is not yet held by anything.
 
-Settle what a principle means in a file in advance, as a shape, rather than at each review. Take each classical principle and pair it with the practice that makes it recognisable in a tree, then write the violation as a shape a check can match. Where the pairing yields no shape, the principle is not yet held by anything.
-
-Take any structural principle you hold and state, in one sentence, what a violation of it looks like in a file. If the sentence names a shape, the principle has its practice. If it names an opinion, the pairing is still missing.
-
-A pairing sharpens a principle and never replaces it. The classical name still carries the intent a reader recognises, and the practice only says how that intent shows in a tree; a practice with no principle behind it is a house rule, and a principle with no practice is a wish.
+To check this, take any structural principle you hold and state, in one sentence, what a violation of it looks like in a file. If the sentence names a shape, the principle has its practice. If it names an opinion, the pairing is still missing. A pairing sharpens a principle and never replaces it. The classical name still carries the intent a reader recognises, and the practice only says how that intent shows in a tree. A practice with no principle behind it is a house rule, and a principle with no practice is held by nothing.
 
 ### The pairs
 
-[Separation of concerns](21-Ontology.Principles#arch-separation-of-concerns) is paired with reasoning about the whole system, so one module holds one concern while the design is still read as one thing. Simplicity is paired with compression: the simplest solution is a rule or a generator, never an enumeration, and a repeated shape is compressed by its type. A literal becomes a constant, a structure a composition, a behaviour one orchestrator, a fact one source. [Do not repeat yourself](21-Ontology.Principles#arch-duplicate-code) is that compression named for the case of knowledge.
+[Separation of concerns](21-Ontology.Principles#arch-separation-of-concerns) is paired with reasoning about the whole system, so one module holds one concern while the design is still read as one thing. Simplicity is paired with compression, because the simplest solution is a rule or a generator, never an enumeration, and a repeated shape is compressed by its type. A literal becomes a constant, a structure a composition, a behaviour one orchestrator, a fact one source. [Do not repeat yourself](21-Ontology.Principles#arch-duplicate-code) is that compression named for the case of knowledge.
 
 The [single responsibility principle](21-Ontology.Principles#arch-single-responsibility) is derived from an invariant rather than a feature. The [open/closed principle](21-Ontology.Principles#arch-open-closed) is met through few composable primitives, so extension arrives without editing what is tested. The [Liskov substitution principle](21-Ontology.Principles#arch-liskov-substitution) makes substitutable parts order-independent. The [interface segregation principle](21-Ontology.Principles#arch-interface-segregation) cuts an interface by usage, and the [dependency inversion principle](21-Ontology.Principles#arch-dependency-inversion) addresses it by meaning rather than by location. [Composition over inheritance](21-Ontology.Principles#arch-composition-over-inheritance) is the practice all five share, because a composed part can be replaced and an inherited one cannot.
 
@@ -566,7 +550,7 @@ The [single responsibility principle](21-Ontology.Principles#arch-single-respons
 
 ### Beneath the core
 
-[Human factors](25-Ontology.Schema#layer-human-factors) bound the whole by what a person can hold. Related logic stays together, which is [high cohesion](21-Ontology.Principles#arch-high-cohesion) read as a limit on attention. Complexity stays under a declared bound, and [bounded nesting depth](21-Ontology.Principles#arch-bounded-nesting-depth) is one such bound made checkable. Uncertainty stops the work rather than passing silently. Internals are hidden but shipped with a live inspector, so [encapsulation](21-Ontology.Principles#arch-encapsulation) is traded against debuggability at a point somebody chose.
+[Human factors](25-Ontology.Schema#layer-human-factors) bound the whole by what a developer can hold. Related logic stays together, which is [high cohesion](21-Ontology.Principles#arch-high-cohesion) read as a limit on attention. Complexity stays under a declared bound, and [bounded nesting depth](21-Ontology.Principles#arch-bounded-nesting-depth) is one such bound made checkable. Uncertainty stops the work rather than passing silently. Internals are hidden but shipped with a live inspector, so [encapsulation](21-Ontology.Principles#arch-encapsulation) is traded against debuggability at a point the developer chose.
 
 [Evolution](25-Ontology.Schema#layer-evolution-principles) says how the whole changes. Units are independent and swappable, with state protected before code. Features are added externally, through [extension points](21-Ontology.Principles#arch-extension-points), with room left deliberately unspecified. Nothing is built that nothing needs, which refuses [speculative generality](21-Ontology.Principles#arch-speculative-generality) and [premature abstraction](21-Ontology.Principles#arch-premature-abstraction), and what the system will not do is written down in [architecture decision records](21-Ontology.Principles#arch-architecture-decision-records) rather than remembered. [Evolutionary architecture](21-Ontology.Principles#arch-evolutionary-architecture) with [fitness functions](21-Ontology.Principles#arch-fitness-functions) is that domain held by checks rather than by review.
 
@@ -577,7 +561,7 @@ flowchart TB
 classical["A classical principle · separation of concerns, simplicity, one responsibility"]
 sharpened["The practice that sharpens it · the whole system in view, compression, an invariant"]
 pair["One pair · the principle holds, the practice says how"]
-human["Human factors · bounded by what a person can hold"]
+human["Human factors · bounded by what a developer can hold"]
 evolution["Evolution · state protected, room left, nothing built unneeded"]
 classical --> pair
 sharpened --> pair
@@ -587,42 +571,38 @@ pair --> evolution
 
 ## A tension has a mechanism
 
-Two things that pull against each other on one construct are resolved by first asking what kind of thing each of them is and which scope it holds in. Every resolution the canon holds is [readable as a record](25-Ontology.Schema#tension-decentralization-single-source-of-truth), and where no record exists the mechanism is derived from the kinds and scopes of the two sides, in the order [G1·a recorded or derived](#a-tension-has-a-mechanism-panel-a) draws and over the grid [G1·b kinds against scopes](#a-tension-has-a-mechanism-panel-b) lays out. That is why a tension held as data, the shape [G1·c a resolution record](#a-tension-has-a-mechanism-panel-c) types, is consulted before the collision happens while one held in prose is rediscovered by collision.
+This section covers how two records that pull against each other on one construct are resolved. Every resolution the canon holds is [readable as a record](25-Ontology.Schema#tension-decentralization-single-source-of-truth), and where no record exists the mechanism is derived from the kinds and scopes of the two sides, in the order shown in [G1·a recorded or derived](#a-tension-has-a-mechanism-panel-a) and over the grid shown in [G1·b kinds against scopes](#a-tension-has-a-mechanism-panel-b). A tension held as data, in the shape typed in [G1·c a resolution record](#a-tension-has-a-mechanism-panel-c), is consulted before the collision happens, while one held in prose is rediscovered by collision.
 
 ### Recorded, never remembered
 
-An apparent conflict has a mechanism that follows from the kinds and scopes on each side, and the resolution is recorded rather than remembered. Principles that appear to conflict are resolved case by case, and case-by-case resolution is a different rule in every case.
+Principles that appear to conflict are resolved case by case, and case-by-case resolution is a different rule in every case. A review says the config must [fail fast](21-Ontology.Principles#arch-fail-fast), the next review says the parser must tolerate bad input, both cite a principle, both are right, and the code ends up doing neither consistently. A principle stated without its scope reads as universal, so the moment two universal statements meet on one construct one of them has to lose, and the loser is chosen by the reviewer.
 
-A review says the config must [fail fast](21-Ontology.Principles#arch-fail-fast), the next review says the parser must tolerate bad input, both cite a principle, both are right, and the code ends up doing neither consistently. A principle stated without its scope reads as universal, so the moment two universal statements meet on one construct one of them has to lose, and the loser is chosen by whoever is reviewing.
+For this reason an apparent conflict has a mechanism that follows from the kinds and scopes on each side, and the resolution is recorded rather than remembered. A recorded resolution is looked for before one is derived, and an exemption is refused as a third option, because one side winning for a reason that was never written down is a rule with no scope. In practice, each side is classified before anything is resolved, as a principle, a quality, a metric or a cost, together with the scope it holds in. A derived resolution is recorded with its two records by identity, the mechanism, the scope each side holds in and the rule in one sentence, so the next reader finds a rule rather than a memory.
 
-Look for a recorded resolution before deriving one, and refuse an exemption as the third option, because one side winning for a reason nobody wrote down is a rule with no scope. Classify each side before resolving anything: a principle, a quality, a metric, a cost, and the scope it holds in. Record what you derive with its two records by identity, the mechanism, the scope each side holds in and the rule in one sentence, so the next reader finds a rule rather than a memory.
-
-Take any construct where two things seemed to collide and name the kind and scope of each. If a resolution is recorded, it is settled; if a mechanism follows from the kinds and scopes, write it down and it is settled. If the construct still sits on both sides, it is two constructs and needs splitting.
-
-A tension is a pair the canon relates by a tension edge, which is a different relation from a conflict. A conflict points from a principle to the anti-pattern that negates it, and it carries no resolution because one side is simply refused. Two rules that merely differ in strictness are not a tension, and neither is a rule that does not apply to a construct; the first is one rule with a scope, the second is a classification question.
+To check this, take any construct where two things seemed to collide and name the kind and scope of each. If a resolution is recorded, it is settled, and if a mechanism follows from the kinds and scopes, writing it down settles it. If the construct still sits on both sides, it is two constructs and needs splitting. A tension is a pair the canon relates by a tension edge, which is a different relation from a conflict. A conflict points from a principle to the anti-pattern that negates it, and it carries no resolution because one side is simply refused. Two rules that merely differ in strictness are not a tension, and neither is a rule that does not apply to a construct. The first is one rule with a scope, and the second is a classification question.
 
 ### The derivation
 
-The resolution is typed for the same reason a principle is. It names its two records by identity, the mechanism from the closed set of three, the scope each side holds in, and the rule in one sentence. The derivation has the shape of every default that must be safe when nobody has thought about the case.
+The resolution is typed for the same reason a principle is. It names its two records by identity, the mechanism from the closed set of three, the scope each side holds in, and the rule in one sentence. The derivation has the shape of every default that must be safe when the case has not been thought about.
 
-A recorded resolution wins outright, since a person has already decided. Failing that, two principles that hold in different scopes separate, because each can hold whole on its own side. Everything else, a quality on either side or two principles that share one scope, falls to a trade-off, because the only thing that can be said about a pair nobody has decided is that it has to be measured. Mitigation is never derived: a discriminator is a judgement, and a judgement the data does not carry explicitly does not exist.
+A recorded resolution wins outright, since a developer has already decided. Failing that, two principles that hold in different scopes separate, because each can hold whole on its own side. Everything else, a quality on either side or two principles that share one scope, falls to a trade-off, because the only thing that can be said about an undecided pair is that it has to be measured. Mitigation is never derived, because a discriminator is a judgement, and a judgement the data does not carry explicitly does not exist.
 
 ### What a check does with it
 
-Recording it that way lets a check resolve a finding to its side. A validator that fires on a [fallback pattern](21-Ontology.Principles#arch-fallback-pattern) in a resource path reaches the fail fast side, and one that fires on an unmarked uncertainty in a computation reaches the explicit-invalidity side, and neither has to know the other exists. The canon's [resolution contract](23-Ontology.Algorithms#algo-conflict-and-tension-resolution) states the same obligation from the other direction: architecture is trade-off governance as much as principle application, and its policy admits an override only as a recorded decision beside the mitigations and the documented trade-offs.
+Recording it that way lets a check resolve a finding to its side. A validator that fires on a [fallback pattern](21-Ontology.Principles#arch-fallback-pattern) in a resource path reaches the fail fast side, and one that fires on an unmarked uncertainty in a computation reaches the explicit-invalidity side, and neither has to know the other exists. The canon's [resolution contract](23-Ontology.Algorithms#algo-conflict-and-tension-resolution) states the same obligation from the other direction. Architecture is trade-off governance as much as principle application, and the contract's policy admits an override only as a recorded decision beside the mitigations and the documented trade-offs.
 
 Every resolution the canon currently holds is listed on [the schema tab](25-Ontology.Schema#the-resolutions), with its mechanism, its two scopes and its rule.
 
 ### Two checks on one construct
 
-Where two enforced checks conflict on one construct, neither is satisfied by violating the other and neither is disabled: the construct is reshaped into the single form that satisfies every rule, and where that form is not obvious the question goes to whoever owns the rules. An exclusion added to make a check pass is the exemption this whole section refuses, arriving through the tooling instead of the review; [when rules collide](10-Methodology.Plan#when-rules-collide) on the methodology page walks two such collisions.
+Where two enforced checks conflict on one construct, neither is satisfied by violating the other and neither is disabled. The construct is reshaped into the single form that satisfies every rule, and where that form is not obvious the question goes to the developer who owns the rules. An exclusion added to make a check pass is the exemption this whole section refuses, arriving through the tooling instead of the review. Two such collisions are walked in [when rules collide](10-Methodology.Plan#when-rules-collide) on the methodology page.
 
 G1·a recorded or derived
 
 ```mermaid
 flowchart TB
 pair["Two records pull against each other on one construct"]
-exemption["An exemption · one wins here, for a reason nobody wrote down"]
+exemption["An exemption · one wins here, for a reason never written down"]
 recorded{"Is a resolution recorded for the pair?"}
 kinds{"What kind of thing is on each side, and in which scope?"}
 separate["Two principles in different scopes · each holds whole in its own"]
@@ -655,6 +635,8 @@ encapsulation against debuggability: [0.3, 0.15]
 backpressure against throughput: [0.2, 0.3]
 ```
 
+G1·c a resolution record
+
 ```typescript
 export type Mechanism =
   "scope-separation" | "irreducible-tradeoff" | "mitigation";
@@ -685,41 +667,37 @@ export const mechanismOf = (
 
 ## Separate, trade, or mitigate
 
-Three mechanisms resolve every tension the canon holds, and the wrong one applied to a pair is what turns a review into an argument. [A tension has a mechanism](16-Architecture.Principles#a-tension-has-a-mechanism) derives which one applies; this chapter walks the recurring pairs under each, grouped as [H1·a the recurring pairs](#separate-trade-or-mitigate-panel-a) draws.
+This section covers the three mechanisms that resolve every tension the canon holds, since applying the wrong one to a pair is what turns a review into an argument. Which one applies is derived in [a tension has a mechanism](16-Architecture.Principles#a-tension-has-a-mechanism), and the recurring pairs under each are grouped in [H1·a the recurring pairs](#separate-trade-or-mitigate-panel-a).
 
 ### Three mechanisms, no exemption
 
-Scope separation, a measured trade-off and a mitigating rule are the three mechanisms, and which one applies follows from what is on each side and where it holds. One mechanism is applied to every tension, so a trade-off is argued as a violation and a semantic difference is drawn as a boundary that moves every time.
+One mechanism is applied to every tension, so a trade-off is argued as a violation and a semantic difference is drawn as a boundary that moves every time. A team decides that [consistency](21-Ontology.Principles#arch-consistency) beats availability, ships a service that refuses every request under partition, and discovers that the decision was never a boundary but an operating point that had never been measured. A quality treated as a rule has no scope to be given, so a review argues a trade-off as though it were a violation, and a semantic difference treated as a scope has no boundary to draw, so a review draws one anyway and moves it next time.
 
-A team decides that [consistency](21-Ontology.Principles#arch-consistency) beats availability, ships a service that refuses every request under partition, and discovers that the decision was never a boundary but an operating point nobody had measured. A quality treated as a rule has no scope to be given, so a review argues a trade-off as though it were a violation, and a semantic difference treated as a scope has no boundary to draw, so a review draws one anyway and moves it next time.
+For this reason scope separation, a measured trade-off and a mitigating rule are the three mechanisms, and which one applies follows from what is on each side and where it holds. The mechanism the pair's kinds and scopes select is applied, rather than the one the reviewer prefers. In practice, where two principles hold in different scopes, the scope each holds in and what holding means there are named, and the construct under review is classified to one scope before either is applied. Where a principle meets a quality, or two principles share one scope, the thing in tension is measured where the construct lives, an operating point is chosen, and the point is written down beside the choice so it is a decision with an owner rather than a mood. Where two things share a scope and differ in meaning, the rule that names the discriminator is written. Where a construct genuinely sits on both sides of a scope boundary, it is split along the boundary rather than either rule being weakened for it.
 
-Apply the mechanism the pair's kinds and scopes select, rather than the one the reviewer prefers. Where two principles hold in different scopes, name the scope each holds in and what holding means there, and classify the construct under review to one scope before applying either. Where a principle meets a quality, or two principles share one scope, measure the thing in tension where the construct lives, choose the operating point, and write the point down beside the choice so it is a decision with an owner rather than a mood. Where two things share a scope and differ in meaning, write the rule that names the discriminator. Where a construct genuinely sits on both sides of a scope boundary, split it along the boundary rather than weakening either rule for it.
-
-Take any resolved tension and ask which mechanism resolved it. If both sides are principles and their scopes differ, the boundary settles it and both sides survive whole. If one side is a quality, or both sides share one scope, ask where the operating point sits and who measured it. If the pair claims a discriminator, ask where it is written.
-
-None of the three mechanisms is an exemption. A resolution where one principle is weakened inside its own scope was not a boundary, an operating point nobody measured is a mood, a discriminator held in someone's judgement is not yet a rule, and an override that names no scope and no reason is not a resolution at all.
+To check this, take any resolved tension and ask which mechanism resolved it. If both sides are principles and their scopes differ, the boundary settles it and both sides survive whole. If one side is a quality, or both sides share one scope, ask where the operating point sits and who measured it. If the pair claims a discriminator, ask where it is written. None of the three mechanisms is an exemption. A resolution where one principle is weakened inside its own scope was not a boundary, an unmeasured operating point is a mood, a discriminator held only in a reviewer's judgement is not yet a rule, and an override that names no scope and no reason is not a resolution at all.
 
 ### Separated by scope
 
-Scope separation is the mechanism the core layers were built to produce, and its pairs recur because the [computation](25-Ontology.Schema#layer-computation-core) and [resource](25-Ontology.Schema#layer-resource-core) scopes answer the same question with different rules. [Statelessness](21-Ontology.Principles#arch-statelessness) against snapshot before mutation: a computation flows through, a resource is snapshotted before it changes. [Immutability](21-Ontology.Principles#arch-immutability) against protecting state: computed data is frozen after creation, resource state is mutable but managed.
+Scope separation is the mechanism the core layers were built to produce, and its pairs recur because the [computation](25-Ontology.Schema#layer-computation-core) and [resource](25-Ontology.Schema#layer-resource-core) scopes answer the same question with different rules. In [statelessness](21-Ontology.Principles#arch-statelessness) against snapshot before mutation, a computation flows through and a resource is snapshotted before it changes. In [immutability](21-Ontology.Principles#arch-immutability) against protecting state, computed data is frozen after creation and resource state is mutable but managed.
 
-[Fail fast](21-Ontology.Principles#arch-fail-fast) against explicit invalidity: a broken resource invariant halts, a computation uncertainty is marked and carried. Not building the hypothetical against under-specifying deliberately: no code for a feature nobody asked for, and no constraint on an interface that would block one later. Each pair is the derivation at work, two principles on two layers.
+In [fail fast](21-Ontology.Principles#arch-fail-fast) against explicit invalidity, a broken resource invariant halts and a computation uncertainty is marked and carried. In not building the hypothetical against under-specifying deliberately, no code is written for a feature that was never requested, and no constraint is placed on an interface that would block one later. Each pair is the derivation at work, two principles on two layers.
 
-The canon holds the same derivation as records where it has been consulted. [Single source of truth](21-Ontology.Principles#arch-single-source-of-truth) against [decentralization](21-Ontology.Principles#arch-decentralization), and [autonomy](21-Ontology.Principles#arch-autonomy) against [standardization](21-Ontology.Principles#arch-standardization), separate because each side governs a different layer. [Normalization](21-Ontology.Principles#arch-normalization) against [query performance](22-Ontology.Lexicon#lex-query-performance) is [recorded explicitly](25-Ontology.Schema#tension-normalization-query-performance): the [canonical model](21-Ontology.Principles#arch-canonical-model) is normalised and only derived read models are denormalised, never the store. The test of a boundary is that both sides survive it whole.
+The canon holds the same derivation as records where it has been consulted. [Single source of truth](21-Ontology.Principles#arch-single-source-of-truth) against [decentralization](21-Ontology.Principles#arch-decentralization), and [autonomy](21-Ontology.Principles#arch-autonomy) against [standardization](21-Ontology.Principles#arch-standardization), separate because each side governs a different layer. [Normalization](21-Ontology.Principles#arch-normalization) against [query performance](22-Ontology.Lexicon#lex-query-performance) is [recorded explicitly](25-Ontology.Schema#tension-normalization-query-performance), with the [canonical model](21-Ontology.Principles#arch-canonical-model) normalised and only derived read models denormalised, never the store. The test of a boundary is that both sides survive it whole.
 
 ### Traded at a measured point
 
-A trade-off cannot be scoped away, and seeing why is what stops a review from arguing one as if it were a violation. A quality is exhibited on both sides of any boundary you draw. Consistency against [availability](22-Ontology.Lexicon#lex-availability) is strong inside one [transaction boundary](21-Ontology.Principles#arch-transaction-boundary) and [eventual consistency](21-Ontology.Principles#arch-eventual-consistency) across autonomy boundaries, and both halves of that sentence are an operating point somebody chose, [not a side that won](25-Ontology.Schema#tension-availability-consistency). The [CAP theorem](21-Ontology.Principles#arch-cap-theorem) is the reason the point exists and never the point itself.
+A trade-off cannot be scoped away, and seeing why is what stops a review from arguing one as if it were a violation. A quality is exhibited on both sides of any boundary you draw. Consistency against [availability](22-Ontology.Lexicon#lex-availability) is strong inside one [transaction boundary](21-Ontology.Principles#arch-transaction-boundary) and [eventual consistency](21-Ontology.Principles#arch-eventual-consistency) across autonomy boundaries, and both halves of that sentence are an operating point the developer chose, [not a side that won](25-Ontology.Schema#tension-availability-consistency). The [CAP theorem](21-Ontology.Principles#arch-cap-theorem) is the reason the point exists and never the point itself.
 
 Fail fast against [graceful degradation](21-Ontology.Principles#arch-graceful-degradation) shows the other road into a trade-off. Both are principles, but both hold in the one [correctness](21-Ontology.Principles#arch-correctness) scope, so there is no side for either to hold whole on. The pair is [decided](25-Ontology.Schema#tension-fail-fast-graceful-degradation) by where a halt costs less than a wrong answer, which is a measurement of the failure's blast radius and never a principle outranking another.
 
-[Encapsulation](21-Ontology.Principles#arch-encapsulation) against [debuggability](22-Ontology.Lexicon#lex-debuggability) is [settled](25-Ontology.Schema#tension-debuggability-encapsulation) by hiding internals and shipping a live inspector, a point on a line rather than a wall. [Backpressure](21-Ontology.Principles#arch-backpressure) against [throughput](21-Ontology.Principles#arch-throughput) is [bounded producers against sustained rate](25-Ontology.Schema#tension-backpressure-throughput). In each case the mechanism is the same: name the quality, measure it where the construct lives, choose the point, and record who chose it and against what number.
+[Encapsulation](21-Ontology.Principles#arch-encapsulation) against [debuggability](22-Ontology.Lexicon#lex-debuggability) is [settled](25-Ontology.Schema#tension-debuggability-encapsulation) by hiding internals and shipping a live inspector, a point on a line rather than a wall. [Backpressure](21-Ontology.Principles#arch-backpressure) against [throughput](21-Ontology.Principles#arch-throughput) is [bounded producers against sustained rate](25-Ontology.Schema#tension-backpressure-throughput). In each case the mechanism is the same. The quality is named, measured where the construct lives and set at a chosen point, and a record keeps who chose it and against what number.
 
 ### Mitigated by a rule
 
 Mitigation is the mechanism for two things in one scope told apart by meaning. [Do not repeat yourself](21-Ontology.Principles#arch-duplicate-code) against [locality of behaviour](22-Ontology.Lexicon#lex-locality-of-behavior) is the recurring case. Semantics are centralised, the rules, the schemas and the one place a fact lives, and incidental co-occurrence stays local, because two passages that happen to read alike are not one fact.
 
-No boundary separates them, since both live in the [structural](25-Ontology.Schema#layer-structural-core) scope, and no measurement decides them, since neither is a quality. What resolves them is a [rule that names the discriminator](25-Ontology.Schema#tension-do-not-repeat-yourself-dry-locality-of-behavior): is the sameness semantic or textual? A discriminator written down is consultable before the collision. One held in someone's judgement is rediscovered at every clone report, and abstracted wrongly half the time.
+No boundary separates them, since both live in the [structural](25-Ontology.Schema#layer-structural-core) scope, and no measurement decides them, since neither is a quality. What resolves them is a [rule that names the discriminator](25-Ontology.Schema#tension-do-not-repeat-yourself-dry-locality-of-behavior), which asks whether the sameness is semantic or textual. A discriminator written down is consultable before the collision. One held only in a reviewer's judgement is rediscovered at every clone report, and abstracted wrongly half the time.
 
 H1·a the recurring pairs
 
@@ -743,10 +721,6 @@ subgraph mitigate["Mitigation · a rule names the discriminator"]
 m1["one source of truth"] -- semantic sameness · incidental likeness --- m2["locality of behaviour"]
 end
 ```
-
-Documentation is covered by [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-
-© 2025 [Jay Baleine](https://linkedin.com/in/jay-baleine) - Software Architecture
 
 ---
 
