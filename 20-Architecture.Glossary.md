@@ -1,6 +1,6 @@
 # Glossary — Architecture — Bane's Lab
 
-> Three maps place the terms below. The first is the layer diagram the whole page rests on, the second sets the stateless half of the core against the stateful…
+> Three maps place the terms below.
 
 Canonical: https://banes-lab.com/software-architecture/glossary
 
@@ -18,19 +18,19 @@ Three maps place the terms below. The first is the layer diagram the whole page 
 
 Four core layers carry the rules about code itself. Computation is where data flows through and nothing is retained. Resource is where state lives and every handle has one owner. Execution is where the two meet through control flow and events. Structural applies to all of it and observes itself.
 
-Resource observes computation, both feed execution, execution feeds structural, and structural feeds back into execution, which is [the loop](09-Methodology.Start#the-loop) that lets a system read its own behaviour and correct it. Beneath the four sit [human factors](25-Ontology.Schema#layer-human-factors), which bound the whole by what a developer can hold, and evolution, which says how the whole changes over time.
+Resource observes computation, both feed execution, execution feeds structural, and structural feeds back into execution, which is [the loop](09-Methodology.Start#the-loop) that lets a system read its own behavior and correct it. Beneath the four sit [human factors](26-Ontology.Schema#layer-human-factors), which bound the whole by what a developer can hold, and evolution, which says how the whole changes over time.
 
 ### Stateless against stateful
 
-Five pairs of terms look like contradictions until the layer is read. They are [statelessness](21-Ontology.Principles#arch-statelessness) against state before mutation, [immutability](21-Ontology.Principles#arch-immutability) against state over code, explicit invalidity against [fail fast](21-Ontology.Principles#arch-fail-fast), deliberate under-specification against not building what is not needed, and [homoiconicity](21-Ontology.Principles#arch-homoiconicity) against single ownership.
+Five pairs of terms look like contradictions until the layer is read. They are [statelessness](21-Ontology.Principles#architecture-statelessness) against state before mutation, [immutability](21-Ontology.Principles#architecture-immutability) against state over code, explicit invalidity against [fail fast](21-Ontology.Principles#architecture-fail-fast), deliberate under-specification against not building what is not needed, and [homoiconicity](21-Ontology.Principles#architecture-homoiconicity) against single ownership.
 
 Each pair is two principles on two layers, so each is resolved by scope, and the edge between them names the boundary. A computation flows through while a resource is snapshotted. Computed data is frozen while resource state is managed. An uncertainty is marked in a computation while a broken invariant halts a resource.
 
 ### Inside a boundary, across boundaries
 
-The distributed pairs live where one boundary ends. [Consistency](21-Ontology.Principles#arch-consistency) against availability, and [asynchronous communication](21-Ontology.Principles#arch-asynchronous-communication) against immediate consistency, are trade-offs, strong or immediate inside one [transaction boundary](21-Ontology.Principles#arch-transaction-boundary) or trust boundary and eventual across [autonomy](21-Ontology.Principles#arch-autonomy) boundaries, with the operating point a measured choice. A [canonical model](21-Ontology.Principles#arch-canonical-model) against the autonomy of a [bounded context](21-Ontology.Principles#arch-bounded-context) is a trade-off too, one model where contexts share meaning and an [anti-corruption layer](21-Ontology.Principles#arch-anti-corruption-layer) where they do not.
+The distributed pairs live where one boundary ends. [Consistency](21-Ontology.Principles#architecture-consistency) against availability, and [asynchronous communication](21-Ontology.Principles#architecture-asynchronous-communication) against immediate consistency, are trade-offs, strong or immediate inside one [transaction boundary](21-Ontology.Principles#architecture-transaction-boundary) or trust boundary and eventual across [autonomy](21-Ontology.Principles#architecture-autonomy) boundaries, with the operating point a measured choice. A [canonical model](21-Ontology.Principles#architecture-canonical-model) against the autonomy of a [bounded context](21-Ontology.Principles#architecture-bounded-context) is a trade-off too, one model where contexts share meaning and an [anti-corruption layer](21-Ontology.Principles#architecture-anti-corruption-layer) where they do not.
 
-[Normalization](21-Ontology.Principles#arch-normalization) against query performance separates by scope, the canonical store one way and the derived read models the other. [Do not repeat yourself](21-Ontology.Principles#arch-duplicate-code) against locality of behaviour is the one pair a rule resolves, by asking whether a sameness is semantic or merely textual.
+[Normalization](21-Ontology.Principles#architecture-normalization) against query performance separates by scope, the canonical store one way and the derived read models the other. [Do not repeat yourself](21-Ontology.Principles#architecture-duplicate-code) against locality of behavior is the one pair a rule resolves, by asking whether a sameness is semantic or merely textual.
 
 A1·a The principle architecture: the four core layers, the observe and feedback arrows across them, and the two domains beneath.
 
@@ -81,7 +81,7 @@ s4 -- interfaces stay open · implementation is not built ahead --- r4
 s5 -- definitions are shared freely · runtime resources have one owner --- r5
 ```
 
-A1·c Inside a boundary against across boundaries: the distributed pairs, each labelled with the mechanism that resolves it.
+A1·c Inside a boundary against across boundaries: the distributed pairs, each labeled with the mechanism that resolves it.
 
 ```mermaid
 flowchart LR
@@ -90,7 +90,7 @@ direction TB
 i1["Consistency"]
 i2["Asynchronous Communication"]
 i3["Canonical Model"]
-i4["Normalisation"]
+i4["Normalization"]
 i5["Do Not Repeat Yourself"]
 end
 subgraph across["ACROSS BOUNDARIES"]
@@ -99,12 +99,12 @@ a1["Availability"]
 a2["Immediate consistency"]
 a3["Bounded context autonomy"]
 a4["Query performance"]
-a5["Locality of behaviour"]
+a5["Locality of behavior"]
 end
 i1 -- traded · strong inside a transaction, eventual across autonomy boundaries --- a1
 i2 -- traded · synchronous inside a trust boundary, asynchronous across autonomy boundaries --- a2
 i3 -- traded · one model where contexts share meaning, a translation where they do not --- a3
-i4 -- by scope · the canonical store is normalised, derived read models are denormalised --- a4
+i4 -- by scope · the canonical store is normalized, derived read models are denormalised --- a4
 i5 -- by rule · semantics are centralised, incidental co-occurrence stays local --- a5
 ```
 
@@ -120,7 +120,7 @@ A translation sits at the edge of a context, so a foreign model cannot leak in a
 
 **Asynchronous Communication · principle · Execution Core**
 
-Asynchronous communication does not wait for a reply and is routed through a broker, so the availability and the pace of both sides are decoupled. Traded against [immediate consistency](22-Ontology.Lexicon#lex-immediate-consistency): [synchronous inside a trust boundary](25-Ontology.Schema#tension-asynchronous-communication-immediate-consistency), asynchronous across autonomy boundaries.
+Asynchronous communication does not wait for a reply and is routed through a broker, so the availability and the pace of both sides are decoupled. Traded against [immediate consistency](22-Ontology.Lexicon#lexicon-immediate-consistency): [synchronous inside a trust boundary](26-Ontology.Schema#tension-asynchronous-communication-immediate-consistency), asynchronous across autonomy boundaries.
 
 **Atomicity · principle · Atomic Boundary**
 
@@ -130,7 +130,7 @@ A change commits fully or not at all, within an explicit boundary.
 
 **Backpressure · mechanism · Correctness Core**
 
-A producer is bound to what its consumer can absorb, so load is refused or slowed at the source instead of piling up unseen. Traded against [throughput](25-Ontology.Schema#tension-backpressure-throughput): the bound is a measured point, never a reflex.
+A producer is bound to what its consumer can absorb, so load is refused or slowed at the source instead of piling up unseen. Traded against [throughput](26-Ontology.Schema#tension-backpressure-throughput): the bound is a measured point, never a reflex.
 
 **Bounded Complexity · Human Factors**
 
@@ -148,7 +148,7 @@ A resource lives no longer than its owner, and every open has its close. An unbo
 
 **Canonical Model · principle · Contracts Core**
 
-Every view derives from one canonical model. Traded against [bounded context autonomy](22-Ontology.Lexicon#lex-bounded-context-autonomy): one model holds [where contexts share meaning](25-Ontology.Schema#tension-bounded-context-autonomy-canonical-model), and a translation stands where they do not.
+Every view derives from one canonical model. Traded against [bounded context autonomy](22-Ontology.Lexicon#lexicon-bounded-context-autonomy): one model holds [where contexts share meaning](26-Ontology.Schema#tension-bounded-context-autonomy-canonical-model), and a translation stands where they do not.
 
 **Causality · principle · Causality Core**
 
@@ -166,13 +166,13 @@ Definitions are held as inspectable, transformable data, so the same tooling tha
 
 Units combine freely into larger units, and the combination has no special cases the parts did not have.
 
-**Configuration Externalisation · principle · Resource Core**
+**Configuration Externalization · principle · Resource Core**
 
 Configuration comes from the environment, is validated at boot, and has no fallback default that would hide a missing value.
 
 **Consistency · quality attribute · Atomic Boundary**
 
-Every invariant that held before a change holds after it. Traded against [availability](22-Ontology.Lexicon#lex-availability): strong inside one [transaction boundary](21-Ontology.Principles#arch-transaction-boundary), eventual across [autonomy](21-Ontology.Principles#arch-autonomy) boundaries, and [where the point sits](25-Ontology.Schema#tension-availability-consistency) is a measured choice.
+Every invariant that held before a change holds after it. Traded against [availability](22-Ontology.Lexicon#lexicon-availability): strong inside one [transaction boundary](21-Ontology.Principles#architecture-transaction-boundary), eventual across [autonomy](21-Ontology.Principles#architecture-autonomy) boundaries, and [where the point sits](26-Ontology.Schema#tension-availability-consistency) is a measured choice.
 
 **Contract-First Design · principle · Contracts Core**
 
@@ -206,7 +206,7 @@ Dependencies are handed to a unit rather than constructed inside it, so they are
 
 **Dependency Inversion Principle · DIP · principle · Structural Core**
 
-High-level policy depends on [abstractions](21-Ontology.Principles#arch-abstraction), and the concrete details depend on the same abstractions, so the direction of dependency runs toward stability.
+High-level policy depends on [abstractions](21-Ontology.Principles#architecture-abstraction), and the concrete details depend on the same abstractions, so the direction of dependency runs toward stability.
 
 **Design by Contract · principle · Contracts Core**
 
@@ -218,7 +218,7 @@ The same inputs give the same outputs, and every source of nondeterminism is iso
 
 **Do Not Repeat Yourself · DRY · principle · Structural Core**
 
-A piece of logic or knowledge has one definition, and a repetition is compressed by its type, such as a literal into a constant, a structure into a composition, a behaviour into one orchestrator and a rule into one predicate. Mitigated against [locality of behaviour](22-Ontology.Lexicon#lex-locality-of-behavior) by a [rule that names the discriminator](25-Ontology.Schema#tension-do-not-repeat-yourself-dry-locality-of-behavior): semantics are centralised, incidental textual likeness stays local.
+A piece of logic or knowledge has one definition, and a repetition is compressed by its type, such as a literal into a constant, a structure into a composition, a behavior into one orchestrator and a rule into one predicate. Mitigated against [locality of behavior](22-Ontology.Lexicon#lexicon-locality-of-behavior) by a [rule that names the discriminator](26-Ontology.Schema#tension-do-not-repeat-yourself-dry-locality-of-behavior): semantics are centralised, incidental textual likeness stays local.
 
 **Domain-Driven Design · DDD · style · Domain Modeling**
 
@@ -232,7 +232,7 @@ A child never calls back into its parent. Communication runs the other way, by e
 
 **Encapsulation · principle · Structural Core**
 
-Internals are hidden behind an interface, and the interface is the only way in, but the system still ships with a live inspector, because hiding internals from callers is not the same as hiding them from the developer diagnosing the running system. Traded against [debuggability](22-Ontology.Lexicon#lex-debuggability): the [inspector](25-Ontology.Schema#tension-debuggability-encapsulation) is where the operating point sits.
+Internals are hidden behind an interface, and the interface is the only way in, but the system still ships with a live inspector, because hiding internals from callers is not the same as hiding them from the developer diagnosing the running system. Traded against [debuggability](22-Ontology.Lexicon#lexicon-debuggability): the [inspector](26-Ontology.Schema#tension-debuggability-encapsulation) is where the operating point sits.
 
 **Errors as Language · Computation Core**
 
@@ -244,7 +244,7 @@ State is persisted as an immutable sequence of events, and the current state is 
 
 **Event-Driven Architecture · style · Execution Core**
 
-Components communicate by emitting events, the producer does not know its subscribers, and a pause or a resume is an ordinary control message. Traded against [debuggability](22-Ontology.Lexicon#lex-debuggability): a flow that cannot be followed end to end cannot be fixed, so [tracing is bought explicitly](25-Ontology.Schema#tension-debuggability-event-driven-architecture).
+Components communicate by emitting events, the producer does not know its subscribers, and a pause or a resume is an ordinary control message. Traded against [debuggability](22-Ontology.Lexicon#lexicon-debuggability): a flow that cannot be followed end to end cannot be fixed, so [tracing is bought explicitly](26-Ontology.Schema#tension-debuggability-event-driven-architecture).
 
 **Eventual Consistency · model · Execution Core**
 
@@ -252,13 +252,13 @@ Bounded staleness is accepted so that services stay independently available unde
 
 **Explicit Invalidity · Computation Core**
 
-Temporary inconsistency is allowed exactly while it is marked. Resolved by scope against [Fail Fast](21-Ontology.Principles#arch-fail-fast): a broken resource invariant halts, a computation uncertainty is marked and carried on.
+Temporary inconsistency is allowed exactly while it is marked. Resolved by scope against [Fail Fast](21-Ontology.Principles#architecture-fail-fast): a broken resource invariant halts, a computation uncertainty is marked and carried on.
 
 ## F
 
 **Fail Fast · principle · Correctness Core**
 
-An error is detected and reported at once, and invalid state halts rather than carrying on behind a fallback that masks it. Resolved by scope against Explicit Invalidity: a resource halts, a computation marks and continues. Traded against [graceful degradation](25-Ontology.Schema#tension-fail-fast-graceful-degradation): a halt is chosen where it costs less than a wrong answer.
+An error is detected and reported at once, and invalid state halts rather than carrying on behind a fallback that masks it. Resolved by scope against Explicit Invalidity: a resource halts, a computation marks and continues. Traded against [graceful degradation](26-Ontology.Schema#tension-fail-fast-graceful-degradation): a halt is chosen where it costs less than a wrong answer.
 
 ## H
 
@@ -292,7 +292,7 @@ The framework calls the code rather than the code calling the framework, so cont
 
 **Lazy Evaluation · approach · Execution Core**
 
-A value is computed only when it is demanded, so nothing is materialised that nothing reads.
+A value is computed only when it is demanded, so nothing is materialized that nothing reads.
 
 **Least Privilege · principle · Security Core**
 
@@ -300,7 +300,7 @@ Every actor holds the minimum authority its task needs, and anything not granted
 
 **Liskov Substitution Principle · LSP · principle · Structural Core**
 
-Anything that claims a type can stand in for it without a caller noticing. A substitute honours every behavioural guarantee of what it replaces.
+Anything that claims a type can stand in for it without a caller noticing. A substitute honors every behavioral guarantee of what it replaces.
 
 **Loose Coupling · quality attribute · Structural Core**
 
@@ -310,7 +310,7 @@ Dependencies between units are few and explicit, so a change stays where it was 
 
 **Modularity · principle · Structural Core**
 
-A modular system is built from independent, swappable units with [explicit boundaries](21-Ontology.Principles#arch-explicit-boundaries), so a unit can be replaced without the rest knowing. Traded against [cross-cutting concerns](22-Ontology.Lexicon#lex-cross-cutting-concerns): a concern that [touches every unit](25-Ontology.Schema#tension-cross-cutting-concerns-modularity) is placed once, at the boundary, rather than spread through them.
+A modular system is built from independent, swappable units with [explicit boundaries](21-Ontology.Principles#architecture-explicit-boundaries), so a unit can be replaced without the rest knowing. Traded against [cross-cutting concerns](22-Ontology.Lexicon#lexicon-cross-cutting-concerns): a concern that [touches every unit](26-Ontology.Schema#tension-cross-cutting-concerns-modularity) is placed once, at the boundary, rather than spread through them.
 
 **Monotonic Growth · Execution Core**
 
@@ -320,11 +320,11 @@ Append, never retract. A retraction is a second path every reader must handle, a
 
 **Observability · quality attribute · Observability**
 
-A running system emits machine-parseable signals, so its behaviour is legible from outside.
+A running system emits machine-parseable signals, so its behavior is legible from outside.
 
 **Open/Closed Principle · OCP · principle · Structural Core**
 
-A unit is open for extension and closed for modification, so new behaviour arrives through a few composable primitives, and the existing tested code is not edited to admit it.
+A unit is open for extension and closed for modification, so new behavior arrives through a few composable primitives, and the existing tested code is not edited to admit it.
 
 **Orchestration · mechanism · Execution Core**
 
@@ -346,7 +346,7 @@ A named design pattern is applied only when the force it answers is present in t
 
 **Plugin Architecture · style · Extensibility Core**
 
-New behaviour arrives as a plugin at a declared [extension point](21-Ontology.Principles#arch-extension-points), and the core stays unchanged.
+New behavior arrives as a plugin at a declared [extension point](21-Ontology.Principles#architecture-extension-points), and the core stays unchanged.
 
 **Policy as Code · mechanism · Security Core**
 
@@ -358,11 +358,11 @@ The domain core depends on nothing, and input, output and frameworks are adapter
 
 **Principle of Least Surprise · principle · Contracts Core**
 
-Behaviour matches what a reasonable reader expects from the name, and a surprise is a defect.
+Behavior matches what a reasonable reader expects from the name, and a surprise is a defect.
 
 **Profile First · Performance Core**
 
-[Optimisation](21-Ontology.Principles#arch-optimization) follows measurement, so the bottleneck is profiled before anything is changed, and the change is judged by the measurement.
+[Optimization](21-Ontology.Principles#architecture-optimization) follows measurement, so the bottleneck is profiled before anything is changed, and the change is judged by the measurement.
 
 **Pure Functions · technique · Computation Core**
 
@@ -390,9 +390,9 @@ A reference names what a thing means, never where it sits, so a move changes no 
 
 **Separation of Concerns · SoC · principle · Structural Core**
 
-Each module owns exactly one concern, and the cut is made with the whole system in view, so the pieces still compose into one thing rather than a pile of tidy parts that no longer fit. Traded against [over-layering](22-Ontology.Lexicon#lex-over-layering): a separation that [only adds indirection](25-Ontology.Schema#tension-over-layering-separation-of-concerns) has cost more than it separated.
+Each module owns exactly one concern, and the cut is made with the whole system in view, so the pieces still compose into one thing rather than a pile of tidy parts that no longer fit. Traded against [over-layering](22-Ontology.Lexicon#lexicon-over-layering): a separation that [only adds indirection](26-Ontology.Schema#tension-over-layering-separation-of-concerns) has cost more than it separated.
 
-**Service Autonomy · principle · Execution Core**
+**Service Autonomy · principle · Structural Core**
 
 A service owns its data and its availability, and depends on no other service being up to do its own work.
 
@@ -406,11 +406,11 @@ Every resource has exactly one owner responsible for its release, and every othe
 
 **Single Responsibility Principle · SRP · principle · Structural Core**
 
-A unit has one reason to change, and that reason is derived from an invariant it protects rather than from a feature it serves. Features cut across units; invariants belong to one. Traded against [excessive fragmentation](22-Ontology.Lexicon#lex-excessive-fragmentation): units [split finer than their invariants](25-Ontology.Schema#tension-excessive-fragmentation-single-responsibility-principle-srp) scatter one reason to change across many files.
+A unit has one reason to change, and that reason is derived from an invariant it protects rather than from a feature it serves. Features cut across units; invariants belong to one. Traded against [excessive fragmentation](22-Ontology.Lexicon#lexicon-excessive-fragmentation): units [split finer than their invariants](26-Ontology.Schema#tension-excessive-fragmentation-single-responsibility-principle-srp) scatter one reason to change across many files.
 
 **Single Source of Truth · principle · Contracts Core**
 
-Every fact has one canonical, queryable home, and every other place it appears is a derivation of that home. A parallel truth is a copy waiting to disagree. Resolved by scope against [Decentralisation](25-Ontology.Schema#tension-decentralization-single-source-of-truth): the truth is one, and the parties that read it are many.
+Every fact has one canonical, queryable home, and every other place it appears is a derivation of that home. A parallel truth is a copy waiting to disagree. Resolved by scope against [Decentralisation](26-Ontology.Schema#tension-decentralization-single-source-of-truth): the truth is one, and the parties that read it are many.
 
 **State Isolation · principle · Atomic Boundary**
 

@@ -39,16 +39,21 @@
 - [Lexicon](22-Ontology.Lexicon)
 - [Algorithms](23-Ontology.Algorithms)
 - [Reasoning](24-Ontology.Reasoning)
-- [Schema](25-Ontology.Schema)
+- [Grammar](25-Ontology.Grammar)
+- [Schema](26-Ontology.Schema)
 
 **Anatomy**
 
-- [Reading](26-Anatomy.Reading)
-- [Source tree](https://banes-lab.com/anatomy/tree)
+- [Reading](27-Anatomy.Reading)
+- [Site tree](https://banes-lab.com/anatomy/tree)
+- [Build tree](28-Anatomy.Build-tree)
+- [Coordination tree](29-Anatomy.Coordination-tree)
+- [Configs](30-Anatomy.Configs)
+- [Governance tree](31-Anatomy.Governance-tree)
 
 **FAQ**
 
-- [FAQ](27-FAQ)
+- [FAQ](32-FAQ)
 
 ---
 

@@ -1,6 +1,6 @@
 # Decay — Architecture — Bane's Lab
 
-> This section covers how an anti-pattern forms. A decay starts as a local shortcut that nothing refused, and it becomes dangerous the moment the shortcut becomes…
+> This section covers how an anti-pattern forms.
 
 Canonical: https://banes-lab.com/software-architecture/decay
 
@@ -12,7 +12,7 @@ A system as a graph, principles as typed records, and the predicate set that mak
 
 ## An anti-pattern is a decay path
 
-This section covers how an anti-pattern forms. A decay starts as a local shortcut that nothing refused, and it becomes dangerous the moment the shortcut becomes infrastructure, as shown in [A1·a a decay path](#an-anti-pattern-is-a-decay-path-panel-a) and [A1·b the propagation](#an-anti-pattern-is-a-decay-path-panel-b). The canon carries the class as a [contract of its own](23-Ontology.Algorithms#algo-architecture-anti-pattern), and every anti-pattern it names is a [kind](25-Ontology.Schema#kind-anti-pattern) a principle may point at and nothing else may.
+This section covers how an anti-pattern forms. A decay starts as a local shortcut that nothing refused, and it becomes dangerous the moment the shortcut becomes infrastructure, as shown in [A1·a a decay path](#an-anti-pattern-is-a-decay-path-panel-a) and [A1·b the propagation](#an-anti-pattern-is-a-decay-path-panel-b). The canon carries the class as a [contract of its own](23-Ontology.Algorithms#algorithms-architecture-anti-pattern), and every anti-pattern it names is a [kind](26-Ontology.Schema#kind-anti-pattern) a principle may point at and nothing else may.
 
 ### An absent control, a reproducible path
 
@@ -20,19 +20,19 @@ Anti-patterns are usually catalogued by how they look, and how they look is the 
 
 For this reason an anti-pattern is a reproducible decay path caused by the absence of a specific control. The control is repaired rather than the change that revealed it, because the next change will reveal it again. In practice, an anti-pattern is named by the control whose absence causes it, and its decay path is recorded as the sequence of stages that produces it, so it can be reproduced rather than argued about. The record also holds how it presents, which principles it violates, which signals detect it, which repairs reverse it and which gate prevents its return.
 
-To check this, take an anti-pattern you have met and name the control whose presence would have made the first step of its decay path fail. If you cannot name one, you have named the symptom rather than the pattern. A decay path is a class, never an incident. The catalogue carries the shape, how it starts, how it presents and what was missing, and never which file or which developer, because a class transfers to a tree with nothing else in common and an incident makes the next project inherit another project's history as law.
+To check this, take an anti-pattern you have met and name the control whose presence would have made the first step of its decay path fail. If you cannot name one, you have named the symptom rather than the pattern. A decay path is a class, never an incident. The catalog carries the shape, how it starts, how it presents and what was missing, and never which file or which developer, because a class transfers to a tree with nothing else in common and an incident makes the next project inherit another project's history as law.
 
 ### The path
 
-A decay path is recorded as reproduction rather than description, and the [propagation](23-Ontology.Algorithms#algo-anti-pattern-propagation-kernel) runs through the same stages every time. A local shortcut lands and nothing refuses it, which is where the missing control is named. The shortcut is repeated under delivery pressure until it is a convention, dependent code forms around it, and the repair is now expensive in proportion to what depends on it.
+A decay path is recorded as reproduction rather than description, and the [propagation](23-Ontology.Algorithms#algorithms-anti-pattern-propagation-kernel) runs through the same stages every time. A local shortcut lands and nothing refuses it, which is where the missing control is named. The shortcut is repeated under delivery pressure until it is a convention, dependent code forms around it, and the repair is now expensive in proportion to what depends on it.
 
-Recorded that way, the pattern becomes a test. Once the control is installed and the path replayed, the first stage should fail. [Lava flow](21-Ontology.Principles#arch-lava-flow) is what a path looks like once it can no longer be replayed, as code kept because no reader knows what depends on it, and [temporal coupling](21-Ontology.Principles#arch-temporal-coupling) is a path whose stages are hidden in the order things happen to be called.
+Recorded that way, the pattern becomes a test. Once the control is installed and the path replayed, the first stage should fail. [Lava flow](21-Ontology.Principles#architecture-lava-flow) is what a path looks like once it can no longer be replayed, as code kept because no reader knows what depends on it, and [temporal coupling](21-Ontology.Principles#architecture-temporal-coupling) is a path whose stages are hidden in the order things happen to be called.
 
 ### The repair
 
-The [repair](23-Ontology.Algorithms#algo-anti-pattern-remediation-algebra) follows the same algebra in reverse. The missing control is named, its inverse is introduced, the dependents are migrated off the shortcut, the old shape is verified absent, and its recurrence is gated.
+The [repair](23-Ontology.Algorithms#algorithms-anti-pattern-remediation-algebra) follows the same algebra in reverse. The missing control is named, its inverse is introduced, the dependents are migrated off the shortcut, the old shape is verified absent, and its recurrence is gated.
 
-A repair that removes one call site leaves the propagation path open and the pattern returns somewhere else. [Shotgun surgery](21-Ontology.Principles#arch-shotgun-surgery) is the shape of that failed repair, one change spread across many files because the control was never installed, and [divergent change](21-Ontology.Principles#arch-divergent-change) is its mirror, one file changed for many reasons because its concern was never split.
+A repair that removes one call site leaves the propagation path open and the pattern returns somewhere else. [Shotgun surgery](21-Ontology.Principles#architecture-shotgun-surgery) is the shape of that failed repair, one change spread across many files because the control was never installed, and [divergent change](21-Ontology.Principles#architecture-divergent-change) is its mirror, one file changed for many reasons because its concern was never split.
 
 A1·a a decay path
 
@@ -63,27 +63,27 @@ Repair --> Shortcut : one call site removed · the path stays open
 
 ## Seven controls, seven classes
 
-This section covers the seven controls, each of which owns a decay class, as shown in [B1·a seven controls](#seven-controls-seven-classes-panel-a) and typed in [B1·b an anti-pattern record](#seven-controls-seven-classes-panel-b). The seven are a boundary, a contract, an ownership, a [versioning](21-Ontology.Principles#arch-versioning), an [observability](21-Ontology.Principles#arch-observability), a [state isolation](21-Ontology.Principles#arch-state-isolation) and an enforcement, and the [anti-pattern record](23-Ontology.Algorithms#algo-architecture-anti-pattern) holds as its invariant that every decay path is caused by the absence of one of them. The same idea generalises past architecture, since a [taxonomy of smells](23-Ontology.Algorithms#algo-smell-taxonomy) groups any bad practice by the control it lacks rather than by how it looks, and a catalogue organised that way answers a question a gallery of symptoms cannot, which is what to install.
+This section covers the seven controls, each of which owns a decay class, as shown in [B1·a seven controls](#seven-controls-seven-classes-panel-a) and typed in [B1·b an anti-pattern record](#seven-controls-seven-classes-panel-b). The seven are a boundary, a contract, an ownership, a [versioning](21-Ontology.Principles#architecture-versioning), an [observability](21-Ontology.Principles#architecture-observability), a [state isolation](21-Ontology.Principles#architecture-state-isolation) and an enforcement, and the [anti-pattern record](23-Ontology.Algorithms#algorithms-architecture-anti-pattern) holds as its invariant that every decay path is caused by the absence of one of them. The same idea generalizes past architecture, since a [taxonomy of smells](23-Ontology.Algorithms#algorithms-smell-taxonomy) groups any bad practice by the control it lacks rather than by how it looks, and a catalog organized that way answers a question a gallery of symptoms cannot, which is what to install.
 
 ### Placed by what was missing
 
-A catalogue organised by appearance grows without bound and never says what to install. A team keeps a growing list of things that went wrong, each with its own fix, and the next failure fits none of the entries because it was filed by appearance and appears differently this time. A catalogue of symptoms grows without bound and teaches recognition, while a catalogue of absent controls stays small and teaches repair, because the number of ways to look wrong is unbounded and the number of things that can be missing is not.
+A catalog organized by appearance grows without bound and never says what to install. A team keeps a growing list of things that went wrong, each with its own fix, and the next failure fits none of the entries because it was filed by appearance and appears differently this time. A catalog of symptoms grows without bound and teaches recognition, while a catalog of absent controls stays small and teaches repair, because the number of ways to look wrong is unbounded and the number of things that can be missing is not.
 
-For this reason seven controls own seven decay classes, and an anti-pattern is placed by the control it lacks. A catalogue of absences is kept rather than a gallery of symptoms. In practice, every anti-pattern is placed under the one control whose absence lets it start, and the catalogue is read as seven classes rather than as a list. When a new pattern appears, the first question is which of the seven was missing, and only then what it looks like, because the answer names the repair.
+For this reason decay is classified by what failed to refuse it, since each decay path starts where one control is absent. A catalog of absences is kept rather than a gallery of symptoms. In practice, every anti-pattern is placed under the one control whose absence lets it start, and the catalog is read as seven classes rather than as a list. When a new pattern appears, the first question is which of the seven was missing, and only then what it looks like, because the answer names the repair.
 
 To check this, take any three anti-patterns you know and name the control each lacks. If two of them lack the same control, they are one class with two faces, and one check covers both. The seven controls classify absence and never presence. A tree that has all seven is not thereby well designed. It is a tree in which the decay classes have something to refuse them, and what it refuses is still decided by the principles the controls hold.
 
 ### The seven, each with its class
 
-A missing boundary lets a foreign model leak into yours until the two are one tangled model, which shows as [boundary leakage](21-Ontology.Principles#arch-boundary-leakage), [framework leakage](21-Ontology.Principles#arch-framework-leakage) and the [anemic domain model](21-Ontology.Principles#arch-anemic-domain-model) that follows. A missing contract lets a consumer depend on a behaviour that was never promised, an [implicit contract](21-Ontology.Principles#arch-implicit-contract), so the next change breaks it silently. A missing ownership lets two parties write [shared mutable state](21-Ontology.Principles#arch-shared-mutable-state), and the write that lands last wins with no report, which is the [lost update](21-Ontology.Principles#arch-lost-update).
+A missing boundary lets a foreign model leak into yours until the two are one tangled model, which shows as [boundary leakage](21-Ontology.Principles#architecture-boundary-leakage), [framework leakage](21-Ontology.Principles#architecture-framework-leakage) and the [anemic domain model](21-Ontology.Principles#architecture-anemic-domain-model) that follows. A missing contract lets a consumer depend on a behavior that was never promised, an [implicit contract](21-Ontology.Principles#architecture-implicit-contract), so the next change breaks it silently. A missing ownership lets two parties write [shared mutable state](21-Ontology.Principles#architecture-shared-mutable-state), and the write that lands last wins with no report, which is the [lost update](21-Ontology.Principles#architecture-lost-update).
 
-A missing versioning lets an [unversioned breaking change](21-Ontology.Principles#arch-unversioned-breaking-change) ship as an ordinary one, and [schema drift](21-Ontology.Principles#arch-schema-drift) follows. A missing observability lets a system run with [opaque runtime behavior](21-Ontology.Principles#arch-opaque-runtime-behavior), so the first sign of an [unobservable failure](21-Ontology.Principles#arch-unobservable-failure) is a customer reporting it. A missing state isolation lets a [hidden side effect](21-Ontology.Principles#arch-hidden-side-effect) reach across a boundary it should not see, and [action at a distance](21-Ontology.Principles#arch-action-at-a-distance) is its name once the cause can no longer be found. A missing enforcement is [manual-only governance](21-Ontology.Principles#arch-manual-only-governance), a rule the whole team agreed to, decaying at the rate of attention.
+A missing versioning lets an [unversioned breaking change](21-Ontology.Principles#architecture-unversioned-breaking-change) ship as an ordinary one, and [schema drift](21-Ontology.Principles#architecture-schema-drift) follows. A missing observability lets a system run with [opaque runtime behavior](21-Ontology.Principles#architecture-opaque-runtime-behavior), so the first sign of an [unobservable failure](21-Ontology.Principles#architecture-unobservable-failure) is a customer reporting it. A missing state isolation lets a [hidden side effect](21-Ontology.Principles#architecture-hidden-side-effect) reach across a boundary it should not see, and [action at a distance](21-Ontology.Principles#architecture-action-at-a-distance) is its name once the cause can no longer be found. A missing enforcement is [manual-only governance](21-Ontology.Principles#architecture-manual-only-governance), a rule the whole team agreed to, decaying at the rate of attention.
 
 ### When an entry is real
 
-Two questions decide whether a catalogue entry is real. Can the path be replayed from its first stage, so that a reader with a different tree reproduces the decay rather than recognising the picture? And does the entry name what it violates by identity, so that a finding on the [enforcement layer](25-Ontology.Schema#layer-enforcement-core) resolves to the principle, its severity and the repair in one lookup?
+Two questions decide whether a catalog entry is real. Can the path be replayed from its first stage, so that a reader with a different tree reproduces the decay rather than recognizing the picture? And does the entry name what it violates by identity, so that a finding on the [enforcement layer](26-Ontology.Schema#layer-enforcement-core) resolves to the principle, its severity and the repair in one lookup?
 
-An anti-pattern held as a [typed relationship record](23-Ontology.Algorithms#algo-anti-pattern-relationship-record) answers both, and a smell [compiles into a rule](23-Ontology.Algorithms#algo-anti-pattern-rule-compiler) only once it does. [Pattern cargo cult](21-Ontology.Principles#arch-pattern-cargo-cult) and the [golden hammer](21-Ontology.Principles#arch-golden-hammer) are what a catalogue of appearances produces, which is a shape applied because it was recognised, never because its absent control was named.
+An anti-pattern held as a [typed relationship record](23-Ontology.Algorithms#algorithms-anti-pattern-relationship-record) answers both, and a smell [compiles into a rule](23-Ontology.Algorithms#algorithms-anti-pattern-rule-compiler) only once it does. [Pattern cargo cult](21-Ontology.Principles#architecture-pattern-cargo-cult) and the [golden hammer](21-Ontology.Principles#architecture-golden-hammer) are what a catalog of appearances produces, which is a shape applied because it was recognized, never because its absent control was named.
 
 ### The same classes at a model's speed
 
@@ -129,7 +129,7 @@ export type Control = (typeof CONTROLS)[number];
 export const PROPAGATION = [
   "shortcut",
   "repetition",
-  "normalisation",
+  "normalization",
   "dependency-formation",
   "institutionalisation",
   "high-cost-repair",
@@ -161,7 +161,7 @@ export interface AntiPattern {
 
 ## Never and always
 
-This section covers why every avoidance rule is written as a pair, as shown in [C1·a one inversion](#never-and-always-panel-a). A rule that only says never leaves an empty action set the moment the forbidden thing is the obvious thing, and an empty action set is how the forbidden thing gets written anyway. The canon holds every inversion as a [contract with an invariant](23-Ontology.Algorithms#algo-domain-architectural-rules), and the practice for the pairs that recur most is described in [fail at the boundary](11-Methodology.Build#fail-at-the-boundary) on the methodology page.
+This section covers why every avoidance rule is written as a pair, as shown in [C1·a one inversion](#never-and-always-panel-a). A rule that only says never leaves an empty action set the moment the forbidden thing is the obvious thing, and an empty action set is how the forbidden thing gets written anyway. The canon holds every inversion as a [contract with an invariant](23-Ontology.Algorithms#algorithms-domain-architectural-rules), and the practice for the pairs that recur most is described in [fail at the boundary](11-Methodology.Build#fail-at-the-boundary) on the methodology page.
 
 ### Half a rule
 
@@ -173,15 +173,15 @@ To check this, cover the second half of any rule you hold and ask what you would
 
 ### The derivation
 
-The generalised form is a small derivation, and it can be run on any construct in any tree. It asks what the construct borrows against and from whom, names the construct that would stand in its place, and asks what that one buys.
+The generalized form is a small derivation, and it can be run on any construct in any tree. It asks what the construct borrows against and from whom, names the construct that would stand in its place, and asks what that one buys.
 
 If the second half comes, the pair is a rule and the consequences are its reason. If it does not, the construct is either not a debt or not yet understood, and either way it is not a rule.
 
 ### One forward path
 
-Only living code on a single forward path survives that reading. A deprecation marker, a tombstone, a compatibility shim and [zombie code](21-Ontology.Principles#arch-zombie-code) are each a refused construct whose replacement is deletion in the same edit. [Backward compatibility](21-Ontology.Principles#arch-backward-compatibility) is a contract a boundary declares, never a second path kept alive inside one.
+Only living code on a single forward path survives that reading. A deprecation marker, a tombstone, a compatibility shim and [zombie code](21-Ontology.Principles#architecture-zombie-code) are each a refused construct whose replacement is deletion in the same edit. [Backward compatibility](21-Ontology.Principles#architecture-backward-compatibility) is a contract a boundary declares, never a second path kept alive inside one.
 
-An export exists only while another file imports it now, unless it is staged behind a drift check that holds it to that promise. A [utility dump](21-Ontology.Principles#arch-utility-dump) and a [repository dump](21-Ontology.Principles#arch-repository-dump) are the same debt at the scale of a folder, a home for constructs whose replacement was never named, and so a place where every one of them is kept.
+An export exists only while another file imports it now, unless it is staged behind a drift check that holds it to that promise. A [utility dump](21-Ontology.Principles#architecture-utility-dump) and a [repository dump](21-Ontology.Principles#architecture-repository-dump) are the same debt at the scale of a folder, a home for constructs whose replacement was never named, and so a place where every one of them is kept.
 
 C1·a one inversion
 
@@ -203,23 +203,23 @@ This section covers the consequence on each side of an inversion, which lets the
 
 ### A lender and a purchase
 
-Rules are justified with adjectives, and an adjective is re-argued every time the rule is inconvenient. A rule is defended as good practice, the defence convinces no reviewer under deadline, and the construct it refused is written because no reviewer could say who would pay for it. A rule whose reason is an adjective is re-argued because an adjective cannot be pointed at, while a rule whose reason names a lender ends the argument by naming who pays.
+Rules are justified with adjectives, and an adjective is re-argued every time the rule is inconvenient. A rule is defended as good practice, the defense convinces no reviewer under deadline, and the construct it refused is written because no reviewer could say who would pay for it. A rule whose reason is an adjective is re-argued because an adjective cannot be pointed at, while a rule whose reason names a lender ends the argument by naming who pays.
 
-For this reason a consequence is a named lender or a named purchase, and a pair with both is already a finding. A rule is justified by who pays rather than by an adjective. In practice, the refused consequence is derived by asking whom the construct borrows from, whether the next reader, the developer who meets the failure later, or every future change that has to keep two paths alive. The required consequence is derived by asking what holds without attention once the replacement is in place. Both are named, so the rule can be pointed at when it is questioned, and the same two names become the message a check prints and the remediation it proposes.
+For this reason a consequence is a named lender or a named purchase, and a pair with both is already a finding. Each rule carries its lender and its purchase rather than a verdict about quality. In practice, the refused consequence is derived by asking whom the construct borrows from, whether the next reader, the developer who meets the failure later, or every future change that has to keep two paths alive. The required consequence is derived by asking what holds without attention once the replacement is in place. Both are named, so the rule can be pointed at when it is questioned, and the same two names become the message a check prints and the remediation it proposes.
 
 To check this, take any rule you hold and name who pays when it is broken and what is bought when it is kept. A rule where either answer is an adjective has no consequence yet, and it will lose the next argument it is in. A consequence names a lender or a purchase and never a severity. How strictly a rule binds is a separate fact held beside it, so two rules with the same consequence can bind differently, and a consequence never argues for its own rule's rank.
 
 ### The lender
 
-The same question derives the refused consequence every time, which is whom the construct borrows from. A shortcut borrows from the next reader. A [fallback pattern](23-Ontology.Algorithms#algo-no-fallback) borrows from the developer, because it converts a loud failure into a quiet wrong answer that surfaces later and elsewhere. A [deprecation](23-Ontology.Algorithms#algo-no-deprecation) borrows from every future change, because it keeps two paths alive so the choice can be put off.
+The same question derives the refused consequence every time, which is whom the construct borrows from. A shortcut borrows from the next reader. A [fallback pattern](23-Ontology.Algorithms#algorithms-no-fallback) borrows from the developer, because it converts a loud failure into a quiet wrong answer that surfaces later and elsewhere. A [deprecation](23-Ontology.Algorithms#algorithms-no-deprecation) borrows from every future change, because it keeps two paths alive so the choice can be put off.
 
-A [second path](23-Ontology.Algorithms#algo-no-dual-path) borrows from every reader, who now has to decide which one is real. Deferring borrows from the developer who will not remember. [Shared mutable state](23-Ontology.Algorithms#algo-no-shared-ownership) borrows from the developer who has to find out which writer won, and [silent data corruption](21-Ontology.Principles#arch-silent-data-corruption) from the developer who meets the failure it hid.
+A [second path](23-Ontology.Algorithms#algorithms-no-dual-path) borrows from every reader, who now has to decide which one is real. Deferring borrows from the developer who will not remember. [Shared mutable state](23-Ontology.Algorithms#algorithms-no-shared-ownership) borrows from the developer who has to find out which writer won, and [silent data corruption](21-Ontology.Principles#architecture-silent-data-corruption) from the developer who meets the failure it hid.
 
 ### The purchase
 
-The required consequence names what the replacement buys, and the purchase is what makes the rule worth keeping. A [constraint](23-Ontology.Algorithms#algo-no-shortcuts) is leverage because it holds without attention. [Fail fast](21-Ontology.Principles#arch-fail-fast) is clarity, because the failure lands where its cause is. Explicit removal is coherence, because a removed path cannot be taken.
+The required consequence names what the replacement buys, and the purchase is what makes the rule worth keeping. A [constraint](23-Ontology.Algorithms#algorithms-no-shortcuts) is leverage because it holds without attention. [Fail fast](21-Ontology.Principles#architecture-fail-fast) is clarity, because the failure lands where its cause is. Explicit removal is coherence, because a removed path cannot be taken.
 
-A single path is [determinism](21-Ontology.Principles#arch-determinism). A single owner is [auditability](21-Ontology.Principles#arch-auditability). A bounded lifetime is deterministic release. [An emitted event](23-Ontology.Algorithms#algo-no-callbacks) is [loose coupling](21-Ontology.Principles#arch-low-coupling), and [policy as code](23-Ontology.Algorithms#algo-no-convention-enforcement) is an automated gate. Because each consequence is named this way, the same record serves the developer reading the rule and the check enforcing it, and the two never drift apart.
+A single path is [determinism](21-Ontology.Principles#architecture-determinism). A single owner is [auditability](21-Ontology.Principles#architecture-auditability). A bounded lifetime is deterministic release. [An emitted event](23-Ontology.Algorithms#algorithms-no-callbacks) is [loose coupling](21-Ontology.Principles#architecture-low-coupling), and [policy as code](23-Ontology.Algorithms#algorithms-no-convention-enforcement) is an automated gate. Because each consequence is named this way, the same record serves the developer reading the rule and the check enforcing it, and the two never drift apart.
 
 D1·a lender and replacement
 
@@ -228,14 +228,14 @@ flowchart TB
 construct["A construct under review"]
 lender{"Whom does it borrow from?"}
 reader["the next reader"]
-operator["the developer, later and elsewhere"]
+developer["the developer, later and elsewhere"]
 change["every future change"]
 nobody["no lender · it is not a debt"]
 replacement["What stands in its place, and what does that buy?"]
 rule["A rule · two constructs, two consequences"]
 construct --> lender
 lender --> reader --> replacement
-lender --> operator --> replacement
+lender --> developer --> replacement
 lender --> change --> replacement
 lender --> nobody
 replacement --> rule
