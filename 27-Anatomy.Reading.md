@@ -28,33 +28,33 @@ The import graph folds every import a file makes to the container that owns the 
 
 A1·a the measurements
 
-Files 520
+Files 522
 
-Lines of code 106353
+Lines of code 106798
 
-Definitions 5108
+Definitions 5074
 
-Exported 3059
+Exported 3082
 
-Callable 1135
+Callable 1140
 
-Call edges 1527
+Call edges 1511
 
 Unresolved calls 100
 
 Resolution rate 0.94
 
-Highest in-degree 204
+Highest in-degree 203
 
 Highest out-degree 15
 
-isolated flow 4192
+isolated flow 4162
 
-relay flow 358
+relay flow 357
 
-leaf flow 284
+leaf flow 280
 
-entry flow 274
+entry flow 275
 
 Findings no anomalies
 
@@ -70,16 +70,17 @@ n_runtime["runtime"]
 n_types["types"]
 n_configuration -- 194 imports --> n_core
 n_configuration -- 28 imports --> n_domain
-n_configuration -- 109 imports --> n_types
-n_core -- 47 imports --> n_configuration
+n_configuration -- 111 imports --> n_types
+n_core -- 60 imports --> n_configuration
 n_core -- 91 imports --> n_types
-n_domain -- 92 imports --> n_configuration
+n_domain -- 106 imports --> n_configuration
 n_domain -- 56 imports --> n_core
-n_domain -- 91 imports --> n_types
-n_presentation -- 230 imports --> n_configuration
+n_domain -- 92 imports --> n_types
+n_presentation -- 244 imports --> n_configuration
 n_presentation -- 201 imports --> n_core
 n_presentation -- 34 imports --> n_domain
 n_presentation -- 119 imports --> n_types
+n_runtime -- 1 import --> n_configuration
 n_runtime -- 8 imports --> n_core
 n_runtime -- 1 import --> n_domain
 n_runtime -- 7 imports --> n_presentation
@@ -100,10 +101,10 @@ B1·a structure
 
 ```mermaid
 flowchart LR
-n_root["root · 520 files"]
+n_root["root · 522 files"]
 n_configuration["configuration · 167 files"]
-n_core["core · 126 files"]
-n_domain["domain · 40 files"]
+n_core["core · 127 files"]
+n_domain["domain · 41 files"]
 n_presentation["presentation · 139 files"]
 n_runtime["runtime · 2 files"]
 n_types["types · 39 files"]
@@ -127,7 +128,7 @@ n_core_factories["factories · 2 files · infrastructure"]
 n_core_generated["generated · 48 files"]
 n_core_ids["ids · 33 files · infrastructure"]
 n_core_loaders["loaders · 4 files · infrastructure"]
-n_core_matchers["matchers · 2 files · processing"]
+n_core_matchers["matchers · 3 files · processing"]
 n_core_normalizers["normalizers · 3 files · processing"]
 n_core_observers["observers · 5 files · application"]
 n_core_predicates["predicates · 3 files · infrastructure"]
@@ -149,7 +150,7 @@ n_core --> n_core_predicates
 n_core --> n_core_registries
 n_core --> n_core_reporters
 n_core --> n_core_stores
-n_domain_converters["converters · 34 files · processing"]
+n_domain_converters["converters · 35 files · processing"]
 n_domain_loaders["loaders · 4 files · infrastructure"]
 n_domain_registries["registries · 2 files · infrastructure"]
 n_domain --> n_domain_converters
@@ -196,30 +197,31 @@ anatomyRecord_724ae1["anatomyRecord"]
 anchor_3f2242[["anchor"]]
 appendChildren_7f34c9["appendChildren"]
 applyAttributes_7c55d7["applyAttributes"]
-attachHome_7ab30d["attachHome"]
-attachLearningMap_288236["attachLearningMap"]
+attachHome_5fcce9["attachHome"]
+attachLearningMap_25461e["attachLearningMap"]
 attachPrerequisites_660330["attachPrerequisites"]
 attachSearchToggle_54e8cc["attachSearchToggle"]
 backdrop_147b1f[["backdrop"]]
 bar_5663b1[["bar"]]
-bindRail_4fdcad["bindRail"]
-bracketedAt_368afa["bracketedAt"]
+bindRail_30ee6d["bindRail"]
+bracketedAt_6343f3["bracketedAt"]
 button_41ff9c[["button"]]
 cameraFit_239396["cameraFit"]
-cancel_339516["cancel"]
-cellOf_258a63["cellOf"]
-chapterOf_349eff["chapterOf"]
+cancel_484380["cancel"]
+cellOf_6d59ed["cellOf"]
+centredTop_60d94d["centredTop"]
+chapterOf_6db30a["chapterOf"]
 chunkKeyOf_748597["chunkKeyOf"]
-citedPanelOf_fbd3a5["citedPanelOf"]
+citedPanelOf_313592["citedPanelOf"]
 clearChildren_5ce3d4["clearChildren"]
 close_611acf["close"]
 closeButton_7f249e[["closeButton"]]
 container_6778f7[["container"]]
 copyrightText_22cf41["copyrightText"]
-countUp_47d887["countUp"]
+countUp_795530["countUp"]
 createAnchorLink_55275a["createAnchorLink"]
 createBackdrop_6b20f7["createBackdrop"]
-createChapterPanel_5c4ea7["createChapterPanel"]
+createChapterPanel_1dc11d["createChapterPanel"]
 createCloseButton_515871["createCloseButton"]
 createDialog_3183a9["createDialog"]
 createElement_5ef66e["createElement"]
@@ -229,26 +231,25 @@ declarationOf_3e2244["declarationOf"]
 declarations_1e73ce[["declarations"]]
 declareStyle_6e01c9["declareStyle"]
 details_768a94[["details"]]
-dispose_64179b["dispose"]
 document_2367c9[["document"]]
-ease_4a69f6["ease"]
-easeOut_4be444["easeOut"]
-edgeNode_42676a["edgeNode"]
+ease_35c89b["ease"]
+easeOut_3f0cc5["easeOut"]
+edgeNode_46861f["edgeNode"]
 element_52d001[["element"]]
 emitEvent_539fa0["emitEvent"]
-entryY_7c7908["entryY"]
+entryY_a5e721["entryY"]
 event_7e559a[["event"]]
 existing_52546b[["existing"]]
-expand_3e1974["expand"]
+expand_4c2cd1["expand"]
 fetchPayload_3fae44["fetchPayload"]
 field_7e6091[["field"]]
-fragmentOf_1e3448["fragmentOf"]
+fragmentOf_70201e["fragmentOf"]
 framedOf_29a045["framedOf"]
 geometry_1cfe8f[["geometry"]]
-glideBack_533866["glideBack"]
+glideBack_2dd69c["glideBack"]
 graphRelations_38d0d0["graphRelations"]
 held_22dd2c[["held"]]
-hide_1b2f62["hide"]
+hide_10fa9a["hide"]
 iconButton_50185e["iconButton"]
 input_7e99c8[["input"]]
 isBox_323ab4["isBox"]
@@ -258,11 +259,10 @@ isNamed_249cae["isNamed"]
 isRecord_722f49["isRecord"]
 isStaticRender_22789d["isStaticRender"]
 item_22ddf7[["item"]]
-jump_22de89[["jump"]]
 jumpTo_3fd97e["jumpTo"]
-labelledRow_545031["labelledRow"]
-layoutLearning_4b5f08["layoutLearning"]
-light_1c835e["light"]
+labelledRow_5ca586["labelledRow"]
+layoutLearning_3b6601["layoutLearning"]
+light_39cc87["light"]
 lightRequired_62cd83["lightRequired"]
 link_22df6e[["link"]]
 listeners_777c1d[["listeners"]]
@@ -277,53 +277,54 @@ markActive_23c92a["markActive"]
 MARKS_7c85e8[["MARKS"]]
 marksOf_6e58ff["marksOf"]
 measurable_755652["measurable"]
-metaRow_232fe3["metaRow"]
+metaRow_5d7e64["metaRow"]
 meter_7edd4a[["meter"]]
-midpoint_51c9b4["midpoint"]
-mountCite_45f7e8["mountCite"]
+midpoint_32db74["midpoint"]
+missingElement_e9dc54["missingElement"]
+mountCite_fa7d63["mountCite"]
 mountCopyright_3c42b4["mountCopyright"]
-mountHome_58d318["mountHome"]
+mountHome_42af45["mountHome"]
 mountMenu_77e4c6["mountMenu"]
 mountOverlay_5d48cd["mountOverlay"]
-n1012_42443b["textContent"]
-n1049_d5b561["hook mouseover"]
-n1053_6e952d{"ternary"}
+n1038_d5b55f["hook mouseover"]
+n1042_6e952d{"ternary"}
 n1054_24c337["hook addEventListener"]
-n1077_676046{"if"}
-n1102_d5b59d["hook mouseout"]
-n1154_d5b5a7["hook focusin"]
+n1058_42443c{"if"}
+n1091_d5b56b["hook mouseout"]
+n1143_d5b5a5["hook focusin"]
 n1155_3a4bae[["targetOf"]]
-n1205_d5b5e1["hook focusout"]
+n1194_d5b5af["hook focusout"]
+n1203_6f83af["open"]
 n1207_3a4bb2[["loadRecords"]]
-n1238_6f83b0["open"]
 n1301_3b66d0["hook click"]
-n1349_746769[["unsubscribe"]]
-n1375_33e7a2[["dispose"]]
+n1365_746769[["unsubscribe"]]
+n1441_33e7a6[["dispose"]]
 n1442_106743[["search"]]
-n1588_6e9543[["remove"]]
+n1577_6e9542[["remove"]]
 n1666_5123f2[["load"]]
 n2038_5d46c6[["overlay"]]
+n217_6990b7["textContent"]
 n2351_3a4c43[["loadGraph"]]
 n2425_5d47d4["hook keydown"]
 n2621_94bc2f["value"]
-n3159_458209[["disarm"]]
-n3333_67616b["lit"]
-n3746_424572["hook scroll"]
-n3812_424576["hook resize"]
-n4570_676200["hook visibilitychange"]
+n3147_458209[["disarm"]]
+n3383_67616c["lit"]
+n3721_424572["hook scroll"]
+n3787_424573["hook resize"]
+n4620_676204["hook visibilitychange"]
 n504_3be5d3[["onQuery"]]
 n6407_145fe7[["detach"]]
 n649_4f9ca1[["listener"]]
 n687_557238["className"]
-n7162_45843b[["panel"]]
+n7150_45843b[["panel"]]
 n847_b886cf["nonce"]
 node_22e09f[["node"]]
 nodes_7ef49a[["nodes"]]
 nonceOf_72d8b3["nonceOf"]
-numberAt_1ee56b["numberAt"]
-observeCounts_4e352f["observeCounts"]
+numberAt_35093e["numberAt"]
+observeCounts_3c13e2["observeCounts"]
 observer_5badff[["observer"]]
-observeRail_8ba26c["observeRail"]
+observeRail_63d4a9["observeRail"]
 onSearchPage_1c4d08["onSearchPage"]
 open_13f6d8["open"]
 open_22e130[["open"]]
@@ -333,45 +334,46 @@ paceAt_1f3479["paceAt"]
 pageFromPath_73300d["pageFromPath"]
 pagePath_236be6["pagePath"]
 pages_7f112a[["pages"]]
-panelsOf_6937ce["panelsOf"]
+panelsOf_5bc5f6["panelsOf"]
 parent_613c92[["parent"]]
 pathOnly_afc730["pathOnly"]
-pause_3db400["pause"]
-payloadOfHref_885b80["payloadOfHref"]
+pause_5afd29["pause"]
+payloadOfHref_6026fe["payloadOfHref"]
 payloadPath_16ef68["payloadPath"]
 performance_77d011[["performance"]]
 pixelsOfLength_7cf108["pixelsOfLength"]
 placedOf_62bb5c["placedOf"]
-placeStops_5c8d17["placeStops"]
-plainMarkdown_21d311["plainMarkdown"]
-play_5de5dd["play"]
-principleOf_5d411b["principleOf"]
-progress_7df786["progress"]
+placeStops_4e6d30["placeStops"]
+plainMarkdown_c18cd0["plainMarkdown"]
+play_5ec90d["play"]
+principleOf_2b83ef["principleOf"]
+progress_63b4fd["progress"]
 queryPath_136232["queryPath"]
 queryValue_2788ba["queryValue"]
 rail_22e296[["rail"]]
-railMeter_977af8["railMeter"]
+railMeter_116d21["railMeter"]
 reportFailure_5fe141["reportFailure"]
 requestResults_484b7a["requestResults"]
 response_32345c[["response"]]
-reveal_45e406["reveal"]
+reveal_1a0d43["reveal"]
 root_22e2d2[["root"]]
-routeMap_696f87["routeMap"]
+routeMap_376555["routeMap"]
 samplesOf_e17031["samplesOf"]
-scroller_1cc519["scroller"]
-scrollToId_1d81cc["scrollToId"]
-sectionsOf_11c0e6["sectionsOf"]
+scroller_77110a["scroller"]
+scrollToId_3aa3dd["scrollToId"]
+sectionsOf_253fcc["sectionsOf"]
 segmentsOf_42779e["segmentsOf"]
-settle_62dcdd["settle"]
-settleAfter_764578["settleAfter"]
+settle_269d67["settle"]
+settleAfter_64e46e["settleAfter"]
 shell_7f4b43[["shell"]]
-shiftBlock_64acb3["shiftBlock"]
+shiftBlock_3502f1["shiftBlock"]
 shortestOf_753f4b["shortestOf"]
 showButtons_5884b1["showButtons"]
 showField_535bfa["showField"]
-sideFor_524df2["sideFor"]
+sideFor_3fed89["sideFor"]
 sizes_7f4c28[["sizes"]]
 spansOf_2c2271["spansOf"]
+specOf_3a45c5["specOf"]
 style_7f522d[["style"]]
 subscribeEvent_6a3796["subscribeEvent"]
 tabFromPath_668596["tabFromPath"]
@@ -379,64 +381,65 @@ target_6a913c[["target"]]
 teardown_7b66f2["teardown"]
 TOOLTIPRELATIONS_51898b[["TOOLTIP_RELATIONS"]]
 touchTargetOf_1d62db["touchTargetOf"]
+travel_6bd7d7["travel"]
 ts_27efcb["anatomy"]
 viewOf_64e7af["viewOf"]
 widestOf_780616["widestOf"]
 window_721f3d[["window"]]
-wire_3e8d2b["wire"]
-z_more["plus 154 more"]
-aimOf_4be6db --> n1053_6e952d
-anatomyRecord_724ae1 --> n1053_6e952d
-anatomyRecord_724ae1 --> n1077_676046
+wire_7d3cba["wire"]
+z_more["plus 150 more"]
+aimOf_4be6db --> n1042_6e952d
+anatomyRecord_724ae1 --> n1042_6e952d
+anatomyRecord_724ae1 --> n1058_42443c
 anatomyRecord_724ae1 --> n1155_3a4bae
 anatomyRecord_724ae1 --> n1207_3a4bb2
 appendChildren_7f34c9 -->|append| parent_613c92
 applyAttributes_7c55d7 -->|setAttribute| element_52d001
-attachHome_7ab30d --> n1375_33e7a2
-attachHome_7ab30d --> observeCounts_4e352f
-attachHome_7ab30d --> observeRail_8ba26c
-attachLearningMap_288236 --> aimOf_4be6db
-attachLearningMap_288236 --> cameraFit_239396
-attachLearningMap_288236 -->|addEventListener| document_2367c9
-attachLearningMap_288236 -->|removeEventListener| document_2367c9
-attachLearningMap_288236 --> ease_4a69f6
-attachLearningMap_288236 --> framedOf_29a045
-attachLearningMap_288236 -->|getPointAtLength| geometry_1cfe8f
-attachLearningMap_288236 -->|getTotalLength| geometry_1cfe8f
-attachLearningMap_288236 --> glideBack_533866
-attachLearningMap_288236 --> light_1c835e
-attachLearningMap_288236 --> marksOf_6e58ff
-attachLearningMap_288236 --> n1077_676046
-attachLearningMap_288236 -.->|writes| n3333_67616b
-attachLearningMap_288236 ==>|visibilitychange| n4570_676200
-attachLearningMap_288236 --> numberAt_1ee56b
-attachLearningMap_288236 -->|disconnect| observer_5badff
-attachLearningMap_288236 -->|observe| observer_5badff
-attachLearningMap_288236 --> paceAt_1f3479
-attachLearningMap_288236 --> pause_3db400
-attachLearningMap_288236 -->|now| performance_77d011
-attachLearningMap_288236 --> play_5de5dd
-attachLearningMap_288236 --> settle_62dcdd
-attachLearningMap_288236 --> spansOf_2c2271
-attachLearningMap_288236 --> touchTargetOf_1d62db
-attachLearningMap_288236 --> widestOf_780616
-attachPrerequisites_660330 --> hide_1b2f62
+attachHome_5fcce9 --> n1441_33e7a6
+attachHome_5fcce9 --> observeCounts_3c13e2
+attachHome_5fcce9 --> observeRail_63d4a9
+attachLearningMap_25461e --> aimOf_4be6db
+attachLearningMap_25461e --> cameraFit_239396
+attachLearningMap_25461e -->|addEventListener| document_2367c9
+attachLearningMap_25461e -->|removeEventListener| document_2367c9
+attachLearningMap_25461e --> ease_35c89b
+attachLearningMap_25461e --> framedOf_29a045
+attachLearningMap_25461e -->|getPointAtLength| geometry_1cfe8f
+attachLearningMap_25461e -->|getTotalLength| geometry_1cfe8f
+attachLearningMap_25461e --> glideBack_2dd69c
+attachLearningMap_25461e --> light_39cc87
+attachLearningMap_25461e --> marksOf_6e58ff
+attachLearningMap_25461e --> n1058_42443c
+attachLearningMap_25461e -.->|writes| n3383_67616c
+attachLearningMap_25461e ==>|visibilitychange| n4620_676204
+attachLearningMap_25461e --> numberAt_35093e
+attachLearningMap_25461e -->|disconnect| observer_5badff
+attachLearningMap_25461e -->|observe| observer_5badff
+attachLearningMap_25461e --> paceAt_1f3479
+attachLearningMap_25461e --> pause_5afd29
+attachLearningMap_25461e -->|now| performance_77d011
+attachLearningMap_25461e --> play_5ec90d
+attachLearningMap_25461e --> settle_269d67
+attachLearningMap_25461e --> spansOf_2c2271
+attachLearningMap_25461e --> touchTargetOf_1d62db
+attachLearningMap_25461e --> widestOf_780616
+attachPrerequisites_660330 --> hide_10fa9a
 attachPrerequisites_660330 --> lightRequired_62cd83
 attachPrerequisites_660330 ==>|addEventListener| n1054_24c337
 attachPrerequisites_660330 --> n6407_145fe7
 attachPrerequisites_660330 -->|addEventListener| target_6a913c
 attachPrerequisites_660330 -->|removeEventListener| target_6a913c
 attachSearchToggle_54e8cc -->|replaceChildren| bar_5663b1
-attachSearchToggle_54e8cc --> cancel_339516
+attachSearchToggle_54e8cc --> cancel_484380
 attachSearchToggle_54e8cc -->|addEventListener| closeButton_7f249e
 attachSearchToggle_54e8cc --> createFilterBox_66b414
 attachSearchToggle_54e8cc -->|addEventListener| field_7e6091
 attachSearchToggle_54e8cc -->|focus| field_7e6091
 attachSearchToggle_54e8cc --> iconButton_50185e
 attachSearchToggle_54e8cc ==>|addEventListener| n1054_24c337
-attachSearchToggle_54e8cc --> n1077_676046
+attachSearchToggle_54e8cc --> n1058_42443c
 attachSearchToggle_54e8cc ==>|click| n1301_3b66d0
-attachSearchToggle_54e8cc --> n1349_746769
+attachSearchToggle_54e8cc --> n1365_746769
 attachSearchToggle_54e8cc -.->|writes| n2621_94bc2f
 attachSearchToggle_54e8cc -->|addEventListener| openButton_17f1f3
 attachSearchToggle_54e8cc --> queryValue_2788ba
@@ -444,59 +447,62 @@ attachSearchToggle_54e8cc --> requestResults_484b7a
 attachSearchToggle_54e8cc --> showButtons_5884b1
 attachSearchToggle_54e8cc --> showField_535bfa
 attachSearchToggle_54e8cc --> subscribeEvent_6a3796
-bindRail_4fdcad -->|addEventListener| main_22dfd8
-bindRail_4fdcad -->|removeEventListener| main_22dfd8
-bindRail_4fdcad -->|progress| meter_7edd4a
-bindRail_4fdcad -->|refresh| meter_7edd4a
-bindRail_4fdcad --> n1053_6e952d
-bindRail_4fdcad --> n1077_676046
-bindRail_4fdcad ==>|scroll| n3746_424572
-bindRail_4fdcad ==>|resize| n3812_424576
-bindRail_4fdcad -->|disconnect| sizes_7f4c28
-bindRail_4fdcad -->|observe| sizes_7f4c28
-bindRail_4fdcad -->|addEventListener| window_721f3d
-bindRail_4fdcad -->|removeEventListener| window_721f3d
-bracketedAt_368afa --> n1053_6e952d
-bracketedAt_368afa --> n1077_676046
-cameraFit_239396 --> n1053_6e952d
-cameraFit_239396 --> n1077_676046
+bindRail_30ee6d -->|addEventListener| main_22dfd8
+bindRail_30ee6d -->|removeEventListener| main_22dfd8
+bindRail_30ee6d -->|progress| meter_7edd4a
+bindRail_30ee6d -->|refresh| meter_7edd4a
+bindRail_30ee6d --> n1042_6e952d
+bindRail_30ee6d --> n1058_42443c
+bindRail_30ee6d ==>|scroll| n3721_424572
+bindRail_30ee6d ==>|resize| n3787_424573
+bindRail_30ee6d -->|disconnect| sizes_7f4c28
+bindRail_30ee6d -->|observe| sizes_7f4c28
+bindRail_30ee6d -->|addEventListener| window_721f3d
+bindRail_30ee6d -->|removeEventListener| window_721f3d
+bracketedAt_6343f3 --> n1042_6e952d
+bracketedAt_6343f3 --> n1058_42443c
+cameraFit_239396 --> n1042_6e952d
+cameraFit_239396 --> n1058_42443c
 cameraFit_239396 --> shortestOf_753f4b
 cameraFit_239396 --> widestOf_780616
-cancel_339516 --> n1077_676046
-cancel_339516 --> n3159_458209
-cellOf_258a63 --> n1077_676046
-chapterOf_349eff --> n1053_6e952d
-chapterOf_349eff --> n1077_676046
-chapterOf_349eff --> plainMarkdown_21d311
-chapterOf_349eff --> principleOf_5d411b
-chapterOf_349eff --> sectionsOf_11c0e6
-chunkKeyOf_748597 --> n1053_6e952d
-chunkKeyOf_748597 --> n1077_676046
-citedPanelOf_fbd3a5 -->|getElementById| document_2367c9
-citedPanelOf_fbd3a5 -->|getAttribute| link_22df6e
-citedPanelOf_fbd3a5 --> n1053_6e952d
-citedPanelOf_fbd3a5 -->|closest| node_22e09f
+cancel_484380 --> n1058_42443c
+cancel_484380 --> n3147_458209
+cellOf_6d59ed --> n1058_42443c
+centredTop_60d94d -->|getBoundingClientRect| main_22dfd8
+centredTop_60d94d -->|getBoundingClientRect| target_6a913c
+chapterOf_6db30a --> n1042_6e952d
+chapterOf_6db30a --> n1058_42443c
+chapterOf_6db30a --> plainMarkdown_c18cd0
+chapterOf_6db30a --> principleOf_2b83ef
+chapterOf_6db30a --> sectionsOf_253fcc
+chunkKeyOf_748597 --> n1042_6e952d
+chunkKeyOf_748597 --> n1058_42443c
+citedPanelOf_313592 -->|getElementById| document_2367c9
+citedPanelOf_313592 -->|getAttribute| link_22df6e
+citedPanelOf_313592 --> n1042_6e952d
+citedPanelOf_313592 -->|closest| node_22e09f
 clearChildren_5ce3d4 -->|replaceChildren| parent_613c92
 close_611acf -->|removeEventListener| document_2367c9
-close_611acf -.->|remove| n1588_6e9543
+close_611acf -.->|remove| n1577_6e9542
 close_611acf --> teardown_7b66f2
-countUp_47d887 --> easeOut_4be444
-countUp_47d887 -.->|writes| n1012_42443b
-countUp_47d887 --> n1077_676046
-countUp_47d887 -->|now| performance_77d011
+countUp_795530 --> easeOut_3f0cc5
+countUp_795530 --> n1058_42443c
+countUp_795530 -.->|writes| n217_6990b7
+countUp_795530 -->|now| performance_77d011
 createAnchorLink_55275a --> createElement_5ef66e
 createAnchorLink_55275a -->|preventDefault| event_7e559a
 createAnchorLink_55275a --> jumpTo_3fd97e
 createAnchorLink_55275a -->|addEventListener| link_22df6e
 createAnchorLink_55275a ==>|click| n1301_3b66d0
+createAnchorLink_55275a --> specOf_3a45c5
 createBackdrop_6b20f7 -->|addEventListener| backdrop_147b1f
 createBackdrop_6b20f7 --> createElement_5ef66e
 createBackdrop_6b20f7 --> emitEvent_539fa0
-createBackdrop_6b20f7 --> n1077_676046
+createBackdrop_6b20f7 --> n1058_42443c
 createBackdrop_6b20f7 ==>|click| n1301_3b66d0
-createChapterPanel_5c4ea7 --> labelledRow_545031
-createChapterPanel_5c4ea7 --> metaRow_232fe3
-createChapterPanel_5c4ea7 --> n1053_6e952d
+createChapterPanel_1dc11d --> labelledRow_5ca586
+createChapterPanel_1dc11d --> metaRow_5d7e64
+createChapterPanel_1dc11d --> n1042_6e952d
 createCloseButton_515871 -->|addEventListener| button_41ff9c
 createCloseButton_515871 --> createElement_5ef66e
 createCloseButton_515871 --> emitEvent_539fa0
@@ -506,285 +512,285 @@ createDialog_3183a9 --> createElement_5ef66e
 createElement_5ef66e --> appendChildren_7f34c9
 createElement_5ef66e --> applyAttributes_7c55d7
 createElement_5ef66e -->|createElement| document_2367c9
-createElement_5ef66e -.->|writes| n1012_42443b
-createElement_5ef66e --> n1077_676046
+createElement_5ef66e --> n1058_42443c
+createElement_5ef66e -.->|writes| n217_6990b7
 createElement_5ef66e -.->|writes| n687_557238
 createFilterBox_66b414 --> createElement_5ef66e
 createFilterBox_66b414 -->|addEventListener| input_7e99c8
 createFilterBox_66b414 ==>|addEventListener| n1054_24c337
 createFilterBox_66b414 --> n504_3be5d3
 createLink_7ca168 --> createAnchorLink_55275a
-createLink_7ca168 --> n1077_676046
+createLink_7ca168 --> n1058_42443c
 createLink_7ca168 --> pageFromPath_73300d
 declarationOf_3e2244 -->|get| declarations_1e73ce
 declarationOf_3e2244 -->|set| declarations_1e73ce
-declarationOf_3e2244 --> n1077_676046
+declarationOf_3e2244 --> n1058_42443c
 declarationOf_3e2244 -->|insertRule| open_22e130
 declarationOf_3e2244 --> openSheet_5162db
 declareStyle_6e01c9 --> declarationOf_3e2244
-edgeNode_42676a --> createLink_7ca168
-edgeNode_42676a --> n1053_6e952d
+edgeNode_46861f --> createLink_7ca168
+edgeNode_46861f --> n1042_6e952d
 emitEvent_539fa0 -->|get| listeners_777c1d
 emitEvent_539fa0 --> n649_4f9ca1
-entryY_7c7908 --> n1053_6e952d
-entryY_7c7908 --> n1077_676046
-expand_3e1974 -->|dispatchEvent| details_768a94
-expand_3e1974 --> n1077_676046
-expand_3e1974 -.->|writes| n1238_6f83b0
-fetchPayload_3fae44 --> n1077_676046
+entryY_a5e721 --> n1042_6e952d
+entryY_a5e721 --> n1058_42443c
+expand_4c2cd1 -->|dispatchEvent| details_768a94
+expand_4c2cd1 --> n1058_42443c
+expand_4c2cd1 -.->|writes| n1203_6f83af
+fetchPayload_3fae44 --> n1058_42443c
 fetchPayload_3fae44 --> reportFailure_5fe141
 fetchPayload_3fae44 -->|json| response_32345c
-fragmentOf_1e3448 --> n1053_6e952d
+fragmentOf_70201e --> n1042_6e952d
 framedOf_29a045 --> isGeometry_211381
 framedOf_29a045 --> isRecord_722f49
 framedOf_29a045 --> measurable_755652
-framedOf_29a045 --> n1053_6e952d
-framedOf_29a045 --> n1077_676046
-glideBack_533866 --> ease_4a69f6
-glideBack_533866 --> n1077_676046
+framedOf_29a045 --> n1042_6e952d
+framedOf_29a045 --> n1058_42443c
+glideBack_2dd69c --> ease_35c89b
+glideBack_2dd69c --> n1058_42443c
 graphRelations_38d0d0 --> chunkKeyOf_748597
-graphRelations_38d0d0 --> n1053_6e952d
+graphRelations_38d0d0 --> n1042_6e952d
 graphRelations_38d0d0 --> n2351_3a4c43
 graphRelations_38d0d0 -->|has| TOOLTIPRELATIONS_51898b
-hide_1b2f62 --> cancel_339516
-hide_1b2f62 --> clearChildren_5ce3d4
-hide_1b2f62 --> lightRequired_62cd83
-hide_1b2f62 -.->|remove| n1588_6e9543
+hide_10fa9a --> cancel_484380
+hide_10fa9a --> clearChildren_5ce3d4
+hide_10fa9a --> lightRequired_62cd83
+hide_10fa9a -.->|remove| n1577_6e9542
 iconButton_50185e --> createElement_5ef66e
 isBox_323ab4 --> isRecord_722f49
 isDashed_5a1718 --> isRecord_722f49
 isGeometry_211381 --> isRecord_722f49
-jumpTo_3fd97e --> scrollToId_1d81cc
-labelledRow_545031 --> createElement_5ef66e
-layoutLearning_4b5f08 --> cellOf_258a63
-layoutLearning_4b5f08 --> entryY_7c7908
-layoutLearning_4b5f08 --> placeStops_5c8d17
-layoutLearning_4b5f08 --> shiftBlock_64acb3
-layoutLearning_4b5f08 --> sideFor_524df2
-light_1c835e --> n1077_676046
-light_1c835e -.->|writes| n3333_67616b
+jumpTo_3fd97e --> scrollToId_3aa3dd
+labelledRow_5ca586 --> createElement_5ef66e
+layoutLearning_3b6601 --> cellOf_6d59ed
+layoutLearning_3b6601 --> entryY_a5e721
+layoutLearning_3b6601 --> placeStops_4e6d30
+layoutLearning_3b6601 --> shiftBlock_3502f1
+layoutLearning_3b6601 --> sideFor_3fed89
+light_39cc87 --> n1058_42443c
+light_39cc87 -.->|writes| n3383_67616c
 lightRequired_62cd83 -->|get| nodes_7ef49a
 listPages_264794 -->|all| pages_7f112a
 loadContent_619503 --> anatomyRecord_724ae1
-loadContent_619503 --> chapterOf_349eff
-loadContent_619503 --> fragmentOf_1e3448
+loadContent_619503 --> chapterOf_6db30a
+loadContent_619503 --> fragmentOf_70201e
 loadContent_619503 --> loadPayload_73f79d
 loadContent_619503 --> loadReferences_70047d
-loadContent_619503 --> n1053_6e952d
-loadContent_619503 --> n1077_676046
-loadContent_619503 --> payloadOfHref_885b80
+loadContent_619503 --> n1042_6e952d
+loadContent_619503 --> n1058_42443c
+loadContent_619503 --> payloadOfHref_6026fe
 loadPayload_73f79d --> fetchPayload_3fae44
 loadPayload_73f79d -->|delete| held_22dd2c
 loadPayload_73f79d -->|get| held_22dd2c
 loadPayload_73f79d -->|set| held_22dd2c
-loadPayload_73f79d --> n1077_676046
+loadPayload_73f79d --> n1058_42443c
 loadReference_2c282c --> graphRelations_38d0d0
 loadReference_2c282c --> loadContent_619503
-loadReference_2c282c --> n1077_676046
+loadReference_2c282c --> n1058_42443c
 loadReferences_70047d -->|get| LOADERS_817ff1
-loadReferences_70047d --> n1053_6e952d
+loadReferences_70047d --> n1042_6e952d
 loadReferences_70047d --> n1666_5123f2
 markActive_23c92a -->|getAttribute| item_22ddf7
 markActive_23c92a -->|setAttribute| item_22ddf7
-markActive_23c92a --> n1053_6e952d
-marksOf_6e58ff --> n1077_676046
+markActive_23c92a --> n1042_6e952d
+marksOf_6e58ff --> n1058_42443c
 marksOf_6e58ff --> samplesOf_e17031
 measurable_755652 --> isBox_323ab4
 measurable_755652 --> isDashed_5a1718
-metaRow_232fe3 --> createElement_5ef66e
-metaRow_232fe3 --> edgeNode_42676a
-metaRow_232fe3 --> n1077_676046
-midpoint_51c9b4 -->|getBoundingClientRect| element_52d001
-mountCite_45f7e8 --> citedPanelOf_fbd3a5
-mountCite_45f7e8 -->|addEventListener| document_2367c9
-mountCite_45f7e8 -->|removeEventListener| document_2367c9
-mountCite_45f7e8 ==>|mouseover| n1049_d5b561
-mountCite_45f7e8 ==>|mouseout| n1102_d5b59d
-mountCite_45f7e8 ==>|focusin| n1154_d5b5a7
-mountCite_45f7e8 ==>|focusout| n1205_d5b5e1
-mountCite_45f7e8 -.->|remove| n1588_6e9543
+metaRow_5d7e64 --> createElement_5ef66e
+metaRow_5d7e64 --> edgeNode_46861f
+metaRow_5d7e64 --> n1058_42443c
+midpoint_32db74 -->|getBoundingClientRect| element_52d001
+mountCite_fa7d63 --> citedPanelOf_313592
+mountCite_fa7d63 -->|addEventListener| document_2367c9
+mountCite_fa7d63 -->|removeEventListener| document_2367c9
+mountCite_fa7d63 ==>|mouseover| n1038_d5b55f
+mountCite_fa7d63 ==>|mouseout| n1091_d5b56b
+mountCite_fa7d63 ==>|focusin| n1143_d5b5a5
+mountCite_fa7d63 ==>|focusout| n1194_d5b5af
+mountCite_fa7d63 -.->|remove| n1577_6e9542
 mountCopyright_3c42b4 -->|replaceChildren| container_6778f7
 mountCopyright_3c42b4 --> copyrightText_22cf41
-mountCopyright_3c42b4 -.->|writes| n1012_42443b
-mountHome_58d318 --> dispose_64179b
-mountHome_58d318 --> n1053_6e952d
-mountHome_58d318 --> n1349_746769
-mountHome_58d318 --> subscribeEvent_6a3796
-mountHome_58d318 --> wire_3e8d2b
+mountCopyright_3c42b4 -.->|writes| n217_6990b7
+mountHome_42af45 --> n1042_6e952d
+mountHome_42af45 --> n1365_746769
+mountHome_42af45 --> n1441_33e7a6
+mountHome_42af45 --> subscribeEvent_6a3796
+mountHome_42af45 --> wire_7d3cba
 mountMenu_77e4c6 --> attachSearchToggle_54e8cc
 mountMenu_77e4c6 -->|replaceChildren| container_6778f7
 mountMenu_77e4c6 --> createElement_5ef66e
 mountMenu_77e4c6 --> listPages_264794
 mountMenu_77e4c6 --> markActive_23c92a
-mountMenu_77e4c6 --> n1349_746769
+mountMenu_77e4c6 --> n1365_746769
 mountMenu_77e4c6 -->|dispose| n1442_106743
 mountMenu_77e4c6 -.->|dispose| n1442_106743
 mountMenu_77e4c6 --> subscribeEvent_6a3796
 mountOverlay_5d48cd --> close_611acf
-mountOverlay_5d48cd --> n1077_676046
-mountOverlay_5d48cd --> n1375_33e7a2
+mountOverlay_5d48cd --> n1058_42443c
+mountOverlay_5d48cd --> n1441_33e7a6
 mountOverlay_5d48cd --> open_13f6d8
 mountOverlay_5d48cd --> subscribeEvent_6a3796
 nonceOf_72d8b3 -->|querySelector| document_2367c9
-nonceOf_72d8b3 --> n1053_6e952d
-numberAt_1ee56b --> n1053_6e952d
-observeCounts_4e352f --> countUp_47d887
-observeCounts_4e352f -->|unobserve| held_22dd2c
-observeCounts_4e352f --> n1077_676046
-observeCounts_4e352f -->|disconnect| observer_5badff
-observeCounts_4e352f -->|observe| observer_5badff
-observeCounts_4e352f -->|querySelectorAll| root_22e2d2
-observeRail_8ba26c --> bindRail_4fdcad
-observeRail_8ba26c -->|getElementById| document_2367c9
-observeRail_8ba26c --> n1077_676046
-observeRail_8ba26c --> railMeter_977af8
-observeRail_8ba26c -->|querySelector| root_22e2d2
-observeRail_8ba26c -->|querySelectorAll| root_22e2d2
+nonceOf_72d8b3 --> n1042_6e952d
+numberAt_35093e --> n1042_6e952d
+observeCounts_3c13e2 --> countUp_795530
+observeCounts_3c13e2 -->|unobserve| held_22dd2c
+observeCounts_3c13e2 --> n1058_42443c
+observeCounts_3c13e2 -->|disconnect| observer_5badff
+observeCounts_3c13e2 -->|observe| observer_5badff
+observeCounts_3c13e2 -->|querySelectorAll| root_22e2d2
+observeRail_63d4a9 --> bindRail_30ee6d
+observeRail_63d4a9 -->|getElementById| document_2367c9
+observeRail_63d4a9 --> n1058_42443c
+observeRail_63d4a9 --> railMeter_116d21
+observeRail_63d4a9 -->|querySelector| root_22e2d2
+observeRail_63d4a9 -->|querySelectorAll| root_22e2d2
 onSearchPage_1c4d08 --> pageFromPath_73300d
 open_13f6d8 --> createBackdrop_6b20f7
 open_13f6d8 --> createDialog_3183a9
 open_13f6d8 --> createElement_5ef66e
 open_13f6d8 -->|addEventListener| document_2367c9
 open_13f6d8 ==>|keydown| n2425_5d47d4
-open_13f6d8 --> reveal_45e406
+open_13f6d8 --> reveal_1a0d43
 openSheet_5162db --> createElement_5ef66e
 openSheet_5162db --> isStaticRender_22789d
-openSheet_5162db --> n1077_676046
+openSheet_5162db --> n1058_42443c
 openSheet_5162db -.->|writes| n847_b886cf
 openSheet_5162db --> nonceOf_72d8b3
-paceAt_1f3479 --> n1053_6e952d
+paceAt_1f3479 --> n1042_6e952d
 pageFromPath_73300d --> segmentsOf_42779e
-pagePath_236be6 --> n1053_6e952d
-panelsOf_6937ce --> createChapterPanel_5c4ea7
-panelsOf_6937ce --> n1053_6e952d
-pathOnly_afc730 --> n1053_6e952d
-payloadOfHref_885b80 --> pageFromPath_73300d
-payloadOfHref_885b80 --> payloadPath_16ef68
-payloadOfHref_885b80 --> tabFromPath_668596
-payloadPath_16ef68 --> n1053_6e952d
-pixelsOfLength_7cf108 --> n1053_6e952d
-pixelsOfLength_7cf108 --> n1077_676046
-placedOf_62bb5c --> n1053_6e952d
+pagePath_236be6 --> n1042_6e952d
+panelsOf_5bc5f6 --> createChapterPanel_1dc11d
+panelsOf_5bc5f6 --> n1042_6e952d
+pathOnly_afc730 --> n1042_6e952d
+payloadOfHref_6026fe --> pageFromPath_73300d
+payloadOfHref_6026fe --> payloadPath_16ef68
+payloadOfHref_6026fe --> tabFromPath_668596
+payloadPath_16ef68 --> n1042_6e952d
+pixelsOfLength_7cf108 --> n1042_6e952d
+pixelsOfLength_7cf108 --> n1058_42443c
+placedOf_62bb5c --> n1042_6e952d
 placedOf_62bb5c -->|querySelector| shell_7f4b43
-placeStops_5c8d17 --> n1053_6e952d
-plainMarkdown_21d311 --> bracketedAt_368afa
-plainMarkdown_21d311 -->|has| MARKS_7c85e8
-plainMarkdown_21d311 --> n1053_6e952d
-plainMarkdown_21d311 --> n1077_676046
-play_5de5dd --> n1077_676046
-play_5de5dd -->|now| performance_77d011
-principleOf_5d411b --> n1077_676046
-principleOf_5d411b --> plainMarkdown_21d311
-progress_7df786 --> declareStyle_6e01c9
-progress_7df786 -->|getBoundingClientRect| main_22dfd8
-progress_7df786 --> n1077_676046
-progress_7df786 -->|getBoundingClientRect| rail_22e296
+placeStops_4e6d30 --> n1042_6e952d
+plainMarkdown_c18cd0 --> bracketedAt_6343f3
+plainMarkdown_c18cd0 -->|has| MARKS_7c85e8
+plainMarkdown_c18cd0 --> n1042_6e952d
+plainMarkdown_c18cd0 --> n1058_42443c
+play_5ec90d --> n1058_42443c
+play_5ec90d -->|now| performance_77d011
+principleOf_2b83ef --> n1058_42443c
+principleOf_2b83ef --> plainMarkdown_c18cd0
+progress_63b4fd --> declareStyle_6e01c9
+progress_63b4fd -->|getBoundingClientRect| main_22dfd8
+progress_63b4fd --> n1058_42443c
+progress_63b4fd -->|getBoundingClientRect| rail_22e296
 queryPath_136232 --> pagePath_236be6
-railMeter_977af8 -->|getBoundingClientRect| anchor_3f2242
-railMeter_977af8 --> declareStyle_6e01c9
-railMeter_977af8 -->|getBoundingClientRect| main_22dfd8
-railMeter_977af8 --> midpoint_51c9b4
-railMeter_977af8 --> n1077_676046
-railMeter_977af8 --> progress_7df786
-railMeter_977af8 -->|getBoundingClientRect| rail_22e296
+railMeter_116d21 -->|getBoundingClientRect| anchor_3f2242
+railMeter_116d21 --> declareStyle_6e01c9
+railMeter_116d21 -->|getBoundingClientRect| main_22dfd8
+railMeter_116d21 --> midpoint_32db74
+railMeter_116d21 --> n1058_42443c
+railMeter_116d21 --> progress_63b4fd
+railMeter_116d21 -->|getBoundingClientRect| rail_22e296
 requestResults_484b7a --> emitEvent_539fa0
-requestResults_484b7a --> n1077_676046
+requestResults_484b7a --> n1058_42443c
 requestResults_484b7a --> onSearchPage_1c4d08
 requestResults_484b7a --> queryPath_136232
-reveal_45e406 --> cancel_339516
-reveal_45e406 --> clearChildren_5ce3d4
-reveal_45e406 --> expand_3e1974
-reveal_45e406 --> hide_1b2f62
-reveal_45e406 --> loadReference_2c282c
-reveal_45e406 --> n1077_676046
-reveal_45e406 -->|append| n7162_45843b
-reveal_45e406 --> panelsOf_6937ce
-reveal_45e406 -->|closest| target_6a913c
-reveal_45e406 -->|querySelectorAll| target_6a913c
-routeMap_696f87 --> emitEvent_539fa0
-routeMap_696f87 -->|preventDefault| event_7e559a
-routeMap_696f87 -->|getAttribute| jump_22de89
-routeMap_696f87 --> n1053_6e952d
-routeMap_696f87 --> n1077_676046
-routeMap_696f87 ==>|click| n1301_3b66d0
-routeMap_696f87 --> pageFromPath_73300d
-routeMap_696f87 -->|addEventListener| shell_7f4b43
-routeMap_696f87 -->|removeEventListener| shell_7f4b43
-routeMap_696f87 -->|closest| target_6a913c
+reveal_1a0d43 --> cancel_484380
+reveal_1a0d43 --> clearChildren_5ce3d4
+reveal_1a0d43 --> expand_4c2cd1
+reveal_1a0d43 --> hide_10fa9a
+reveal_1a0d43 --> loadReference_2c282c
+reveal_1a0d43 --> n1058_42443c
+reveal_1a0d43 -->|append| n7150_45843b
+reveal_1a0d43 --> panelsOf_5bc5f6
+reveal_1a0d43 -->|closest| target_6a913c
+reveal_1a0d43 -->|querySelectorAll| target_6a913c
+routeMap_376555 ==>|click| n1301_3b66d0
+routeMap_376555 -->|addEventListener| shell_7f4b43
+routeMap_376555 -->|removeEventListener| shell_7f4b43
 samplesOf_e17031 -->|getPointAtLength| geometry_1cfe8f
-scroller_1cc519 -->|getElementById| document_2367c9
-scrollToId_1d81cc -->|getElementById| document_2367c9
-scrollToId_1d81cc --> n1077_676046
-scrollToId_1d81cc --> reveal_45e406
-scrollToId_1d81cc --> scroller_1cc519
-scrollToId_1d81cc --> settleAfter_764578
-sectionsOf_11c0e6 --> n1053_6e952d
-sectionsOf_11c0e6 --> n1077_676046
+scroller_77110a -->|getElementById| document_2367c9
+scrollToId_3aa3dd -->|getElementById| document_2367c9
+scrollToId_3aa3dd --> n1058_42443c
+scrollToId_3aa3dd --> reveal_1a0d43
+scrollToId_3aa3dd --> scroller_77110a
+scrollToId_3aa3dd --> settleAfter_64e46e
+scrollToId_3aa3dd --> travel_6bd7d7
+sectionsOf_253fcc --> n1042_6e952d
+sectionsOf_253fcc --> n1058_42443c
 segmentsOf_42779e --> pathOnly_afc730
-settle_62dcdd --> cancel_339516
-settle_62dcdd --> glideBack_533866
-settle_62dcdd --> n1077_676046
-settle_62dcdd --> paceAt_1f3479
-settleAfter_764578 -->|addEventListener| main_22dfd8
-settleAfter_764578 -->|removeEventListener| main_22dfd8
-settleAfter_764578 ==>|addEventListener| n1054_24c337
-settleAfter_764578 --> n1077_676046
-settleAfter_764578 -->|setTimeout| window_721f3d
-shortestOf_753f4b --> n1053_6e952d
+settle_269d67 --> cancel_484380
+settle_269d67 --> glideBack_2dd69c
+settle_269d67 --> n1058_42443c
+settle_269d67 --> paceAt_1f3479
+settleAfter_64e46e -->|addEventListener| main_22dfd8
+settleAfter_64e46e -->|removeEventListener| main_22dfd8
+settleAfter_64e46e ==>|addEventListener| n1054_24c337
+settleAfter_64e46e --> n1058_42443c
+settleAfter_64e46e --> travel_6bd7d7
+settleAfter_64e46e -->|setTimeout| window_721f3d
+shortestOf_753f4b --> n1042_6e952d
 showButtons_5884b1 -->|replaceChildren| bar_5663b1
-showButtons_5884b1 --> cancel_339516
+showButtons_5884b1 --> cancel_484380
 showField_535bfa -->|replaceChildren| bar_5663b1
 showField_535bfa -->|focus| field_7e6091
 showField_535bfa -.->|writes| n2621_94bc2f
-spansOf_2c2271 --> n1077_676046
+spansOf_2c2271 --> n1058_42443c
+specOf_3a45c5 --> n1042_6e952d
 subscribeEvent_6a3796 -->|add| existing_52546b
 subscribeEvent_6a3796 -->|delete| existing_52546b
 subscribeEvent_6a3796 --> isNamed_249cae
 subscribeEvent_6a3796 -->|get| listeners_777c1d
 subscribeEvent_6a3796 -->|set| listeners_777c1d
-subscribeEvent_6a3796 --> n1077_676046
+subscribeEvent_6a3796 --> n1058_42443c
 subscribeEvent_6a3796 --> n649_4f9ca1
 tabFromPath_668596 --> segmentsOf_42779e
-teardown_7b66f2 -.->|remove| n1588_6e9543
+teardown_7b66f2 -.->|remove| n1577_6e9542
 teardown_7b66f2 -->|remove| n2038_5d46c6
 teardown_7b66f2 -.->|remove| n2038_5d46c6
-touchTargetOf_1d62db --> n1053_6e952d
+touchTargetOf_1d62db --> n1042_6e952d
 touchTargetOf_1d62db --> pixelsOfLength_7cf108
 touchTargetOf_1d62db -->|getPropertyValue| style_7f522d
+travel_6bd7d7 --> centredTop_60d94d
+travel_6bd7d7 -->|scrollTo| main_22dfd8
+travel_6bd7d7 --> n1058_42443c
 ts_27efcb -->|getElementById| document_2367c9
-ts_27efcb --> mountCite_45f7e8
+ts_27efcb --> missingElement_e9dc54
+ts_27efcb --> mountCite_fa7d63
 ts_27efcb --> mountCopyright_3c42b4
-ts_27efcb --> mountHome_58d318
+ts_27efcb --> mountHome_42af45
 ts_27efcb --> mountMenu_77e4c6
 ts_27efcb --> mountOverlay_5d48cd
-ts_27efcb --> n1077_676046
-ts_27efcb --> n1375_33e7a2
-viewOf_64e7af --> layoutLearning_4b5f08
-viewOf_64e7af --> n1053_6e952d
-viewOf_64e7af --> n1077_676046
+ts_27efcb --> n1058_42443c
+ts_27efcb --> n1441_33e7a6
+viewOf_64e7af --> layoutLearning_3b6601
+viewOf_64e7af --> n1042_6e952d
+viewOf_64e7af --> n1058_42443c
 viewOf_64e7af --> placedOf_62bb5c
 viewOf_64e7af -->|querySelector| shell_7f4b43
-wire_3e8d2b --> attachHome_7ab30d
-wire_3e8d2b --> attachLearningMap_288236
-wire_3e8d2b --> attachPrerequisites_660330
-wire_3e8d2b -->|querySelector| main_22dfd8
-wire_3e8d2b --> n1053_6e952d
-wire_3e8d2b --> n1077_676046
-wire_3e8d2b --> n1375_33e7a2
-wire_3e8d2b --> routeMap_696f87
-wire_3e8d2b --> viewOf_64e7af
+wire_7d3cba --> attachHome_5fcce9
+wire_7d3cba --> attachLearningMap_25461e
+wire_7d3cba --> attachPrerequisites_660330
+wire_7d3cba -->|querySelector| main_22dfd8
+wire_7d3cba --> n1042_6e952d
+wire_7d3cba --> n1058_42443c
+wire_7d3cba --> n1441_33e7a6
+wire_7d3cba --> routeMap_376555
+wire_7d3cba --> viewOf_64e7af
 classDef kCollab stroke:#7a5c1e,stroke-width:2px;
 classDef kEntry stroke:#2f6f4f,stroke-width:2px;
 classDef kGate stroke:#8a3324,stroke-width:2px;
 classDef kHook stroke:#3a5a8a,stroke-width:2px;
 classDef kMethod stroke:#555555,stroke-width:2px;
 classDef kState stroke:#5a3a8a,stroke-width:2px;
-class anchor_3f2242,backdrop_147b1f,bar_5663b1,button_41ff9c,closeButton_7f249e,container_6778f7,declarations_1e73ce,details_768a94,document_2367c9,element_52d001,event_7e559a,existing_52546b,field_7e6091,geometry_1cfe8f,held_22dd2c,input_7e99c8,item_22ddf7,jump_22de89,link_22df6e,listeners_777c1d,LOADERS_817ff1,main_22dfd8,MARKS_7c85e8,meter_7edd4a,n1155_3a4bae,n1207_3a4bb2,n1349_746769,n1375_33e7a2,n1442_106743,n1588_6e9543,n1666_5123f2,n2038_5d46c6,n2351_3a4c43,n3159_458209,n504_3be5d3,n6407_145fe7,n649_4f9ca1,n7162_45843b,node_22e09f,nodes_7ef49a,observer_5badff,open_22e130,openButton_17f1f3,pages_7f112a,parent_613c92,performance_77d011,rail_22e296,response_32345c,root_22e2d2,shell_7f4b43,sizes_7f4c28,style_7f522d,target_6a913c,TOOLTIPRELATIONS_51898b,window_721f3d kCollab;
+class anchor_3f2242,backdrop_147b1f,bar_5663b1,button_41ff9c,closeButton_7f249e,container_6778f7,declarations_1e73ce,details_768a94,document_2367c9,element_52d001,event_7e559a,existing_52546b,field_7e6091,geometry_1cfe8f,held_22dd2c,input_7e99c8,item_22ddf7,link_22df6e,listeners_777c1d,LOADERS_817ff1,main_22dfd8,MARKS_7c85e8,meter_7edd4a,n1155_3a4bae,n1207_3a4bb2,n1365_746769,n1441_33e7a6,n1442_106743,n1577_6e9542,n1666_5123f2,n2038_5d46c6,n2351_3a4c43,n3147_458209,n504_3be5d3,n6407_145fe7,n649_4f9ca1,n7150_45843b,node_22e09f,nodes_7ef49a,observer_5badff,open_22e130,openButton_17f1f3,pages_7f112a,parent_613c92,performance_77d011,rail_22e296,response_32345c,root_22e2d2,shell_7f4b43,sizes_7f4c28,style_7f522d,target_6a913c,TOOLTIPRELATIONS_51898b,window_721f3d kCollab;
 class ts_27efcb kEntry;
-class n1053_6e952d,n1077_676046 kGate;
-class n1049_d5b561,n1054_24c337,n1102_d5b59d,n1154_d5b5a7,n1205_d5b5e1,n1301_3b66d0,n2425_5d47d4,n3746_424572,n3812_424576,n4570_676200 kHook;
-class aimOf_4be6db,anatomyRecord_724ae1,appendChildren_7f34c9,applyAttributes_7c55d7,attachHome_7ab30d,attachLearningMap_288236,attachPrerequisites_660330,attachSearchToggle_54e8cc,bindRail_4fdcad,bracketedAt_368afa,cameraFit_239396,cancel_339516,cellOf_258a63,chapterOf_349eff,chunkKeyOf_748597,citedPanelOf_fbd3a5,clearChildren_5ce3d4,close_611acf,copyrightText_22cf41,countUp_47d887,createAnchorLink_55275a,createBackdrop_6b20f7,createChapterPanel_5c4ea7,createCloseButton_515871,createDialog_3183a9,createElement_5ef66e,createFilterBox_66b414,createLink_7ca168,declarationOf_3e2244,declareStyle_6e01c9,dispose_64179b,ease_4a69f6,easeOut_4be444,edgeNode_42676a,emitEvent_539fa0,entryY_7c7908,expand_3e1974,fetchPayload_3fae44,fragmentOf_1e3448,framedOf_29a045,glideBack_533866,graphRelations_38d0d0,hide_1b2f62,iconButton_50185e,isBox_323ab4,isDashed_5a1718,isGeometry_211381,isNamed_249cae,isRecord_722f49,isStaticRender_22789d,jumpTo_3fd97e,labelledRow_545031,layoutLearning_4b5f08,light_1c835e,lightRequired_62cd83,listPages_264794,loadContent_619503,loadPayload_73f79d,loadReference_2c282c,loadReferences_70047d,markActive_23c92a,marksOf_6e58ff,measurable_755652,metaRow_232fe3,midpoint_51c9b4,mountCite_45f7e8,mountCopyright_3c42b4,mountHome_58d318,mountMenu_77e4c6,mountOverlay_5d48cd,nonceOf_72d8b3,numberAt_1ee56b,observeCounts_4e352f,observeRail_8ba26c,onSearchPage_1c4d08,open_13f6d8,openSheet_5162db,paceAt_1f3479,pageFromPath_73300d,pagePath_236be6,panelsOf_6937ce,pathOnly_afc730,pause_3db400,payloadOfHref_885b80,payloadPath_16ef68,pixelsOfLength_7cf108,placedOf_62bb5c,placeStops_5c8d17,plainMarkdown_21d311,play_5de5dd,principleOf_5d411b,progress_7df786,queryPath_136232,queryValue_2788ba,railMeter_977af8,reportFailure_5fe141,requestResults_484b7a,reveal_45e406,routeMap_696f87,samplesOf_e17031,scroller_1cc519,scrollToId_1d81cc,sectionsOf_11c0e6,segmentsOf_42779e,settle_62dcdd,settleAfter_764578,shiftBlock_64acb3,shortestOf_753f4b,showButtons_5884b1,showField_535bfa,sideFor_524df2,spansOf_2c2271,subscribeEvent_6a3796,tabFromPath_668596,teardown_7b66f2,touchTargetOf_1d62db,viewOf_64e7af,widestOf_780616,wire_3e8d2b kMethod;
-class n1012_42443b,n1238_6f83b0,n2621_94bc2f,n3333_67616b,n687_557238,n847_b886cf kState;
+class n1042_6e952d,n1058_42443c kGate;
+class n1038_d5b55f,n1054_24c337,n1091_d5b56b,n1143_d5b5a5,n1194_d5b5af,n1301_3b66d0,n2425_5d47d4,n3721_424572,n3787_424573,n4620_676204 kHook;
+class aimOf_4be6db,anatomyRecord_724ae1,appendChildren_7f34c9,applyAttributes_7c55d7,attachHome_5fcce9,attachLearningMap_25461e,attachPrerequisites_660330,attachSearchToggle_54e8cc,bindRail_30ee6d,bracketedAt_6343f3,cameraFit_239396,cancel_484380,cellOf_6d59ed,centredTop_60d94d,chapterOf_6db30a,chunkKeyOf_748597,citedPanelOf_313592,clearChildren_5ce3d4,close_611acf,copyrightText_22cf41,countUp_795530,createAnchorLink_55275a,createBackdrop_6b20f7,createChapterPanel_1dc11d,createCloseButton_515871,createDialog_3183a9,createElement_5ef66e,createFilterBox_66b414,createLink_7ca168,declarationOf_3e2244,declareStyle_6e01c9,ease_35c89b,easeOut_3f0cc5,edgeNode_46861f,emitEvent_539fa0,entryY_a5e721,expand_4c2cd1,fetchPayload_3fae44,fragmentOf_70201e,framedOf_29a045,glideBack_2dd69c,graphRelations_38d0d0,hide_10fa9a,iconButton_50185e,isBox_323ab4,isDashed_5a1718,isGeometry_211381,isNamed_249cae,isRecord_722f49,isStaticRender_22789d,jumpTo_3fd97e,labelledRow_5ca586,layoutLearning_3b6601,light_39cc87,lightRequired_62cd83,listPages_264794,loadContent_619503,loadPayload_73f79d,loadReference_2c282c,loadReferences_70047d,markActive_23c92a,marksOf_6e58ff,measurable_755652,metaRow_5d7e64,midpoint_32db74,missingElement_e9dc54,mountCite_fa7d63,mountCopyright_3c42b4,mountHome_42af45,mountMenu_77e4c6,mountOverlay_5d48cd,nonceOf_72d8b3,numberAt_35093e,observeCounts_3c13e2,observeRail_63d4a9,onSearchPage_1c4d08,open_13f6d8,openSheet_5162db,paceAt_1f3479,pageFromPath_73300d,pagePath_236be6,panelsOf_5bc5f6,pathOnly_afc730,pause_5afd29,payloadOfHref_6026fe,payloadPath_16ef68,pixelsOfLength_7cf108,placedOf_62bb5c,placeStops_4e6d30,plainMarkdown_c18cd0,play_5ec90d,principleOf_2b83ef,progress_63b4fd,queryPath_136232,queryValue_2788ba,railMeter_116d21,reportFailure_5fe141,requestResults_484b7a,reveal_1a0d43,routeMap_376555,samplesOf_e17031,scroller_77110a,scrollToId_3aa3dd,sectionsOf_253fcc,segmentsOf_42779e,settle_269d67,settleAfter_64e46e,shiftBlock_3502f1,shortestOf_753f4b,showButtons_5884b1,showField_535bfa,sideFor_3fed89,spansOf_2c2271,specOf_3a45c5,subscribeEvent_6a3796,tabFromPath_668596,teardown_7b66f2,touchTargetOf_1d62db,travel_6bd7d7,viewOf_64e7af,widestOf_780616,wire_7d3cba kMethod;
+class n1203_6f83af,n217_6990b7,n2621_94bc2f,n3383_67616c,n687_557238,n847_b886cf kState;
 ```
 
 ## Containers on the spine
@@ -853,37 +859,37 @@ layout: elk
 flowchart TD
 accTitle: anatomy data flow
 accDescr: construction and data-flow dependency wiring resolved from source
-applyHead_57b08f["applyHead"]
-attachLearningMap_288236["attachLearningMap"]
+applyHead_27955c["applyHead"]
+attachLearningMap_25461e["attachLearningMap"]
 attachSearchToggle_54e8cc["attachSearchToggle"]
-countUp_47d887["countUp"]
+countUp_795530["countUp"]
 createElement_5ef66e["createElement"]
-expand_3e1974["expand"]
+expand_4c2cd1["expand"]
 flash_b5a2f4["flash"]
-light_1c835e["light"]
+light_39cc87["light"]
 mountCopyright_3c42b4["mountCopyright"]
-n1012_42443b["textContent"]
-n1238_6f83b0["open"]
+n1203_6f83af["open"]
+n217_6990b7["textContent"]
 n2621_94bc2f["value"]
-n3333_67616b["lit"]
-n6451_494541["title"]
+n3383_67616c["lit"]
+n6499_494542["title"]
 n687_557238["className"]
 n847_b886cf["nonce"]
-nodeText_6eda5e["nodeText"]
+nodeText_782d80["nodeText"]
 openSheet_5162db["openSheet"]
 showField_535bfa["showField"]
-applyHead_57b08f -.->|writes| n1012_42443b
-applyHead_57b08f -.->|writes| n6451_494541
-attachLearningMap_288236 -.->|writes| n3333_67616b
+applyHead_27955c -.->|writes| n217_6990b7
+applyHead_27955c -.->|writes| n6499_494542
+attachLearningMap_25461e -.->|writes| n3383_67616c
 attachSearchToggle_54e8cc -.->|writes| n2621_94bc2f
-countUp_47d887 -.->|writes| n1012_42443b
-createElement_5ef66e -.->|writes| n1012_42443b
+countUp_795530 -.->|writes| n217_6990b7
+createElement_5ef66e -.->|writes| n217_6990b7
 createElement_5ef66e -.->|writes| n687_557238
-expand_3e1974 -.->|writes| n1238_6f83b0
+expand_4c2cd1 -.->|writes| n1203_6f83af
 flash_b5a2f4 -.->|writes| n687_557238
-light_1c835e -.->|writes| n3333_67616b
-mountCopyright_3c42b4 -.->|writes| n1012_42443b
-nodeText_6eda5e -.->|writes| n1012_42443b
+light_39cc87 -.->|writes| n3383_67616c
+mountCopyright_3c42b4 -.->|writes| n217_6990b7
+nodeText_782d80 -.->|writes| n217_6990b7
 openSheet_5162db -.->|writes| n847_b886cf
 showField_535bfa -.->|writes| n2621_94bc2f
 classDef kCollab stroke:#7a5c1e,stroke-width:2px;
@@ -892,8 +898,8 @@ classDef kGate stroke:#8a3324,stroke-width:2px;
 classDef kHook stroke:#3a5a8a,stroke-width:2px;
 classDef kMethod stroke:#555555,stroke-width:2px;
 classDef kState stroke:#5a3a8a,stroke-width:2px;
-class applyHead_57b08f,attachLearningMap_288236,attachSearchToggle_54e8cc,countUp_47d887,createElement_5ef66e,expand_3e1974,flash_b5a2f4,light_1c835e,mountCopyright_3c42b4,nodeText_6eda5e,openSheet_5162db,showField_535bfa kMethod;
-class n1012_42443b,n1238_6f83b0,n2621_94bc2f,n3333_67616b,n6451_494541,n687_557238,n847_b886cf kState;
+class applyHead_27955c,attachLearningMap_25461e,attachSearchToggle_54e8cc,countUp_795530,createElement_5ef66e,expand_4c2cd1,flash_b5a2f4,light_39cc87,mountCopyright_3c42b4,nodeText_782d80,openSheet_5162db,showField_535bfa kMethod;
+class n1203_6f83af,n217_6990b7,n2621_94bc2f,n3383_67616c,n6499_494542,n687_557238,n847_b886cf kState;
 ```
 
 ## What the diagnoses found

@@ -1,6 +1,6 @@
 # Configs — Anatomy — Bane's Lab
 
-> A member holding 8 files, 3551 lines of code, 0 definitions and 0 call edges.
+> A member holding 8 files, 3579 lines of code, 0 definitions and 0 call edges.
 
 Canonical: https://banes-lab.com/anatomy/configs
 
@@ -27,17 +27,17 @@ Source trees, walks and definitions
 
 ## root
 
-A **member** holding **8** files, **3551** lines of code, **0** definitions and **0** call edges.
+A **member** holding **8** files, **3579** lines of code, **0** definitions and **0** call edges.
 
 ### Stats
 
 Files 8
 
-Lines of code 3551
+Lines of code 3579
 
 Blank lines 0
 
-Bytes 134848
+Bytes 135462
 
 Definitions 0
 
@@ -105,7 +105,7 @@ Findings no anomalies
 
 - outside the naming grammar
 - generated on build
-- 199 lines of code
+- 201 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -113,7 +113,7 @@ Findings no anomalies
 
 - outside the naming grammar
 - generated on build
-- 869 lines of code
+- 895 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -146,7 +146,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a5afbbe4ff75b817e76cdf95f4ecd955b835c499bdd89815563df266e59a7dc7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a5afbbe4ff75b817e76cdf95f4ecd955b835c499bdd89815563df266e59a7dc7.generated.txt)
 
 [root](#folder-configs)
 
@@ -177,7 +177,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.29e8f2da5409dfd06285e8d5cdb470ef6feff1482a368761297d614660c85fa4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.29e8f2da5409dfd06285e8d5cdb470ef6feff1482a368761297d614660c85fa4.generated.txt)
 
 [root](#folder-configs)
 
@@ -208,7 +208,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.716653fd3ab3d56334e2683d00765b293f9cbf3eb0e51cefd6e4ea81480fbf1b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.716653fd3ab3d56334e2683d00765b293f9cbf3eb0e51cefd6e4ea81480fbf1b.generated.txt)
 
 [root](#folder-configs)
 
@@ -239,7 +239,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a3b10cbc0cbf0d86412b5fe24997ac484d9d570de665999a503f39d6af208a9a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a3b10cbc0cbf0d86412b5fe24997ac484d9d570de665999a503f39d6af208a9a.generated.txt)
 
 [root](#folder-configs)
 
@@ -270,7 +270,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8c7c8c700525f55507340775c98c5ba5ac1e604ec9b5af6e0f9b4d341e1dba41.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8c7c8c700525f55507340775c98c5ba5ac1e604ec9b5af6e0f9b4d341e1dba41.generated.txt)
 
 [root](#folder-configs)
 
@@ -301,7 +301,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.7985aac502818696e6bcd77c3ecc1a3a70273b8506a6351fc96974b6317aebb9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7985aac502818696e6bcd77c3ecc1a3a70273b8506a6351fc96974b6317aebb9.generated.txt)
 
 [root](#folder-configs)
 
@@ -314,11 +314,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 199
+Lines of code 201
 
 Blank lines 0
 
-Bytes 5548
+Bytes 5590
 
 Definitions 0
 
@@ -332,7 +332,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.39d00ce9050ea50de5b57dd252dde065416ff8d9e281f072b660972666deef17.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.044439b265b3bdc820206fc4405212123d0d102afe77d79b4de6ffea9374dfa7.generated.txt)
 
 [root](#folder-configs)
 
@@ -345,11 +345,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 869
+Lines of code 895
 
 Blank lines 0
 
-Bytes 28655
+Bytes 29227
 
 Definitions 0
 
@@ -363,7 +363,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.1e1a8e3dd1d36faca5f778229df81277be2369bacec2f5b49c25fa008c83a6ce.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1b125534bf2cade474244bcb3333c0f0d16d1b7b5b0ff1120061ebc9d63d670d.generated.txt)
 
 ---
 

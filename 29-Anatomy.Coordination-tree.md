@@ -1,6 +1,6 @@
 # Coordination tree — Anatomy — Bane's Lab
 
-> A member holding 391 files, 46905 lines of code, 5184 definitions and 1580 call edges.
+> A member holding 391 files, 45577 lines of code, 5195 definitions and 1583 call edges.
 
 Canonical: https://banes-lab.com/anatomy/coordination
 
@@ -512,33 +512,33 @@ Source trees, walks and definitions
 
 ## root
 
-A **member** holding **391** files, **46905** lines of code, **5184** definitions and **1580** call edges.
+A **member** holding **391** files, **45577** lines of code, **5195** definitions and **1583** call edges.
 
 ### Stats
 
 Files 391
 
-Lines of code 46905
+Lines of code 45577
 
-Blank lines 6988
+Blank lines 6999
 
-Bytes 3453442
+Bytes 3340656
 
-Definitions 5184
+Definitions 5195
 
-Exported 2722
+Exported 2732
 
-Callable 1766
+Callable 1776
 
-Call edges 1580
+Call edges 1583
 
-isolated flow 3801
+isolated flow 3806
 
-leaf flow 634
+leaf flow 641
 
 relay flow 385
 
-entry flow 364
+entry flow 363
 
 Findings no anomalies
 
@@ -546,7 +546,7 @@ Findings no anomalies
 
 [_generated](#folder-coordination-generated)
 
-A **subject** holding **36** files, **10786** lines of code, **0** definitions and **0** call edges.
+A **subject** holding **36** files, **9418** lines of code, **0** definitions and **0** call edges.
 
 [.{provider}](#folder-coordination-provider)
 
@@ -586,7 +586,7 @@ A **container** holding **8** files, **1051** lines of code, **0** definitions a
 
 [tools](#folder-coordination-tools)
 
-A **container** holding **306** files, **24350** lines of code, **5082** definitions and **1556** call edges.
+A **container** holding **306** files, **24387** lines of code, **5093** definitions and **1559** call edges.
 
 ### Files
 
@@ -614,7 +614,7 @@ A **container** holding **306** files, **24350** lines of code, **5082** definit
 [_manifest.json](#file-coordination-manifest-json)
 
 - outside the naming grammar
-- 343 lines of code
+- 346 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -708,9 +708,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.c7360817c1790c5115e10f7a8b15a79cd46528042d90371e4fd41f093a3cd9ab.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.c7360817c1790c5115e10f7a8b15a79cd46528042d90371e4fd41f093a3cd9ab.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c7360817c1790c5115e10f7a8b15a79cd46528042d90371e4fd41f093a3cd9ab.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c7360817c1790c5115e10f7a8b15a79cd46528042d90371e4fd41f093a3cd9ab.generated.txt)
 
 [root](#folder-coordination)
 
@@ -755,9 +755,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.b8c73b88b336427996dcf3c114c5f3f7ac94024adbf40084571fa108042d50bf.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.b8c73b88b336427996dcf3c114c5f3f7ac94024adbf40084571fa108042d50bf.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b8c73b88b336427996dcf3c114c5f3f7ac94024adbf40084571fa108042d50bf.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b8c73b88b336427996dcf3c114c5f3f7ac94024adbf40084571fa108042d50bf.generated.txt)
 
 [root](#folder-coordination)
 
@@ -787,7 +787,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.caae70d52be4cf439b50110678e823a13005a1c3d962be6a780e3f8ba2823f48.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.caae70d52be4cf439b50110678e823a13005a1c3d962be6a780e3f8ba2823f48.generated.txt)
 
 [root](#folder-coordination)
 
@@ -799,11 +799,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 343
+Lines of code 346
 
 Blank lines 0
 
-Bytes 39377
+Bytes 39397
 
 Definitions 0
 
@@ -817,7 +817,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.319ab37c01a1bd9c7c93584bc3c4e89ce746703b0fd99b2a8022d492962d4526.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.20f6f4e27916ac745a7e795ddd0e9422f09231dd7c61d38a006bf661e6e57829.generated.txt)
 
 [root](#folder-coordination)
 
@@ -864,9 +864,9 @@ Frontmatter fields 4
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.01cc76efd205784b2390b992d5c5d5e9aa2cd9b575061e602db10933a1c927c6.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.01cc76efd205784b2390b992d5c5d5e9aa2cd9b575061e602db10933a1c927c6.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.01cc76efd205784b2390b992d5c5d5e9aa2cd9b575061e602db10933a1c927c6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.01cc76efd205784b2390b992d5c5d5e9aa2cd9b575061e602db10933a1c927c6.generated.txt)
 
 [root](#folder-coordination)
 
@@ -912,9 +912,9 @@ Frontmatter fields 3
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.27eee8e11194e79d967532deb563a1d1f97bec01c4409a4bfe01944663763bf9.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.27eee8e11194e79d967532deb563a1d1f97bec01c4409a4bfe01944663763bf9.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.27eee8e11194e79d967532deb563a1d1f97bec01c4409a4bfe01944663763bf9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.27eee8e11194e79d967532deb563a1d1f97bec01c4409a4bfe01944663763bf9.generated.txt)
 
 [root](#folder-coordination)
 
@@ -944,7 +944,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.07c15f0a5d1e90db7f50d033380de23e39f88b6b77d4f0d82c8406c55ce95667.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.07c15f0a5d1e90db7f50d033380de23e39f88b6b77d4f0d82c8406c55ce95667.generated.txt)
 
 [root](#folder-coordination)
 
@@ -960,7 +960,7 @@ Lines of code 46
 
 Blank lines 0
 
-Bytes 1523
+Bytes 1520
 
 Definitions 0
 
@@ -974,7 +974,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b26cf9fff24c3ae62fb6cd8e5db82edef65361435eed1c0aecd9aa0beabd0b6d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c077c7af4abbd4102feffb1b9c6d53566cb3125c4f8e5d86d68dc3d8100f5966.generated.txt)
 
 [root](#folder-coordination)
 
@@ -992,7 +992,7 @@ Lines of code 366
 
 Blank lines 163
 
-Bytes 38091
+Bytes 38023
 
 Definitions 0
 
@@ -1019,14 +1019,11 @@ Reference constructs 0
 Frontmatter fields 0
 
 bare-path:41
-**conventions** · path in prose must be a code span — expected: `_generated.module-info/mermaid-charts.generated.md`
+**conventions** · path in prose must be a code span — expected: `_code.info.generated/mermaid-charts.generated.md`
 
-broken-path:41
-**broken** · "./_generated.module-info/mermaid-charts.generated.md" does not exist
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.09563ead2c42a920796ee6d91c0ed7dc1450e22191bb895c3e065466eb4ff76b.generated.txt)
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.f0111a637a4b782dee0dc0f8dc7d9e4628550738475ec17f28aaec965f91e481.generated.txt)
-
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f0111a637a4b782dee0dc0f8dc7d9e4628550738475ec17f28aaec965f91e481.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.09563ead2c42a920796ee6d91c0ed7dc1450e22191bb895c3e065466eb4ff76b.generated.txt)
 
 [root](#folder-coordination)
 
@@ -1056,23 +1053,23 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8e4bfcc449cd40fe84bdbbcc08873298e99a2331bff7164d388ef5a81ef75f91.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8e4bfcc449cd40fe84bdbbcc08873298e99a2331bff7164d388ef5a81ef75f91.generated.txt)
 
 [root](#folder-coordination)
 
 ## _generated
 
-A **subject** holding **36** files, **10786** lines of code, **0** definitions and **0** call edges.
+A **subject** holding **36** files, **9418** lines of code, **0** definitions and **0** call edges.
 
 ### Stats
 
 Files 36
 
-Lines of code 10786
+Lines of code 9418
 
 Blank lines 0
 
-Bytes 908854
+Bytes 794973
 
 Definitions 0
 
@@ -1162,7 +1159,7 @@ A **subject** holding **0** files, **0** lines of code, **0** definitions and **
 
 - outside the naming grammar
 - generated on build
-- 547 lines of code
+- 353 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -1194,7 +1191,7 @@ A **subject** holding **0** files, **0** lines of code, **0** definitions and **
 
 - outside the naming grammar
 - generated on build
-- 28 lines of code
+- 27 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -1234,7 +1231,7 @@ A **subject** holding **0** files, **0** lines of code, **0** definitions and **
 
 - outside the naming grammar
 - generated on build
-- 602 lines of code
+- 399 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -1242,7 +1239,7 @@ A **subject** holding **0** files, **0** lines of code, **0** definitions and **
 
 - outside the naming grammar
 - generated on build
-- 548 lines of code
+- 354 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -1258,7 +1255,7 @@ A **subject** holding **0** files, **0** lines of code, **0** definitions and **
 
 - outside the naming grammar
 - generated on build
-- 589 lines of code
+- 395 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -1266,7 +1263,7 @@ A **subject** holding **0** files, **0** lines of code, **0** definitions and **
 
 - outside the naming grammar
 - generated on build
-- 554 lines of code
+- 360 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -1306,7 +1303,7 @@ A **subject** holding **0** files, **0** lines of code, **0** definitions and **
 
 - outside the naming grammar
 - generated on build
-- 587 lines of code
+- 393 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -1314,7 +1311,7 @@ A **subject** holding **0** files, **0** lines of code, **0** definitions and **
 
 - outside the naming grammar
 - generated on build
-- 587 lines of code
+- 393 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -1625,11 +1622,11 @@ Findings no anomalies
 
 Files 1
 
-Lines of code 547
+Lines of code 353
 
 Blank lines 0
 
-Bytes 42537
+Bytes 26341
 
 Definitions 0
 
@@ -1741,11 +1738,11 @@ Findings no anomalies
 
 Files 1
 
-Lines of code 28
+Lines of code 27
 
 Blank lines 0
 
-Bytes 1234
+Bytes 1190
 
 Definitions 0
 
@@ -1832,7 +1829,7 @@ Lines of code 2695
 
 Blank lines 0
 
-Bytes 357341
+Bytes 357269
 
 Definitions 0
 
@@ -1861,7 +1858,7 @@ Lines of code 78
 
 Blank lines 0
 
-Bytes 43189
+Bytes 43153
 
 Definitions 0
 
@@ -1886,11 +1883,11 @@ Findings no anomalies
 
 Files 1
 
-Lines of code 602
+Lines of code 399
 
 Blank lines 0
 
-Bytes 45628
+Bytes 29002
 
 Definitions 0
 
@@ -1915,11 +1912,11 @@ Findings no anomalies
 
 Files 1
 
-Lines of code 548
+Lines of code 354
 
 Blank lines 0
 
-Bytes 42357
+Bytes 26161
 
 Definitions 0
 
@@ -1948,7 +1945,7 @@ Lines of code 399
 
 Blank lines 0
 
-Bytes 16649
+Bytes 16653
 
 Definitions 0
 
@@ -1973,11 +1970,11 @@ Findings no anomalies
 
 Files 1
 
-Lines of code 589
+Lines of code 395
 
 Blank lines 0
 
-Bytes 45133
+Bytes 28937
 
 Definitions 0
 
@@ -2002,11 +1999,11 @@ Findings no anomalies
 
 Files 1
 
-Lines of code 554
+Lines of code 360
 
 Blank lines 0
 
-Bytes 42677
+Bytes 26481
 
 Definitions 0
 
@@ -2035,7 +2032,7 @@ Lines of code 44
 
 Blank lines 0
 
-Bytes 2059
+Bytes 2105
 
 Definitions 0
 
@@ -2147,11 +2144,11 @@ Findings no anomalies
 
 Files 1
 
-Lines of code 587
+Lines of code 393
 
 Blank lines 0
 
-Bytes 45038
+Bytes 28842
 
 Definitions 0
 
@@ -2176,11 +2173,11 @@ Findings no anomalies
 
 Files 1
 
-Lines of code 587
+Lines of code 393
 
 Blank lines 0
 
-Bytes 45049
+Bytes 28853
 
 Definitions 0
 
@@ -2325,7 +2322,7 @@ Lines of code 17
 
 Blank lines 0
 
-Bytes 392
+Bytes 415
 
 Definitions 0
 
@@ -2602,9 +2599,9 @@ Frontmatter fields 2
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.350dd9f996d62f444bacca12e745a737dea2eefb9956401ad61de71af222e8d5.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.350dd9f996d62f444bacca12e745a737dea2eefb9956401ad61de71af222e8d5.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.350dd9f996d62f444bacca12e745a737dea2eefb9956401ad61de71af222e8d5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.350dd9f996d62f444bacca12e745a737dea2eefb9956401ad61de71af222e8d5.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [agents](#folder-coordination-provider-agents)
 
@@ -2649,9 +2646,9 @@ Frontmatter fields 2
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.72582f486a6516c371a28aac575c217088eca7a39add32e9dbee48f1edc1a140.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.72582f486a6516c371a28aac575c217088eca7a39add32e9dbee48f1edc1a140.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.72582f486a6516c371a28aac575c217088eca7a39add32e9dbee48f1edc1a140.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.72582f486a6516c371a28aac575c217088eca7a39add32e9dbee48f1edc1a140.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [agents](#folder-coordination-provider-agents)
 
@@ -2696,9 +2693,9 @@ Frontmatter fields 2
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.2d023ff0937fa1f37522bf37210ed9616d10094d749e0a17a4e8826f7da17033.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.2d023ff0937fa1f37522bf37210ed9616d10094d749e0a17a4e8826f7da17033.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2d023ff0937fa1f37522bf37210ed9616d10094d749e0a17a4e8826f7da17033.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2d023ff0937fa1f37522bf37210ed9616d10094d749e0a17a4e8826f7da17033.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider)
 
@@ -2784,9 +2781,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.89f4cb7650082904742ff5aa941758df278290e3d25c68479988b7914acffb5e.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.89f4cb7650082904742ff5aa941758df278290e3d25c68479988b7914acffb5e.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.89f4cb7650082904742ff5aa941758df278290e3d25c68479988b7914acffb5e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.89f4cb7650082904742ff5aa941758df278290e3d25c68479988b7914acffb5e.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider)
 
@@ -2910,9 +2907,9 @@ Frontmatter fields 3
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.74a36bbc8e0e00bce3aef8b8aef3757292243ac4c5a5aef50db58af94a135dfc.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.74a36bbc8e0e00bce3aef8b8aef3757292243ac4c5a5aef50db58af94a135dfc.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.74a36bbc8e0e00bce3aef8b8aef3757292243ac4c5a5aef50db58af94a135dfc.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.74a36bbc8e0e00bce3aef8b8aef3757292243ac4c5a5aef50db58af94a135dfc.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [intel](#folder-coordination-provider-intel)
 
@@ -3080,9 +3077,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.5d4c03ec3e637983eb7cc759428baa73d8d902011d2b69d5b441ad531feb123f.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.5d4c03ec3e637983eb7cc759428baa73d8d902011d2b69d5b441ad531feb123f.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5d4c03ec3e637983eb7cc759428baa73d8d902011d2b69d5b441ad531feb123f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5d4c03ec3e637983eb7cc759428baa73d8d902011d2b69d5b441ad531feb123f.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [rules](#folder-coordination-provider-rules)
 
@@ -3129,9 +3126,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.a46935b07bbeb9c89b6fd42697256fb1804443e1565e9be24f72ab107345aedb.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.a46935b07bbeb9c89b6fd42697256fb1804443e1565e9be24f72ab107345aedb.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a46935b07bbeb9c89b6fd42697256fb1804443e1565e9be24f72ab107345aedb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a46935b07bbeb9c89b6fd42697256fb1804443e1565e9be24f72ab107345aedb.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [rules](#folder-coordination-provider-rules)
 
@@ -3178,9 +3175,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.dc52e5b0b41ab0d600a1266f32ca9a738525940ad0c3e4f08cb9b2a2b9788627.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.dc52e5b0b41ab0d600a1266f32ca9a738525940ad0c3e4f08cb9b2a2b9788627.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dc52e5b0b41ab0d600a1266f32ca9a738525940ad0c3e4f08cb9b2a2b9788627.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dc52e5b0b41ab0d600a1266f32ca9a738525940ad0c3e4f08cb9b2a2b9788627.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [rules](#folder-coordination-provider-rules)
 
@@ -3227,9 +3224,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.b55b71e1aa0b20cf6ee74c738f1f3e4be7f14cd6dc93c6a7d758183e657de288.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.b55b71e1aa0b20cf6ee74c738f1f3e4be7f14cd6dc93c6a7d758183e657de288.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b55b71e1aa0b20cf6ee74c738f1f3e4be7f14cd6dc93c6a7d758183e657de288.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b55b71e1aa0b20cf6ee74c738f1f3e4be7f14cd6dc93c6a7d758183e657de288.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [rules](#folder-coordination-provider-rules)
 
@@ -3276,9 +3273,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.715e1f3b9f877339274233c4c6ddc568ce15c7e1758bc2f8db2f630d959ea876.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.715e1f3b9f877339274233c4c6ddc568ce15c7e1758bc2f8db2f630d959ea876.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.715e1f3b9f877339274233c4c6ddc568ce15c7e1758bc2f8db2f630d959ea876.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.715e1f3b9f877339274233c4c6ddc568ce15c7e1758bc2f8db2f630d959ea876.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [rules](#folder-coordination-provider-rules)
 
@@ -3325,9 +3322,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.26d2ec25a2c3a3d7032a2cb3a9317245edab353aa721d236982852d77a03c3bb.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.26d2ec25a2c3a3d7032a2cb3a9317245edab353aa721d236982852d77a03c3bb.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.26d2ec25a2c3a3d7032a2cb3a9317245edab353aa721d236982852d77a03c3bb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.26d2ec25a2c3a3d7032a2cb3a9317245edab353aa721d236982852d77a03c3bb.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [rules](#folder-coordination-provider-rules)
 
@@ -3374,9 +3371,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.6f90b70f1995cffc09d63fca4e68f3a309a61a9aa997defd9331ff6dee2bd9e5.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.6f90b70f1995cffc09d63fca4e68f3a309a61a9aa997defd9331ff6dee2bd9e5.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6f90b70f1995cffc09d63fca4e68f3a309a61a9aa997defd9331ff6dee2bd9e5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6f90b70f1995cffc09d63fca4e68f3a309a61a9aa997defd9331ff6dee2bd9e5.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider)
 
@@ -3508,9 +3505,9 @@ Frontmatter fields 2
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.b9a05f57f5a83d854b97f9e34ed142dda9fd0bf458f7b86143579e05ddc8864e.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.b9a05f57f5a83d854b97f9e34ed142dda9fd0bf458f7b86143579e05ddc8864e.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b9a05f57f5a83d854b97f9e34ed142dda9fd0bf458f7b86143579e05ddc8864e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b9a05f57f5a83d854b97f9e34ed142dda9fd0bf458f7b86143579e05ddc8864e.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [skills](#folder-coordination-provider-skills)
 
@@ -3592,9 +3589,9 @@ Frontmatter fields 2
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.28f0f59a4b6880ee0a1eb97a19a9da24547556e87a8e5e8d81b1ac8cb4b82966.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.28f0f59a4b6880ee0a1eb97a19a9da24547556e87a8e5e8d81b1ac8cb4b82966.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.28f0f59a4b6880ee0a1eb97a19a9da24547556e87a8e5e8d81b1ac8cb4b82966.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.28f0f59a4b6880ee0a1eb97a19a9da24547556e87a8e5e8d81b1ac8cb4b82966.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [skills](#folder-coordination-provider-skills)
 
@@ -3676,9 +3673,9 @@ Frontmatter fields 2
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.16eafa206a3e795c6b6a96470f9f747e83ea338b18613790a903974d5db6b388.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.16eafa206a3e795c6b6a96470f9f747e83ea338b18613790a903974d5db6b388.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.16eafa206a3e795c6b6a96470f9f747e83ea338b18613790a903974d5db6b388.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.16eafa206a3e795c6b6a96470f9f747e83ea338b18613790a903974d5db6b388.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [skills](#folder-coordination-provider-skills)
 
@@ -3760,9 +3757,9 @@ Frontmatter fields 2
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.ec041160f9dca6f2633115ea6e12641e0f09db55bac1dfc1b0eba1710f997d49.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.ec041160f9dca6f2633115ea6e12641e0f09db55bac1dfc1b0eba1710f997d49.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ec041160f9dca6f2633115ea6e12641e0f09db55bac1dfc1b0eba1710f997d49.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ec041160f9dca6f2633115ea6e12641e0f09db55bac1dfc1b0eba1710f997d49.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [skills](#folder-coordination-provider-skills)
 
@@ -3844,9 +3841,9 @@ Frontmatter fields 2
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.3c1c7e3a42d10fad56a9d579d59b37ae2f3993f4037b33b5a214772fbfbad94f.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.3c1c7e3a42d10fad56a9d579d59b37ae2f3993f4037b33b5a214772fbfbad94f.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3c1c7e3a42d10fad56a9d579d59b37ae2f3993f4037b33b5a214772fbfbad94f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3c1c7e3a42d10fad56a9d579d59b37ae2f3993f4037b33b5a214772fbfbad94f.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider)
 
@@ -3980,9 +3977,9 @@ Frontmatter fields 11
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.bf80e6e323e03fd7cc4d21e98ce0fb882cecb9fd2d12f967866a8406ee8e3290.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.bf80e6e323e03fd7cc4d21e98ce0fb882cecb9fd2d12f967866a8406ee8e3290.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.bf80e6e323e03fd7cc4d21e98ce0fb882cecb9fd2d12f967866a8406ee8e3290.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bf80e6e323e03fd7cc4d21e98ce0fb882cecb9fd2d12f967866a8406ee8e3290.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [templates](#folder-coordination-provider-templates)
 
@@ -4031,9 +4028,9 @@ Frontmatter fields 11
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.23019b9156684422c8a54fe797f06803c68fce02e0fc1ec2876090220f8acd1f.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.23019b9156684422c8a54fe797f06803c68fce02e0fc1ec2876090220f8acd1f.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.23019b9156684422c8a54fe797f06803c68fce02e0fc1ec2876090220f8acd1f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.23019b9156684422c8a54fe797f06803c68fce02e0fc1ec2876090220f8acd1f.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [templates](#folder-coordination-provider-templates)
 
@@ -4082,9 +4079,9 @@ Frontmatter fields 11
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.45f6c957010ad8cb785788145355a543856e57f937bf40ba8e5613f94e48b5a6.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.45f6c957010ad8cb785788145355a543856e57f937bf40ba8e5613f94e48b5a6.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.45f6c957010ad8cb785788145355a543856e57f937bf40ba8e5613f94e48b5a6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.45f6c957010ad8cb785788145355a543856e57f937bf40ba8e5613f94e48b5a6.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [templates](#folder-coordination-provider-templates)
 
@@ -4133,9 +4130,9 @@ Frontmatter fields 11
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.61ae4fdf6548b5d7484155c468a785180871d2f197fce273d67572ffeac1ba87.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.61ae4fdf6548b5d7484155c468a785180871d2f197fce273d67572ffeac1ba87.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.61ae4fdf6548b5d7484155c468a785180871d2f197fce273d67572ffeac1ba87.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.61ae4fdf6548b5d7484155c468a785180871d2f197fce273d67572ffeac1ba87.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [templates](#folder-coordination-provider-templates)
 
@@ -4184,9 +4181,9 @@ Frontmatter fields 11
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.96dbe0ed7bf36f350238a1c49b97b5031d52a6806f976c818265e74401c00077.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.96dbe0ed7bf36f350238a1c49b97b5031d52a6806f976c818265e74401c00077.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.96dbe0ed7bf36f350238a1c49b97b5031d52a6806f976c818265e74401c00077.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.96dbe0ed7bf36f350238a1c49b97b5031d52a6806f976c818265e74401c00077.generated.txt)
 
 [root](#folder-coordination)
 
@@ -4230,7 +4227,7 @@ Lines of code 1028
 
 Blank lines 120
 
-Bytes 66351
+Bytes 66347
 
 Definitions 102
 
@@ -4370,7 +4367,7 @@ parenthesized_type 1
 
 type_query 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.359114d758e8c470e84fdc56dfd8d7abf5b362dbb59462d2bedf5a2fc6270364.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.359114d758e8c470e84fdc56dfd8d7abf5b362dbb59462d2bedf5a2fc6270364.generated.txt)
 
 [root](#folder-coordination) [config](#folder-coordination-config)
 
@@ -4803,7 +4800,7 @@ function_expression 1
 
 meta_property 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.442d71ff8524f2d34f2eedaa59f0609970081c73af74b59a6626c4ee7860de62.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.442d71ff8524f2d34f2eedaa59f0609970081c73af74b59a6626c4ee7860de62.generated.txt)
 
 [root](#folder-coordination) [config](#folder-coordination-config)
 
@@ -4821,7 +4818,7 @@ Lines of code 292
 
 Blank lines 26
 
-Bytes 11727
+Bytes 11723
 
 Definitions 25
 
@@ -4994,7 +4991,7 @@ constraint 1
 
 conditional_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.32ab6044701b160fe8ba96bb699ce52a9f37da4c5bf17b2eda9526ccf532daa5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8d8ac7c2ad23d90466c56c61092538bbc245db28f453ef6abb5782e6c433f266.generated.txt)
 
 [root](#folder-coordination)
 
@@ -5135,9 +5132,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.dfacc729cf04d07e24888c2c210acd95c29899b28e6c3a9fee5d733bcca9ebf7.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.dfacc729cf04d07e24888c2c210acd95c29899b28e6c3a9fee5d733bcca9ebf7.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dfacc729cf04d07e24888c2c210acd95c29899b28e6c3a9fee5d733bcca9ebf7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dfacc729cf04d07e24888c2c210acd95c29899b28e6c3a9fee5d733bcca9ebf7.generated.txt)
 
 [root](#folder-coordination) [models](#folder-coordination-models)
 
@@ -5184,9 +5181,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.fc9fa09d96933c53348b439170341e47410e668ea9f817c2088af28a89da76ba.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.fc9fa09d96933c53348b439170341e47410e668ea9f817c2088af28a89da76ba.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fc9fa09d96933c53348b439170341e47410e668ea9f817c2088af28a89da76ba.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fc9fa09d96933c53348b439170341e47410e668ea9f817c2088af28a89da76ba.generated.txt)
 
 [root](#folder-coordination) [models](#folder-coordination-models)
 
@@ -5233,9 +5230,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.fcb9a695302dfc0e0e39b450eccbb52e93a7b48025d8dbcae467991538863a09.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.fcb9a695302dfc0e0e39b450eccbb52e93a7b48025d8dbcae467991538863a09.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fcb9a695302dfc0e0e39b450eccbb52e93a7b48025d8dbcae467991538863a09.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fcb9a695302dfc0e0e39b450eccbb52e93a7b48025d8dbcae467991538863a09.generated.txt)
 
 [root](#folder-coordination) [models](#folder-coordination-models)
 
@@ -5282,9 +5279,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.242fb03ee4f3a18a6d97d0648f5a18be6e09150ea719a890a696c9b3857b7ea4.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.242fb03ee4f3a18a6d97d0648f5a18be6e09150ea719a890a696c9b3857b7ea4.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.242fb03ee4f3a18a6d97d0648f5a18be6e09150ea719a890a696c9b3857b7ea4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.242fb03ee4f3a18a6d97d0648f5a18be6e09150ea719a890a696c9b3857b7ea4.generated.txt)
 
 [root](#folder-coordination)
 
@@ -5354,9 +5351,9 @@ Files 2
 
 Lines of code 409
 
-Blank lines 111
+Blank lines 112
 
-Bytes 30116
+Bytes 30161
 
 Definitions 0
 
@@ -5413,9 +5410,9 @@ Files 1
 
 Lines of code 204
 
-Blank lines 61
+Blank lines 62
 
-Bytes 16658
+Bytes 16703
 
 Definitions 0
 
@@ -5444,9 +5441,9 @@ Frontmatter fields 5
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.f6350bf9d21cd64c82891cd9cbe4f9b3f6293570791a967d1e232fde118a8117.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.10f6fe029e1d5f01a5d8ca9f1f096872460db92b1f49bf16836fd733d7ff1b34.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f6350bf9d21cd64c82891cd9cbe4f9b3f6293570791a967d1e232fde118a8117.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.10f6fe029e1d5f01a5d8ca9f1f096872460db92b1f49bf16836fd733d7ff1b34.generated.txt)
 
 [root](#folder-coordination) [taxonomy](#folder-coordination-taxonomy)
 
@@ -5496,9 +5493,9 @@ Frontmatter fields 5
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.ef56c8f380a4fc02ab771004f7d29712f069c4c6239f82ee54987d460c6e96f3.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.ef56c8f380a4fc02ab771004f7d29712f069c4c6239f82ee54987d460c6e96f3.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ef56c8f380a4fc02ab771004f7d29712f069c4c6239f82ee54987d460c6e96f3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ef56c8f380a4fc02ab771004f7d29712f069c4c6239f82ee54987d460c6e96f3.generated.txt)
 
 [root](#folder-coordination)
 
@@ -5650,9 +5647,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.181a0a202be538e45cfa912067d025a761e9c5de6c99947ad466639e8897de9b.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.181a0a202be538e45cfa912067d025a761e9c5de6c99947ad466639e8897de9b.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.181a0a202be538e45cfa912067d025a761e9c5de6c99947ad466639e8897de9b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.181a0a202be538e45cfa912067d025a761e9c5de6c99947ad466639e8897de9b.generated.txt)
 
 [root](#folder-coordination) [templates](#folder-coordination-templates)
 
@@ -5699,9 +5696,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.ba4418eba5cc8b6ea9c7790438544d2c908d07a963e01223069fd08ab794cc7d.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.ba4418eba5cc8b6ea9c7790438544d2c908d07a963e01223069fd08ab794cc7d.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ba4418eba5cc8b6ea9c7790438544d2c908d07a963e01223069fd08ab794cc7d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ba4418eba5cc8b6ea9c7790438544d2c908d07a963e01223069fd08ab794cc7d.generated.txt)
 
 [root](#folder-coordination) [templates](#folder-coordination-templates)
 
@@ -5749,9 +5746,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.2a249f6e0dd8c8d07bb5181fef2044ea58cd6f95fda1b86156edf8fe4697ed1c.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.2a249f6e0dd8c8d07bb5181fef2044ea58cd6f95fda1b86156edf8fe4697ed1c.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2a249f6e0dd8c8d07bb5181fef2044ea58cd6f95fda1b86156edf8fe4697ed1c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2a249f6e0dd8c8d07bb5181fef2044ea58cd6f95fda1b86156edf8fe4697ed1c.generated.txt)
 
 [root](#folder-coordination) [templates](#folder-coordination-templates)
 
@@ -5798,9 +5795,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.5b2ccce3b220f4a6a4e34250b4c1942f2a67e0aee39d2235226f88a3c4a3e794.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.5b2ccce3b220f4a6a4e34250b4c1942f2a67e0aee39d2235226f88a3c4a3e794.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5b2ccce3b220f4a6a4e34250b4c1942f2a67e0aee39d2235226f88a3c4a3e794.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5b2ccce3b220f4a6a4e34250b4c1942f2a67e0aee39d2235226f88a3c4a3e794.generated.txt)
 
 [root](#folder-coordination) [templates](#folder-coordination-templates)
 
@@ -5847,9 +5844,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.69686db01426f80b214dd60e9ef31e9fafa71261babc0bad532d8fa2d0becaef.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.69686db01426f80b214dd60e9ef31e9fafa71261babc0bad532d8fa2d0becaef.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.69686db01426f80b214dd60e9ef31e9fafa71261babc0bad532d8fa2d0becaef.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.69686db01426f80b214dd60e9ef31e9fafa71261babc0bad532d8fa2d0becaef.generated.txt)
 
 [root](#folder-coordination) [templates](#folder-coordination-templates)
 
@@ -5896,9 +5893,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.0e5c040acc7744e7e6f49e5d3206f46479f7016df07f967a93b5f271f979036c.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.0e5c040acc7744e7e6f49e5d3206f46479f7016df07f967a93b5f271f979036c.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0e5c040acc7744e7e6f49e5d3206f46479f7016df07f967a93b5f271f979036c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0e5c040acc7744e7e6f49e5d3206f46479f7016df07f967a93b5f271f979036c.generated.txt)
 
 [root](#folder-coordination) [templates](#folder-coordination-templates)
 
@@ -5945,9 +5942,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.c1ab8716722b42f7b80a97b1572c6324858205a9ada9e1c36dfa4afe374a81e5.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.c1ab8716722b42f7b80a97b1572c6324858205a9ada9e1c36dfa4afe374a81e5.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c1ab8716722b42f7b80a97b1572c6324858205a9ada9e1c36dfa4afe374a81e5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c1ab8716722b42f7b80a97b1572c6324858205a9ada9e1c36dfa4afe374a81e5.generated.txt)
 
 [root](#folder-coordination) [templates](#folder-coordination-templates)
 
@@ -5996,41 +5993,41 @@ Frontmatter fields 5
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.152ceca7827e14a6e91cbb514af2766f88d27d7f74f0ec94002e6cff0107f945.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.152ceca7827e14a6e91cbb514af2766f88d27d7f74f0ec94002e6cff0107f945.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.152ceca7827e14a6e91cbb514af2766f88d27d7f74f0ec94002e6cff0107f945.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.152ceca7827e14a6e91cbb514af2766f88d27d7f74f0ec94002e6cff0107f945.generated.txt)
 
 [root](#folder-coordination)
 
 ## tools
 
-A **container** holding **306** files, **24350** lines of code, **5082** definitions and **1556** call edges.
+A **container** holding **306** files, **24387** lines of code, **5093** definitions and **1559** call edges.
 
 ### Stats
 
 Files 306
 
-Lines of code 24350
+Lines of code 24387
 
-Blank lines 4065
+Blank lines 4075
 
-Bytes 1116735
+Bytes 1117840
 
-Definitions 5082
+Definitions 5093
 
-Exported 2640
+Exported 2650
 
-Callable 1735
+Callable 1745
 
-Call edges 1556
+Call edges 1559
 
-isolated flow 3721
+isolated flow 3726
 
-leaf flow 624
+leaf flow 631
 
 relay flow 376
 
-entry flow 361
+entry flow 360
 
 Findings no anomalies
 
@@ -6038,7 +6035,7 @@ Findings no anomalies
 
 [core](#folder-coordination-tools-core)
 
-A **container** holding **275** files, **20832** lines of code, **4518** definitions and **1422** call edges.
+A **container** holding **275** files, **20869** lines of code, **4529** definitions and **1425** call edges.
 
 [rules](#folder-coordination-tools-rules)
 
@@ -6088,7 +6085,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8f1d248d5be7d76c768d571b9fb99971eab6b21a9392b7f525134d31731bba2e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8f1d248d5be7d76c768d571b9fb99971eab6b21a9392b7f525134d31731bba2e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools)
 
@@ -6118,39 +6115,39 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.44fb4f279f612759a895bdcafe53fdc13aff327a2f4ebcf365fb3691dde79008.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.44fb4f279f612759a895bdcafe53fdc13aff327a2f4ebcf365fb3691dde79008.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools)
 
 ## core
 
-A **container** holding **275** files, **20832** lines of code, **4518** definitions and **1422** call edges.
+A **container** holding **275** files, **20869** lines of code, **4529** definitions and **1425** call edges.
 
 ### Stats
 
 Files 275
 
-Lines of code 20832
+Lines of code 20869
 
-Blank lines 3661
+Blank lines 3671
 
-Bytes 927160
+Bytes 928265
 
-Definitions 4518
+Definitions 4529
 
-Exported 2369
+Exported 2379
 
-Callable 1592
+Callable 1602
 
-Call edges 1422
+Call edges 1425
 
-isolated flow 3256
+isolated flow 3261
 
-leaf flow 595
+leaf flow 602
 
 relay flow 360
 
-entry flow 307
+entry flow 306
 
 Findings no anomalies
 
@@ -6166,7 +6163,7 @@ A **concern** on the **processing** layer holding **2** files, **136** lines of 
 
 [constants](#folder-coordination-tools-core-constants)
 
-A **concern** on the **infrastructure** layer holding **17** files, **385** lines of code, **127** definitions and **1** call edge.
+A **concern** on the **infrastructure** layer holding **17** files, **384** lines of code, **126** definitions and **1** call edge.
 
 [constraints](#folder-coordination-tools-core-constraints)
 
@@ -6198,7 +6195,7 @@ A **concern** on the **processing** layer holding **5** files, **280** lines of 
 
 [inspectors](#folder-coordination-tools-core-inspectors)
 
-A **concern** on the **processing** layer holding **15** files, **1670** lines of code, **332** definitions and **142** call edges.
+A **concern** on the **processing** layer holding **15** files, **1667** lines of code, **332** definitions and **143** call edges.
 
 [iterators](#folder-coordination-tools-core-iterators)
 
@@ -6246,11 +6243,11 @@ A **concern** on the **product** layer holding **21** files, **2413** lines of c
 
 [steps](#folder-coordination-tools-core-steps)
 
-A **concern** on the **application** layer holding **5** files, **641** lines of code, **101** definitions and **27** call edges.
+A **concern** on the **application** layer holding **5** files, **642** lines of code, **102** definitions and **25** call edges.
 
 [strings](#folder-coordination-tools-core-strings)
 
-A **concern** on the **infrastructure** layer holding **26** files, **1825** lines of code, **378** definitions and **10** call edges.
+A **concern** on the **infrastructure** layer holding **26** files, **1880** lines of code, **388** definitions and **10** call edges.
 
 [transformers](#folder-coordination-tools-core-transformers)
 
@@ -6262,7 +6259,7 @@ A **concern** on the **infrastructure** layer holding **40** files, **922** line
 
 [validators](#folder-coordination-tools-core-validators)
 
-A **concern** on the **processing** layer holding **23** files, **2570** lines of code, **582** definitions and **232** call edges.
+A **concern** on the **processing** layer holding **23** files, **2555** lines of code, **583** definitions and **236** call edges.
 
 [writers](#folder-coordination-tools-core-writers)
 
@@ -6594,7 +6591,7 @@ assignment_expression 1
 
 object 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dddb7e0bfbe2f678ee2dfdd61ba2f66229e6bac5087c346cd5ec2c3653389093.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dddb7e0bfbe2f678ee2dfdd61ba2f66229e6bac5087c346cd5ec2c3653389093.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -6739,7 +6736,7 @@ object_pattern 1
 
 shorthand_property_identifier_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.cc66b94c77dd8a91c4f8b17fd84f3a1217644961fbd2edd2a7d5e24fe753f331.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.cc66b94c77dd8a91c4f8b17fd84f3a1217644961fbd2edd2a7d5e24fe753f331.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -6879,7 +6876,7 @@ import_specifier 1
 
 arrow_function 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8bc2c4d5b2077d04870df48d52df2d200f8ee36b90c68ba6c716ddb61908ddec.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8bc2c4d5b2077d04870df48d52df2d200f8ee36b90c68ba6c716ddb61908ddec.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -7211,7 +7208,7 @@ assignment_expression 1
 
 function_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6af31503c8224b8b633fd1df2add8a3f3550d9f62891be78e67c8ce3489f4f36.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6af31503c8224b8b633fd1df2add8a3f3550d9f62891be78e67c8ce3489f4f36.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -7316,7 +7313,7 @@ readonly_type 1
 
 arrow_function 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8f2136e651334ee1df6c52e5b4b4293196c0b3e2a5fe07ea3060f4a6e5693ea5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8f2136e651334ee1df6c52e5b4b4293196c0b3e2a5fe07ea3060f4a6e5693ea5.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -7603,7 +7600,7 @@ object_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c48aa721874e14bff838cd53cd1fef6145d75ece91eebb2b73048126dc00bc9a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c48aa721874e14bff838cd53cd1fef6145d75ece91eebb2b73048126dc00bc9a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -7863,7 +7860,7 @@ augmented_assignment_expression 1
 
 template_string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b2435759f683a5f79b6767aff0f399cab166610e8e7de23425361ed695c25fbf.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b2435759f683a5f79b6767aff0f399cab166610e8e7de23425361ed695c25fbf.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -8078,7 +8075,7 @@ continue_statement 1
 
 function_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.36a486a2536c253e64d128daab5d81f5e6564ed7af7569e6870aa8aa7e79b706.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.36a486a2536c253e64d128daab5d81f5e6564ed7af7569e6870aa8aa7e79b706.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -8318,7 +8315,7 @@ spread_element 1
 
 shorthand_property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0fe98d0d4cac5754abf85a3821857db0327311dffb71d67172a87431e22e8d1c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0fe98d0d4cac5754abf85a3821857db0327311dffb71d67172a87431e22e8d1c.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -8530,7 +8527,7 @@ import_specifier 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.00a847151f798cbe1292dca5d301778b3bb438deb4a452bfd7840f015a4d2d2c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.00a847151f798cbe1292dca5d301778b3bb438deb4a452bfd7840f015a4d2d2c.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -8715,7 +8712,7 @@ literal_type 1
 
 array_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9b67d11e08403fc3393578e0fff294c0059ddca4bf9c1a7b765e18ed1342120b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9b67d11e08403fc3393578e0fff294c0059ddca4bf9c1a7b765e18ed1342120b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -8937,7 +8934,7 @@ import_specifier 1
 
 escape_sequence 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f8fc7b32e8f71f5638ff8dd47baf607a2571fd3146cca2a76a29452db9825e12.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f8fc7b32e8f71f5638ff8dd47baf607a2571fd3146cca2a76a29452db9825e12.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -9189,7 +9186,7 @@ for_statement 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.11a4a27a8e8c4ddb1015d7846208fb309b3f3b4d209f492ee8c00e0c34c733a4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.11a4a27a8e8c4ddb1015d7846208fb309b3f3b4d209f492ee8c00e0c34c733a4.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -9370,7 +9367,7 @@ import_specifier 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.284091e655919a7e8836ab6852c903d472f0f26cfa8e758dc62d4bab93f66992.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.284091e655919a7e8836ab6852c903d472f0f26cfa8e758dc62d4bab93f66992.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [comparators](#folder-coordination-tools-core-comparators)
 
@@ -9557,25 +9554,25 @@ undefined 1
 
 augmented_assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0afd61540703cdbe1a107cbe6380c0160b871602dd968b3f1e393ea7d5b6d2e8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0afd61540703cdbe1a107cbe6380c0160b871602dd968b3f1e393ea7d5b6d2e8.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
 ## constants
 
-A **concern** on the **infrastructure** layer holding **17** files, **385** lines of code, **127** definitions and **1** call edge.
+A **concern** on the **infrastructure** layer holding **17** files, **384** lines of code, **126** definitions and **1** call edge.
 
 ### Stats
 
 Files 17
 
-Lines of code 385
+Lines of code 384
 
-Blank lines 123
+Blank lines 122
 
-Bytes 26424
+Bytes 26338
 
-Definitions 127
+Definitions 126
 
 Exported 119
 
@@ -9583,13 +9580,13 @@ Callable 2
 
 Call edges 1
 
-isolated flow 126
+isolated flow 125
 
 entry flow 1
 
 Findings no anomalies
 
-the folder's walk 712 steps
+the folder's walk 703 steps
 
 ### Files
 
@@ -9616,8 +9613,8 @@ the folder's walk 712 steps
 - Subject: blocking
 - Concern: constants
 - Layer: infrastructure
-- 15 lines of code
-- 14 definitions
+- 14 lines of code
+- 13 definitions
 - 0 call edges
 
 [board.constants.ts](#file-coordination-tools-core-constants-board-constants-ts)
@@ -9808,7 +9805,7 @@ program 1
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e4a64d9826c93f3e5e554264d0bab9e0308ba3aa26c2f9cd49e070d16eac07a0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e4a64d9826c93f3e5e554264d0bab9e0308ba3aa26c2f9cd49e070d16eac07a0.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -9886,7 +9883,7 @@ program 1
 
 as_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.7b9bbe90f6730e6039b949fcb49208fdd0a51ac1fa7950a53053a36b5e29a7c5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7b9bbe90f6730e6039b949fcb49208fdd0a51ac1fa7950a53053a36b5e29a7c5.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -9900,13 +9897,13 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 15
+Lines of code 14
 
-Blank lines 14
+Blank lines 13
 
-Bytes 999
+Bytes 913
 
-Definitions 14
+Definitions 13
 
 Exported 13
 
@@ -9914,99 +9911,94 @@ Callable 0
 
 Call edges 0
 
-isolated flow 14
+isolated flow 13
 
 Findings no anomalies
 
-PLAN_FILE:3
+BLOCKING_SUFFIX:3
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-BLOCKING_SUFFIX:5
+VENUE_TEMPLATE:5
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-VENUE_TEMPLATE:7
+VENUE_ARCHIVE:7
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-VENUE_ARCHIVE:9
+AGENDA:9
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-AGENDA:11
+AGENDA_PLAN:11
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-AGENDA_PLAN:13
+RESOLUTION_HEADING:13
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-RESOLUTION_HEADING:15
+UNREAD_MARKER:15
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-UNREAD_MARKER:17
+AWAITING_MARKER:17
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-AWAITING_MARKER:19
+PROTOCOL_BANNER:19
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PROTOCOL_BANNER:21
+INHERITED_BANNER:21
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-INHERITED_BANNER:23
+RECORD_ABSENT:23
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-RECORD_ABSENT:25
+LIST_MARKER:25
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-LIST_MARKER:27
+POSITION_MARKER:27
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-POSITION_MARKER:29
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-the file's walk 60 steps
+the file's walk 51 steps
 
 ### Syntax kinds
 
-identifier 23
+identifier 19
 
-string_fragment 16
+string_fragment 15
 
 string 14
 
-lexical_declaration 14
-
-variable_declarator 14
-
 export_statement 13
 
-call_expression 5
+lexical_declaration 13
 
-arguments 5
+variable_declarator 13
+
+call_expression 4
+
+arguments 4
 
 ### Once only
 
@@ -10018,11 +10010,11 @@ import_clause 1
 
 named_imports 1
 
-ternary_expression 1
+template_string 1
 
-binary_expression 1
+template_substitution 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.bba4664ff0103ed71451e0751de75f79eea0b43d878fa4ea43b9abb758b061fe.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.418a5e3c1dc176afefc8d18519c347569d2a18d6e89f4d56005a9fbdabd11173.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -10188,7 +10180,7 @@ number 1
 
 type_annotation 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c034dd845ab9b6066e98807f46896dd23ada1b71229409771f8cad51ec6318a0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c034dd845ab9b6066e98807f46896dd23ada1b71229409771f8cad51ec6318a0.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -10304,7 +10296,7 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b2f14a832cf43fb818fcb8877c4832bf6595a63d6a2c35fc60ba26ea32eddd3d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b2f14a832cf43fb818fcb8877c4832bf6595a63d6a2c35fc60ba26ea32eddd3d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -10385,7 +10377,7 @@ import_specifier 1
 
 type_annotation 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c34cf6f031993d60701fc3c61b43f055e6284981be4d081a6cb26c51ceb63957.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c34cf6f031993d60701fc3c61b43f055e6284981be4d081a6cb26c51ceb63957.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -10476,7 +10468,7 @@ import_specifier 1
 
 type_annotation 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.46634a20d546d7dc2fd7e9452ce84373ebe109ec5b24752dc7681c741843cc97.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.46634a20d546d7dc2fd7e9452ce84373ebe109ec5b24752dc7681c741843cc97.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -10567,7 +10559,7 @@ program 1
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.42321370a70c479f2d08b96c511727e3296d677bbcb1a9f0bbbaf7d2d6458dd5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.42321370a70c479f2d08b96c511727e3296d677bbcb1a9f0bbbaf7d2d6458dd5.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -10633,7 +10625,7 @@ generic_type 2
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.67e974ef6bb66ddf7826f861192a8a5f6b304050c0b3b2ff8dbd6e1f365b3e69.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.67e974ef6bb66ddf7826f861192a8a5f6b304050c0b3b2ff8dbd6e1f365b3e69.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -10719,7 +10711,7 @@ function_expression 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.7266cd7a450913bf73c095b8b40e5af251c317badfced22bb549d5889ef4a41d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7266cd7a450913bf73c095b8b40e5af251c317badfced22bb549d5889ef4a41d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -10885,7 +10877,7 @@ arrow_function 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fde20e21fcdadf13c7ae19d3b1c6f471b2dd0e937d857923bea92fa471077fc9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fde20e21fcdadf13c7ae19d3b1c6f471b2dd0e937d857923bea92fa471077fc9.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -10976,7 +10968,7 @@ import_specifier 1
 
 object 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b3b3b3aa4bff8d80c97980c9f92ba77578e24d77c0a4cbc17c26b0e19cabb797.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b3b3b3aa4bff8d80c97980c9f92ba77578e24d77c0a4cbc17c26b0e19cabb797.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -11070,7 +11062,7 @@ named_imports 1
 
 import_specifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3b4aa83be85514fee888959493faf15a31b3d0e2a7fd622af804e0f09cebd8e1.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3b4aa83be85514fee888959493faf15a31b3d0e2a7fd622af804e0f09cebd8e1.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -11156,7 +11148,7 @@ import_specifier 1
 
 generic_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.381e54918530c99474cab1703e6c89ba5ea9e03e28dda46e7386e84ba0734c42.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.381e54918530c99474cab1703e6c89ba5ea9e03e28dda46e7386e84ba0734c42.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -11299,7 +11291,7 @@ function_expression 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8feb9e124542e74801718d0aea501153df52272462b467a6f8a0db4ad80ce84f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8feb9e124542e74801718d0aea501153df52272462b467a6f8a0db4ad80ce84f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -11388,7 +11380,7 @@ export_clause 1
 
 export_specifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.714f73f61a25d3a9a4589c67e9ccd4202696bbc5e306d9ab8e2e0b9023aa09b7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.714f73f61a25d3a9a4589c67e9ccd4202696bbc5e306d9ab8e2e0b9023aa09b7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -11459,7 +11451,7 @@ identifier 1
 
 array 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.775336a9fcac73d3b9030624192a6a65b51c9c4223c6ae0c8d909910c97d263f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.775336a9fcac73d3b9030624192a6a65b51c9c4223c6ae0c8d909910c97d263f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -11813,7 +11805,7 @@ template_string 1
 
 object_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.81635263b7a8a0419c06cf8da4a2c0cc05c3b9a78818bd247221489eb09f65f4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.81635263b7a8a0419c06cf8da4a2c0cc05c3b9a78818bd247221489eb09f65f4.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [coordinators](#folder-coordination-tools-core-coordinators)
 
@@ -11960,7 +11952,7 @@ subscript_expression 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5a75ce36dd68eaf3317f62a53e9310a082cbd34925b7cc4c3f109eb71f888cad.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5a75ce36dd68eaf3317f62a53e9310a082cbd34925b7cc4c3f109eb71f888cad.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [coordinators](#folder-coordination-tools-core-coordinators)
 
@@ -12197,7 +12189,7 @@ true 1
 
 subscript_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c5a6753bdf50ce421237abdcf9474b4882c8b60211f75611b496ec3b642197f2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c5a6753bdf50ce421237abdcf9474b4882c8b60211f75611b496ec3b642197f2.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [coordinators](#folder-coordination-tools-core-coordinators)
 
@@ -12413,7 +12405,7 @@ object_type 1
 
 number 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.32d86a862f478862a45d18924f986510a53e6077edd17600b5c6afca5a011415.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.32d86a862f478862a45d18924f986510a53e6077edd17600b5c6afca5a011415.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [coordinators](#folder-coordination-tools-core-coordinators)
 
@@ -12575,7 +12567,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e46d688148dc74c31a77447ad60445386c3a722d507cc873bdb8e82a5b08b463.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e46d688148dc74c31a77447ad60445386c3a722d507cc873bdb8e82a5b08b463.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [coordinators](#folder-coordination-tools-core-coordinators)
 
@@ -12732,7 +12724,7 @@ readonly_type 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.565a7c4df472afb49c06c4b6d8b52b11029a0a54e93b7f59ccc9cb0c1d711bab.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.565a7c4df472afb49c06c4b6d8b52b11029a0a54e93b7f59ccc9cb0c1d711bab.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [coordinators](#folder-coordination-tools-core-coordinators)
 
@@ -12912,7 +12904,7 @@ subscript_expression 1
 
 optional_chain 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.754fe51f1c9489e51df8accab781cfc55f914e4e6101f552451c2d3819f1233f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.754fe51f1c9489e51df8accab781cfc55f914e4e6101f552451c2d3819f1233f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -13224,7 +13216,7 @@ return_statement 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0e8e7ed45b86251d57e63527815672e96107f9d20fbc189f9fae84a1e20e48a3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0e8e7ed45b86251d57e63527815672e96107f9d20fbc189f9fae84a1e20e48a3.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [entrypoints](#folder-coordination-tools-core-entrypoints)
 
@@ -13399,7 +13391,7 @@ pair 1
 
 true 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4e9776119b6611c56f23837d21ca2a2d7d6d56296001339068c06f48784fe897.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4e9776119b6611c56f23837d21ca2a2d7d6d56296001339068c06f48784fe897.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [entrypoints](#folder-coordination-tools-core-entrypoints)
 
@@ -13714,7 +13706,7 @@ try_statement 1
 
 catch_clause 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5c05a7f155cb882f44f7de91e68c3153e10c26c17f4e5ca0e7c3ae5f530637b6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5c05a7f155cb882f44f7de91e68c3153e10c26c17f4e5ca0e7c3ae5f530637b6.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [entrypoints](#folder-coordination-tools-core-entrypoints)
 
@@ -13822,7 +13814,7 @@ unary_expression 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.1733d6a19a1fc3883d6a5c20f946a6a591269bc7cde8dea0a7f5585bed4a8ee8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1733d6a19a1fc3883d6a5c20f946a6a591269bc7cde8dea0a7f5585bed4a8ee8.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [entrypoints](#folder-coordination-tools-core-entrypoints)
 
@@ -13945,7 +13937,7 @@ function_expression 1
 
 generic_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0b6be8cd34cd7e116d6e93a7fde83b0dc4ee3430ef4608a7eb6cda9ca748f486.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0b6be8cd34cd7e116d6e93a7fde83b0dc4ee3430ef4608a7eb6cda9ca748f486.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [entrypoints](#folder-coordination-tools-core-entrypoints)
 
@@ -14205,7 +14197,7 @@ object_pattern 1
 
 intersection_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9f489824927c64d3a5ac1b2dcc72a2d8b29f49624a8fb37db0cadb68ad34af45.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9f489824927c64d3a5ac1b2dcc72a2d8b29f49624a8fb37db0cadb68ad34af45.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [entrypoints](#folder-coordination-tools-core-entrypoints)
 
@@ -14457,7 +14449,7 @@ for_in_statement 1
 
 object_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f35b22ca6115c3507e1d13e18640fa42ce652f29099934c1c45cf831d2877081.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f35b22ca6115c3507e1d13e18640fa42ce652f29099934c1c45cf831d2877081.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [entrypoints](#folder-coordination-tools-core-entrypoints)
 
@@ -14565,7 +14557,7 @@ array 1
 
 function_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.714beba93041f8790b8b4a7c0380f371fa0594e56dc3c21691f78d86abacb0b3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.714beba93041f8790b8b4a7c0380f371fa0594e56dc3c21691f78d86abacb0b3.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -14827,7 +14819,7 @@ program 1
 
 number 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8562a01a6702302a45dba0133bffe2809a2d743b81616b38584f6820833b74a8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8562a01a6702302a45dba0133bffe2809a2d743b81616b38584f6820833b74a8.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -14898,7 +14890,7 @@ import_specifier 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3829188c2985a63f81836894f62af9f6768a58f8cac30082dade0460b76fc808.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3829188c2985a63f81836894f62af9f6768a58f8cac30082dade0460b76fc808.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -14969,7 +14961,7 @@ function_expression 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5258b4d4ad24357e71d75088660199c74bf905fbdeed21af6bd6d3dd0394bba5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5258b4d4ad24357e71d75088660199c74bf905fbdeed21af6bd6d3dd0394bba5.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15047,7 +15039,7 @@ type_annotation 9
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6635870883bf605a35e9bc42efc4398b353b94e82fa85b2c96b144f8bdc8d11d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6635870883bf605a35e9bc42efc4398b353b94e82fa85b2c96b144f8bdc8d11d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15123,7 +15115,7 @@ call_expression 1
 
 arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.033db218d02febf9c37395f804a713f2f04c2eee598fdc911e8cf3c497b1cfe9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.033db218d02febf9c37395f804a713f2f04c2eee598fdc911e8cf3c497b1cfe9.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15240,7 +15232,7 @@ type_arguments 1
 
 type_query 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.228714b6b60653f99bb728bfb382c4398bde2e432d06ee3c0c7e403e75eae301.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.228714b6b60653f99bb728bfb382c4398bde2e432d06ee3c0c7e403e75eae301.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15331,7 +15323,7 @@ array_type 1
 
 subscript_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.39d4e697c01ec19665c5174cb7ba403d1d0810f5b48706d61fe1efd2fd33304f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.39d4e697c01ec19665c5174cb7ba403d1d0810f5b48706d61fe1efd2fd33304f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15421,7 +15413,7 @@ call_expression 1
 
 arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ddc6d90574e1aab7ca446e8f11503ecbd33143fdd36f70bcfd5174b76ad824f3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ddc6d90574e1aab7ca446e8f11503ecbd33143fdd36f70bcfd5174b76ad824f3.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15509,7 +15501,7 @@ number 1
 
 template_string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.be34976e20da90f6038856f0d6d1aa217d52b53963cd63f1d6da99f3f6f52398.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.be34976e20da90f6038856f0d6d1aa217d52b53963cd63f1d6da99f3f6f52398.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15590,7 +15582,7 @@ named_imports 1
 
 import_specifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.66d9a178def7d15cc546f371f883c12d616d07b9b9813a25c9749abda668e7c8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.66d9a178def7d15cc546f371f883c12d616d07b9b9813a25c9749abda668e7c8.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15685,7 +15677,7 @@ true 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c0bf0de1569258d001960966f6b23dd49c4aacfb78c09461d57444d031a6d88f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c0bf0de1569258d001960966f6b23dd49c4aacfb78c09461d57444d031a6d88f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15793,7 +15785,7 @@ program 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.47deb810e64ffe8879320bd043a66d7a832f0219efe6a406cf1061347ae82393.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.47deb810e64ffe8879320bd043a66d7a832f0219efe6a406cf1061347ae82393.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15859,7 +15851,7 @@ required_parameter 6
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d78fec11dd225e7626a9a9be740e9959b5a8e44deb8c63d8dee0752f46b9f02b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d78fec11dd225e7626a9a9be740e9959b5a8e44deb8c63d8dee0752f46b9f02b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15960,7 +15952,7 @@ shorthand_property_identifier_pattern 1
 
 shorthand_property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.cb3d278660dbd139932df2c62618009e59eb16d9f3da2dd523a2c18256900615.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.cb3d278660dbd139932df2c62618009e59eb16d9f3da2dd523a2c18256900615.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -16031,7 +16023,7 @@ function_expression 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.45f4dfac8ecd2ba4ef7d8c924e039c365e8746329d5240e6547590e3e5d7dab6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.45f4dfac8ecd2ba4ef7d8c924e039c365e8746329d5240e6547590e3e5d7dab6.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -16102,7 +16094,7 @@ function_expression 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.20876ce9480f31e86a5cd54133f582e0bf9fe2730b2e6a8135db30cd5c716e2f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.20876ce9480f31e86a5cd54133f582e0bf9fe2730b2e6a8135db30cd5c716e2f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -16270,7 +16262,7 @@ array 1
 
 parenthesized_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.55283268b72cb458005a3b2fe8227d9c554dd62754cd4f54162cb57d2d012d77.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.55283268b72cb458005a3b2fe8227d9c554dd62754cd4f54162cb57d2d012d77.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [filters](#folder-coordination-tools-core-filters)
 
@@ -16352,7 +16344,7 @@ new_expression 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dac659cdc772c4314133fe29a53bc745492fde793a8203f985b0f8783230c194.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dac659cdc772c4314133fe29a53bc745492fde793a8203f985b0f8783230c194.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -16532,7 +16524,7 @@ for_in_statement 1
 
 continue_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.95baee5a7b8ca8cdc5c05ad7b4bc1f7fa1581c4b88b08260daad779fb0ec7318.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.95baee5a7b8ca8cdc5c05ad7b4bc1f7fa1581c4b88b08260daad779fb0ec7318.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [formatters](#folder-coordination-tools-core-formatters)
 
@@ -16889,7 +16881,7 @@ import_specifier 1
 
 else_clause 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.07eeaf5fa664ff82259170f86c0a1d1eca9f27b91a7071c719392a50360138e1.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.07eeaf5fa664ff82259170f86c0a1d1eca9f27b91a7071c719392a50360138e1.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [formatters](#folder-coordination-tools-core-formatters)
 
@@ -17061,7 +17053,7 @@ import_specifier 1
 
 augmented_assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.483114858c50cbf876693e33196f764497400c55c20efc939dc557de2dbb8d3f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.483114858c50cbf876693e33196f764497400c55c20efc939dc557de2dbb8d3f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -17222,7 +17214,7 @@ if_statement 1
 
 parenthesized_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e251221b0722ce061a934d17d31f98804c3cf672f0ee66747169154daa89d9aa.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e251221b0722ce061a934d17d31f98804c3cf672f0ee66747169154daa89d9aa.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [generators](#folder-coordination-tools-core-generators)
 
@@ -17374,7 +17366,7 @@ undefined 1
 
 spread_element 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8db740760e2551961cb165a5009fe91f8971e94cb3378d4b9af3b48cd07e5a9b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8db740760e2551961cb165a5009fe91f8971e94cb3378d4b9af3b48cd07e5a9b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [generators](#folder-coordination-tools-core-generators)
 
@@ -17494,7 +17486,7 @@ shorthand_property_identifier 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0ae655446754ce8502a5bb5e6834c39bd7530370e6f0a72d3700b2918e755e74.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0ae655446754ce8502a5bb5e6834c39bd7530370e6f0a72d3700b2918e755e74.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [generators](#folder-coordination-tools-core-generators)
 
@@ -17575,7 +17567,7 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.94415779fe2cc12354f321e894ed8fa53709e3011e2c4966751d73c4cc1afa74.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.94415779fe2cc12354f321e894ed8fa53709e3011e2c4966751d73c4cc1afa74.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [generators](#folder-coordination-tools-core-generators)
 
@@ -17782,23 +17774,23 @@ object_type 1
 
 subscript_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3ff58588253ea42ec6d051528ca97e13ce5deb6db8ba5457e251db047f4c1481.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3ff58588253ea42ec6d051528ca97e13ce5deb6db8ba5457e251db047f4c1481.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
 ## inspectors
 
-A **concern** on the **processing** layer holding **15** files, **1670** lines of code, **332** definitions and **142** call edges.
+A **concern** on the **processing** layer holding **15** files, **1667** lines of code, **332** definitions and **143** call edges.
 
 ### Stats
 
 Files 15
 
-Lines of code 1670
+Lines of code 1667
 
 Blank lines 240
 
-Bytes 88170
+Bytes 87855
 
 Definitions 332
 
@@ -17806,7 +17798,7 @@ Exported 105
 
 Callable 126
 
-Call edges 142
+Call edges 143
 
 isolated flow 226
 
@@ -17818,7 +17810,7 @@ entry flow 24
 
 Findings no anomalies
 
-the folder's walk 5911 steps
+the folder's walk 5915 steps
 
 ### Files
 
@@ -17890,9 +17882,9 @@ the folder's walk 5911 steps
 - Subject: gate
 - Concern: inspector
 - Layer: processing
-- 58 lines of code
+- 55 lines of code
 - 12 definitions
-- 3 call edges
+- 4 call edges
 
 [index.inspector.ts](#file-coordination-tools-core-inspectors-index-inspector-ts)
 
@@ -18132,7 +18124,7 @@ while_statement 1
 
 assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.26ca088c3865b971918fe9dd326960b0531479a766ce2ddc624ad675ddd6e93e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.26ca088c3865b971918fe9dd326960b0531479a766ce2ddc624ad675ddd6e93e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -18254,7 +18246,7 @@ program 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2eca3b237afcbc2d4dadeaf65f2af8e89393750d66cabcd8e59b0b06a2480b81.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2eca3b237afcbc2d4dadeaf65f2af8e89393750d66cabcd8e59b0b06a2480b81.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -18504,7 +18496,7 @@ generic_type 1
 
 undefined 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.21be4cc68a12d021915008fe25c0d3dfb4d6af5933b5c0039db972c26ec35d25.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.21be4cc68a12d021915008fe25c0d3dfb4d6af5933b5c0039db972c26ec35d25.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -18746,7 +18738,7 @@ true 1
 
 expression_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3d0ae02d6134c8c999d07af240d442eeecdddeb9baa9c29d043b2dced452da38.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3d0ae02d6134c8c999d07af240d442eeecdddeb9baa9c29d043b2dced452da38.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -18866,7 +18858,7 @@ template_string 1
 
 shorthand_property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.391729349bf0fb82f9dacefab6af2f9099d1fb2afe0cf845d2ecc6f05f5832df.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.391729349bf0fb82f9dacefab6af2f9099d1fb2afe0cf845d2ecc6f05f5832df.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -19133,7 +19125,7 @@ tuple_type 1
 
 spread_element 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4310e77da7ffd4fc27ac93d8cdc48aa2d2b0367cc1ca64fc3798e0c72b243181.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4310e77da7ffd4fc27ac93d8cdc48aa2d2b0367cc1ca64fc3798e0c72b243181.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -19360,7 +19352,7 @@ generic_type 1
 
 else_clause 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a69fd5e79817ee5970493400fbf21ea6bb2cfad2d15352fbb02ed65e26eeeed3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a69fd5e79817ee5970493400fbf21ea6bb2cfad2d15352fbb02ed65e26eeeed3.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -19374,11 +19366,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 58
+Lines of code 55
 
 Blank lines 9
 
-Bytes 2460
+Bytes 2145
 
 Definitions 12
 
@@ -19386,7 +19378,7 @@ Exported 3
 
 Callable 4
 
-Call edges 3
+Call edges 4
 
 isolated flow 10
 
@@ -19402,8 +19394,8 @@ calls: none
 called by: [judgeBranch](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-gate-inspector-ts)
 
 judgeBranch:44
-**entry** · `in 0` · `out 3`
-calls: [rendered](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-gate-inspector-ts), [branchExercised](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [branchThrew](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts)
+**entry** · `in 0` · `out 4`
+calls: [rendered](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-gate-inspector-ts), [branchDisagrees](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [branchExercised](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [branchThrew](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts)
 called by: none
 
 Exercise:6
@@ -19456,25 +19448,25 @@ apart:50
 calls: none
 called by: none
 
-the file's walk 197 steps
+the file's walk 201 steps
 
 ### Syntax kinds
 
-identifier 79
+identifier 81
 
 property_identifier 34
 
-string_fragment 20
+arguments 21
 
-arguments 20
-
-call_expression 19
+call_expression 20
 
 member_expression 19
 
+string_fragment 16
+
 pair 13
 
-string 12
+type_annotation 12
 
 ### Once only
 
@@ -19490,7 +19482,7 @@ literal_type 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.04de1012c762b1edd44370add5e878c40008ba0133a101986acb741f9ddb03fa.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e477e2b3daf9b5407f319e01a84f0ca1e7fe8d53f4d7881918554f0eeab5db50.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -19627,7 +19619,7 @@ array 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.bd88cf3d6a5d89b79bb5c71341cb0c1211a0068342b1cc4a22f5ad8dc9714ebd.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bd88cf3d6a5d89b79bb5c71341cb0c1211a0068342b1cc4a22f5ad8dc9714ebd.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -19855,7 +19847,7 @@ throw_statement 1
 
 shorthand_property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.41bc9d79fd07945feb8474a006e681a2ce390ecb61b5b2254fb8f84004252076.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.41bc9d79fd07945feb8474a006e681a2ce390ecb61b5b2254fb8f84004252076.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -19981,7 +19973,7 @@ export_statement 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.7d58fa7f1a7c3f7533a6265ebbbafac7c9a5f6d5cb439f26ae9e691c088897de.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7d58fa7f1a7c3f7533a6265ebbbafac7c9a5f6d5cb439f26ae9e691c088897de.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -20168,7 +20160,7 @@ false 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4dc4963d45ec0ccf0848db6812a2f14975ec5912eb9712f6b6fafabb5013eadc.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4dc4963d45ec0ccf0848db6812a2f14975ec5912eb9712f6b6fafabb5013eadc.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -20375,7 +20367,7 @@ subscript_expression 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c973fe192e5d331a33b6cfbb767fc0cb9c21953147bc22d141e0835f448b5e8b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c973fe192e5d331a33b6cfbb767fc0cb9c21953147bc22d141e0835f448b5e8b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -20522,7 +20514,7 @@ interface_declaration 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.555723e3dcaefff10e9fab21e7a2b5cef83cd5d5d76707ea84d0a4f0986c596a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.555723e3dcaefff10e9fab21e7a2b5cef83cd5d5d76707ea84d0a4f0986c596a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -20670,7 +20662,7 @@ true 1
 
 subscript_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.56799d2026d7cb7fcd8112e93902d1d38afcf7ccef16655e5b690a11c21e4132.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.56799d2026d7cb7fcd8112e93902d1d38afcf7ccef16655e5b690a11c21e4132.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -20894,7 +20886,7 @@ assignment_expression 1
 
 escape_sequence 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8d57146d60243d9e199c9f033aa2ea053e5934e5521124c7c866059174f4365f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8d57146d60243d9e199c9f033aa2ea053e5934e5521124c7c866059174f4365f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -21190,7 +21182,7 @@ new_expression 1
 
 arrow_function 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.1d077caccf03fe7a13f62cf5fc8f6d0c3f696d31d1eb8ccd7cb43f67a516dc13.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1d077caccf03fe7a13f62cf5fc8f6d0c3f696d31d1eb8ccd7cb43f67a516dc13.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [matchers](#folder-coordination-tools-core-matchers)
 
@@ -21361,7 +21353,7 @@ array_pattern 1
 
 shorthand_property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.52bffbff5b4decdbc3b1f3a679cf1d3fdd5693dc06d9c38734c8bba9a2a58f0f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.52bffbff5b4decdbc3b1f3a679cf1d3fdd5693dc06d9c38734c8bba9a2a58f0f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -21529,7 +21521,7 @@ program 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d01c82d6731dc6276152d36f163eae0246f87422f5a023163535313ad07cd393.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d01c82d6731dc6276152d36f163eae0246f87422f5a023163535313ad07cd393.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [normalizers](#folder-coordination-tools-core-normalizers)
 
@@ -21756,7 +21748,7 @@ function_type 1
 
 augmented_assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b3ed550d62c49d584ad65cb0760226b47fe1b4f53cb198695b9e869a10d2770d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b3ed550d62c49d584ad65cb0760226b47fe1b4f53cb198695b9e869a10d2770d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -21900,7 +21892,7 @@ export_statement 1
 
 function_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.70c2eae8fc122d0219f191083ad25d4a889da9bc5c49a75d692e07978ea55779.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.70c2eae8fc122d0219f191083ad25d4a889da9bc5c49a75d692e07978ea55779.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [orchestrators](#folder-coordination-tools-core-orchestrators)
 
@@ -22130,7 +22122,7 @@ undefined 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d6f917d6d8d9fc6d4f74da4b048c513cafabade58f3e840863eedf0f50540c30.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d6f917d6d8d9fc6d4f74da4b048c513cafabade58f3e840863eedf0f50540c30.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -22370,7 +22362,7 @@ subscript_expression 1
 
 arrow_function 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b4ec7cd1bdd7b3c71cb0c95f72119eded7f3108a4185edd9c35be750f40a8a6b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b4ec7cd1bdd7b3c71cb0c95f72119eded7f3108a4185edd9c35be750f40a8a6b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [predicates](#folder-coordination-tools-core-predicates)
 
@@ -22492,7 +22484,7 @@ array 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.bedb8175427dcf421aac6d3bb59074b96166fe8230564c479b1246a4e2c52b14.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bedb8175427dcf421aac6d3bb59074b96166fe8230564c479b1246a4e2c52b14.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [predicates](#folder-coordination-tools-core-predicates)
 
@@ -22582,7 +22574,7 @@ import_specifier 1
 
 generic_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.856e0b69a4e4f255dc71a9331feaf33141ec1b814f61983ca395b0f7b41b7e72.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.856e0b69a4e4f255dc71a9331feaf33141ec1b814f61983ca395b0f7b41b7e72.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [predicates](#folder-coordination-tools-core-predicates)
 
@@ -22692,7 +22684,7 @@ if_statement 1
 
 object 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.92d0675f8efae4e92c6d313c9d5ae447a9a8a20e6cd27de81de6fc67c21e604c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.92d0675f8efae4e92c6d313c9d5ae447a9a8a20e6cd27de81de6fc67c21e604c.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [predicates](#folder-coordination-tools-core-predicates)
 
@@ -22837,7 +22829,7 @@ import_specifier 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.10755750ddea2577aa14239bdb539edda336196bc8b4c407c2ea937bb3ecdaee.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.10755750ddea2577aa14239bdb539edda336196bc8b4c407c2ea937bb3ecdaee.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [predicates](#folder-coordination-tools-core-predicates)
 
@@ -22915,7 +22907,7 @@ import_specifier 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.056cdbc464f6e1d3b51fc5b7dd208f5cc5d0afade2723127d3786c5e7dc54c15.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.056cdbc464f6e1d3b51fc5b7dd208f5cc5d0afade2723127d3786c5e7dc54c15.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [predicates](#folder-coordination-tools-core-predicates)
 
@@ -23005,7 +22997,7 @@ import_specifier 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a275de4b41db48c249b54d4e6be52a754517e58f3929ef3608eeb8cd28b7279a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a275de4b41db48c249b54d4e6be52a754517e58f3929ef3608eeb8cd28b7279a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [predicates](#folder-coordination-tools-core-predicates)
 
@@ -23137,7 +23129,7 @@ pair 1
 
 undefined 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.324efa55728a8d1d770a953f7ca63ffcc8aa4ff900d3c7ef79f7ad2166f1d12f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.324efa55728a8d1d770a953f7ca63ffcc8aa4ff900d3c7ef79f7ad2166f1d12f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [predicates](#folder-coordination-tools-core-predicates)
 
@@ -23364,7 +23356,7 @@ import_specifier 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0d9e59770a5d54702ee85af30c0bbde8a3d1a6123ec3f9286cd0694a03720211.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0d9e59770a5d54702ee85af30c0bbde8a3d1a6123ec3f9286cd0694a03720211.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [predicates](#folder-coordination-tools-core-predicates)
 
@@ -23499,7 +23491,7 @@ for_in_statement 1
 
 while_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.71dbb7eee75be9c616f0666b276339ff840d5779386a6624d7e28cb83c13c259.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.71dbb7eee75be9c616f0666b276339ff840d5779386a6624d7e28cb83c13c259.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [predicates](#folder-coordination-tools-core-predicates)
 
@@ -23602,7 +23594,7 @@ for_in_statement 1
 
 augmented_assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6e6c5092f98bd4a417f00896ede0702388eca1564e72f9176b6c3c3bd4a4e177.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6e6c5092f98bd4a417f00896ede0702388eca1564e72f9176b6c3c3bd4a4e177.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -24002,7 +23994,7 @@ empty_statement 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6df05962013e03479bd38da86143c3fbafbe1932413618e329d77065ed11ea01.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6df05962013e03479bd38da86143c3fbafbe1932413618e329d77065ed11ea01.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -24164,7 +24156,7 @@ import_specifier 1
 
 augmented_assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.74bb071ad48812d47ba5da7fd98f9622f2d1827a65ab62dde5cee4f33e209337.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.74bb071ad48812d47ba5da7fd98f9622f2d1827a65ab62dde5cee4f33e209337.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -24316,7 +24308,7 @@ import_specifier 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e0e3f7f99acfcde5edb778fcb6c63fe69e366485a94d6f7909e6f14366a1ee42.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e0e3f7f99acfcde5edb778fcb6c63fe69e366485a94d6f7909e6f14366a1ee42.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -24583,7 +24575,7 @@ object_type 1
 
 arrow_function 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.bb20fb6debb3c6dd472e9d8fd4b3267c25e53dac034b99feba701cb159eb94d2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bb20fb6debb3c6dd472e9d8fd4b3267c25e53dac034b99feba701cb159eb94d2.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -24683,7 +24675,7 @@ if_statement 1
 
 object 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a014df28940c859166415e59938c8073b1bef8179412028066ab77ec756513a3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a014df28940c859166415e59938c8073b1bef8179412028066ab77ec756513a3.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -24880,7 +24872,7 @@ while_statement 1
 
 augmented_assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0eb73e32f6996652d87910eae787ee089c34e0bced416ea2fbf097e5f1b304a3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0eb73e32f6996652d87910eae787ee089c34e0bced416ea2fbf097e5f1b304a3.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -24985,7 +24977,7 @@ string 1
 
 string_fragment 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fa9ded00b1c10c70af8a1e7762a73d61dca1af4b161b7685fa79386224f7f957.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fa9ded00b1c10c70af8a1e7762a73d61dca1af4b161b7685fa79386224f7f957.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -25167,7 +25159,7 @@ object_type 1
 
 shorthand_property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.93aeda439db1b707308a36306d85931b36c13abf33fb91de9a20ab6dcafe18d4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.93aeda439db1b707308a36306d85931b36c13abf33fb91de9a20ab6dcafe18d4.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -25267,7 +25259,7 @@ unary_expression 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.cef645d92b1432fd22b5785f1c1c56a97bb3a3a7369059597bb87b3233c000c8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.cef645d92b1432fd22b5785f1c1c56a97bb3a3a7369059597bb87b3233c000c8.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -25524,7 +25516,7 @@ for_in_statement 1
 
 pair_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6c9b15e248e9f5b86e7161fa4881ddb40121e0af57985d5296cbc86b71af0c76.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6c9b15e248e9f5b86e7161fa4881ddb40121e0af57985d5296cbc86b71af0c76.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -25664,7 +25656,7 @@ type_predicate 1
 
 array 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e51e6468488e41fbc6a9ef4c0be6caa41a6ed30f5af831f42c9fd7a37b28d9de.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e51e6468488e41fbc6a9ef4c0be6caa41a6ed30f5af831f42c9fd7a37b28d9de.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -25747,7 +25739,7 @@ ternary_expression 1
 
 catch_clause 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d60e7cc507875891ba66369555594b866fe7e827ea8c564fd929b79cceb82874.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d60e7cc507875891ba66369555594b866fe7e827ea8c564fd929b79cceb82874.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -25992,7 +25984,7 @@ import_specifier 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fb88d0a6a583b55c54c582a0e17a3099dd11abfb42203e95b1358a63bab10460.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fb88d0a6a583b55c54c582a0e17a3099dd11abfb42203e95b1358a63bab10460.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -26147,7 +26139,7 @@ readonly_type 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dc3cf41baac08cbc5dd8d62490b31b798dd159e82b93e18240eb9595ee076f36.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dc3cf41baac08cbc5dd8d62490b31b798dd159e82b93e18240eb9595ee076f36.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [readers](#folder-coordination-tools-core-readers)
 
@@ -26302,7 +26294,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.83c86c149ad0b61a8940d79ad1eee68ea657be860e8693fee1abd7b0b741023a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.83c86c149ad0b61a8940d79ad1eee68ea657be860e8693fee1abd7b0b741023a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -26528,7 +26520,7 @@ optional_chain 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5836f99f4b4fd9fca6d6356b657ac565d6fa51967d1b46a988fe038f8a55cebb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5836f99f4b4fd9fca6d6356b657ac565d6fa51967d1b46a988fe038f8a55cebb.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [registries](#folder-coordination-tools-core-registries)
 
@@ -26800,7 +26792,7 @@ catch_clause 1
 
 generic_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2c1f62cfe98ababaab9740721864a13fd3f654a30341b5118bf6275beb01f154.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2c1f62cfe98ababaab9740721864a13fd3f654a30341b5118bf6275beb01f154.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [registries](#folder-coordination-tools-core-registries)
 
@@ -26906,7 +26898,7 @@ export_statement 1
 
 await_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e50664f2eca4ca6d4eb19b50bc83117fc38708088b2838354eef28c8d9b44889.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e50664f2eca4ca6d4eb19b50bc83117fc38708088b2838354eef28c8d9b44889.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [registries](#folder-coordination-tools-core-registries)
 
@@ -26992,7 +26984,7 @@ import_specifier 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.08a5294852219e1bb2b949f890f65dce28952a6d45aad0452fba306966470e4a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.08a5294852219e1bb2b949f890f65dce28952a6d45aad0452fba306966470e4a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [registries](#folder-coordination-tools-core-registries)
 
@@ -27227,7 +27219,7 @@ escape_sequence 1
 
 type_predicate_annotation 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.739adf686ae7bdf7c616f2f8da99da1861553f12532d3dffaf5e295ed888262a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.739adf686ae7bdf7c616f2f8da99da1861553f12532d3dffaf5e295ed888262a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [registries](#folder-coordination-tools-core-registries)
 
@@ -27429,7 +27421,7 @@ generic_type 1
 
 type_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.27bbd90e9fc202a67858b729f785add19f47783b4f2e723918e5d9bfa0a53914.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.27bbd90e9fc202a67858b729f785add19f47783b4f2e723918e5d9bfa0a53914.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [registries](#folder-coordination-tools-core-registries)
 
@@ -27520,7 +27512,7 @@ type_predicate 1
 
 binary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.944e38a5bd547ddcd2aec24c1e86380e84bca856d40cbe66d02a4e07dba16124.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.944e38a5bd547ddcd2aec24c1e86380e84bca856d40cbe66d02a4e07dba16124.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -27763,7 +27755,7 @@ true 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f11256aee4e8a59db61604fe0aa52e1b389ca2dd6b1d5a25301162c6e5b949a7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f11256aee4e8a59db61604fe0aa52e1b389ca2dd6b1d5a25301162c6e5b949a7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [reporters](#folder-coordination-tools-core-reporters)
 
@@ -27931,7 +27923,7 @@ type_identifier 1
 
 object 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.54d60f489a07e1e2299339b6f963e57e1ade91311154e8bdb7bca94e53a40f76.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.54d60f489a07e1e2299339b6f963e57e1ade91311154e8bdb7bca94e53a40f76.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [reporters](#folder-coordination-tools-core-reporters)
 
@@ -28153,7 +28145,7 @@ catch_clause 1
 
 throw_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9882bc3f530c3ef0f8f94d6991c51f775c47ee98e56bdff27413951a060679ac.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9882bc3f530c3ef0f8f94d6991c51f775c47ee98e56bdff27413951a060679ac.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [reporters](#folder-coordination-tools-core-reporters)
 
@@ -28245,7 +28237,7 @@ true 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.200a0fbed1eacf3553516c6158291e6ed6240973c004304e98e70d1c81512c03.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.200a0fbed1eacf3553516c6158291e6ed6240973c004304e98e70d1c81512c03.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [reporters](#folder-coordination-tools-core-reporters)
 
@@ -28376,7 +28368,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.794f1959ddaf3be1828c30ee39194f71ff840b565ae3777240c13f0d40b7380d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.794f1959ddaf3be1828c30ee39194f71ff840b565ae3777240c13f0d40b7380d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -28723,7 +28715,7 @@ assignment_expression 1
 
 subscript_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d1e4c66577443e36a5034b70026acd035873b5369bcbd7f99b9c8476739c5357.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d1e4c66577443e36a5034b70026acd035873b5369bcbd7f99b9c8476739c5357.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -28887,7 +28879,7 @@ object_type 1
 
 true 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c3d4ee82c0b49d73afc09f50da23405725ec09bb92292bc5f916ba027407b371.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c3d4ee82c0b49d73afc09f50da23405725ec09bb92292bc5f916ba027407b371.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -29155,7 +29147,7 @@ object_type 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b97b4886264084ddeb5c301ec2bfa3b8e5946cdd971dedfad515c1dc355b96be.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b97b4886264084ddeb5c301ec2bfa3b8e5946cdd971dedfad515c1dc355b96be.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -29256,7 +29248,7 @@ template_string 1
 
 false 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5d936f940c669a4e8fba52c041282d9282f367a0475ffca83658c937920edda6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5d936f940c669a4e8fba52c041282d9282f367a0475ffca83658c937920edda6.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -29449,7 +29441,7 @@ unary_expression 1
 
 array_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c20f8477d1b4b21f1cf45195c409a3a02e26ee2311902917a1ba899d44062aa0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c20f8477d1b4b21f1cf45195c409a3a02e26ee2311902917a1ba899d44062aa0.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -29573,7 +29565,7 @@ assignment_expression 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.cc0cbc137b355020eb07fb3370a856963d8d7c253a603af59ae6b75ceafd5849.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.cc0cbc137b355020eb07fb3370a856963d8d7c253a603af59ae6b75ceafd5849.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -29758,7 +29750,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.68269b274123460bf5532580147b37d029a32497532cdc70bad9712d51b4e31b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.68269b274123460bf5532580147b37d029a32497532cdc70bad9712d51b4e31b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -29975,7 +29967,7 @@ object_type 1
 
 type_alias_declaration 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.77cc5a704b1b3bf280b994ff5d6fbdc6cd5afb3eb85f03fd198a097b40dda59b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.77cc5a704b1b3bf280b994ff5d6fbdc6cd5afb3eb85f03fd198a097b40dda59b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -30215,7 +30207,7 @@ augmented_assignment_expression 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.cd4e26293691533ad3cac84d1df4eaa260a550ead0e0fbd773018e65160ae58a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.cd4e26293691533ad3cac84d1df4eaa260a550ead0e0fbd773018e65160ae58a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -30333,7 +30325,7 @@ if_statement 1
 
 parenthesized_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.747fff0a0ab33f3d12167ca36a34eff782de64b917d7060421b9e39b62c37cd2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.747fff0a0ab33f3d12167ca36a34eff782de64b917d7060421b9e39b62c37cd2.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -30463,7 +30455,7 @@ ternary_expression 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f457ab4a04bb7822b3dc6fa5b58384cd08295047bc273c4135b5583116a2aee8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f457ab4a04bb7822b3dc6fa5b58384cd08295047bc273c4135b5583116a2aee8.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -30709,7 +30701,7 @@ false 1
 
 function_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4aa0ae05a6d81cd90b88c3c414192dace5b8df4a22a1f3a5f74df957283dd807.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4aa0ae05a6d81cd90b88c3c414192dace5b8df4a22a1f3a5f74df957283dd807.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -30879,7 +30871,7 @@ if_statement 1
 
 false 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d572d7107e3af6ebaa298e1f532066999bc1eb8ac944b4cf85b3de7efb446c6e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d572d7107e3af6ebaa298e1f532066999bc1eb8ac944b4cf85b3de7efb446c6e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -30994,7 +30986,7 @@ continue_statement 1
 
 object 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d4f3f78423073079807b79dbcf3cc6872294381ccbece5fbd7ea1d024be522ff.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d4f3f78423073079807b79dbcf3cc6872294381ccbece5fbd7ea1d024be522ff.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -31221,7 +31213,7 @@ assignment_expression 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.30f6d4f7c24accc0ca8ca73a6ecb65920a2f98a129ff546c390b1aa65aa539e0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.30f6d4f7c24accc0ca8ca73a6ecb65920a2f98a129ff546c390b1aa65aa539e0.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -31496,7 +31488,7 @@ object_type 1
 
 shorthand_property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6384c0a000482f4769d33c3e7e46947f5f9c33b8b7b5a2b0559b261827a813fe.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6384c0a000482f4769d33c3e7e46947f5f9c33b8b7b5a2b0559b261827a813fe.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -31673,7 +31665,7 @@ array_pattern 1
 
 continue_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2266284938231b9ff941e8633db1f872a5a8843168cace0ae169dbcd22d3525d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8aa675ca144427370ac5c88a207808d1ad4d1b33215e60dab9c971869554e8bb.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -31920,7 +31912,7 @@ interface_declaration 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dbf3018857007b4558a30a11f96336eea4a0ecc40156ebd711f179e257d1b0ac.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dbf3018857007b4558a30a11f96336eea4a0ecc40156ebd711f179e257d1b0ac.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -32367,7 +32359,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2280fc1bf43128863c13eccf34459abe7ab0f40462634b9a0ddf3ccf29bf617d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2280fc1bf43128863c13eccf34459abe7ab0f40462634b9a0ddf3ccf29bf617d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -32554,7 +32546,7 @@ program 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8a3e34642a717fb9c9da4eb775a4a8fc01babef33f2899305fecb091e3cec706.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8a3e34642a717fb9c9da4eb775a4a8fc01babef33f2899305fecb091e3cec706.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -32759,7 +32751,7 @@ object_pattern 1
 
 shorthand_property_identifier_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a004384838381aabe23a15988823db201635072d7f32c8e1e16c40ebc8cdfca5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a004384838381aabe23a15988823db201635072d7f32c8e1e16c40ebc8cdfca5.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -33014,7 +33006,7 @@ object_pattern 1
 
 shorthand_property_identifier_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.277ac0a128cf078cedcba5ce784d41627ebbe0bd7938efe76ad4406eff0ce7c7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.277ac0a128cf078cedcba5ce784d41627ebbe0bd7938efe76ad4406eff0ce7c7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -33137,7 +33129,7 @@ type_identifier 1
 
 template_string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c22cbdfd826370ff3538cef4c4639956bb58e6d14d58dbea86622464958670a5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c22cbdfd826370ff3538cef4c4639956bb58e6d14d58dbea86622464958670a5.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -33285,7 +33277,7 @@ function_type 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dbb46da24099ec6a9122e43d9d3203902eb421c9b330b94443fd0367adb7bd7b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dbb46da24099ec6a9122e43d9d3203902eb421c9b330b94443fd0367adb7bd7b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -33450,7 +33442,7 @@ expression_statement 1
 
 assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.43cc54e3b1448eea5b0c4dfac8e57bc5616825f9081d9f032f444b6bdac6c0ce.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.43cc54e3b1448eea5b0c4dfac8e57bc5616825f9081d9f032f444b6bdac6c0ce.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -33757,7 +33749,7 @@ literal_type 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.23a8bbc0ea23b1bb676444b27d27269c6fc134d459dba564454f283bf5dca6ca.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.23a8bbc0ea23b1bb676444b27d27269c6fc134d459dba564454f283bf5dca6ca.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -33977,7 +33969,7 @@ union_type 1
 
 array 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.213fa89e42d38b7c140b73bcb62c158c5d2444e2b2ca4c6e74f555f6d6f00ab4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.213fa89e42d38b7c140b73bcb62c158c5d2444e2b2ca4c6e74f555f6d6f00ab4.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -34220,7 +34212,7 @@ type_arguments 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5d573bbb858ba6ff8ed9c75d0605c45fa49397cc8db462f4a18d6fee3ef9414b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5d573bbb858ba6ff8ed9c75d0605c45fa49397cc8db462f4a18d6fee3ef9414b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -34421,7 +34413,7 @@ spread_element 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.cbb0eb551907f6285efd8d193056f05d2b2de0cf8ca06da343606820d51fa23b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.cbb0eb551907f6285efd8d193056f05d2b2de0cf8ca06da343606820d51fa23b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -34674,7 +34666,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.1817177d490202e0ae49e6de32687def052c8cd405cc669e9fbdc89d493027cd.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1817177d490202e0ae49e6de32687def052c8cd405cc669e9fbdc89d493027cd.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -34956,7 +34948,7 @@ undefined 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a76bb8b990e1fffe83e10d640a54701b09107fd8b920f00cf23154cabc369fc7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a76bb8b990e1fffe83e10d640a54701b09107fd8b920f00cf23154cabc369fc7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -35091,7 +35083,7 @@ augmented_assignment_expression 1
 
 subscript_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2c9bd9e55781e387d14c9330374497c746b0ca430772a9204348b39a5369f1fc.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2c9bd9e55781e387d14c9330374497c746b0ca430772a9204348b39a5369f1fc.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -35214,7 +35206,7 @@ if_statement 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c79ee4b56c98f025a25e80a50ccc79759ca31cfb81fcaecf29b51ace183e57df.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c79ee4b56c98f025a25e80a50ccc79759ca31cfb81fcaecf29b51ace183e57df.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -35411,7 +35403,7 @@ true 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.deaabdc68472e1e5ef1901ab57f964957fad42bf153346c34c91ad321dc0a425.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.deaabdc68472e1e5ef1901ab57f964957fad42bf153346c34c91ad321dc0a425.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -35536,7 +35528,7 @@ array 1
 
 escape_sequence 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e459020a3b536bd03bc31d8b75081b691c954c4f72961f42453cdb2814434773.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e459020a3b536bd03bc31d8b75081b691c954c4f72961f42453cdb2814434773.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -35694,7 +35686,7 @@ array 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9357b4d82010748ebb9d604f310468838e3a4d6ed4fa15543601cf61221da99c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9357b4d82010748ebb9d604f310468838e3a4d6ed4fa15543601cf61221da99c.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -35931,7 +35923,7 @@ spread_element 1
 
 object_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3ed8ef365e009322898df41e98bd426533261c737bfbce7f0b03c4fa2be9b712.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3ed8ef365e009322898df41e98bd426533261c737bfbce7f0b03c4fa2be9b712.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -36101,7 +36093,7 @@ false 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.947446f4820c10edd9b16cebdcd7d3c120ab46e80694d0170a0eb6f5373f29ab.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.947446f4820c10edd9b16cebdcd7d3c120ab46e80694d0170a0eb6f5373f29ab.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -36287,35 +36279,35 @@ array_type 1
 
 object_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.79a9a240b2a45710e6ad674d58f9232b0a75f69876a704f5bb29fa88a60949a6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.79a9a240b2a45710e6ad674d58f9232b0a75f69876a704f5bb29fa88a60949a6.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
 ## steps
 
-A **concern** on the **application** layer holding **5** files, **641** lines of code, **101** definitions and **27** call edges.
+A **concern** on the **application** layer holding **5** files, **642** lines of code, **102** definitions and **25** call edges.
 
 ### Stats
 
 Files 5
 
-Lines of code 641
+Lines of code 642
 
-Blank lines 93
+Blank lines 94
 
-Bytes 34113
+Bytes 34034
 
-Definitions 101
+Definitions 102
 
 Exported 38
 
 Callable 24
 
-Call edges 27
+Call edges 25
 
-isolated flow 81
+isolated flow 83
 
-entry flow 14
+entry flow 13
 
 relay flow 5
 
@@ -36323,7 +36315,7 @@ leaf flow 1
 
 Findings no anomalies
 
-the folder's walk 1790 steps
+the folder's walk 1804 steps
 
 ### Files
 
@@ -36332,7 +36324,7 @@ the folder's walk 1790 steps
 - Subject: gate
 - Concern: step
 - Layer: application
-- 168 lines of code
+- 167 lines of code
 - 22 definitions
 - 9 call edges
 
@@ -36341,7 +36333,7 @@ the folder's walk 1790 steps
 - Subject: quality
 - Concern: step
 - Layer: application
-- 136 lines of code
+- 137 lines of code
 - 23 definitions
 - 7 call edges
 
@@ -36368,9 +36360,9 @@ the folder's walk 1790 steps
 - Subject: typecheck
 - Concern: step
 - Layer: application
-- 147 lines of code
-- 25 definitions
-- 5 call edges
+- 148 lines of code
+- 26 definitions
+- 3 call edges
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [steps](#folder-coordination-tools-core-steps)
 
@@ -36384,11 +36376,11 @@ the folder's walk 1790 steps
 
 Files 1
 
-Lines of code 168
+Lines of code 167
 
 Blank lines 23
 
-Bytes 7041
+Bytes 6890
 
 Definitions 22
 
@@ -36406,125 +36398,125 @@ relay flow 2
 
 Findings no anomalies
 
-gateReportList:33
+gateReportList:34
 **relay** · `in 2` · `out 1`
 calls: [isUnreadableJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
 called by: [outcomesFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts), [unfixturedFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
 
-unfixturedFrom:51
+unfixturedFrom:52
 **relay** · `in 1` · `out 1`
 calls: [gateReportList](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
 called by: [gateStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
 
-unfixturedFinding:55
+unfixturedFinding:56
 **entry** · `in 0` · `out 2`
 calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
 called by: none
 
-gateFinding:102
+gateFinding:103
 **entry** · `in 0` · `out 2`
 calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
 called by: none
 
-gateStage:128
+gateStage:129
 **entry** · `in 0` · `out 2`
 calls: [writeRuleReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts), [unfixturedFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
 called by: none
 
-outcomesFrom:98
+outcomesFrom:99
 **entry** · `in 0` · `out 1`
 calls: [gateReportList](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
 called by: none
 
-COMMAND:13
+COMMAND:14
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ARGS:15
+ARGS:16
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-REPORT:17
+REPORT:18
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-INVARIANT:19
+INVARIANT:20
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-DECIDE:21
+DECIDE:22
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-Outcome:27
+Outcome:28
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-path:34
+path:35
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-parsed:40
+parsed:41
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-held:41
+held:42
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-rule:56
+rule:57
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-isOutcome:85
+isOutcome:86
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-candidate:90
+candidate:91
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-KINDS:126
+KINDS:127
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-run:136
+run:137
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-outcomes:138
+outcomes:139
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-findings:140
+findings:141
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 423 steps
+the file's walk 427 steps
 
 ### Syntax kinds
 
-identifier 149
+identifier 151
 
 property_identifier 123
 
-string_fragment 80
+string_fragment 79
 
 string 69
 
@@ -36532,9 +36524,9 @@ pair 69
 
 member_expression 48
 
-call_expression 35
+call_expression 36
 
-arguments 35
+arguments 36
 
 ### Once only
 
@@ -36550,7 +36542,7 @@ subscript_expression 1
 
 catch_clause 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.eac14ed4bf85cf30e7a2b371191d59ab35ad8864d987f653ea23e9566983e868.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.698ec39f0ace11ca02aa7fa071491463170c165b8d9529d4ece8fdc73625ef6a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [steps](#folder-coordination-tools-core-steps)
 
@@ -36564,11 +36556,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 136
+Lines of code 137
 
 Blank lines 20
 
-Bytes 6234
+Bytes 6290
 
 Definitions 23
 
@@ -36586,134 +36578,134 @@ relay flow 1
 
 Findings no anomalies
 
-absenceFinding:25
+absenceFinding:26
 **relay** · `in 3` · `out 1`
 calls: [slotList](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
 called by: [concernFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts), [qualityFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts), [qualityFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts)
 
-qualityFindings:102
+qualityFindings:103
 **entry** · `in 0` · `out 3`
 calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [absenceFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts), [absenceFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts)
 called by: none
 
-declaredKinds:15
+declaredKinds:16
 **entry** · `in 0` · `out 1`
 calls: [slotList](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
 called by: none
 
-concernFindings:84
+concernFindings:85
 **entry** · `in 0` · `out 1`
 calls: [absenceFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts)
 called by: none
 
-qualityStage:116
+qualityStage:117
 **entry** · `in 0` · `out 1`
 calls: [writeRuleReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
 called by: none
 
-INVARIANT:8
+INVARIANT:9
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-STAGE:11
+STAGE:12
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-RULE:13
+RULE:14
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-commandParts:19
+commandParts:20
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-declared:20
+declared:21
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-command:21
+command:22
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-scanFinding:49
+scanFinding:50
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-open:50
+open:51
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-path:55
+path:56
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-rest:60
+rest:61
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-nextColon:61
+nextColon:62
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-lineNumber:62
+lineNumber:63
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ command, leading }:85
+{ command, leading }:86
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-result:86
+result:87
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-finding:97
+finding:98
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-concerns:124
+concerns:125
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-findings:125
+findings:126
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-declaredOnly:126
+declaredOnly:127
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 394 steps
+the file's walk 398 steps
 
 ### Syntax kinds
 
-identifier 144
+identifier 147
 
 property_identifier 97
 
 pair 63
 
-string_fragment 50
+string_fragment 49
 
-string 46
+string 45
 
 call_expression 37
 
@@ -36735,7 +36727,7 @@ literal_type 1
 
 object_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.64b24f7869241ac191a645c0e0680eb3ccf56fba48dc92ac03dda59cca682954.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5faa0fbe46e1ba519b4909d71b2196b77a9744e2fb536c737285ffa85ca9f9be.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [steps](#folder-coordination-tools-core-steps)
 
@@ -36828,7 +36820,7 @@ parenthesized_expression 1
 
 true 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0e3248cf3bc788c2a6701b82c95191d63dcb305f3caa65331cf738632ed24657.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0e3248cf3bc788c2a6701b82c95191d63dcb305f3caa65331cf738632ed24657.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [steps](#folder-coordination-tools-core-steps)
 
@@ -37029,7 +37021,7 @@ type_arguments 1
 
 continue_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a452cb846adfd9aabfbae5eba2952c1913843192dca613ca3f09b8fb3a02bd7b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a452cb846adfd9aabfbae5eba2952c1913843192dca613ca3f09b8fb3a02bd7b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [steps](#folder-coordination-tools-core-steps)
 
@@ -37043,44 +37035,39 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 147
+Lines of code 148
 
-Blank lines 22
+Blank lines 23
 
-Bytes 5667
+Bytes 5683
 
-Definitions 25
+Definitions 26
 
 Exported 7
 
 Callable 4
 
-Call edges 5
+Call edges 3
 
-isolated flow 21
+isolated flow 23
 
-entry flow 3
+entry flow 2
 
 leaf flow 1
 
 Findings no anomalies
 
 within:14
-**leaf** · `in 4` · `out 0`
+**leaf** · `in 2` · `out 0`
 calls: none
-called by: [parseDiagnostic](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts), [parseDiagnostic](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts), [runTypecheck](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts), [runTypecheck](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts)
+called by: [parseDiagnostic](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts), [parseDiagnostic](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts)
 
 parseDiagnostic:19
 **entry** · `in 0` · `out 2`
 calls: [within](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts), [within](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts)
 called by: none
 
-runTypecheck:108
-**entry** · `in 0` · `out 2`
-calls: [within](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts), [within](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts)
-called by: none
-
-typecheckStage:72
+typecheckStage:74
 **entry** · `in 0` · `out 1`
 calls: [writeRuleReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
 called by: none
@@ -37165,56 +37152,64 @@ INVARIANT:68
 calls: none
 called by: none
 
-PROJECTS:70
+PROJECT:70
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-result:109
+PROJECTS:72
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-findings:137
+runTypecheck:110
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ output }:138
+result:111
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-finding:141
+findings:139
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 378 steps
+{ output }:140
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+finding:143
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 384 steps
 
 ### Syntax kinds
 
-property_identifier 125
+identifier 128
 
-identifier 124
+property_identifier 125
 
 pair 84
 
-string 57
+string 55
 
-string_fragment 56
+string_fragment 55
 
 member_expression 39
 
-call_expression 32
+call_expression 31
 
-arguments 32
+arguments 31
 
 ### Once only
 
 program 1
-
-template_string 1
 
 union_type 1
 
@@ -37224,35 +37219,37 @@ interface_declaration 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.35106d77953c7c6658a53bd6af20895a5647c6358ba833d5d58e857b43a45a01.generated.txt)
+spread_element 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d09942b1d8df915bc0352e0a41897efa880abc3e64b379a545824787123a5d8e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
 ## strings
 
-A **concern** on the **infrastructure** layer holding **26** files, **1825** lines of code, **378** definitions and **10** call edges.
+A **concern** on the **infrastructure** layer holding **26** files, **1880** lines of code, **388** definitions and **10** call edges.
 
 ### Stats
 
 Files 26
 
-Lines of code 1825
+Lines of code 1880
 
-Blank lines 343
+Blank lines 353
 
-Bytes 101769
+Bytes 104805
 
-Definitions 378
+Definitions 388
 
-Exported 377
+Exported 387
 
-Callable 299
+Callable 309
 
 Call edges 10
 
-leaf flow 257
+leaf flow 264
 
-isolated flow 111
+isolated flow 114
 
 relay flow 7
 
@@ -37260,7 +37257,7 @@ entry flow 3
 
 Findings no anomalies
 
-the folder's walk 3896 steps
+the folder's walk 4019 steps
 
 ### Files
 
@@ -37350,8 +37347,8 @@ the folder's walk 3896 steps
 - Subject: gate
 - Concern: strings
 - Layer: infrastructure
-- 49 lines of code
-- 10 definitions
+- 104 lines of code
+- 20 definitions
 - 0 call edges
 
 [index.strings.ts](#file-coordination-tools-core-strings-index-strings-ts)
@@ -37577,7 +37574,7 @@ lexical_declaration 5
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.86d874c62efef46f2fd79a35a4dc9713eb5606668323a5cab6f973c19577af9a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.86d874c62efef46f2fd79a35a4dc9713eb5606668323a5cab6f973c19577af9a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -37765,7 +37762,7 @@ template_string 29
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8ebabb47b5c3dd81bff5e01c1ec59c06339501ae1195f8aff7fd61e181e62b3b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8ebabb47b5c3dd81bff5e01c1ec59c06339501ae1195f8aff7fd61e181e62b3b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -38245,7 +38242,7 @@ program 1
 
 number 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d45f09e025c9efc6904121406c6404a4101d52728ed9a138ca21268b3cb86da4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d45f09e025c9efc6904121406c6404a4101d52728ed9a138ca21268b3cb86da4.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -38318,7 +38315,7 @@ program 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.854b2ab7ab5eb975d5da2eac7d30d5aededf58b0e072e00d03ce4e8468169b52.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.854b2ab7ab5eb975d5da2eac7d30d5aededf58b0e072e00d03ce4e8468169b52.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -38436,7 +38433,7 @@ member_expression 1
 
 property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f525e13c30c970d2e24346e9e4eacaa2f9a6c55c9e3fc1d9b46347cccc3ee350.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f525e13c30c970d2e24346e9e4eacaa2f9a6c55c9e3fc1d9b46347cccc3ee350.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -38830,7 +38827,7 @@ program 1
 
 array 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.861217ad798aca7f2bdfed907e5be0e73707e3cb7ff9aad1583b8d9267ae498e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.861217ad798aca7f2bdfed907e5be0e73707e3cb7ff9aad1583b8d9267ae498e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -38920,7 +38917,7 @@ program 1
 
 string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.1e98cc2d871dedc311ffd0abb5b7bf8acda4482d536ac27619ce2c68c90da9dc.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1e98cc2d871dedc311ffd0abb5b7bf8acda4482d536ac27619ce2c68c90da9dc.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39006,7 +39003,7 @@ null 1
 
 parenthesized_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3219ded86ab274e6229e59317ecb0f3fa1cc687ab69f33fb1dc4b0962555449a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3219ded86ab274e6229e59317ecb0f3fa1cc687ab69f33fb1dc4b0962555449a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39094,7 +39091,7 @@ program 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.277b0751aa95647a9b9a35787f3511d8173136a01d2b9ea66cf6f80b55260993.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.277b0751aa95647a9b9a35787f3511d8173136a01d2b9ea66cf6f80b55260993.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39108,23 +39105,23 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 49
+Lines of code 104
 
-Blank lines 9
+Blank lines 19
 
-Bytes 2358
+Bytes 5394
 
-Definitions 10
+Definitions 20
 
-Exported 10
+Exported 20
 
-Callable 8
+Callable 18
 
 Call edges 0
 
-leaf flow 8
+leaf flow 15
 
-isolated flow 2
+isolated flow 5
 
 Findings no anomalies
 
@@ -39153,17 +39150,52 @@ ruleThrew:26
 calls: none
 called by: [sampledFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 
-gateSummary:30
+branchDisagrees:30
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [judgeBranch](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-gate-inspector-ts)
+
+healedNothing:45
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [healingOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+
+healSurvived:53
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [healingOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+
+healOnlyProven:60
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [healOnlyOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+
+violatingSilent:68
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [sampledFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+
+cleanNoisy:72
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [sampledFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+
+judgementAstray:79
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [astrayOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+
+gateSummary:95
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-gate-entrypoint-ts)
 
-outcomeLine:52
+outcomeLine:117
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-gate-entrypoint-ts)
 
-unfixturedKind:56
+unfixturedKind:121
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-gate-entrypoint-ts)
@@ -39178,25 +39210,40 @@ EXEMPTION_SAMPLED:11
 calls: none
 called by: none
 
-the file's walk 132 steps
+proofRunEmpty:38
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+healedSuffix:87
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+kindProven:91
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 255 steps
 
 ### Syntax kinds
 
-identifier 55
+identifier 116
 
-type_annotation 27
+string_fragment 62
 
-predefined_type 26
+type_annotation 56
 
-string_fragment 26
+predefined_type 55
 
-template_substitution 18
+template_substitution 37
 
-property_identifier 18
+required_parameter 31
 
-template_string 13
+template_string 24
 
-required_parameter 12
+export_statement 20
 
 ### Once only
 
@@ -39208,7 +39255,7 @@ array_type 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f9cba1c2f82da49a7870fa299d8704f622ad26d3f4751af42796bdfd91b77f1a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0ef6eaad0638b65a11aaac02aa235c2f09d225518b932e0e7e80067da45eabf8.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39336,7 +39383,7 @@ member_expression 1
 
 property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0ce6f6372c05369408b87441d2a320a59c45a46fda2be08106183306d0f7bcd2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0ce6f6372c05369408b87441d2a320a59c45a46fda2be08106183306d0f7bcd2.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39414,7 +39461,7 @@ required_parameter 1
 
 statement_block 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c6b79b2d76defc198dfb7dd6360b74601f6ba0a4b54893ae6f3bb7b2ab951518.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c6b79b2d76defc198dfb7dd6360b74601f6ba0a4b54893ae6f3bb7b2ab951518.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39480,7 +39527,7 @@ variable_declarator 2
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2bc60a3cda4a21e0041a539c3a7ceb3c8c91c4500adbdae458ebc3fb78547df8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2bc60a3cda4a21e0041a539c3a7ceb3c8c91c4500adbdae458ebc3fb78547df8.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39558,7 +39605,7 @@ lexical_declaration 4
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f2b44686ab3414ea2afdc08f0fbc54c7a8d6ea378b1b297a1dc3227908fc18fb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f2b44686ab3414ea2afdc08f0fbc54c7a8d6ea378b1b297a1dc3227908fc18fb.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39639,7 +39686,7 @@ string 6
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2b70dbc861bfadf23b830457c4ef465d1244c23b8ef0794139c08513dc444041.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2b70dbc861bfadf23b830457c4ef465d1244c23b8ef0794139c08513dc444041.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39792,7 +39839,7 @@ import_specifier 1
 
 type_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fa9b51b9033fae2f7c050e9b3d1b8f1d9bd824f9c163adb7b678c5923018152a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fa9b51b9033fae2f7c050e9b3d1b8f1d9bd824f9c163adb7b678c5923018152a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39867,7 +39914,7 @@ parenthesized_expression 1
 
 binary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e360e8e2b24271935e4a0861fdf137619993d8527940be1fa7abd7317082ee5f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e360e8e2b24271935e4a0861fdf137619993d8527940be1fa7abd7317082ee5f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39933,7 +39980,7 @@ lexical_declaration 2
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.bf0cff437932cb1ba16ee1bc551b0a9ec2c9ce7a6af6f4a6d628b14b344fedcc.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bf0cff437932cb1ba16ee1bc551b0a9ec2c9ce7a6af6f4a6d628b14b344fedcc.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -40021,7 +40068,7 @@ return_statement 1
 
 parenthesized_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.88f2b9f6cd332bc12213be3934aca6b1325b50850c40abd88cd6dd345089fda1.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.88f2b9f6cd332bc12213be3934aca6b1325b50850c40abd88cd6dd345089fda1.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -40094,7 +40141,7 @@ arguments 4
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ddcb1b52b4b947c56ff132ab29539460ae289d56cae823df813c0da8b8cb4336.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ddcb1b52b4b947c56ff132ab29539460ae289d56cae823df813c0da8b8cb4336.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -40165,7 +40212,7 @@ function_expression 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a0de89cd32059e9d565d6bd20f20d719ce9ebf6c5d91aeef11e09c182e5e7dba.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a0de89cd32059e9d565d6bd20f20d719ce9ebf6c5d91aeef11e09c182e5e7dba.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -40236,7 +40283,7 @@ function_expression 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6fa5b43fb88eebdd5ffe7d19143d578ee9bbd511df3a04ecc4736a18b5d160cb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6fa5b43fb88eebdd5ffe7d19143d578ee9bbd511df3a04ecc4736a18b5d160cb.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -40344,7 +40391,7 @@ member_expression 1
 
 property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dd5a5c5ba86b52d6fcacca7a242da38d449283801fa53dbd717cafdd71582e9e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dd5a5c5ba86b52d6fcacca7a242da38d449283801fa53dbd717cafdd71582e9e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -40417,7 +40464,7 @@ arguments 4
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.110ffd8327e962847a59167fdbf0ff253fc12b66330f7153c6fe7dad56b58860.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.110ffd8327e962847a59167fdbf0ff253fc12b66330f7153c6fe7dad56b58860.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -40505,7 +40552,7 @@ lexical_declaration 6
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.13f4a4f641e73abd7c67701f45049ad9d5f6bc0e1e34b458bbf8c65e9b182164.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.13f4a4f641e73abd7c67701f45049ad9d5f6bc0e1e34b458bbf8c65e9b182164.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -40994,7 +41041,7 @@ literal_type 1
 
 number 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a1c508729c6ba78d2af491683ca7687c39d990019261ee5e7e6d22075ecd3ecc.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a1c508729c6ba78d2af491683ca7687c39d990019261ee5e7e6d22075ecd3ecc.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -41218,7 +41265,7 @@ expression_statement 1
 
 augmented_assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b244153be4a9943c2f08c5e10fa025ee5cc4a8e036497236e43dffcb8c47c75f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b244153be4a9943c2f08c5e10fa025ee5cc4a8e036497236e43dffcb8c47c75f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [transformers](#folder-coordination-tools-core-transformers)
 
@@ -41420,7 +41467,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.294a5dba2464778717a118d164c6283cbfa52c0991d4743c90b40183e1e2edb3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.294a5dba2464778717a118d164c6283cbfa52c0991d4743c90b40183e1e2edb3.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [transformers](#folder-coordination-tools-core-transformers)
 
@@ -41516,7 +41563,7 @@ template_substitution 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e38d073648a6103f0b2ecea50ada32defb9517f14910c409d93efd0a3b16bc2b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e38d073648a6103f0b2ecea50ada32defb9517f14910c409d93efd0a3b16bc2b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [transformers](#folder-coordination-tools-core-transformers)
 
@@ -41648,7 +41695,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6bab73ad744fa2c822386040d76c387369db61a32ea80cb060659eb47da93d98.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6bab73ad744fa2c822386040d76c387369db61a32ea80cb060659eb47da93d98.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [transformers](#folder-coordination-tools-core-transformers)
 
@@ -41794,7 +41841,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c176d1134b55f9756bad808efba018f91788855bee8962f32f0ee9bbf5fe9004.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c176d1134b55f9756bad808efba018f91788855bee8962f32f0ee9bbf5fe9004.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [transformers](#folder-coordination-tools-core-transformers)
 
@@ -41973,7 +42020,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.41e581fc36ed8f39a16401f2302e1e87637eadfb28c9249f19e7631e75429d39.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.41e581fc36ed8f39a16401f2302e1e87637eadfb28c9249f19e7631e75429d39.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [transformers](#folder-coordination-tools-core-transformers)
 
@@ -42117,7 +42164,7 @@ subscript_expression 1
 
 true 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e40cef19e1630411574158ef14822ea97df531cfb83113f9311d015609a3a885.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e40cef19e1630411574158ef14822ea97df531cfb83113f9311d015609a3a885.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -42580,7 +42627,7 @@ string 1
 
 string_fragment 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.719a016442ace3638af61c101b4bf84e62da3dd6d6fbac0d288ea2cb605a90b7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.719a016442ace3638af61c101b4bf84e62da3dd6d6fbac0d288ea2cb605a90b7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -42649,7 +42696,7 @@ type_identifier 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.99b18173b0cffb93c97ee5250063fca0866cac8e42edb9ead12d9519c63a7a26.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.99b18173b0cffb93c97ee5250063fca0866cac8e42edb9ead12d9519c63a7a26.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -42720,7 +42767,7 @@ interface_body 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.53c6510766a46667548b85fd5538bcb74d9a17de7c6b41069957d90d2f7b3149.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.53c6510766a46667548b85fd5538bcb74d9a17de7c6b41069957d90d2f7b3149.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -42796,7 +42843,7 @@ import_specifier 1
 
 string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.376baa7d153bae274cfea18f7210b2126793c95693d9f2b90591d56828118897.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.376baa7d153bae274cfea18f7210b2126793c95693d9f2b90591d56828118897.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -42866,7 +42913,7 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8cad1741e721d794eddb3a7f150579c5268db0d5dfab0c93707b92e247248add.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8cad1741e721d794eddb3a7f150579c5268db0d5dfab0c93707b92e247248add.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -42995,7 +43042,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f54855e95f70aef6fedcc866864b4e369c2079497e408186e57bdbe2e274a292.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f54855e95f70aef6fedcc866864b4e369c2079497e408186e57bdbe2e274a292.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43099,7 +43146,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.af1bedc0d851702d33737fc69785dd266216aa7ea9a160d02939ae9012168a77.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.af1bedc0d851702d33737fc69785dd266216aa7ea9a160d02939ae9012168a77.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43172,7 +43219,7 @@ program 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.87e58df0031bf177b0ff8819d4d759f535699409ee2fa15495e9d62d3d8296c7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.87e58df0031bf177b0ff8819d4d759f535699409ee2fa15495e9d62d3d8296c7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43241,7 +43288,7 @@ type_identifier 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.1adf78150cb44a2c3f48caa10440b6f22f70b270830cb4150ae07df79a1feafe.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1adf78150cb44a2c3f48caa10440b6f22f70b270830cb4150ae07df79a1feafe.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43322,7 +43369,7 @@ interface_body 5
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9d7ee42b8b72f7850771c83460daf2ab759f83768f8bc3b6b9e8e2cfbc60d07b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9d7ee42b8b72f7850771c83460daf2ab759f83768f8bc3b6b9e8e2cfbc60d07b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43398,7 +43445,7 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b9e459482a509eb7d03a0a8c6e93cfa9fdfb510dee3890511ef96536bd79ed29.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b9e459482a509eb7d03a0a8c6e93cfa9fdfb510dee3890511ef96536bd79ed29.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43485,7 +43532,7 @@ array_type 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b7c3c25dfd8960afd63f7f1970604ecfe7a37b013bdb425a7ffdc50f14c66fd8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b7c3c25dfd8960afd63f7f1970604ecfe7a37b013bdb425a7ffdc50f14c66fd8.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43554,7 +43601,7 @@ type_identifier 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.83ed4de16850214593d5da6c170ea135866848f3b6a70a2da6e4dfb2621330f7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.83ed4de16850214593d5da6c170ea135866848f3b6a70a2da6e4dfb2621330f7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43623,7 +43670,7 @@ type_identifier 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c1a5f32feae090685bd770a0627c831b65021ad7e0f5280ca5acb972198e02b0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c1a5f32feae090685bd770a0627c831b65021ad7e0f5280ca5acb972198e02b0.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43703,7 +43750,7 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9ca4599c08a6b09bb1d198ab9b65079fb57b26886c528cad49cf50cb4e9c2f5d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9ca4599c08a6b09bb1d198ab9b65079fb57b26886c528cad49cf50cb4e9c2f5d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43772,7 +43819,7 @@ type_identifier 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a9b6bceb54204591b2b5bdc2195fe36206ee4869fc545585b8f9e235b90589c1.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a9b6bceb54204591b2b5bdc2195fe36206ee4869fc545585b8f9e235b90589c1.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43868,7 +43915,7 @@ required_parameter 1
 
 identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f06e9f66549e0f4909a530a9f6a1b868e9631bc519954565017cab0952d0337e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f06e9f66549e0f4909a530a9f6a1b868e9631bc519954565017cab0952d0337e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -43949,7 +43996,7 @@ import_specifier 1
 
 identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4ee54ecafcff71094c6e044cb95dbdc14e7eb7056530ca10eb705d009649c1b9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4ee54ecafcff71094c6e044cb95dbdc14e7eb7056530ca10eb705d009649c1b9.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44030,7 +44077,7 @@ required_parameter 1
 
 identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.02dab5a64e284068ad527a41d57822e361414a0a30c74bf3dd412418d879623a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.02dab5a64e284068ad527a41d57822e361414a0a30c74bf3dd412418d879623a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44101,7 +44148,7 @@ interface_body 3
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.608a572bc5bfa67da8a75b31c87291d25c5a900e295d184ab099d7c13a5cecdb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.608a572bc5bfa67da8a75b31c87291d25c5a900e295d184ab099d7c13a5cecdb.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44170,7 +44217,7 @@ type_identifier 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8a555fa91132993783a10863dfef73579f75111760e9e765ce67ad62a9b319a7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8a555fa91132993783a10863dfef73579f75111760e9e765ce67ad62a9b319a7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44259,7 +44306,7 @@ formal_parameters 1
 
 required_parameter 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c6c79bac8eea6e036ee3690191cb15f0c8303404dcb63749f4d50bf5f2929c90.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c6c79bac8eea6e036ee3690191cb15f0c8303404dcb63749f4d50bf5f2929c90.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44331,7 +44378,7 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.1a9f1d458c6a71bf52388839109bfc037fac05b09f277ce730f65d45cc339536.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1a9f1d458c6a71bf52388839109bfc037fac05b09f277ce730f65d45cc339536.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44401,7 +44448,7 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9737f125d454999c2d7264610de1044b179bcd4e54061bb7f8295dbfb5d9c5dc.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9737f125d454999c2d7264610de1044b179bcd4e54061bb7f8295dbfb5d9c5dc.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44472,7 +44519,7 @@ interface_body 3
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4fe3f239a08e55c8f4554dbb82242f9174a49f0566c6e3cf2c00b10c23b50088.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4fe3f239a08e55c8f4554dbb82242f9174a49f0566c6e3cf2c00b10c23b50088.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44544,7 +44591,7 @@ literal_type 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c0ce42ef82a6436b2fdb35e9c2fd535d43940fb0fbd545b411196c5c72fa957b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c0ce42ef82a6436b2fdb35e9c2fd535d43940fb0fbd545b411196c5c72fa957b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44613,7 +44660,7 @@ type_identifier 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0ed35564e43a58f742a3f95686d2a3e38f6c1b4594d23dddd98bc08a2f3c8101.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0ed35564e43a58f742a3f95686d2a3e38f6c1b4594d23dddd98bc08a2f3c8101.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44684,7 +44731,7 @@ interface_body 1
 
 predefined_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2a9c5c925623086e41d0c32cb8c00e84db09bbfc36be058a7c1b38b6a2a7275f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2a9c5c925623086e41d0c32cb8c00e84db09bbfc36be058a7c1b38b6a2a7275f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44833,7 +44880,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8632ae3650d5ba0fdb7331a3dab825379c9cfe4c52797137a89a9ad62b64e46e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8632ae3650d5ba0fdb7331a3dab825379c9cfe4c52797137a89a9ad62b64e46e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44904,7 +44951,7 @@ import_specifier 1
 
 identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.735e98f48e2a4327709217e12fbbbac88cbd14df72caf33d3a1dd409eb2d9b8f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.735e98f48e2a4327709217e12fbbbac88cbd14df72caf33d3a1dd409eb2d9b8f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -44973,7 +45020,7 @@ type_identifier 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f7cc2e3b49180ec68a6c159f64418c22d3475583642476e805e4763d6eb57cf0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f7cc2e3b49180ec68a6c159f64418c22d3475583642476e805e4763d6eb57cf0.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -45158,7 +45205,7 @@ function_type 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6251797c89334af19652da54c34dfb5069c6a3fef027a3b71e3fd0e0c942ce5a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6251797c89334af19652da54c34dfb5069c6a3fef027a3b71e3fd0e0c942ce5a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -45259,7 +45306,7 @@ import_specifier 1
 
 identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e3ccc7a7ea2cc2f4c20113718e38c05dcc2d584509dbab1aae2832a23306f5b7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e3ccc7a7ea2cc2f4c20113718e38c05dcc2d584509dbab1aae2832a23306f5b7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -45335,7 +45382,7 @@ interface_body 4
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.7771b1df6d47cd91a089bf01c5aa7df53d13ebc0c29f89bd86f34abfa4e77984.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7771b1df6d47cd91a089bf01c5aa7df53d13ebc0c29f89bd86f34abfa4e77984.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -45430,7 +45477,7 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3d4c28aa2480dd337cd01d33b04c5d82d2aed4b6cd8f55549c0a14c667fd1663.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3d4c28aa2480dd337cd01d33b04c5d82d2aed4b6cd8f55549c0a14c667fd1663.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -45501,7 +45548,7 @@ interface_body 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4c577780c7e7ce3368ddcf4b40613df2e688d1fafeb1052bceaae471f9ec52c4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4c577780c7e7ce3368ddcf4b40613df2e688d1fafeb1052bceaae471f9ec52c4.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -45614,7 +45661,7 @@ program 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.784fdd595f286c93a7b8b36de86f54a931bba61e16b105ea2862890dd0f0a822.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.784fdd595f286c93a7b8b36de86f54a931bba61e16b105ea2862890dd0f0a822.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -45683,7 +45730,7 @@ type_identifier 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8c01d41106337c98877aa100481c6a60601ecfc29c20375d694564c5dd88b29e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8c01d41106337c98877aa100481c6a60601ecfc29c20375d694564c5dd88b29e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -45761,7 +45808,7 @@ program 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5f84eac2adca7b90072a5adf9ce1b2c50d91a05ff4c4011b70eca5ae06ba2205.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5f84eac2adca7b90072a5adf9ce1b2c50d91a05ff4c4011b70eca5ae06ba2205.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -45831,33 +45878,33 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d5e0614926dc72eb9e0f57f26a232f247da7b4ec87c98a44f53e0224808438b4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d5e0614926dc72eb9e0f57f26a232f247da7b4ec87c98a44f53e0224808438b4.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
 ## validators
 
-A **concern** on the **processing** layer holding **23** files, **2570** lines of code, **582** definitions and **232** call edges.
+A **concern** on the **processing** layer holding **23** files, **2555** lines of code, **583** definitions and **236** call edges.
 
 ### Stats
 
 Files 23
 
-Lines of code 2570
+Lines of code 2555
 
 Blank lines 436
 
-Bytes 106475
+Bytes 105024
 
-Definitions 582
+Definitions 583
 
 Exported 212
 
 Callable 217
 
-Call edges 232
+Call edges 236
 
-isolated flow 398
+isolated flow 399
 
 relay flow 81
 
@@ -45867,7 +45914,7 @@ entry flow 46
 
 Findings no anomalies
 
-the folder's walk 9455 steps
+the folder's walk 9485 steps
 
 ### Files
 
@@ -45975,9 +46022,9 @@ the folder's walk 9455 steps
 - Subject: gate
 - Concern: validator
 - Layer: processing
-- 186 lines of code
-- 27 definitions
-- 15 call edges
+- 171 lines of code
+- 28 definitions
+- 19 call edges
 
 [governance.validator.ts](#file-coordination-tools-core-validators-governance-validator-ts)
 
@@ -46198,7 +46245,7 @@ program 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.377b8988b79524ec539ee0e3e81747976ab6584f0376d204a6733239e64d86eb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.377b8988b79524ec539ee0e3e81747976ab6584f0376d204a6733239e64d86eb.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -46361,7 +46408,7 @@ for_statement 1
 
 assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dd4fe2513109412f332330dfa2e02c931d9d64b3ca1c398878ad35d46513fbea.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dd4fe2513109412f332330dfa2e02c931d9d64b3ca1c398878ad35d46513fbea.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -46573,7 +46620,7 @@ shorthand_property_identifier 1
 
 tuple_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.aa9c795ce6035fc382e7e72264c4503c22a2e30bd67a9fccc879522ccd1bebd8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.aa9c795ce6035fc382e7e72264c4503c22a2e30bd67a9fccc879522ccd1bebd8.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -46740,7 +46787,7 @@ spread_element 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6b74af92880d6fea59ff7c4cbb7cb33cd8240c4f9f99ca1e9810ae5217f0d21f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6b74af92880d6fea59ff7c4cbb7cb33cd8240c4f9f99ca1e9810ae5217f0d21f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -46964,7 +47011,7 @@ program 1
 
 true 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d02640ed11e3a52d308165c3c0b784d4b8abe43cbd4a0cf11c432ce96082f393.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d02640ed11e3a52d308165c3c0b784d4b8abe43cbd4a0cf11c432ce96082f393.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -47112,7 +47159,7 @@ new_expression 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a9b749bceff523f460b68c8e3f548889fa96db22b941c570cccb0a6ca786c1b3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a9b749bceff523f460b68c8e3f548889fa96db22b941c570cccb0a6ca786c1b3.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -47392,7 +47439,7 @@ type_alias_declaration 1
 
 true 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.54c9e913dba833dc97f7c6a437f6afefc08e10e62bb1a662ec73a5d0e394ea66.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.54c9e913dba833dc97f7c6a437f6afefc08e10e62bb1a662ec73a5d0e394ea66.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -47589,7 +47636,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.eed0a32a0ad17d77f303fedc8cc2203b2aba9e765b0cddcb8b62fb099632c081.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.eed0a32a0ad17d77f303fedc8cc2203b2aba9e765b0cddcb8b62fb099632c081.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -47841,7 +47888,7 @@ type_predicate 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0b60922ba10f5c4948a8f191390ed68185d1c7cd399a6bf707e08757f2c8d8a4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0b60922ba10f5c4948a8f191390ed68185d1c7cd399a6bf707e08757f2c8d8a4.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -47988,7 +48035,7 @@ assignment_expression 1
 
 generic_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.86d03bf1cb78a06c28cd50e2a11069cb43ea58ec3cb97510d16834c8e3fd1a62.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.86d03bf1cb78a06c28cd50e2a11069cb43ea58ec3cb97510d16834c8e3fd1a62.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -48223,7 +48270,7 @@ new_expression 1
 
 for_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6a8d77bd2c3b1fa8c29cd2ffc4be83fb9d08338f87117a10815393ab5046c9c1.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6a8d77bd2c3b1fa8c29cd2ffc4be83fb9d08338f87117a10815393ab5046c9c1.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -48237,21 +48284,21 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 186
+Lines of code 171
 
 Blank lines 20
 
-Bytes 7861
+Bytes 6410
 
-Definitions 27
+Definitions 28
 
 Exported 5
 
 Callable 12
 
-Call edges 15
+Call edges 19
 
-isolated flow 17
+isolated flow 18
 
 relay flow 6
 
@@ -48261,161 +48308,166 @@ entry flow 1
 
 Findings no anomalies
 
-pathsOf:84
-**leaf** · `in 4` · `out 0`
-calls: none
-called by: [healOnlyOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [provenOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [provenOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [sampledFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
-
-healingOutcome:33
-**relay** · `in 2` · `out 1`
-calls: [healerThrew](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts)
+healingOutcome:45
+**relay** · `in 2` · `out 3`
+calls: [healedNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [healerThrew](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [healSurvived](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts)
 called by: [healing](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [healOnlyOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 
-sampledOutcome:172
+pathsOf:82
+**leaf** · `in 2` · `out 0`
+calls: none
+called by: [healOnlyOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [sampledFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+
+sampledFailure:107
+**relay** · `in 1` · `out 4`
+calls: [cleanNoisy](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [ruleThrew](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [violatingSilent](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [pathsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [sampledOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+
+sampledOutcome:157
 **relay** · `in 1` · `out 4`
 calls: [astrayOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [healing](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [provenOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [sampledFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 called by: [judge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 
-healOnlyOutcome:94
-**relay** · `in 1` · `out 2`
-calls: [healingOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [pathsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+healOnlyOutcome:92
+**relay** · `in 1` · `out 3`
+calls: [healOnlyProven](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [healingOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [pathsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 called by: [judge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 
-sampledFailure:112
-**relay** · `in 1` · `out 2`
-calls: [ruleThrew](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [pathsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+astrayOutcome:139
+**relay** · `in 1` · `out 1`
+calls: [judgementAstray](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts)
 called by: [sampledOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 
-provenOutcome:158
-**relay** · `in 1` · `out 2`
-calls: [pathsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [pathsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
-called by: [sampledOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
-
-healing:180
+healing:165
 **relay** · `in 1` · `out 1`
 calls: [healingOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 called by: [sampledOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 
-exemptOutcome:88
+exemptOutcome:86
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [judge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 
-astrayOutcome:144
+provenOutcome:146
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [sampledOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 
-judge:191
+judge:176
 **entry** · `in 0` · `out 3`
 calls: [exemptOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [healOnlyOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [sampledOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
 called by: none
 
-unsuppliedReads:9
+unsuppliedReads:21
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-supplied:22
+supplied:34
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-tree:39
+tree:51
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-declared:40
+declared:52
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-paths:41
+paths:53
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-first:44
+first:56
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-second:56
+second:61
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-wanted:57
+wanted:62
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-left:58
+left:63
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-misdirected:78
+misdirected:76
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-error:118
+error:113
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-[first]: 132
+[first]: 125
 
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-astray:145
+astray:140
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-healed:159
+healed:147
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-fired:178
+proven:148
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-clean:179
+fired:163
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-sampled:197
+clean:164
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 600 steps
+sampled:182
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 630 steps
 
 ### Syntax kinds
 
-identifier 253
+identifier 268
 
 property_identifier 115
 
 member_expression 82
 
-string_fragment 60
-
-binary_expression 57
+binary_expression 46
 
 type_annotation 44
 
-arguments 39
+arguments 44
 
-call_expression 38
+call_expression 43
+
+required_parameter 37
 
 ### Once only
 
@@ -48431,7 +48483,7 @@ try_statement 1
 
 false 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5483ff81815cc95419b272e191375b4df179fdd247761161ba288186415964b3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2f5e197e1691ca9e166152ef09032e8f4b629f2bb7220398a9cede815c950f4a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -48718,7 +48770,7 @@ null 1
 
 spread_element 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.babb7d7bb8956b6e5301437c0213d853251f09962d99df9206ff55f9776d83fe.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.babb7d7bb8956b6e5301437c0213d853251f09962d99df9206ff55f9776d83fe.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -48898,7 +48950,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9e10776686d003d9f47641fecf1c7b13f34407e656630ac0c416dbf483685186.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9e10776686d003d9f47641fecf1c7b13f34407e656630ac0c416dbf483685186.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -49063,7 +49115,7 @@ unary_expression 1
 
 for_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.91d553df8293a17b6bd752c8d54e7997a0083d0800ed56f87a66d23d49fb35b7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.91d553df8293a17b6bd752c8d54e7997a0083d0800ed56f87a66d23d49fb35b7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -49254,7 +49306,7 @@ type_predicate 1
 
 function_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fed022f1e176a05b2de320eda76114fbf2d1258d046e361e7aaa36349fc3688f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fed022f1e176a05b2de320eda76114fbf2d1258d046e361e7aaa36349fc3688f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -49407,7 +49459,7 @@ new_expression 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.44c23273d885764436c4859b57ab956b4cd8a6f921fa6b55286120fb6683dbd2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.44c23273d885764436c4859b57ab956b4cd8a6f921fa6b55286120fb6683dbd2.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -49552,7 +49604,7 @@ pair 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b48fae0c763be2772bb07d4c4b5bb61fc1692fc32041f0f14b006ed6d75d5e9c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b48fae0c763be2772bb07d4c4b5bb61fc1692fc32041f0f14b006ed6d75d5e9c.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -49648,7 +49700,7 @@ import_specifier 1
 
 template_string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4f8eb8b39021ee2f6d4ec1de610a863b32ed2e8044c471f5325d8a05cdadba39.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4f8eb8b39021ee2f6d4ec1de610a863b32ed2e8044c471f5325d8a05cdadba39.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -49930,7 +49982,7 @@ type_alias_declaration 1
 
 object_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a5e726c449bdd6b9f810a95e7599b80e6b3dbf3adcb34dd0fec43b21ec8d6a03.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a5e726c449bdd6b9f810a95e7599b80e6b3dbf3adcb34dd0fec43b21ec8d6a03.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -50330,7 +50382,7 @@ while_statement 1
 
 augmented_assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.72ec0e0c98ec4a0019479ee86f2626804ea61abdfff6e5c5e1958a84759beda0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.72ec0e0c98ec4a0019479ee86f2626804ea61abdfff6e5c5e1958a84759beda0.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -50477,7 +50529,7 @@ false 1
 
 true 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e3abecdb98ad0b0ce5f13e0a879b4b12e2f6db9fc74d6863ff274c415336c004.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e3abecdb98ad0b0ce5f13e0a879b4b12e2f6db9fc74d6863ff274c415336c004.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -50592,7 +50644,7 @@ literal_type 1
 
 undefined 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.170bd196946f618a36bcfb68b8fa45a747ff2114ec651e69d8f2591e99fbacd4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.170bd196946f618a36bcfb68b8fa45a747ff2114ec651e69d8f2591e99fbacd4.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -50746,7 +50798,7 @@ binary_expression 1
 
 expression_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.7244eff7ce8963f34c4a8e392da2a31675b69a2664876883368fc512498a2d21.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7244eff7ce8963f34c4a8e392da2a31675b69a2664876883368fc512498a2d21.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [writers](#folder-coordination-tools-core-writers)
 
@@ -50854,7 +50906,7 @@ arrow_function 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.25a7ea8140431af0b860bbb75a9b919a8e8e09097f7bea17c225f9ea4033bf8f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.25a7ea8140431af0b860bbb75a9b919a8e8e09097f7bea17c225f9ea4033bf8f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools)
 
@@ -51261,7 +51313,7 @@ required_parameter 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.06365ca041ec501cc605489b02510890478152d60944949abd461ea034206a51.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.06365ca041ec501cc605489b02510890478152d60944949abd461ea034206a51.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -51411,7 +51463,7 @@ escape_sequence 1
 
 else_clause 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e6b402d11908c05cc5bf43fa57eed59629c89dc12724f000da6305f30109bf0f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e6b402d11908c05cc5bf43fa57eed59629c89dc12724f000da6305f30109bf0f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -51663,7 +51715,7 @@ else_clause 1
 
 assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0c20be53e0d2e8333673a2331168c39f9241284d1199cd5001e02c2660bfe8d7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0c20be53e0d2e8333673a2331168c39f9241284d1199cd5001e02c2660bfe8d7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -51845,7 +51897,7 @@ method_definition 1
 
 false 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3c0e8126badbb7d4bb61dd5556374798c9c224baf7146d39a07901f0acff2db0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3c0e8126badbb7d4bb61dd5556374798c9c224baf7146d39a07901f0acff2db0.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -52025,7 +52077,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2e32ddb0cfba501b225079dd9447722039b006fdb02922d372cb13d8f4009c2d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2e32ddb0cfba501b225079dd9447722039b006fdb02922d372cb13d8f4009c2d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -52118,7 +52170,7 @@ subscript_expression 1
 
 return_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8f64f9dbd08e77a58f29d45b57b42b3e84a8f5f3a34e10916e27953ad3b058eb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8f64f9dbd08e77a58f29d45b57b42b3e84a8f5f3a34e10916e27953ad3b058eb.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -52345,7 +52397,7 @@ tuple_type 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.135995a6a9669e877ebd1236f96638078551587ef137b95ec77900301cb1af69.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.135995a6a9669e877ebd1236f96638078551587ef137b95ec77900301cb1af69.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -52475,7 +52527,7 @@ method_definition 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.218343cc389b8ac5bee08e0619b77ea8631c54a4658dd5af3aca79084ef92cdf.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.218343cc389b8ac5bee08e0619b77ea8631c54a4658dd5af3aca79084ef92cdf.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -52666,7 +52718,7 @@ method_definition 1
 
 if_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9828922dfff89b91b4ec709f8ef6356ec92b2fb1cf34bdf71f1df87f9d2104f3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9828922dfff89b91b4ec709f8ef6356ec92b2fb1cf34bdf71f1df87f9d2104f3.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -52777,7 +52829,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.7ecb13b483ff02dbed81ef9747b9a75feb5552a214b76b0b9f4ed88bc8368fa6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7ecb13b483ff02dbed81ef9747b9a75feb5552a214b76b0b9f4ed88bc8368fa6.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -52962,7 +53014,7 @@ expression_statement 1
 
 assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e6faed232e413503d2b5b9e1d53a690281f9c21a45c7fa37722d30802e3bb7a3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e6faed232e413503d2b5b9e1d53a690281f9c21a45c7fa37722d30802e3bb7a3.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -53145,7 +53197,7 @@ tuple_type 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ece101a9fe88413202be3fe9b0c851b25055193e1a95057260179b8bba77e0ed.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ece101a9fe88413202be3fe9b0c851b25055193e1a95057260179b8bba77e0ed.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -53362,7 +53414,7 @@ literal_type 1
 
 while_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0581e95d75c26487df015f286f044d9c634661ee69dd732789ba7654b7b78a4a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0581e95d75c26487df015f286f044d9c634661ee69dd732789ba7654b7b78a4a.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -53465,7 +53517,7 @@ method_definition 1
 
 number 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ab2f0ae5deef7673a60bf3e5c0052503ee3676d00a63d5dd401668561ff4393b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ab2f0ae5deef7673a60bf3e5c0052503ee3676d00a63d5dd401668561ff4393b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -53643,7 +53695,7 @@ optional_chain 1
 
 function_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e2de14f92ce28fff52df4a3bdfc68d0137636f7126d2aaafd4241dc423d6c197.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e2de14f92ce28fff52df4a3bdfc68d0137636f7126d2aaafd4241dc423d6c197.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -53781,7 +53833,7 @@ binary_expression 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.adc45aad2195cbcb0b40101697ca58f732edda7e71adace00d72b9eb40d11b9b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.adc45aad2195cbcb0b40101697ca58f732edda7e71adace00d72b9eb40d11b9b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -53956,7 +54008,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.06d50bb2440422ff6576863926335673679ada015484be3a868d77061bc12c88.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.06d50bb2440422ff6576863926335673679ada015484be3a868d77061bc12c88.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -54081,7 +54133,7 @@ template_substitution 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e2257ab3d4c1d57581acf544a31d893aed563572d2e1ad665f64aeaaa738fecf.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e2257ab3d4c1d57581acf544a31d893aed563572d2e1ad665f64aeaaa738fecf.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -54231,7 +54283,7 @@ undefined 1
 
 if_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dd3bba7d461765bf04593d83a8dc6f6b53bf7f0a09c1bca0d66d1de09a86d09e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dd3bba7d461765bf04593d83a8dc6f6b53bf7f0a09c1bca0d66d1de09a86d09e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -54486,7 +54538,7 @@ export_statement 1
 
 method_definition 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2ed815daf2d7fdc7b46bd246e85d8b871474ea8dc184fa1941e5ff4c480546a0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2ed815daf2d7fdc7b46bd246e85d8b871474ea8dc184fa1941e5ff4c480546a0.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -54596,7 +54648,7 @@ template_string 1
 
 template_substitution 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.07b37b899060c42e7126b8278528fcb45093309230eb9ea34e1494252fbb7d3d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.07b37b899060c42e7126b8278528fcb45093309230eb9ea34e1494252fbb7d3d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -54723,7 +54775,7 @@ export_statement 1
 
 method_definition 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.56d1d73b0457bf191d60854e56662f10a059efc0a07c87db57cd9b781a3e6ce9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.56d1d73b0457bf191d60854e56662f10a059efc0a07c87db57cd9b781a3e6ce9.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -54883,7 +54935,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a342f0d093b026a1f7aabf49d8bebab1348ba7f5ea93418c13711013d735f0f8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a342f0d093b026a1f7aabf49d8bebab1348ba7f5ea93418c13711013d735f0f8.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -55054,7 +55106,7 @@ subscript_expression 1
 
 parenthesized_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ae8d2e269607a071d076b6c8c145cf6cfb199cb20012d12dba0c10ccd616706d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ae8d2e269607a071d076b6c8c145cf6cfb199cb20012d12dba0c10ccd616706d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -55251,7 +55303,7 @@ new_expression 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ed9ea714255149b1c0c6ad8162db224ed96f4cf7a95715deb0e4807cef2c2a23.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ed9ea714255149b1c0c6ad8162db224ed96f4cf7a95715deb0e4807cef2c2a23.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -55553,7 +55605,7 @@ augmented_assignment_expression 1
 
 while_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.94e4336fffd813b811d4eda5a32103bc2803a797e8563fa54c4a035422bc4b9c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.94e4336fffd813b811d4eda5a32103bc2803a797e8563fa54c4a035422bc4b9c.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -55759,7 +55811,7 @@ continue_statement 1
 
 expression_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d9836aff694701e86042e3ecaab070520f2b02be7d26cb594e4ed08c371a8bd2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d9836aff694701e86042e3ecaab070520f2b02be7d26cb594e4ed08c371a8bd2.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -55884,7 +55936,7 @@ array_type 1
 
 if_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6552c6a357591c87da7836c76d507bf4ff7b4a17688496fb61b829d7ce8e1389.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6552c6a357591c87da7836c76d507bf4ff7b4a17688496fb61b829d7ce8e1389.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -55990,7 +56042,7 @@ number 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2b8b1e0e2c570ef3db4246e94a2fa25ed132fdfd099047c43f2575b147221786.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2b8b1e0e2c570ef3db4246e94a2fa25ed132fdfd099047c43f2575b147221786.generated.txt)
 
 ---
 

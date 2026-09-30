@@ -1,6 +1,6 @@
 # Governance tree — Anatomy — Bane's Lab
 
-> A member holding 221 files, 19794 lines of code, 3527 definitions and 1401 call edges.
+> A member holding 225 files, 20172 lines of code, 3630 definitions and 1416 call edges.
 
 Canonical: https://banes-lab.com/anatomy/governance
 
@@ -30,6 +30,7 @@ Source trees, walks and definitions
 - [literal.analyzer.ts](#file-governance-codemods-analyzers-literal-analyzer-ts)
 - [location.analyzer.ts](#file-governance-codemods-analyzers-location-analyzer-ts)
 - [reference.analyzer.ts](#file-governance-codemods-analyzers-reference-analyzer-ts)
+- [sink.analyzer.ts](#file-governance-codemods-analyzers-sink-analyzer-ts)
 - [specifier.analyzer.ts](#file-governance-codemods-analyzers-specifier-analyzer-ts)
 - [specifier.target.analyzer.ts](#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 - [vocabulary.analyzer.ts](#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
@@ -42,6 +43,7 @@ Source trees, walks and definitions
 - [increment.entrypoint.ts](#file-governance-codemods-entrypoints-increment-entrypoint-ts)
 - [literal.entrypoint.ts](#file-governance-codemods-entrypoints-literal-entrypoint-ts)
 - [location.entrypoint.ts](#file-governance-codemods-entrypoints-location-entrypoint-ts)
+- [sink.entrypoint.ts](#file-governance-codemods-entrypoints-sink-entrypoint-ts)
 - [specifier.entrypoint.ts](#file-governance-codemods-entrypoints-specifier-entrypoint-ts)
 - [specifier.target.entrypoint.ts](#file-governance-codemods-entrypoints-specifier-target-entrypoint-ts)
 - [vocabulary.entrypoint.ts](#file-governance-codemods-entrypoints-vocabulary-entrypoint-ts)
@@ -221,9 +223,12 @@ Source trees, walks and definitions
 - [punctuation.manifest.ts](#file-governance-shared-manifests-punctuation-manifest-ts)
 - [sentence.manifest.ts](#file-governance-shared-manifests-sentence-manifest-ts)
 - [taxonomy.manifest.ts](#file-governance-shared-manifests-taxonomy-manifest-ts)
+- [taxonomy.root.manifest.ts](#file-governance-shared-manifests-taxonomy-root-manifest-ts)
 - [verb.manifest.ts](#file-governance-shared-manifests-verb-manifest-ts)
 - [vocabulary.manifest.ts](#file-governance-shared-manifests-vocabulary-manifest-ts)
 - [writing.canon.manifest.ts](#file-governance-shared-manifests-writing-canon-manifest-ts)
+- [writing.card.manifest.ts](#file-governance-shared-manifests-writing-card-manifest-ts)
+- [writing.composition.manifest.ts](#file-governance-shared-manifests-writing-composition-manifest-ts)
 - [writing.document.manifest.ts](#file-governance-shared-manifests-writing-document-manifest-ts)
 - [writing.identifier.manifest.ts](#file-governance-shared-manifests-writing-identifier-manifest-ts)
 - [writing.note.manifest.ts](#file-governance-shared-manifests-writing-note-manifest-ts)
@@ -247,7 +252,6 @@ Source trees, walks and definitions
 - [predicates](#folder-governance-shared-predicates)
 
 - [location.predicate.ts](#file-governance-shared-predicates-location-predicate-ts)
-- [text.predicate.ts](#file-governance-shared-predicates-text-predicate-ts)
 - [registries](#folder-governance-shared-registries)
 
 - [location.registry.ts](#file-governance-shared-registries-location-registry-ts)
@@ -300,55 +304,55 @@ Source trees, walks and definitions
 
 ## root
 
-A **member** holding **221** files, **19794** lines of code, **3527** definitions and **1401** call edges.
+A **member** holding **225** files, **20172** lines of code, **3630** definitions and **1416** call edges.
 
 ### Stats
 
-Files 221
+Files 225
 
-Lines of code 19794
+Lines of code 20172
 
-Blank lines 1825
+Blank lines 1864
 
-Bytes 859329
+Bytes 875509
 
-Definitions 3527
+Definitions 3630
 
-Exported 1374
+Exported 1394
 
-Callable 1279
+Callable 1307
 
-Call edges 1401
+Call edges 1416
 
-isolated flow 2499
+isolated flow 2583
 
-entry flow 381
+entry flow 390
 
-leaf flow 347
+leaf flow 351
 
-relay flow 300
+relay flow 306
 
 Findings no anomalies
 
-the folder's walk 280 steps
+the folder's walk 286 steps
 
 ### Folders
 
 [codemods](#folder-governance-codemods)
 
-A **container** holding **35** files, **2837** lines of code, **624** definitions and **187** call edges.
+A **container** holding **37** files, **3096** lines of code, **707** definitions and **199** call edges.
 
 [rules](#folder-governance-rules)
 
-A **container** holding **79** files, **7360** lines of code, **1498** definitions and **750** call edges.
+A **container** holding **79** files, **7367** lines of code, **1500** definitions and **751** call edges.
 
 [shared](#folder-governance-shared)
 
-A **container** holding **87** files, **8102** lines of code, **1299** definitions and **464** call edges.
+A **container** holding **89** files, **8199** lines of code, **1315** definitions and **466** call edges.
 
 [types](#folder-governance-types)
 
-A **container** holding **14** files, **572** lines of code, **105** definitions and **0** call edges.
+A **container** holding **14** files, **589** lines of code, **107** definitions and **0** call edges.
 
 ### Files
 
@@ -362,7 +366,7 @@ A **container** holding **14** files, **572** lines of code, **105** definitions
 [govlab.config.ts](#file-governance-govlab-config-ts)
 
 - outside the naming grammar
-- 499 lines of code
+- 502 lines of code
 - 1 definitions
 - 0 call edges
 
@@ -378,7 +382,7 @@ A **container** holding **14** files, **572** lines of code, **105** definitions
 - outside the naming grammar
 - generated on build
 - boundary document
-- 251 lines of code
+- 246 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -425,7 +429,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9272c94b4ffb9f7f3436fb4eecaf494a033c3f36d81610e75f6dafc31b6e9b62.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9272c94b4ffb9f7f3436fb4eecaf494a033c3f36d81610e75f6dafc31b6e9b62.generated.txt)
 
 [root](#folder-governance)
 
@@ -437,11 +441,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 499
+Lines of code 502
 
 Blank lines 7
 
-Bytes 20626
+Bytes 20891
 
 Definitions 1
 
@@ -460,13 +464,13 @@ TOOL_RUNNERS:7
 calls: none
 called by: none
 
-the file's walk 280 steps
+the file's walk 286 steps
 
 ### Syntax kinds
 
-string_fragment 600
+string_fragment 606
 
-string 557
+string 560
 
 pair 339
 
@@ -476,7 +480,7 @@ array 76
 
 object 67
 
-identifier 47
+identifier 50
 
 true 45
 
@@ -494,7 +498,7 @@ binary_expression 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6a32f948446953f1bf51e29d2533e16085024e09c1e22689cf31330839579970.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bf86f1121f385ca296c2d011119e90801598f64009b2dc56ddf9e29f2ab5e5cb.generated.txt)
 
 [root](#folder-governance)
 
@@ -524,7 +528,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f09c3730b514fc67506606497ad83cecd37b70189daa451cc82196b048f192de.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f09c3730b514fc67506606497ad83cecd37b70189daa451cc82196b048f192de.generated.txt)
 
 [root](#folder-governance)
 
@@ -538,11 +542,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 251
+Lines of code 246
 
 Blank lines 55
 
-Bytes 15277
+Bytes 15278
 
 Definitions 0
 
@@ -572,14 +576,11 @@ spine:1
 **spine** · document has no --- frontmatter header
 
 bare-path:33
-**conventions** · path in prose must be a code span — expected: `_generated.module-info/mermaid-charts.generated.md`
+**conventions** · path in prose must be a code span — expected: `_code.info.generated/mermaid-charts.generated.md`
 
-broken-path:33
-**broken** · "./_generated.module-info/mermaid-charts.generated.md" does not exist
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.5d5f6290f308ffd456c8a4cb59ce4fc33f7b314a6b6075ba7386637809c3b677.generated.txt)
 
-The source is served as text at [the document](https://banes-lab.com/assets/source/generated/source.ca131e995d6b8c14d58754eed3318119d81605bd82b3495da8e8e9fc6b5fa839.generated.txt)
-
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ca131e995d6b8c14d58754eed3318119d81605bd82b3495da8e8e9fc6b5fa839.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5d5f6290f308ffd456c8a4cb59ce4fc33f7b314a6b6075ba7386637809c3b677.generated.txt)
 
 [root](#folder-governance)
 
@@ -609,7 +610,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f930efe17c65e891ffd5098b8eb039d6cb7e5f81932a73eb3289f71042318770.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f930efe17c65e891ffd5098b8eb039d6cb7e5f81932a73eb3289f71042318770.generated.txt)
 
 [root](#folder-governance)
 
@@ -640,39 +641,39 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.00151b1910aba049ec2b7f4abec0275996b93d456b095cf573e2d1fbfad87396.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.00151b1910aba049ec2b7f4abec0275996b93d456b095cf573e2d1fbfad87396.generated.txt)
 
 [root](#folder-governance)
 
 ## codemods
 
-A **container** holding **35** files, **2837** lines of code, **624** definitions and **187** call edges.
+A **container** holding **37** files, **3096** lines of code, **707** definitions and **199** call edges.
 
 ### Stats
 
-Files 35
+Files 37
 
-Lines of code 2837
+Lines of code 3096
 
-Blank lines 319
+Blank lines 345
 
-Bytes 119285
+Bytes 130916
 
-Definitions 624
+Definitions 707
 
-Exported 157
+Exported 166
 
-Callable 237
+Callable 260
 
-Call edges 187
+Call edges 199
 
-isolated flow 456
+isolated flow 524
 
-leaf flow 74
+leaf flow 80
 
-entry flow 50
+entry flow 57
 
-relay flow 44
+relay flow 46
 
 Findings no anomalies
 
@@ -680,11 +681,11 @@ Findings no anomalies
 
 [analyzers](#folder-governance-codemods-analyzers)
 
-A **concern** on the **processing** layer holding **14** files, **1659** lines of code, **385** definitions and **138** call edges.
+A **concern** on the **processing** layer holding **15** files, **1838** lines of code, **439** definitions and **148** call edges.
 
 [entrypoints](#folder-governance-codemods-entrypoints)
 
-A **concern** on the **runtime** layer holding **10** files, **534** lines of code, **94** definitions and **8** call edges.
+A **concern** on the **runtime** layer holding **11** files, **614** lines of code, **123** definitions and **10** call edges.
 
 [predicates](#folder-governance-codemods-predicates)
 
@@ -706,37 +707,37 @@ A **concern** on the **processing** layer holding **3** files, **102** lines of 
 
 ## analyzers
 
-A **concern** on the **processing** layer holding **14** files, **1659** lines of code, **385** definitions and **138** call edges.
+A **concern** on the **processing** layer holding **15** files, **1838** lines of code, **439** definitions and **148** call edges.
 
 ### Stats
 
-Files 14
+Files 15
 
-Lines of code 1659
+Lines of code 1838
 
-Blank lines 169
+Blank lines 186
 
-Bytes 67263
+Bytes 74988
 
-Definitions 385
+Definitions 439
 
-Exported 70
+Exported 79
 
-Callable 151
+Callable 168
 
-Call edges 138
+Call edges 148
 
-isolated flow 273
+isolated flow 315
 
-leaf flow 44
+leaf flow 49
 
-entry flow 41
+entry flow 46
 
-relay flow 27
+relay flow 29
 
 Findings no anomalies
 
-the folder's walk 7327 steps
+the folder's walk 8165 steps
 
 ### Files
 
@@ -819,8 +820,8 @@ the folder's walk 7327 steps
 - Subject: location
 - Concern: analyzer
 - Layer: processing
-- 180 lines of code
-- 42 definitions
+- 181 lines of code
+- 43 definitions
 - 14 call edges
 
 [reference.analyzer.ts](#file-governance-codemods-analyzers-reference-analyzer-ts)
@@ -831,6 +832,15 @@ the folder's walk 7327 steps
 - 89 lines of code
 - 25 definitions
 - 6 call edges
+
+[sink.analyzer.ts](#file-governance-codemods-analyzers-sink-analyzer-ts)
+
+- Subject: sink
+- Concern: analyzer
+- Layer: processing
+- 170 lines of code
+- 53 definitions
+- 10 call edges
 
 [specifier.analyzer.ts](#file-governance-codemods-analyzers-specifier-analyzer-ts)
 
@@ -847,7 +857,7 @@ the folder's walk 7327 steps
 - Concern: analyzer
 - Variant: target
 - Layer: processing
-- 99 lines of code
+- 107 lines of code
 - 26 definitions
 - 11 call edges
 
@@ -1040,7 +1050,7 @@ readonly_type 1
 
 array_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.71993e9ab6950ffbec79ff5a8cce8733495da5a4ad404db06ce2f04be9396ccc.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.71993e9ab6950ffbec79ff5a8cce8733495da5a4ad404db06ce2f04be9396ccc.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -1206,7 +1216,7 @@ number 1
 
 array_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dd359b79ca3fff664f2843807a8adcc98e5483a5e3824581a389deb002c33b7c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dd359b79ca3fff664f2843807a8adcc98e5483a5e3824581a389deb002c33b7c.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -1366,7 +1376,7 @@ literal_type 1
 
 optional_chain 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.87ad3980cf68564e06d420d2a0dc2dc92a3aa00a19f36efad49b708dd2eca96f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.87ad3980cf68564e06d420d2a0dc2dc92a3aa00a19f36efad49b708dd2eca96f.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -1589,7 +1599,7 @@ parenthesized_type 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f97ffcffc13029efcf274623b78e99002054d4951c2d9068c1052c88e19690a3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f97ffcffc13029efcf274623b78e99002054d4951c2d9068c1052c88e19690a3.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -1792,7 +1802,7 @@ spread_element 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5d7c7e9a2e042a8ab3ad54caa5e33601a7601f3cf03ffe7c3848cb898a0314dc.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5d7c7e9a2e042a8ab3ad54caa5e33601a7601f3cf03ffe7c3848cb898a0314dc.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -2044,7 +2054,7 @@ object_type 1
 
 template_string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2ad23fa6c2317e9586db648cc16d67b7f3494cabe2ff39d3b039467ee039e59f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2ad23fa6c2317e9586db648cc16d67b7f3494cabe2ff39d3b039467ee039e59f.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -2176,7 +2186,7 @@ type_alias_declaration 1
 
 type_predicate_annotation 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.267f263cd353f548fdb0e60e1071cd41f0af2a51ca612d3ff1f4bda338f6e887.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.267f263cd353f548fdb0e60e1071cd41f0af2a51ca612d3ff1f4bda338f6e887.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -2323,7 +2333,7 @@ null 1
 
 template_string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.bee0d682b21bfc06d488939c44afbd4c2ead13c5ce5ae0456decbdcbc641e24f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bee0d682b21bfc06d488939c44afbd4c2ead13c5ce5ae0456decbdcbc641e24f.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -2337,13 +2347,13 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 180
+Lines of code 181
 
 Blank lines 18
 
-Bytes 7021
+Bytes 7077
 
-Definitions 42
+Definitions 43
 
 Exported 4
 
@@ -2351,7 +2361,7 @@ Callable 16
 
 Call edges 14
 
-isolated flow 31
+isolated flow 32
 
 entry flow 4
 
@@ -2361,57 +2371,57 @@ relay flow 3
 
 Findings no anomalies
 
-isPathName:69
+isPathName:70
 **leaf** · `in 2` · `out 0`
 calls: none
 called by: [usedAsPath](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [usedAsPath](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 
-calleeOf:74
+calleeOf:75
 **leaf** · `in 2` · `out 0`
 calls: none
 called by: [usedAsPath](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [viaSsot](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 
-findingFor:130
+findingFor:131
 **relay** · `in 1` · `out 3`
 calls: [viaSsot](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
 called by: [findingsInSource](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 
-viaSsot:125
+viaSsot:126
 **relay** · `in 1` · `out 1`
 calls: [calleeOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 called by: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 
-stringLiterals:159
+stringLiterals:160
 **relay** · `in 1` · `out 1`
 calls: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 called by: [findingsInSource](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 
-walk:35
+walk:36
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [keyIndex](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 
-visit:161
+visit:162
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [stringLiterals](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 
-usedAsPath:79
+usedAsPath:80
 **entry** · `in 0` · `out 3`
 calls: [calleeOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [isPathName](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [isPathName](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 called by: none
 
-findingsInProgram:181
+findingsInProgram:182
 **entry** · `in 0` · `out 3`
 calls: [inRepo](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [programFor](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [repoSourceFiles](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
 called by: none
 
-findingsInSource:175
+findingsInSource:176
 **entry** · `in 0` · `out 2`
 calls: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [stringLiterals](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 called by: none
 
-keyIndex:33
+keyIndex:34
 **entry** · `in 0` · `out 1`
 calls: [walk](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
 called by: none
@@ -2421,161 +2431,166 @@ SSOT_MODULE:16
 calls: none
 called by: none
 
-ROOT_POSIX:17
+SSOT_ACCESSOR:17
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PATH_CALLEES:19
+ROOT_POSIX:18
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PATH_NAME_SUFFIXES:31
+PATH_CALLEES:20
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-flat:34
+PATH_NAME_SUFFIXES:32
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-KEYS:54
+flat:35
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-matchOf:56
+KEYS:55
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-posix:57
+matchOf:57
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-upper:70
+posix:58
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-callee:75
+upper:71
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-index:80
+callee:76
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-node:81
+index:81
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-isSsotImport:101
+node:82
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ssotLocalName:108
+isSsotImport:102
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-bindings:110
+ssotLocalName:109
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SSOT_CALLEES:123
+bindings:111
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-literal:131
+SSOT_CALLEES:124
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-match:132
+literal:132
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-local:136
+match:133
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-accessor:137
+local:137
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-resolves:138
+accessor:138
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-positionReason:139
+resolves:139
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-blocked:142
+positionReason:140
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-call:145
+blocked:143
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-out:160
+call:146
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-parent:162
+out:161
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-isSpecifier:163
+parent:163
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-collectLocationFindings:187
+isSpecifier:164
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-seen:188
+collectLocationFindings:188
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-isFirstAtSite:189
+seen:189
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-key:190
+isFirstAtSite:190
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 705 steps
+key:191
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 711 steps
 
 ### Syntax kinds
 
-identifier 294
+identifier 298
 
 property_identifier 103
 
@@ -2585,11 +2600,11 @@ arguments 73
 
 call_expression 70
 
-lexical_declaration 44
+lexical_declaration 45
 
-variable_declarator 44
+variable_declarator 45
 
-string_fragment 43
+string_fragment 40
 
 ### Once only
 
@@ -2605,7 +2620,7 @@ continue_statement 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.71b7a0c4b7c5d1d6e7d84a7a7c75e661e0cc08649fdd1831834c674d52ec46fa.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1343b8a0064b33256c08d206b6d9029557694ce73f091c658807ddce10e7ed98.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -2802,7 +2817,345 @@ type_arguments 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.72d7637d18a6c1ce2b3e1f52028398fc938c41e0f82b2b02898144c0074780ff.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.72d7637d18a6c1ce2b3e1f52028398fc938c41e0f82b2b02898144c0074780ff.generated.txt)
+
+[root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
+
+## sink.analyzer.ts
+
+- Subject: sink
+- Concern: analyzer
+- Layer: processing
+
+### Stats
+
+Files 1
+
+Lines of code 170
+
+Blank lines 17
+
+Bytes 7640
+
+Definitions 53
+
+Exported 9
+
+Callable 17
+
+Call edges 10
+
+isolated flow 41
+
+entry flow 5
+
+leaf flow 5
+
+relay flow 2
+
+Findings no anomalies
+
+namedText:98
+**leaf** · `in 2` · `out 0`
+calls: none
+called by: [primitiveImportEdits](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts), [writerImportEdits](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+
+importsFrom:32
+**relay** · `in 1` · `out 1`
+calls: [moduleOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: [scanSourceFile](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+
+primitiveImportEdits:115
+**relay** · `in 1` · `out 1`
+calls: [namedText](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: [importEditsOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+
+isTextEncoding:19
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [arityReason](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+
+moduleOf:23
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [importsFrom](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+
+namedImportsOf:27
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [primitiveSpecifier](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+
+replacementOf:86
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [scanSourceFile](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+
+scanSourceFile:154
+**entry** · `in 0` · `out 4`
+calls: [importsFrom](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts), [replacementOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+called by: none
+
+primitiveSpecifier:39
+**entry** · `in 0` · `out 1`
+calls: [namedImportsOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: none
+
+arityReason:72
+**entry** · `in 0` · `out 1`
+calls: [isTextEncoding](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: none
+
+writerImportEdits:102
+**entry** · `in 0` · `out 1`
+calls: [namedText](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: none
+
+importEditsOf:138
+**entry** · `in 0` · `out 1`
+calls: [primitiveImportEdits](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: none
+
+PRIMITIVE:7
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+WRITER:8
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+WRITER_MODULE:9
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+PRIMITIVE_MODULES:10
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+TEXT_ENCODING:11
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+ENCODING_JOINER:12
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+PLAIN_ARITY:13
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+ENCODED_ARITY:14
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+WRITER_IMPORT:15
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+LINE_FEED:16
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+CARRIAGE_RETURN:17
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+bindings:28
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+referencesOf:47
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+target:52
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+out:53
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+visit:54
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+callOf:67
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+{ parent }:68
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+count:73
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+encoding:77
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+[target, content]: 87
+
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+lineEndAfter:91
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+existing:103
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+names:108
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+start:121
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+named:122
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+rest:123
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+insert:126
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+soleBinding:130
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+end:132
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+extended:143
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+writerLine:144
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+fileReason:148
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+specifier:163
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+references:167
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+blockedFile:168
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+calls:169
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+sites:170
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+reasons:171
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+dropPrimitive:172
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+importEdits:173
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 832 steps
+
+### Syntax kinds
+
+identifier 350
+
+property_identifier 101
+
+member_expression 85
+
+arguments 74
+
+call_expression 72
+
+lexical_declaration 54
+
+variable_declarator 54
+
+type_annotation 49
+
+### Once only
+
+program 1
+
+generic_type 1
+
+type_arguments 1
+
+object_pattern 1
+
+shorthand_property_identifier_pattern 1
+
+array_pattern 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d0e0faabaf56174281d6bfa8fdc83e56232197d396a8a212a27246fe98427ad6.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -3015,7 +3368,7 @@ continue_statement 1
 
 type_predicate_annotation 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5dddf3d44f7a3f86b8be78ce18ed77301b548b35f8d5a9d4e008df6366cab02b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5dddf3d44f7a3f86b8be78ce18ed77301b548b35f8d5a9d4e008df6366cab02b.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -3030,11 +3383,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 99
+Lines of code 107
 
 Blank lines 9
 
-Bytes 4214
+Bytes 4243
 
 Definitions 26
 
@@ -3054,133 +3407,133 @@ relay flow 2
 
 Findings no anomalies
 
-filePartOf:14
+filePartOf:22
 **leaf** · `in 2` · `out 0`
 calls: none
 called by: [reasonFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [specifierTargetExists](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
-findingFor:59
+findingFor:67
 **relay** · `in 1` · `out 4`
 calls: [relocatedSpecifier](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [specifierTargetExists](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
 called by: [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
-specifierTargetExists:48
+specifierTargetExists:56
 **relay** · `in 1` · `out 1`
 calls: [filePartOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 called by: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
-relocatedSpecifier:28
+relocatedSpecifier:36
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
-reasonFor:41
+reasonFor:49
 **entry** · `in 0` · `out 3`
 calls: [filePartOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [ambiguousTarget](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts), [missingTarget](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts)
 called by: none
 
-findingsInProgram:89
+findingsInProgram:97
 **entry** · `in 0` · `out 3`
 calls: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [repoSourceFiles](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [specifierNodes](31-Anatomy.Governance-tree#file-governance-shared-selectors-specifier-selector-ts)
 called by: none
 
-CURRENT:10
+CURRENT:18
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SEPARATOR:11
+SEPARATOR:19
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-QUERY:12
+QUERY:20
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-query:15
+query:23
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-targetCandidates:19
+targetCandidates:27
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-name:20
+name:28
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-bare:21
+bare:29
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-candidate:23
+candidate:31
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-folder:33
+folder:41
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-prefix:37
+prefix:45
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-specifier:64
+specifier:72
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-member:68
+member:76
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-inMember:72
+inMember:80
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-candidates:75
+candidates:83
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-[only]: 76
+[only]: 84
 
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-reason:77
+reason:85
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-program:90
+program:98
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-collectTargetFindings:98
+collectTargetFindings:106
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-seen:99
+seen:107
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-key:101
+key:109
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -3219,7 +3572,7 @@ shorthand_property_identifier 1
 
 type_predicate_annotation 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.77c3ab341df3edc35494a5bb24c1170731f3ea53249a1c6ab8c7684de4b41f87.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.627bb55e5f896ba951c3b65c7ed93057a7ed34e10a19837366c66101fc38d879.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -3551,7 +3904,7 @@ new_expression 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fee32bc149191b0324de7981941aa426a288d29efd5087841a1914541e5b9399.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fee32bc149191b0324de7981941aa426a288d29efd5087841a1914541e5b9399.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -3798,43 +4151,43 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0e68cdcf43df064a2698df5bfb867ff9aca3e342da8fd355b098f0f5d4e1cf9b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0e68cdcf43df064a2698df5bfb867ff9aca3e342da8fd355b098f0f5d4e1cf9b.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods)
 
 ## entrypoints
 
-A **concern** on the **runtime** layer holding **10** files, **534** lines of code, **94** definitions and **8** call edges.
+A **concern** on the **runtime** layer holding **11** files, **614** lines of code, **123** definitions and **10** call edges.
 
 ### Stats
 
-Files 10
+Files 11
 
-Lines of code 534
+Lines of code 614
 
-Blank lines 52
+Blank lines 61
 
-Bytes 24353
+Bytes 28259
 
-Definitions 94
+Definitions 123
 
 Exported 0
 
-Callable 20
+Callable 26
 
-Call edges 8
+Call edges 10
 
-isolated flow 86
+isolated flow 112
 
-entry flow 4
+entry flow 6
 
-leaf flow 2
+leaf flow 3
 
 relay flow 2
 
 Findings no anomalies
 
-the folder's walk 1821 steps
+the folder's walk 2179 steps
 
 ### Files
 
@@ -3891,6 +4244,15 @@ the folder's walk 1821 steps
 - 37 lines of code
 - 4 definitions
 - 0 call edges
+
+[sink.entrypoint.ts](#file-governance-codemods-entrypoints-sink-entrypoint-ts)
+
+- Subject: sink
+- Concern: entrypoint
+- Layer: runtime
+- 80 lines of code
+- 29 definitions
+- 2 call edges
 
 [specifier.entrypoint.ts](#file-governance-codemods-entrypoints-specifier-entrypoint-ts)
 
@@ -4127,7 +4489,7 @@ unary_expression 1
 
 true 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.999011f91f95c76be8e87d3a57adeaf9d873bdfa4cb4cff9733d953c21c5b210.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.999011f91f95c76be8e87d3a57adeaf9d873bdfa4cb4cff9733d953c21c5b210.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [entrypoints](#folder-governance-codemods-entrypoints)
 
@@ -4252,7 +4614,7 @@ binary_expression 1
 
 if_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.104a82d6cd262f34f8f4c44ecd29029a829e2a8b0c3f20580e364207ad22020a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.104a82d6cd262f34f8f4c44ecd29029a829e2a8b0c3f20580e364207ad22020a.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [entrypoints](#folder-governance-codemods-entrypoints)
 
@@ -4387,7 +4749,7 @@ unary_expression 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e22a66906b0df5351985ba21581331ea91f7209d95b63aa329a975e5133eef2b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e22a66906b0df5351985ba21581331ea91f7209d95b63aa329a975e5133eef2b.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [entrypoints](#folder-governance-codemods-entrypoints)
 
@@ -4502,7 +4864,7 @@ binary_expression 1
 
 if_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ce10360159deeeea18779c149189ff062aeb20311ebbe318c9c07aab8ab27e4d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ce10360159deeeea18779c149189ff062aeb20311ebbe318c9c07aab8ab27e4d.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [entrypoints](#folder-governance-codemods-entrypoints)
 
@@ -4613,7 +4975,7 @@ function_expression 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.13945148e5282aa168765e663f58406b41d8ab25a7f4e5e4c1907996f6cea537.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.13945148e5282aa168765e663f58406b41d8ab25a7f4e5e4c1907996f6cea537.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [entrypoints](#folder-governance-codemods-entrypoints)
 
@@ -4699,7 +5061,222 @@ generic_type 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8faa702d16ffcb024a843612c93bc6a0513fe69a3422f00c36ce3b151846f581.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8faa702d16ffcb024a843612c93bc6a0513fe69a3422f00c36ce3b151846f581.generated.txt)
+
+[root](#folder-governance) [codemods](#folder-governance-codemods) [entrypoints](#folder-governance-codemods-entrypoints)
+
+## sink.entrypoint.ts
+
+- Subject: sink
+- Concern: entrypoint
+- Layer: runtime
+
+### Stats
+
+Files 1
+
+Lines of code 80
+
+Blank lines 9
+
+Bytes 3906
+
+Definitions 29
+
+Exported 0
+
+Callable 6
+
+Call edges 2
+
+isolated flow 26
+
+entry flow 2
+
+leaf flow 1
+
+Findings no anomalies
+
+isRecord:17
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [declaresWriter](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-sink-entrypoint-ts)
+
+declaresWriter:40
+**entry** · `in 0` · `out 1`
+calls: [isRecord](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-sink-entrypoint-ts)
+called by: none
+
+collect:53
+**entry** · `in 0` · `out 1`
+calls: [repoSourceFiles](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+called by: none
+
+RULE_ID:12
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+RULE_KEY:13
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+WRITER_MODULE:14
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+MANIFEST:15
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+ownerModulesOf:21
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+entry:22
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+options:23
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+modules:24
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+nearestManifest:28
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+folder:29
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+candidate:31
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+manifest:41
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+parsed:45
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+dependencies:46
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+qualityConfig:50
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+writeScope:51
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+seen:54
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+program:56
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+checker:57
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+key:60
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+fresh:61
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+buildEdits:67
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+byFile:68
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+known:70
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+imports:71
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+edit:72
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 358 steps
+
+### Syntax kinds
+
+identifier 154
+
+property_identifier 41
+
+arguments 36
+
+call_expression 33
+
+lexical_declaration 29
+
+variable_declarator 29
+
+member_expression 26
+
+string_fragment 25
+
+### Once only
+
+program 1
+
+number 1
+
+union_type 1
+
+literal_type 1
+
+while_statement 1
+
+assignment_expression 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.58165db42f403504f834069db0a8afeb6ea465c9af2abafdca0c7c4f98418fdb.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [entrypoints](#folder-governance-codemods-entrypoints)
 
@@ -4780,7 +5357,7 @@ new_expression 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.90289cd35cdad4c363f2183e29e1e095546ab21802e3d62097ac3730a82fd273.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.90289cd35cdad4c363f2183e29e1e095546ab21802e3d62097ac3730a82fd273.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [entrypoints](#folder-governance-codemods-entrypoints)
 
@@ -4862,7 +5439,7 @@ new_expression 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.85c36bb8a1e26a14ad8560c9c60b48c2effd2582977aeeca65979dfba9ef61ba.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.85c36bb8a1e26a14ad8560c9c60b48c2effd2582977aeeca65979dfba9ef61ba.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [entrypoints](#folder-governance-codemods-entrypoints)
 
@@ -4963,7 +5540,7 @@ generic_type 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4db8cb2cfbf9640860c9f77f7c1d93a46aa322a5ea1bc8ab5a0b576cb712119d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4db8cb2cfbf9640860c9f77f7c1d93a46aa322a5ea1bc8ab5a0b576cb712119d.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [entrypoints](#folder-governance-codemods-entrypoints)
 
@@ -5074,7 +5651,7 @@ new_expression 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9a5e8ae1872c8b96b66ab4e720e8843dfe38bd5e7392df3e345c8ee2014eb636.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9a5e8ae1872c8b96b66ab4e720e8843dfe38bd5e7392df3e345c8ee2014eb636.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods)
 
@@ -5264,7 +5841,7 @@ optional_chain 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9e9f9b8e49992efe5a5d9ec6d600e5f89beb74ed65bb7eb51840d6049d6af07d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9e9f9b8e49992efe5a5d9ec6d600e5f89beb74ed65bb7eb51840d6049d6af07d.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods)
 
@@ -5489,7 +6066,7 @@ array_type 1
 
 else_clause 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.50e43505ede867b449351b4348d1cfb4c11ef98ed6a1a26e747492611ff8658f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.50e43505ede867b449351b4348d1cfb4c11ef98ed6a1a26e747492611ff8658f.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [selectors](#folder-governance-codemods-selectors)
 
@@ -5636,7 +6213,7 @@ unary_expression 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e481f5b143e9535d91b4a6cf0e2c6fd8007bd1d8bf35383baa9779027fc397b2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e481f5b143e9535d91b4a6cf0e2c6fd8007bd1d8bf35383baa9779027fc397b2.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [selectors](#folder-governance-codemods-selectors)
 
@@ -5774,7 +6351,7 @@ pair_pattern 1
 
 array 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.cfe109d6a537046a1c05145b104e5fd21386927d7a901230397ca6bacab59b8c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.cfe109d6a537046a1c05145b104e5fd21386927d7a901230397ca6bacab59b8c.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [selectors](#folder-governance-codemods-selectors)
 
@@ -5910,7 +6487,7 @@ string_fragment 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ea0a0ebcd9cc11c230b46263669c1dd73f005a3973aba9fe970862c6936eb693.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ea0a0ebcd9cc11c230b46263669c1dd73f005a3973aba9fe970862c6936eb693.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [selectors](#folder-governance-codemods-selectors)
 
@@ -5947,19 +6524,19 @@ relay flow 3
 Findings no anomalies
 
 lineOf:55
-**leaf** · `in 10` · `out 0`
+**leaf** · `in 11` · `out 0`
 calls: none
-called by: [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-code-point-analyzer-ts), [fieldsOfType](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts), [plainValueAt](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
+called by: [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-code-point-analyzer-ts), [fieldsOfType](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts), [plainValueAt](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [scanSourceFile](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
 relPath:30
-**relay** · `in 9` · `out 2`
+**relay** · `in 10` · `out 2`
 calls: [toPosix](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relative](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts)
-called by: [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-code-point-analyzer-ts), [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [lineFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
+called by: [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-code-point-analyzer-ts), [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [scanSourceFile](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [lineFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
 
 repoSourceFiles:49
-**relay** · `in 6` · `out 1`
+**relay** · `in 7` · `out 1`
 calls: [inRepo](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
-called by: [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-code-point-entrypoint-ts), [collect](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-identifier-entrypoint-ts), [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-increment-entrypoint-ts)
+called by: [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-code-point-entrypoint-ts), [collect](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-identifier-entrypoint-ts), [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-increment-entrypoint-ts), [collect](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-sink-entrypoint-ts)
 
 inRepo:34
 **relay** · `in 4` · `out 2`
@@ -6078,7 +6655,7 @@ subscript_expression 1
 
 object 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.cec71f4198febb6d3b86b51b4ce165e255a661718c8db3ddee618acd33d6de71.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.cec71f4198febb6d3b86b51b4ce165e255a661718c8db3ddee618acd33d6de71.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods)
 
@@ -6311,7 +6888,7 @@ member_expression 1
 
 property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.62bbb5e4e88eefcf6cd2398bc759907d25ccde59c44c0cd90fe3e5c86c871502.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.62bbb5e4e88eefcf6cd2398bc759907d25ccde59c44c0cd90fe3e5c86c871502.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [strings](#folder-governance-codemods-strings)
 
@@ -6439,7 +7016,7 @@ program 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a17ffcedcc0d33d459ecfdba726195ed60813106577d4b91526d41d9bae38f8c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a17ffcedcc0d33d459ecfdba726195ed60813106577d4b91526d41d9bae38f8c.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods)
 
@@ -6628,7 +7205,7 @@ ternary_expression 1
 
 template_string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8b0253e679488bd7b19d8587a72d3678d2547af1d394e8ee3427bf89555537e3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8b0253e679488bd7b19d8587a72d3678d2547af1d394e8ee3427bf89555537e3.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [validators](#folder-governance-codemods-validators)
 
@@ -6715,7 +7292,7 @@ for_in_statement 1
 
 template_string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.915f6dcc6abd86372de6d6649668fbe606d522733045dbfb7e1a94a2eda41aef.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.915f6dcc6abd86372de6d6649668fbe606d522733045dbfb7e1a94a2eda41aef.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [validators](#folder-governance-codemods-validators)
 
@@ -6791,39 +7368,39 @@ type_arguments 1
 
 predefined_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d70837f6db7d454ba2d4ec724d7183fd6299fd8bdf34c775a8f4da2b47be9961.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d70837f6db7d454ba2d4ec724d7183fd6299fd8bdf34c775a8f4da2b47be9961.generated.txt)
 
 [root](#folder-governance)
 
 ## rules
 
-A **container** holding **79** files, **7360** lines of code, **1498** definitions and **750** call edges.
+A **container** holding **79** files, **7367** lines of code, **1500** definitions and **751** call edges.
 
 ### Stats
 
 Files 79
 
-Lines of code 7360
+Lines of code 7367
 
-Blank lines 630
+Blank lines 631
 
-Bytes 342530
+Bytes 343655
 
-Definitions 1498
+Definitions 1500
 
-Exported 422
+Exported 423
 
 Callable 548
 
-Call edges 750
+Call edges 751
 
-isolated flow 1036
+isolated flow 1038
 
 entry flow 235
 
-relay flow 120
+relay flow 122
 
-leaf flow 107
+leaf flow 105
 
 Findings no anomalies
 
@@ -6835,15 +7412,15 @@ A **concern** on the **runtime** layer holding **3** files, **275** lines of cod
 
 [eslint](#folder-governance-rules-eslint)
 
-A **concern** on the **infrastructure** layer holding **73** files, **6905** lines of code, **1383** definitions and **736** call edges.
+A **concern** on the **infrastructure** layer holding **73** files, **6908** lines of code, **1385** definitions and **737** call edges.
 
 [plugins](#folder-governance-rules-plugins)
 
-A **concern** on the **infrastructure** layer holding **2** files, **105** lines of code, **26** definitions and **11** call edges.
+A **concern** on the **infrastructure** layer holding **2** files, **103** lines of code, **26** definitions and **11** call edges.
 
 [stylelint](#folder-governance-rules-stylelint)
 
-A **concern** on the **infrastructure** layer holding **1** file, **75** lines of code, **23** definitions and **3** call edges.
+A **concern** on the **infrastructure** layer holding **1** file, **81** lines of code, **23** definitions and **3** call edges.
 
 [root](#folder-governance) [rules](#folder-governance-rules)
 
@@ -6859,7 +7436,7 @@ Lines of code 275
 
 Blank lines 41
 
-Bytes 12105
+Bytes 12110
 
 Definitions 66
 
@@ -7193,7 +7770,7 @@ array_type 1
 
 await_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.97fb87052b30b262e957b93df8ddb90b875f1757a91b33e7dadeb2f689b0fd2a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.97fb87052b30b262e957b93df8ddb90b875f1757a91b33e7dadeb2f689b0fd2a.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [entrypoints](#folder-governance-rules-entrypoints)
 
@@ -7211,7 +7788,7 @@ Lines of code 27
 
 Blank lines 4
 
-Bytes 1228
+Bytes 1233
 
 Definitions 5
 
@@ -7284,7 +7861,7 @@ ternary_expression 1
 
 undefined 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0f9fead8f03a8bbc49c849b5827fcd5bd9f4d5d5d1695ce37742ba04bfd20f0f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c7835d16e72bea4dd6e13465b03cba7751d6b894a76613ca21b4e74e7218b439.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [entrypoints](#folder-governance-rules-entrypoints)
 
@@ -7426,43 +8003,43 @@ optional_chain 1
 
 else_clause 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.88465120621071c60ba57814635f3d1b23300dfe2c70fded2d8cba948e71681a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.88465120621071c60ba57814635f3d1b23300dfe2c70fded2d8cba948e71681a.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules)
 
 ## eslint
 
-A **concern** on the **infrastructure** layer holding **73** files, **6905** lines of code, **1383** definitions and **736** call edges.
+A **concern** on the **infrastructure** layer holding **73** files, **6908** lines of code, **1385** definitions and **737** call edges.
 
 ### Stats
 
 Files 73
 
-Lines of code 6905
+Lines of code 6908
 
-Blank lines 560
+Blank lines 561
 
-Bytes 322437
+Bytes 323422
 
-Definitions 1383
+Definitions 1385
 
-Exported 422
+Exported 423
 
 Callable 521
 
-Call edges 736
+Call edges 737
 
-isolated flow 936
+isolated flow 938
 
 entry flow 228
 
-relay flow 118
+relay flow 120
 
-leaf flow 101
+leaf flow 99
 
 Findings no anomalies
 
-the folder's walk 21901 steps
+the folder's walk 21935 steps
 
 ### Files
 
@@ -7574,7 +8151,7 @@ the folder's walk 21901 steps
 [closure-no-inline-exported-types.eslint.rule.ts](#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts)
 
 - outside the naming grammar
-- 66 lines of code
+- 61 lines of code
 - 12 definitions
 - 6 call edges
 
@@ -7637,9 +8214,9 @@ the folder's walk 21901 steps
 [closure-paths-via-ssot.eslint.rule.ts](#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
 - outside the naming grammar
-- 191 lines of code
-- 34 definitions
-- 20 call edges
+- 193 lines of code
+- 35 definitions
+- 19 call edges
 
 [closure-register-needs-consumer.eslint.rule.ts](#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts)
 
@@ -7721,9 +8298,9 @@ the folder's walk 21901 steps
 [file-length.eslint.rule.ts](#file-governance-rules-eslint-file-length-eslint-rule-ts)
 
 - outside the naming grammar
-- 60 lines of code
+- 64 lines of code
 - 10 definitions
-- 2 call edges
+- 3 call edges
 
 [no-comments.eslint.rule.ts](#file-governance-rules-eslint-no-comments-eslint-rule-ts)
 
@@ -7756,9 +8333,9 @@ the folder's walk 21901 steps
 [no-inline-asset-path.eslint.rule.ts](#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
 
 - outside the naming grammar
-- 103 lines of code
-- 18 definitions
-- 17 call edges
+- 102 lines of code
+- 19 definitions
+- 18 call edges
 
 [no-inline-icon-options.eslint.rule.ts](#file-governance-rules-eslint-no-inline-icon-options-eslint-rule-ts)
 
@@ -7812,7 +8389,7 @@ the folder's walk 21901 steps
 [no-raw-file-write.eslint.rule.ts](#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
 
 - outside the naming grammar
-- 95 lines of code
+- 98 lines of code
 - 20 definitions
 - 8 call edges
 
@@ -8108,7 +8685,7 @@ arrow_function 1
 
 template_string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b064b1299c40dc113f67abcb7b02697c70a5e8a20245bf6f27e7308bfc0ea93a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b064b1299c40dc113f67abcb7b02697c70a5e8a20245bf6f27e7308bfc0ea93a.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -8226,7 +8803,7 @@ satisfies_expression 1
 
 object_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.7383b84d9b07eb1603b7dd415d262c6125f8b8f80b70e5fd10da6f5423297df2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7383b84d9b07eb1603b7dd415d262c6125f8b8f80b70e5fd10da6f5423297df2.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -8454,7 +9031,7 @@ type_alias_declaration 1
 
 function_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f03c842d7712f8bc11a6703051e663e20a0676fa2e55ed9b82e4d44a76b6bbed.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f03c842d7712f8bc11a6703051e663e20a0676fa2e55ed9b82e4d44a76b6bbed.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -8620,7 +9197,7 @@ type_arguments 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.84d4c41ab786b2dddee747a61a155cf1d4a1c02c4a849ecbbd0720dfdd820487.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.84d4c41ab786b2dddee747a61a155cf1d4a1c02c4a849ecbbd0720dfdd820487.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -8731,7 +9308,7 @@ template_string 1
 
 template_substitution 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9b45e64567c64935d0c8ba30c46c5dd3ca6fce7e68fcacdc56218e74062a4802.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9b45e64567c64935d0c8ba30c46c5dd3ca6fce7e68fcacdc56218e74062a4802.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -8976,7 +9553,7 @@ satisfies_expression 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.372b259c49f7201d90d4b80b810d109d3d24313cd19801f8418b29c2a2241149.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.372b259c49f7201d90d4b80b810d109d3d24313cd19801f8418b29c2a2241149.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -9129,7 +9706,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.784f3369d7cc97764ae6aad5bf54dcca7ec805283b32989a01849b746a6ad698.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.784f3369d7cc97764ae6aad5bf54dcca7ec805283b32989a01849b746a6ad698.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -9344,7 +9921,7 @@ arrow_function 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2b7e2221720971b9458e93689612989f8b799134b5a3b73e91f5811aa7b8e608.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2b7e2221720971b9458e93689612989f8b799134b5a3b73e91f5811aa7b8e608.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -9462,7 +10039,7 @@ array_type 1
 
 arrow_function 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.993fe939cef3fa7c8e5f7bf8c17d411831cd18357b92c198c352075b4401f36a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.993fe939cef3fa7c8e5f7bf8c17d411831cd18357b92c198c352075b4401f36a.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -9590,7 +10167,7 @@ method_definition 1
 
 expression_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.7311200c73779b2918726973a3045edadfb7cc7df8c93549455791b5c9e66fb2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7311200c73779b2918726973a3045edadfb7cc7df8c93549455791b5c9e66fb2.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -9755,7 +10332,7 @@ shorthand_property_identifier_pattern 1
 
 throw_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3e57a0a70192689187519e3ae8df1c8bc6e37c29d2bc46e845e1968e990a2b2e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3e57a0a70192689187519e3ae8df1c8bc6e37c29d2bc46e845e1968e990a2b2e.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -9885,7 +10462,7 @@ satisfies_expression 1
 
 object_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2fc701ff98a080f942eac2e5a024bdb9e4758370f331b4d78ccb9c207ab427bb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2fc701ff98a080f942eac2e5a024bdb9e4758370f331b4d78ccb9c207ab427bb.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -9998,7 +10575,7 @@ satisfies_expression 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.01856588c97a8929095464245341679d15e6d1e32e84070f97bbe90d3e5a1c5b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.01856588c97a8929095464245341679d15e6d1e32e84070f97bbe90d3e5a1c5b.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -10106,7 +10683,7 @@ literal_type 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.09348975431e1260c015fc035814297a11d2ad60507f433d4b5e55050afc2629.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.09348975431e1260c015fc035814297a11d2ad60507f433d4b5e55050afc2629.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -10356,7 +10933,7 @@ assignment_expression 1
 
 spread_element 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.40419448ce5a65369c81af81d60603f5c2927d07002c957448d90063eaf44572.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.40419448ce5a65369c81af81d60603f5c2927d07002c957448d90063eaf44572.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -10368,11 +10945,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 66
+Lines of code 61
 
 Blank lines 4
 
-Bytes 3454
+Bytes 3500
 
 Definitions 12
 
@@ -10390,62 +10967,62 @@ relay flow 1
 
 Findings no anomalies
 
-isExemptFile:20
+isExemptFile:15
 **relay** · `in 1` · `out 4`
-calls: [concernForPath](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isImportedRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isTestRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isInContainer](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [concernForPath](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isImportedRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isTestRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts), [isInContainer](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
 called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts)
 
-create:34
+create:29
 **entry** · `in 0` · `out 2`
 calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
-TYPES_CONCERN:14
+TYPES_CONCERN:9
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-INTERFACE_DECLARATION:15
+INTERFACE_DECLARATION:10
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-TYPE_ALIAS_DECLARATION:16
+TYPE_ALIAS_DECLARATION:11
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-EXEMPT_BASENAME_SUFFIXES:18
+EXEMPT_BASENAME_SUFFIXES:13
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-basename:21
+basename:16
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-path:25
+path:20
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-root:26
+root:21
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-exportNamedDeclaration:39
+exportNamedDeclaration:34
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-declaration:40
+declaration:35
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-payload:44
+payload:39
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -10458,9 +11035,9 @@ identifier 73
 
 property_identifier 26
 
-string 20
+string 21
 
-string_fragment 20
+string_fragment 21
 
 call_expression 19
 
@@ -10484,7 +11061,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d7f619e19cd59ee98772e4506aed1ef76d65a5317aa6bbe9f6011e204efa283d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.84e241d69bcd4efb5da9e72193a772cc39bf4cc305497709a39c82a842158ab0.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -10632,7 +11209,7 @@ satisfies_expression 1
 
 false 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.38b11fc47cdc8d04c545ae2503ac0aaf824d50b0e42d47c3e1b05888c3926338.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.38b11fc47cdc8d04c545ae2503ac0aaf824d50b0e42d47c3e1b05888c3926338.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -10785,7 +11362,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f0cb265ac89dbd16187061445a725b8489f9745e386f2ac7fa35da22fe81206f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f0cb265ac89dbd16187061445a725b8489f9745e386f2ac7fa35da22fe81206f.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -11010,7 +11587,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ddc6756cc40b73bbd6e91457555a5255f49f355ccea6c8236fae56ecfc190fb3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ddc6756cc40b73bbd6e91457555a5255f49f355ccea6c8236fae56ecfc190fb3.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -11116,7 +11693,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b13bf85fa74ca4136fe2c23fe650ee9defb69340fd5249c0ecd413625d577153.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b13bf85fa74ca4136fe2c23fe650ee9defb69340fd5249c0ecd413625d577153.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -11269,7 +11846,7 @@ satisfies_expression 1
 
 shorthand_property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fbe24bbafd7a16f341e374328711b2cd6c94f6ca02aadd91305a4b92fbefacf3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fbe24bbafd7a16f341e374328711b2cd6c94f6ca02aadd91305a4b92fbefacf3.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -11387,7 +11964,7 @@ satisfies_expression 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c42f7ceba929e1d7fff839090c0d2d2d35070f77283433e42b4e0fe7c03ffe35.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c42f7ceba929e1d7fff839090c0d2d2d35070f77283433e42b4e0fe7c03ffe35.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -11490,7 +12067,7 @@ object_pattern 1
 
 shorthand_property_identifier_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.673ed1ffbd2129e480438c116a3f2e38711a000bf3703794cd79190525021d13.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.673ed1ffbd2129e480438c116a3f2e38711a000bf3703794cd79190525021d13.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -11678,7 +12255,7 @@ template_string 1
 
 template_substitution 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.68ffce4cb3356bb09dcfc1a46ceb518b6fcfd583f93e439ac77e41e5f64f3457.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.68ffce4cb3356bb09dcfc1a46ceb518b6fcfd583f93e439ac77e41e5f64f3457.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -11690,21 +12267,21 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 191
+Lines of code 193
 
 Blank lines 4
 
-Bytes 9653
+Bytes 9910
 
-Definitions 34
+Definitions 35
 
-Exported 31
+Exported 32
 
 Callable 8
 
-Call edges 20
+Call edges 19
 
-isolated flow 27
+isolated flow 28
 
 entry flow 6
 
@@ -11712,195 +12289,200 @@ relay flow 1
 
 Findings no anomalies
 
-viaSsot:61
+viaSsot:62
 **relay** · `in 1` · `out 1`
 calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
 called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
-importDeclaration:102
-**entry** · `in 0` · `out 5`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: none
-
-callExpression:78
+callExpression:79
 **entry** · `in 0` · `out 4`
 calls: [boundNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isMetaClimb](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
-literal:113
+importDeclaration:103
+**entry** · `in 0` · `out 4`
+calls: [isMemberPathsSource](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+called by: none
+
+literal:115
 **entry** · `in 0` · `out 4`
 calls: [viaSsot](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [anchoredBySsot](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isPathShaped](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isProseContext](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 called by: none
 
-variableDeclarator:146
+variableDeclarator:148
 **entry** · `in 0` · `out 3`
 calls: [holdsMeta](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
-create:47
+create:48
 **entry** · `in 0` · `out 2`
 calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [isSsotExemptFile](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 called by: none
 
-templateElement:127
+templateElement:129
 **entry** · `in 0` · `out 1`
 calls: [isProseContext](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 called by: none
 
-SSOT_MODULE:36
+SSOT_MODULE:37
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-WRITE_CALLEES:38
+WRITE_CALLEES:39
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PendingTarget:40
+PendingTarget:41
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ filename }:48
+{ filename }:49
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-depth:52
+depth:53
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-posixFile:53
+posixFile:54
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-fromDir:54
+fromDir:55
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-metaNames:55
+metaNames:56
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-dirNames:56
+dirNames:57
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-writtenNames:57
+writtenNames:58
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-pendingTargets:58
+pendingTargets:59
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-constSegments:59
+constSegments:60
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ssotNames:60
+ssotNames:61
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-parent:62
+parent:63
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-reportPending:65
+reportPending:66
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-first:83
+first:84
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-segmented:92
+segmented:93
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-target:97
+target:98
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-local:107
+source:104
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-value:114
+local:109
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-cooked:128
+value:116
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-composed:132
+cooked:130
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-token:141
+composed:134
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-id:147
+token:143
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-name:151
+id:149
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-init:152
+name:153
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-folded:159
+init:154
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 525 steps
+folded:161
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 535 steps
 
 ### Syntax kinds
 
-identifier 215
+identifier 221
+
+arguments 69
 
 property_identifier 69
 
-arguments 68
+call_expression 63
 
-call_expression 62
-
-string 46
+string 47
 
 string_fragment 46
 
-pair 34
+import_specifier 34
 
-import_specifier 33
+pair 34
 
 ### Once only
 
@@ -11916,7 +12498,7 @@ literal_type 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.30f554d33738aec63b6e7025c3fb0db936b49996be18b7787655e0957b164231.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.15bede83b2c25569da8f3a8e4fda164334cd7c49a03b7c9a69c44b1c6f65d515.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -12084,7 +12666,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.325982647f0aa66e9a4c166f55aa7343442f23f0d28d181197cba2a1db0cff8a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.325982647f0aa66e9a4c166f55aa7343442f23f0d28d181197cba2a1db0cff8a.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -12217,7 +12799,7 @@ satisfies_expression 1
 
 expression_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e2a4d2496bdaedbc7a22505f100eff59c1d3d236fa38c105ca9812727f6fd97d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e2a4d2496bdaedbc7a22505f100eff59c1d3d236fa38c105ca9812727f6fd97d.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -12392,7 +12974,7 @@ array_pattern 1
 
 spread_element 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.52af381c3b8ce4d689eb89a0d2ff4d148bfbe0de46b1762e3b1ad96c9f67c57e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.52af381c3b8ce4d689eb89a0d2ff4d148bfbe0de46b1762e3b1ad96c9f67c57e.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -12557,7 +13139,7 @@ type_arguments 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2ba14aff6bab207484e8ad8ab29a88b138daaf65428776bba154dfed049f2248.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2ba14aff6bab207484e8ad8ab29a88b138daaf65428776bba154dfed049f2248.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -12748,7 +13330,7 @@ array_pattern 1
 
 continue_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3b524f1a3e4097a985f5f7dbbe45b521279c7cbbe424cf31075b24de6f04591e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3b524f1a3e4097a985f5f7dbbe45b521279c7cbbe424cf31075b24de6f04591e.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -12881,7 +13463,7 @@ ternary_expression 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.13cf28bee32b4d852feaffe5f8e18a432f3630a796a725964bec1e3fa929e63a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.13cf28bee32b4d852feaffe5f8e18a432f3630a796a725964bec1e3fa929e63a.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -12997,7 +13579,7 @@ satisfies_expression 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c05fd2a2e3e439f1d9f247d408232e661b95f32fdb2d6f75d6d210e56ebb9dad.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c05fd2a2e3e439f1d9f247d408232e661b95f32fdb2d6f75d6d210e56ebb9dad.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -13095,7 +13677,7 @@ satisfies_expression 1
 
 object_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dea74546099482c8f7d4d757ae8c615b4e7b3ab0a75c5fbb9b8171bcc2ec9b16.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dea74546099482c8f7d4d757ae8c615b4e7b3ab0a75c5fbb9b8171bcc2ec9b16.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -13246,7 +13828,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dc0a0a2b2c814e821d6186741069f82a68da3276edd100ad6f5f9cde5dc4dcb7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dc0a0a2b2c814e821d6186741069f82a68da3276edd100ad6f5f9cde5dc4dcb7.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -13361,7 +13943,7 @@ object_pattern 1
 
 shorthand_property_identifier_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.eaac65cab18024339d5c85ff0aae3a2ecf92398320b323cf1b19d0e73dbf12ac.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.eaac65cab18024339d5c85ff0aae3a2ecf92398320b323cf1b19d0e73dbf12ac.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -13484,7 +14066,7 @@ satisfies_expression 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.06a0e5c273f83b15e220a5841245f72b230a5f5104a73a7cb5e0fee59be29ad3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.06a0e5c273f83b15e220a5841245f72b230a5f5104a73a7cb5e0fee59be29ad3.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -13496,11 +14078,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 60
+Lines of code 64
 
 Blank lines 4
 
-Bytes 2657
+Bytes 2898
 
 Definitions 10
 
@@ -13508,91 +14090,89 @@ Exported 6
 
 Callable 4
 
-Call edges 2
+Call edges 3
 
 isolated flow 8
 
 entry flow 1
 
-leaf flow 1
+relay flow 1
 
 Findings no anomalies
 
-isExempt:10
-**leaf** · `in 1` · `out 0`
-calls: none
+isExempt:11
+**relay** · `in 1` · `out 1`
+calls: [isStandaloneScript](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-file-length-eslint-rule-ts)
 
-create:31
+create:35
 **entry** · `in 0` · `out 2`
 calls: [isExempt](31-Anatomy.Governance-tree#file-governance-rules-eslint-file-length-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
-EXEMPT_SUFFIXES:8
+EXEMPT_SUFFIXES:9
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-norm:11
+norm:15
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-countLines:20
+countLines:24
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ filename }:32
+{ filename }:36
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-program:37
+program:41
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-count:38
+count:42
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-basename:42
+basename:46
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-payload:43
+payload:47
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 151 steps
+the file's walk 158 steps
 
 ### Syntax kinds
 
-identifier 54
+identifier 57
 
 property_identifier 26
 
-string 20
+string 21
 
-string_fragment 19
+string_fragment 20
 
-call_expression 16
+call_expression 17
 
-arguments 16
+arguments 17
 
 pair 15
 
-statement_block 10
+statement_block 11
 
 ### Once only
 
 program 1
-
-true 1
 
 false 1
 
@@ -13602,7 +14182,9 @@ augmented_assignment_expression 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.39427fa382a48aa1e494eef7f202f2853d1fc41c39c366deff2bed6130fce8b0.generated.txt)
+satisfies_expression 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.522c63bc65ce3bee8ea62bd52ea2d9dbebc0925467a61299d00d342018afe33f.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -13766,7 +14348,7 @@ satisfies_expression 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f5d01d992435a5bbebadddc6cdbc5dafe56596aa17f91a1534a323e76cef24f6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f5d01d992435a5bbebadddc6cdbc5dafe56596aa17f91a1534a323e76cef24f6.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -13894,7 +14476,7 @@ switch_body 1
 
 arrow_function 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a59180057ee2846f723770063c8f4d33686ca27e16fe075999c29b507dc9e67e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a59180057ee2846f723770063c8f4d33686ca27e16fe075999c29b507dc9e67e.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -14132,7 +14714,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.bdf5c68b8b5272b4ef785c0c3549bf69941b6a70c605b69dc18b0942378d9f2c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bdf5c68b8b5272b4ef785c0c3549bf69941b6a70c605b69dc18b0942378d9f2c.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -14307,7 +14889,7 @@ undefined 1
 
 shorthand_property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a26737966fa03b6ef4fc0ba9aecb6ef5b6178f3cc73790b4ca2151d0b891dca9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a26737966fa03b6ef4fc0ba9aecb6ef5b6178f3cc73790b4ca2151d0b891dca9.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -14319,27 +14901,25 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 103
+Lines of code 102
 
-Blank lines 7
+Blank lines 8
 
-Bytes 4867
+Bytes 5045
 
-Definitions 18
+Definitions 19
 
 Exported 6
 
 Callable 8
 
-Call edges 17
+Call edges 18
 
-isolated flow 11
+isolated flow 12
 
 entry flow 4
 
-relay flow 2
-
-leaf flow 1
+relay flow 3
 
 Findings no anomalies
 
@@ -14353,9 +14933,9 @@ isImportMeta:48
 calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
 called by: [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
 
-isAllowedFile:34
-**leaf** · `in 1` · `out 0`
-calls: none
+isAllowedFile:36
+**relay** · `in 1` · `out 1`
+calls: [isStandaloneScript](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
 
 create:67
@@ -14408,7 +14988,12 @@ BASE_URL_PROPERTY:32
 calls: none
 called by: none
 
-norm:35
+ALLOWED_SEGMENTS:34
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+norm:37
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -14433,11 +15018,11 @@ hint:85
 calls: none
 called by: none
 
-the file's walk 301 steps
+the file's walk 312 steps
 
 ### Syntax kinds
 
-identifier 123
+identifier 128
 
 string_fragment 40
 
@@ -14447,9 +15032,9 @@ arguments 40
 
 string 38
 
-property_identifier 37
+property_identifier 36
 
-import_specifier 23
+import_specifier 24
 
 pair 20
 
@@ -14461,13 +15046,13 @@ template_string 1
 
 number 1
 
-arrow_function 1
+true 1
 
 export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.490d3fb785bc9dd0a96584bfec7440e453d70bf21a1903848fb087a899faef47.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1ca1d2182b754cfac3c81d47d211c31b637bce250fd00cf49755063ee7ba6e24.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -14590,7 +15175,7 @@ continue_statement 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6985b41c3d4b6c286c030b6174db9e55a22bd0859626ddb7728b1ac94efeae62.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6985b41c3d4b6c286c030b6174db9e55a22bd0859626ddb7728b1ac94efeae62.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -14734,7 +15319,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c8ea216d84b4db3d8e2eaa459eedc41f96ea3e09d334f1deeac0e5ada8583429.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c8ea216d84b4db3d8e2eaa459eedc41f96ea3e09d334f1deeac0e5ada8583429.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -14859,7 +15444,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ae08cf80ccf6bdca0d6557fcc800af682c607e4b54e31210112cc8811fcea1e9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ae08cf80ccf6bdca0d6557fcc800af682c607e4b54e31210112cc8811fcea1e9.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -14875,7 +15460,7 @@ Lines of code 193
 
 Blank lines 13
 
-Bytes 9593
+Bytes 9611
 
 Definitions 32
 
@@ -15065,11 +15650,11 @@ property_identifier 79
 
 arguments 71
 
-string_fragment 69
+string_fragment 70
+
+string 68
 
 call_expression 68
-
-string 67
 
 pair 40
 
@@ -15089,7 +15674,7 @@ while_statement 1
 
 assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6edd927f019b52a778cebc3bd1c7221195f04c861e3cad8509c7fe119355e0ca.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.25223f1acac6a8bc93c1389b3d9d1040c2c9bd2fde576ffd6cd9a16641fdf1d5.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -15240,7 +15825,7 @@ unary_expression 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fbe52faa7a7f5a6ac7158e97b191cdd42d48d3b1e3d0c92cd0246caff3e93a7c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fbe52faa7a7f5a6ac7158e97b191cdd42d48d3b1e3d0c92cd0246caff3e93a7c.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -15525,7 +16110,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6fe7ca35c6e863e9922e7a3c0cefe66189e451a307f322e73294c3838b5d2a5d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6fe7ca35c6e863e9922e7a3c0cefe66189e451a307f322e73294c3838b5d2a5d.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -15667,7 +16252,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.808bab7e502ba23876791df146206a69e77ae956a1985752d10fc3cfde6cf7cf.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.808bab7e502ba23876791df146206a69e77ae956a1985752d10fc3cfde6cf7cf.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -15679,11 +16264,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 95
+Lines of code 98
 
 Blank lines 12
 
-Bytes 5283
+Bytes 5528
 
 Definitions 20
 
@@ -15701,125 +16286,125 @@ relay flow 2
 
 Findings no anomalies
 
-reportWrite:46
+reportWrite:47
 **relay** · `in 1` · `out 3`
 calls: [rootsAtEphemeralDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts), [targetIsUnmarkedGenerated](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts), [calledName](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
 called by: [handleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
 
-reportSpacing:31
+reportSpacing:32
 **relay** · `in 1` · `out 1`
 calls: [parentWriteMissingUtf8](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
 called by: [handleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
 
-handleCall:68
+handleCall:69
 **entry** · `in 0` · `out 3`
 calls: [reportSpacing](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts), [reportWrite](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts), [isJsonStringify](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
 called by: none
 
-resolve:55
+resolve:56
 **entry** · `in 0` · `out 1`
 calls: [variableInit](31-Anatomy.Governance-tree#file-governance-shared-resolvers-scope-resolver-ts)
 called by: none
 
-REQUIRED_SPACING:18
+REQUIRED_SPACING:19
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SPACING_ARG_INDEX:19
+SPACING_ARG_INDEX:20
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-TAG:21
+TAG:22
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-BYPASS:23
+BYPASS:24
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ENCODING:25
+ENCODING:26
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-MARKER:27
+MARKER:28
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SPACING:29
+SPACING:30
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-third:32
+third:33
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-spacing:33
+spacing:34
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-primitive:47
+primitive:48
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-target:51
+target:52
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-call:69
+call:70
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-rule:80
+rule:81
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-create:81
+create:82
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ownership:82
+ownership:83
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-handlers:86
+handlers:89
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 336 steps
+the file's walk 342 steps
 
 ### Syntax kinds
 
-identifier 139
+identifier 142
 
-property_identifier 47
+property_identifier 48
 
-string_fragment 28
+string_fragment 29
 
 pair 27
 
-string 25
+string 26
 
-call_expression 23
+call_expression 24
 
-arguments 23
+arguments 24
 
-member_expression 21
+member_expression 22
 
 ### Once only
 
@@ -15835,7 +16420,7 @@ tuple_type 1
 
 function_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4f23834ff94202d1134bae53b29283e0599992ebb7cdd5469e7cd04553f560b4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d2035fbb8ac13f0ccf33de7f5b9d4e531fd13e5eda21b027d22f84b84188dbc5.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -16115,7 +16700,7 @@ for_statement 1
 
 assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.39d27e70d39b3fdd29cc382af1c29c7a07360e7ea91ec396e7feff81a395be7b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.39d27e70d39b3fdd29cc382af1c29c7a07360e7ea91ec396e7feff81a395be7b.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -16289,7 +16874,7 @@ true 1
 
 array_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5dcaa598188f2aa9cdc884cc605c91a9904d46a95e3e487cf4957ec47b454a35.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5dcaa598188f2aa9cdc884cc605c91a9904d46a95e3e487cf4957ec47b454a35.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -16430,7 +17015,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.76474fadb1907c82d90900f7f8e275eeed253858004a94252c6598b9e8ac0209.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.76474fadb1907c82d90900f7f8e275eeed253858004a94252c6598b9e8ac0209.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -16670,7 +17255,7 @@ type_predicate 1
 
 escape_sequence 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.77cd4c97a62aa8b9f9148764a479fced9b7c7b7aa962640578f8bb8f86710980.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.77cd4c97a62aa8b9f9148764a479fced9b7c7b7aa962640578f8bb8f86710980.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -16956,7 +17541,7 @@ array_pattern 1
 
 arrow_function 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d1a209c53020d57551575172daeb136044e399b7b3f9607350ecbfcfbd66593a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d1a209c53020d57551575172daeb136044e399b7b3f9607350ecbfcfbd66593a.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -17156,7 +17741,7 @@ shorthand_property_identifier_pattern 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.95be99833920c5ad81355e3c091bd3454662929d6a396d99a50ceedb9c6bfe02.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.95be99833920c5ad81355e3c091bd3454662929d6a396d99a50ceedb9c6bfe02.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -17292,7 +17877,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e863097556168312b05169b478a97097dc1fc70d879c1c343e86ef8b5a902980.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e863097556168312b05169b478a97097dc1fc70d879c1c343e86ef8b5a902980.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -17522,7 +18107,7 @@ continue_statement 1
 
 while_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a1ffab7dda1c5cc7c3533217c9fd32772c87463af3ea27329ae7e880205088bb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a1ffab7dda1c5cc7c3533217c9fd32772c87463af3ea27329ae7e880205088bb.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -17723,7 +18308,7 @@ union_type 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.06aefaa84bddc0413aa530741eebc496158da1394e28ebb1ae9db92aa7ae0fa7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.06aefaa84bddc0413aa530741eebc496158da1394e28ebb1ae9db92aa7ae0fa7.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -17878,7 +18463,7 @@ ternary_expression 1
 
 undefined 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ed790117397b05c9ca81fb23c473297ca5038c61a4d695685d726b10bf346cab.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ed790117397b05c9ca81fb23c473297ca5038c61a4d695685d726b10bf346cab.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -18098,7 +18683,7 @@ interface_declaration 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.1e7bc0868030f8ffc85ca2cf7d986b58d4acae40c9be35706b710893fc29f103.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1e7bc0868030f8ffc85ca2cf7d986b58d4acae40c9be35706b710893fc29f103.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -18229,7 +18814,7 @@ true 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.46753029a975a3eb136a7b8da42b394579c991092dac58d53e614e0f005307f4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.46753029a975a3eb136a7b8da42b394579c991092dac58d53e614e0f005307f4.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -18464,7 +19049,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.76873abddfffbe29fa137fcbbf922e5450f3d82560a94ed7bb8dbb41f3f613af.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.76873abddfffbe29fa137fcbbf922e5450f3d82560a94ed7bb8dbb41f3f613af.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -18582,7 +19167,7 @@ satisfies_expression 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.38bb69f379274f77c8e35a6bb6bd8a8d667401e0ec20fee4abb4d88376e84e95.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.38bb69f379274f77c8e35a6bb6bd8a8d667401e0ec20fee4abb4d88376e84e95.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -18685,7 +19270,7 @@ ternary_expression 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.94899a4a693e5a0d1e9ade909822d0651c3323264e61aa6217e21daeb150bf23.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.94899a4a693e5a0d1e9ade909822d0651c3323264e61aa6217e21daeb150bf23.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -18793,7 +19378,7 @@ satisfies_expression 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.1472a9432c18d390a2b1229d02b2e143695e4cdc6451c8586463dd40fbe1c744.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1472a9432c18d390a2b1229d02b2e143695e4cdc6451c8586463dd40fbe1c744.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -18994,7 +19579,7 @@ export_statement 1
 
 satisfies_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b4920bccbb9fbef4f2a7305ccbb99bd80f91d891b6e11407cfc5d2f1e4ab5057.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b4920bccbb9fbef4f2a7305ccbb99bd80f91d891b6e11407cfc5d2f1e4ab5057.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -19117,7 +19702,7 @@ assignment_expression 1
 
 false 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6296b832a83da682c9b797baab754d592fcb9a924f100a61e9aa3256b8ae7826.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6296b832a83da682c9b797baab754d592fcb9a924f100a61e9aa3256b8ae7826.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -19312,7 +19897,7 @@ for_statement 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.55e4f0986312a5e66ece0fbfa648589a6aa9b82561a3937f1aea978a4f945c5a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.55e4f0986312a5e66ece0fbfa648589a6aa9b82561a3937f1aea978a4f945c5a.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -19457,7 +20042,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e65f83a9485622af18a101add8e9f90cd25a6e0a35d403ebc2107571357ae9bb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e65f83a9485622af18a101add8e9f90cd25a6e0a35d403ebc2107571357ae9bb.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -19632,7 +20217,7 @@ satisfies_expression 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0de30a8463b3882bd1f19cd90b1a7bba42395594f15df3178cb6ff89e2fdc4f6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0de30a8463b3882bd1f19cd90b1a7bba42395594f15df3178cb6ff89e2fdc4f6.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -19805,7 +20390,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c602456ddeda6073b88bc39fc0b8824f818edfcbb3de45d7abc90bdf93f84008.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c602456ddeda6073b88bc39fc0b8824f818edfcbb3de45d7abc90bdf93f84008.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -19908,23 +20493,23 @@ false 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0594895cfedaa9dd033e12e3e89bea877fb3b4cc203bb59a5a0f07191fc67ad2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0594895cfedaa9dd033e12e3e89bea877fb3b4cc203bb59a5a0f07191fc67ad2.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules)
 
 ## plugins
 
-A **concern** on the **infrastructure** layer holding **2** files, **105** lines of code, **26** definitions and **11** call edges.
+A **concern** on the **infrastructure** layer holding **2** files, **103** lines of code, **26** definitions and **11** call edges.
 
 ### Stats
 
 Files 2
 
-Lines of code 105
+Lines of code 103
 
 Blank lines 17
 
-Bytes 4650
+Bytes 4644
 
 Definitions 26
 
@@ -19962,7 +20547,7 @@ the folder's walk 425 steps
 - Subject: stylelint
 - Concern: plugin
 - Layer: infrastructure
-- 35 lines of code
+- 33 lines of code
 - 9 definitions
 - 3 call edges
 
@@ -20121,7 +20706,7 @@ method_definition 1
 
 false 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ea5639460f177ecc0757837a7fc7e129f263200efd32cdc0be0553822542b419.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ea5639460f177ecc0757837a7fc7e129f263200efd32cdc0be0553822542b419.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [plugins](#folder-governance-rules-plugins)
 
@@ -20135,11 +20720,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 35
+Lines of code 33
 
 Blank lines 6
 
-Bytes 1854
+Bytes 1848
 
 Definitions 9
 
@@ -20238,23 +20823,23 @@ intersection_type 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8775f3e6f1e4ae7c6d79bd0f28e408cde757319e0d78154f79723b2811f07ba1.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.00d394ffe69648c38b1111e8f64a9c06d87db500103913f186f2fde4a2e06966.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules)
 
 ## stylelint
 
-A **concern** on the **infrastructure** layer holding **1** file, **75** lines of code, **23** definitions and **3** call edges.
+A **concern** on the **infrastructure** layer holding **1** file, **81** lines of code, **23** definitions and **3** call edges.
 
 ### Stats
 
 Files 1
 
-Lines of code 75
+Lines of code 81
 
 Blank lines 12
 
-Bytes 3338
+Bytes 3479
 
 Definitions 23
 
@@ -20279,7 +20864,7 @@ the folder's walk 330 steps
 [no-unresolved-import.stylelint.rule.ts](#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts)
 
 - outside the naming grammar
-- 75 lines of code
+- 81 lines of code
 - 23 definitions
 - 3 call edges
 
@@ -20293,11 +20878,11 @@ the folder's walk 330 steps
 
 Files 1
 
-Lines of code 75
+Lines of code 81
 
 Blank lines 12
 
-Bytes 3338
+Bytes 3479
 
 Definitions 23
 
@@ -20464,39 +21049,39 @@ try_statement 1
 
 catch_clause 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.844e167fce7b13c03b9531f3c460ef2bb30268fc49fe2b760f89ea3fc1bffef9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.53c495ff43353b8ec3cbd57c4d1abcbf9f68b7e5c521e06796c158b1dd492205.generated.txt)
 
 [root](#folder-governance)
 
 ## shared
 
-A **container** holding **87** files, **8102** lines of code, **1299** definitions and **464** call edges.
+A **container** holding **89** files, **8199** lines of code, **1315** definitions and **466** call edges.
 
 ### Stats
 
-Files 87
+Files 89
 
-Lines of code 8102
+Lines of code 8199
 
-Blank lines 721
+Blank lines 731
 
-Bytes 335285
+Bytes 338039
 
-Definitions 1299
+Definitions 1315
 
-Exported 690
+Exported 698
 
-Callable 494
+Callable 499
 
-Call edges 464
+Call edges 466
 
-isolated flow 901
+isolated flow 913
 
 leaf flow 166
 
-relay flow 136
+relay flow 138
 
-entry flow 96
+entry flow 98
 
 Findings no anomalies
 
@@ -20508,11 +21093,11 @@ A **concern** on the **infrastructure** layer holding **3** files, **61** lines 
 
 [analyzers](#folder-governance-shared-analyzers)
 
-A **concern** on the **processing** layer holding **15** files, **1526** lines of code, **366** definitions and **161** call edges.
+A **concern** on the **processing** layer holding **15** files, **1523** lines of code, **366** definitions and **159** call edges.
 
 [configs](#folder-governance-shared-configs)
 
-A **concern** on the **infrastructure** layer holding **1** file, **564** lines of code, **19** definitions and **0** call edges.
+A **concern** on the **infrastructure** layer holding **1** file, **590** lines of code, **19** definitions and **0** call edges.
 
 [exclusions](#folder-governance-shared-exclusions)
 
@@ -20528,7 +21113,7 @@ A **concern** on the **processing** layer holding **1** file, **70** lines of co
 
 [generated](#folder-governance-shared-generated)
 
-A **subject** holding **5** files, **1072** lines of code, **7** definitions and **0** call edges.
+A **subject** holding **5** files, **1087** lines of code, **7** definitions and **0** call edges.
 
 [loaders](#folder-governance-shared-loaders)
 
@@ -20536,15 +21121,15 @@ A **concern** on the **infrastructure** layer holding **5** files, **272** lines
 
 [manifests](#folder-governance-shared-manifests)
 
-A **concern** on the **infrastructure** layer holding **28** files, **2213** lines of code, **203** definitions and **30** call edges.
+A **concern** on the **infrastructure** layer holding **31** files, **2226** lines of code, **209** definitions and **31** call edges.
 
 [matchers](#folder-governance-shared-matchers)
 
-A **concern** on the **processing** layer holding **7** files, **786** lines of code, **201** definitions and **90** call edges.
+A **concern** on the **processing** layer holding **7** files, **801** lines of code, **205** definitions and **90** call edges.
 
 [predicates](#folder-governance-shared-predicates)
 
-A **concern** on the **infrastructure** layer holding **2** files, **194** lines of code, **44** definitions and **12** call edges.
+A **concern** on the **infrastructure** layer holding **1** file, **196** lines of code, **42** definitions and **13** call edges.
 
 [registries](#folder-governance-shared-registries)
 
@@ -20552,11 +21137,11 @@ A **concern** on the **infrastructure** layer holding **2** files, **173** lines
 
 [resolvers](#folder-governance-shared-resolvers)
 
-A **concern** on the **infrastructure** layer holding **4** files, **236** lines of code, **76** definitions and **23** call edges.
+A **concern** on the **infrastructure** layer holding **4** files, **249** lines of code, **82** definitions and **23** call edges.
 
 [selectors](#folder-governance-shared-selectors)
 
-A **concern** on the **application** layer holding **5** files, **477** lines of code, **145** definitions and **86** call edges.
+A **concern** on the **application** layer holding **5** files, **488** lines of code, **146** definitions and **87** call edges.
 
 [strings](#folder-governance-shared-strings)
 
@@ -20564,7 +21149,7 @@ A **concern** on the **product** layer holding **5** files, **223** lines of cod
 
 [validators](#folder-governance-shared-validators)
 
-A **concern** on the **processing** layer holding **1** file, **151** lines of code, **13** definitions and **27** call edges.
+A **concern** on the **processing** layer holding **1** file, **156** lines of code, **14** definitions and **28** call edges.
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
@@ -20698,7 +21283,7 @@ identifier 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.96d0181a1095987f90e8e0b4bd70c14c565a30ea2589277548a404009840a6d0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.96d0181a1095987f90e8e0b4bd70c14c565a30ea2589277548a404009840a6d0.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [allowlists](#folder-governance-shared-allowlists)
 
@@ -20833,7 +21418,7 @@ import_specifier 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ef025417c327366924950a1d1f500a0c888b0acf4289ed71a0f8799dd7f1e0c9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ef025417c327366924950a1d1f500a0c888b0acf4289ed71a0f8799dd7f1e0c9.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [allowlists](#folder-governance-shared-allowlists)
 
@@ -20904,23 +21489,23 @@ type_annotation 1
 
 generic_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a21d9140d471d560ae9d5580a376804268239aa1ffde6917e840e965bc8ba6a3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a21d9140d471d560ae9d5580a376804268239aa1ffde6917e840e965bc8ba6a3.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
 ## analyzers
 
-A **concern** on the **processing** layer holding **15** files, **1526** lines of code, **366** definitions and **161** call edges.
+A **concern** on the **processing** layer holding **15** files, **1523** lines of code, **366** definitions and **159** call edges.
 
 ### Stats
 
 Files 15
 
-Lines of code 1526
+Lines of code 1523
 
 Blank lines 160
 
-Bytes 61887
+Bytes 61645
 
 Definitions 366
 
@@ -20928,7 +21513,7 @@ Exported 156
 
 Callable 137
 
-Call edges 161
+Call edges 159
 
 isolated flow 255
 
@@ -20940,7 +21525,7 @@ entry flow 33
 
 Findings no anomalies
 
-the folder's walk 6338 steps
+the folder's walk 6301 steps
 
 ### Files
 
@@ -21057,7 +21642,7 @@ the folder's walk 6338 steps
 - Subject: taxonomy
 - Concern: analyzer
 - Layer: processing
-- 115 lines of code
+- 112 lines of code
 - 20 definitions
 - 9 call edges
 
@@ -21067,9 +21652,9 @@ the folder's walk 6338 steps
 - Concern: analyzer
 - Variant: coverage
 - Layer: processing
-- 59 lines of code
+- 60 lines of code
 - 10 definitions
-- 15 call edges
+- 13 call edges
 
 [taxonomy.tree.analyzer.ts](#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
@@ -21077,7 +21662,7 @@ the folder's walk 6338 steps
 - Concern: analyzer
 - Variant: tree
 - Layer: processing
-- 133 lines of code
+- 132 lines of code
 - 37 definitions
 - 15 call edges
 
@@ -21227,7 +21812,7 @@ index_type_query 1
 
 array_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5024dc4d2f8c5f9bfefb4507d744e1d3ab663df747ec01ccf83d7489891e8194.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5024dc4d2f8c5f9bfefb4507d744e1d3ab663df747ec01ccf83d7489891e8194.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -21494,7 +22079,7 @@ new_expression 1
 
 spread_element 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.02dc705ee23c591c88ddeb0b9381ece2c06c766653753919d715cc0ff55aee21.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.02dc705ee23c591c88ddeb0b9381ece2c06c766653753919d715cc0ff55aee21.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -21766,7 +22351,7 @@ new_expression 1
 
 interface_declaration 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.91ad4ebc3cf32dc672013bc5af8fbf7c3f12f5c3a4c45eb8edb0e4bc703051de.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.91ad4ebc3cf32dc672013bc5af8fbf7c3f12f5c3a4c45eb8edb0e4bc703051de.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -21876,7 +22461,7 @@ object 1
 
 object_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dc3879031a62dc324f76e2446e4181012b5b9bcb0444283af6f63335f3651780.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dc3879031a62dc324f76e2446e4181012b5b9bcb0444283af6f63335f3651780.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -22053,7 +22638,7 @@ true 1
 
 escape_sequence 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e04f0640fe57147135860613c89fc6452c36e005bdfee3523cb922079ee81152.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e04f0640fe57147135860613c89fc6452c36e005bdfee3523cb922079ee81152.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -22218,7 +22803,7 @@ undefined 1
 
 function_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c59928e4e1116cd46357af18e89b51bec366b06682409a74f5a0aba945409907.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c59928e4e1116cd46357af18e89b51bec366b06682409a74f5a0aba945409907.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -22451,7 +23036,7 @@ for_statement 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4309bbab4fb9f900d1562130e703b7c07c3c52eb8dbccf6eef11fe4cbb0f33b4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4309bbab4fb9f900d1562130e703b7c07c3c52eb8dbccf6eef11fe4cbb0f33b4.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -22627,7 +23212,7 @@ pair 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b657c2dc8118b4cab71cb2cdfff8fe082d7eb302491be21c318ffdecb1a251c9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b657c2dc8118b4cab71cb2cdfff8fe082d7eb302491be21c318ffdecb1a251c9.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -22809,7 +23394,7 @@ readonly_type 1
 
 spread_element 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.7973862fe3b6f3bf0723fca9a34634d7a9aa896d39e1e8d250ee34059e3e6181.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7973862fe3b6f3bf0723fca9a34634d7a9aa896d39e1e8d250ee34059e3e6181.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -22966,7 +23551,7 @@ template_substitution 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e9084c7d9b1218c75b1d69a0dcd5ef89c80b1b73d91cdc7bfa6e41c0ed3d02c1.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e9084c7d9b1218c75b1d69a0dcd5ef89c80b1b73d91cdc7bfa6e41c0ed3d02c1.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -23098,7 +23683,7 @@ import_specifier 1
 
 arrow_function 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0dd31ce2bf90c3129f082e4f87516199d86d049d27634b792c461f446b194b79.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0dd31ce2bf90c3129f082e4f87516199d86d049d27634b792c461f446b194b79.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -23430,7 +24015,7 @@ interface_declaration 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fabf8d962f0a77048e044f8cd9e66106578008f2205256de7327cb7fabcf1ed7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fabf8d962f0a77048e044f8cd9e66106578008f2205256de7327cb7fabcf1ed7.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -23444,11 +24029,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 115
+Lines of code 112
 
 Blank lines 7
 
-Bytes 4379
+Bytes 4420
 
 Definitions 20
 
@@ -23466,102 +24051,102 @@ entry flow 2
 
 Findings no anomalies
 
-testFinding:79
+testFinding:76
 **relay** · `in 1` · `out 3`
-calls: [mirroredFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [testMarkers](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [mirroredFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [testMarkers](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts)
 called by: [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
-namingFinding:97
+namingFinding:94
 **relay** · `in 1` · `out 2`
 calls: [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isParsed](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
 called by: [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
-mirroredFinding:60
+mirroredFinding:57
 **relay** · `in 1` · `out 1`
-calls: [testMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [testMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts)
 called by: [testFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts)
 
-placementFinding:37
+placementFinding:34
 **entry** · `in 0` · `out 2`
 calls: [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [markerFolderOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
-markerFinding:23
+markerFinding:20
 **entry** · `in 0` · `out 1`
 calls: [isMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
-PATH_SEPARATOR:21
+PATH_SEPARATOR:18
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-expected:28
+expected:25
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-parent:29
+parent:26
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-path:30
+path:27
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-misplaced:42
+misplaced:39
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-subjectNameOf:55
+subjectNameOf:52
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-segments:56
+segments:53
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-detail:66
+detail:63
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-subject:73
+subject:70
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-marker:84
+marker:81
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-source:85
+source:82
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-parsed:105
+parsed:102
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-container:112
+container:109
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-folder:113
+folder:110
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-folderTags:114
+folderTags:111
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -23582,7 +24167,7 @@ pair 25
 
 type_annotation 24
 
-string 21
+string 22
 
 lexical_declaration 21
 
@@ -23592,7 +24177,7 @@ program 1
 
 subscript_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.996c1c3e8c90275d04fd41c000ff47bd856d055abe71dccf54999ccd39cf0070.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3fdd67787756619cb219e7844bc5e1567a827fc9743537ed24319a6fa440bddf.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -23607,11 +24192,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 59
+Lines of code 60
 
 Blank lines 8
 
-Bytes 2834
+Bytes 2681
 
 Definitions 10
 
@@ -23619,7 +24204,7 @@ Exported 1
 
 Callable 7
 
-Call edges 15
+Call edges 13
 
 isolated flow 4
 
@@ -23634,31 +24219,31 @@ Findings no anomalies
 isDirectory:15
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [textFileCount](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
+called by: [fileCount](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
-treeFindings:42
+treeFindings:39
 **relay** · `in 1` · `out 5`
 calls: [fileFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isDirectory](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [generatedFolderFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [isGeneratedFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [coverageFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
-isExemptFile:31
+isExemptFile:28
 **relay** · `in 1` · `out 2`
 calls: [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [fileFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
-fileFinding:35
-**relay** · `in 1` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isTextFile](31-Anatomy.Governance-tree#file-governance-shared-predicates-text-predicate-ts)
+fileFinding:32
+**relay** · `in 1` · `out 1`
+calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 called by: [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
-textFileCount:19
+coverageFindings:66
 **entry** · `in 0` · `out 3`
-calls: [isDirectory](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isTextFile](31-Anatomy.Governance-tree#file-governance-shared-predicates-text-predicate-ts)
+calls: [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [excludedTrees](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [taxonomyRoots](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts)
 called by: none
 
-coverageFindings:65
-**entry** · `in 0` · `out 3`
-calls: [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [excludedTrees](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [taxonomyRoots](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+fileCount:19
+**entry** · `in 0` · `out 2`
+calls: [isDirectory](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 PATH_SEPARATOR:9
@@ -23671,25 +24256,25 @@ joined:11
 calls: none
 called by: none
 
-path:47
+path:48
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-files:60
+files:61
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 284 steps
+the file's walk 267 steps
 
 ### Syntax kinds
 
-identifier 127
+identifier 117
 
-arguments 42
+arguments 38
 
-call_expression 41
+call_expression 37
 
 required_parameter 18
 
@@ -23697,9 +24282,9 @@ type_annotation 18
 
 property_identifier 18
 
-statement_block 15
+predefined_type 14
 
-return_statement 15
+statement_block 14
 
 ### Once only
 
@@ -23715,7 +24300,7 @@ export_statement 1
 
 new_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.cdc9bc1cf3c71c9a241351de45aa7f590444dc24c596871c42fcbca783b99b39.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1374a5940f0e991e056f40acae187da475bc79434dd4f0b02489420dc9bec45c.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -23730,11 +24315,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 133
+Lines of code 132
 
 Blank lines 12
 
-Bytes 6432
+Bytes 6302
 
 Definitions 37
 
@@ -23754,206 +24339,206 @@ entry flow 1
 
 Findings no anomalies
 
-at:64
+at:63
 **leaf** · `in 3` · `out 0`
 calls: none
 called by: [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
-fileFindings:68
+fileFindings:67
 **relay** · `in 2` · `out 8`
-calls: [namingFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [testFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [at](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [at](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [at](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fixtureMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isTestRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [testMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [namingFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [testFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [at](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [at](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [at](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fixtureMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts), [isTestRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts), [testMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts)
 called by: [bucketFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [containerFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
-generatedFolderFindings:52
+generatedFolderFindings:46
 **relay** · `in 1` · `out 2`
-calls: [carriesMarker](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [textFilesUnder](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+calls: [carriesMarker](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [filesUnder](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 called by: [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
-bucketFindings:79
+bucketFindings:78
 **relay** · `in 1` · `out 1`
 calls: [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 called by: [containerFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
-textFilesUnder:39
+filesUnder:35
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [generatedFolderFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
-carriesMarker:47
+carriesMarker:41
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [generatedFolderFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
-containerFindings:89
+containerFindings:88
 **entry** · `in 0` · `out 4`
 calls: [bucketFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [isDeclaredContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isSpecialContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
-PATH_SEPARATOR:23
+PATH_SEPARATOR:19
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-Children:25
+Children:21
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-childrenOf:30
+childrenOf:26
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-absDir:31
+absDir:27
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-named:32
+named:28
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ dirs, files }:40
+{ dirs, files }:36
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-own:41
+own:37
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-segments:48
+segments:42
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-vocabulary:53
+vocabulary:50
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-marker:54
+marker:51
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-below:69
+below:68
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-basename:70
+basename:69
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-folders:71
+folders:70
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-placement:75
+placement:74
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-relContainer:80
+relContainer:79
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-nested:81
+nested:80
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-data:95
+data:94
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-direct:99
+direct:98
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-rootReport:107
+rootReport:106
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-children:111
+children:110
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-outputs:112
+outputs:111
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-dirs:113
+dirs:112
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-missing:116
+missing:115
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-loose:123
+loose:122
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-perContainer:130
+perContainer:129
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-findings:131
+findings:130
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-generated:132
+generated:131
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-assessed:133
+assessed:132
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-taxonomyReport:137
+taxonomyReport:136
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-reports:138
+reports:137
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 737 steps
+the file's walk 717 steps
 
 ### Syntax kinds
 
-identifier 325
+identifier 314
 
-call_expression 87
+property_identifier 85
 
-arguments 87
+call_expression 82
 
-property_identifier 86
+arguments 82
 
-member_expression 59
+member_expression 58
 
-required_parameter 49
+required_parameter 48
 
 lexical_declaration 37
 
@@ -23973,23 +24558,23 @@ optional_chain 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.167fc23ee305bc44536469faecbc3815d9e4efc11c4db8be1b300aa5ff25aac3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.379e869df9c69d1eb3a14744cfe034dc7a813f65a450ecdc434516f0a0b969e1.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
 ## configs
 
-A **concern** on the **infrastructure** layer holding **1** file, **564** lines of code, **19** definitions and **0** call edges.
+A **concern** on the **infrastructure** layer holding **1** file, **590** lines of code, **19** definitions and **0** call edges.
 
 ### Stats
 
 Files 1
 
-Lines of code 564
+Lines of code 590
 
 Blank lines 13
 
-Bytes 20409
+Bytes 21007
 
 Definitions 19
 
@@ -24003,7 +24588,7 @@ isolated flow 19
 
 Findings no anomalies
 
-the folder's walk 400 steps
+the folder's walk 403 steps
 
 ### Files
 
@@ -24012,7 +24597,7 @@ the folder's walk 400 steps
 - Subject: taxonomy
 - Concern: config
 - Layer: infrastructure
-- 564 lines of code
+- 590 lines of code
 - 19 definitions
 - 0 call edges
 
@@ -24028,11 +24613,11 @@ the folder's walk 400 steps
 
 Files 1
 
-Lines of code 564
+Lines of code 590
 
 Blank lines 13
 
-Bytes 20409
+Bytes 21007
 
 Definitions 19
 
@@ -24066,94 +24651,94 @@ taxonomy:24
 calls: none
 called by: none
 
-imports:543
+imports:569
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-TaxonomyConfig:545
+TaxonomyConfig:571
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-Subject:547
+Subject:573
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-Variant:548
+Variant:574
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ConcernEntry:549
+ConcernEntry:575
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ConcernTag:550
+ConcernTag:576
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ConcernFolder:551
+ConcernFolder:577
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-GovernedRoot:552
+GovernedRoot:578
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-CompoundMarker:553
+CompoundMarker:579
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-Assert:555
+Assert:581
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-NO_SUBJECT_CONCERN_OVERLAP:557
+NO_SUBJECT_CONCERN_OVERLAP:583
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-NO_VARIANT_SUBJECT_OVERLAP:562
+NO_VARIANT_SUBJECT_OVERLAP:588
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-NO_VARIANT_CONCERN_OVERLAP:564
+NO_VARIANT_CONCERN_OVERLAP:590
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-NO_MARKER_CONCERN_OVERLAP:569
+NO_MARKER_CONCERN_OVERLAP:595
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-EVERY_LAYER_DECLARED:574
+EVERY_LAYER_DECLARED:600
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 400 steps
+the file's walk 403 steps
 
 ### Syntax kinds
 
-string 805
+string 833
 
-string_fragment 805
+string_fragment 833
 
-pair 358
+pair 361
 
-property_identifier 297
+property_identifier 300
 
-object 98
+object 99
 
 array 56
 
@@ -24175,7 +24760,7 @@ computed_property_name 1
 
 index_type_query 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d5962588f34e451f2553ae1a084bf321d741a91fb2a09a6dfad951d3204d638b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2c4af1d61dd8584cd585215335f3807fff8b3ddcd6e1df53b9bd9df31ed0f3bc.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
@@ -24287,7 +24872,7 @@ new_expression 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e725e3276dc5a1f6d3180e815729a368970ffa18f4c0e83af8fdda93d5d3627d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e725e3276dc5a1f6d3180e815729a368970ffa18f4c0e83af8fdda93d5d3627d.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
@@ -24448,7 +25033,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.728ed72730384c979692840e7f2cbfcf9b04e8329a2401410fd22b6c32728ec8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.728ed72730384c979692840e7f2cbfcf9b04e8329a2401410fd22b6c32728ec8.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [factories](#folder-governance-shared-factories)
 
@@ -24578,7 +25163,7 @@ template_string 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9fde990e26d254ca7a78bdcb59a634265b23efe80eb5b8f26fa9e46bf796dd2d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2c9d99d7efb1050e73dd3ef3daebcde3bafecd4e5af717e4dcf2a62b0c82b66c.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
@@ -24803,23 +25388,23 @@ if_statement 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c1629b1b6597bb3ace5758b17fac1442b4527e44b390e160c8f7d3f1476bb9b5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c1629b1b6597bb3ace5758b17fac1442b4527e44b390e160c8f7d3f1476bb9b5.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
 ## generated
 
-A **subject** holding **5** files, **1072** lines of code, **7** definitions and **0** call edges.
+A **subject** holding **5** files, **1087** lines of code, **7** definitions and **0** call edges.
 
 ### Stats
 
 Files 5
 
-Lines of code 1072
+Lines of code 1087
 
 Blank lines 6
 
-Bytes 38603
+Bytes 39017
 
 Definitions 7
 
@@ -24841,7 +25426,7 @@ the folder's walk 173 steps
 
 - outside the naming grammar
 - generated on build
-- 815 lines of code
+- 830 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -24888,11 +25473,11 @@ the folder's walk 173 steps
 
 Files 1
 
-Lines of code 815
+Lines of code 830
 
 Blank lines 0
 
-Bytes 23020
+Bytes 23434
 
 Definitions 0
 
@@ -25465,7 +26050,7 @@ template_string 1
 
 template_substitution 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.00c1d7a878f340e21c9474810bedb3dcf828e85007f5c6d6f1d3015eaad27c01.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.00c1d7a878f340e21c9474810bedb3dcf828e85007f5c6d6f1d3015eaad27c01.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [loaders](#folder-governance-shared-loaders)
 
@@ -25564,7 +26149,7 @@ readonly_type 1
 
 type_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ca76b06a7c3195b06f95a47fdf32e74295e446c172e5db5ffa98bf8f0191e619.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ca76b06a7c3195b06f95a47fdf32e74295e446c172e5db5ffa98bf8f0191e619.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [loaders](#folder-governance-shared-loaders)
 
@@ -25676,7 +26261,7 @@ as_expression 1
 
 array 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.870e30bb1024d627a0154f80c2a57dde1d445a18ffa654e5d396ed338245654e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.870e30bb1024d627a0154f80c2a57dde1d445a18ffa654e5d396ed338245654e.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [loaders](#folder-governance-shared-loaders)
 
@@ -25816,7 +26401,7 @@ type_arguments 1
 
 false 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5f630d480dde139b863639b0e15e9f4c9e4bd38875420be6c571a4fc55ce2101.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5f630d480dde139b863639b0e15e9f4c9e4bd38875420be6c571a4fc55ce2101.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [loaders](#folder-governance-shared-loaders)
 
@@ -25978,43 +26563,43 @@ try_statement 1
 
 catch_clause 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.977286a5f7ddb0449eb5c7881611ed829400d9d11b7bacca04ee587ba0cab7bb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.977286a5f7ddb0449eb5c7881611ed829400d9d11b7bacca04ee587ba0cab7bb.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
 ## manifests
 
-A **concern** on the **infrastructure** layer holding **28** files, **2213** lines of code, **203** definitions and **30** call edges.
+A **concern** on the **infrastructure** layer holding **31** files, **2226** lines of code, **209** definitions and **31** call edges.
 
 ### Stats
 
-Files 28
+Files 31
 
-Lines of code 2213
+Lines of code 2226
 
-Blank lines 164
+Blank lines 167
 
-Bytes 97035
+Bytes 97041
 
-Definitions 203
+Definitions 209
 
-Exported 174
+Exported 177
 
 Callable 61
 
-Call edges 30
+Call edges 31
 
-isolated flow 160
+isolated flow 166
 
-leaf flow 18
+leaf flow 17
 
-relay flow 16
+relay flow 17
 
 entry flow 9
 
 Findings no anomalies
 
-the folder's walk 3021 steps
+the folder's walk 3057 steps
 
 ### Files
 
@@ -26140,9 +26725,19 @@ the folder's walk 3021 steps
 - Subject: taxonomy
 - Concern: manifest
 - Layer: infrastructure
-- 203 lines of code
-- 69 definitions
-- 21 call edges
+- 179 lines of code
+- 62 definitions
+- 20 call edges
+
+[taxonomy.root.manifest.ts](#file-governance-shared-manifests-taxonomy-root-manifest-ts)
+
+- Subject: taxonomy
+- Concern: manifest
+- Variant: root
+- Layer: infrastructure
+- 28 lines of code
+- 11 definitions
+- 2 call edges
 
 [verb.manifest.ts](#file-governance-shared-manifests-verb-manifest-ts)
 
@@ -26170,6 +26765,26 @@ the folder's walk 3021 steps
 - Layer: infrastructure
 - 25 lines of code
 - 5 definitions
+- 0 call edges
+
+[writing.card.manifest.ts](#file-governance-shared-manifests-writing-card-manifest-ts)
+
+- Subject: writing
+- Concern: manifest
+- Variant: card
+- Layer: infrastructure
+- 103 lines of code
+- 1 definitions
+- 0 call edges
+
+[writing.composition.manifest.ts](#file-governance-shared-manifests-writing-composition-manifest-ts)
+
+- Subject: writing
+- Concern: manifest
+- Variant: composition
+- Layer: infrastructure
+- 57 lines of code
+- 1 definitions
 - 0 call edges
 
 [writing.document.manifest.ts](#file-governance-shared-manifests-writing-document-manifest-ts)
@@ -26228,7 +26843,7 @@ the folder's walk 3021 steps
 - Concern: manifest
 - Variant: root
 - Layer: infrastructure
-- 220 lines of code
+- 167 lines of code
 - 2 definitions
 - 0 call edges
 
@@ -26248,7 +26863,7 @@ the folder's walk 3021 steps
 - Concern: manifest
 - Variant: short
 - Layer: infrastructure
-- 206 lines of code
+- 108 lines of code
 - 1 definitions
 - 0 call edges
 
@@ -26373,7 +26988,7 @@ parenthesized_expression 1
 
 binary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8d5abe1e300e2676159256c311b5237d3faf800fd883719f3216c1d103f4d2d8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8d5abe1e300e2676159256c311b5237d3faf800fd883719f3216c1d103f4d2d8.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -26461,7 +27076,7 @@ function_expression 1
 
 type_annotation 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.db0e9e6bd7a3077b090b6cd84707ef2e49936af5b1f1c54c2e87f21b3186e1eb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.db0e9e6bd7a3077b090b6cd84707ef2e49936af5b1f1c54c2e87f21b3186e1eb.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -26593,7 +27208,7 @@ import_clause 1
 
 named_imports 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e5ab9052690d6c06135b6c53c2368f67d6939dbcc6128ddb6e5753d6f6b12fab.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e5ab9052690d6c06135b6c53c2368f67d6939dbcc6128ddb6e5753d6f6b12fab.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -26679,7 +27294,7 @@ generic_type 4
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d88e8d8e623489630759f8d6a89b5079de04da21c40a4b01848bcc9a9b95f152.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d88e8d8e623489630759f8d6a89b5079de04da21c40a4b01848bcc9a9b95f152.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -26755,7 +27370,7 @@ generic_type 4
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f231df7691d7bcfe89fdede28a71ab5d0f7f27ea1b88e2e8036d734a4d91d0a8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f231df7691d7bcfe89fdede28a71ab5d0f7f27ea1b88e2e8036d734a4d91d0a8.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -26853,7 +27468,7 @@ program 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0c33aab7a6e05aaf955bbb71520476a3f5bba9e235a19c05c425d3312b9f968b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0c33aab7a6e05aaf955bbb71520476a3f5bba9e235a19c05c425d3312b9f968b.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -26924,7 +27539,7 @@ identifier 1
 
 type_annotation 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f11619ff8f18e31f039acb9f5fe3d274b83bd33af386b174287dfd73282a0b76.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f11619ff8f18e31f039acb9f5fe3d274b83bd33af386b174287dfd73282a0b76.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -27005,7 +27620,7 @@ variable_declarator 5
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.84814afb4d0952787c80d4769b3db1ff8478a38e2ba67b377d2801e52229f718.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.84814afb4d0952787c80d4769b3db1ff8478a38e2ba67b377d2801e52229f718.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -27071,7 +27686,7 @@ type_arguments 2
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.eff2366d18beab33f22aa42cc86e946485a79a75719556f061aa4c28547cee65.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.eff2366d18beab33f22aa42cc86e946485a79a75719556f061aa4c28547cee65.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -27137,7 +27752,7 @@ variable_declarator 2
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0cd215f3e882faed69f944d63c1e207f773e8ab6ab617b973b1567bfa6191939.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0cd215f3e882faed69f944d63c1e207f773e8ab6ab617b973b1567bfa6191939.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -27327,7 +27942,7 @@ array_type 1
 
 for_in_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9a38965df10a991baaeb802232484eba593cd66471bad961b70c4222cc58686a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9a38965df10a991baaeb802232484eba593cd66471bad961b70c4222cc58686a.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -27418,7 +28033,7 @@ array_type 1
 
 predefined_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9188c35878c361dd8039108de82dfe4c99545a19eb45a8345d1a49bde7f191b2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9188c35878c361dd8039108de82dfe4c99545a19eb45a8345d1a49bde7f191b2.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -27549,7 +28164,7 @@ generic_type 9
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f67bf2cbe160e09e2394b53124a2c9226373d1182885db476bda7ed182cb963b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f67bf2cbe160e09e2394b53124a2c9226373d1182885db476bda7ed182cb963b.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -27563,181 +28178,156 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 203
+Lines of code 179
 
-Blank lines 45
+Blank lines 38
 
-Bytes 9635
+Bytes 8451
 
-Definitions 69
+Definitions 62
 
-Exported 63
+Exported 56
 
-Callable 42
+Callable 35
 
-Call edges 21
+Call edges 20
 
-isolated flow 38
+isolated flow 36
 
-leaf flow 14
+relay flow 12
 
-relay flow 13
+leaf flow 10
 
 entry flow 4
 
 Findings no anomalies
 
-vocabularyFor:41
-**leaf** · `in 14` · `out 0`
+vocabularyFor:33
+**leaf** · `in 16` · `out 0`
 calls: none
-called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [fixtureMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isCompoundMarker](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isConcern](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isConcernFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredVariant](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isImportedRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [layerFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isKebab](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [slotError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isCompoundMarker](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isConcern](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isConcernFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredVariant](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isImportedRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [layerFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [fixtureMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts), [testMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts), [isKebab](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [slotError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [labelError](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
 
-isDeclaredContainer:97
+isDeclaredContainer:66
 **relay** · `in 5` · `out 2`
 calls: [isContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isSpecialContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [containerFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [container](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts), [placementOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [holdsRole](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts), [containerPathOf](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
 
-isIgnoredName:105
+isIgnoredName:74
 **relay** · `in 4` · `out 2`
 calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [matchesPattern](31-Anatomy.Governance-tree#file-governance-shared-matchers-pattern-matcher-ts)
-called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [textFileCount](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [fileCount](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isExemptFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 
-isLegalSubject:189
+isLegalSubject:158
 **relay** · `in 4` · `out 1`
 calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [headSlotsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [headSlotsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [slotError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [holdsRole](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
 
-isNameExempt:132
+isNameExempt:101
 **relay** · `in 3` · `out 2`
 calls: [isCompoundMarker](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [namingFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [placementFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [testFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts)
 
-isCompoundMarker:122
+isCompoundMarker:91
 **relay** · `in 3` · `out 1`
 calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [parseDialect](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [parseFilename](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
 
-governedRoots:33
+governedRoots:29
 **leaf** · `in 3` · `out 0`
 calls: none
 called by: [presentRoots](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts), [containerPaths](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts), [projectRelativeRoots](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts)
 
-rootFor:76
+rootFor:45
 **leaf** · `in 3` · `out 0`
 calls: none
 called by: [inTypeBucket](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts), [concernForPath](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isEnforced](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 
-concernForPath:224
+concernForPath:193
 **relay** · `in 2` · `out 2`
 calls: [rootFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [tagForFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [inTypeBucket](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
 
-isImportedRoot:45
+isImportedRoot:37
 **relay** · `in 2` · `out 1`
 calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [inTypeBucket](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
 
-isMarkerFolder:147
+isMarkerFolder:116
 **relay** · `in 2` · `out 1`
 calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [markerFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [holdsRole](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
 
-isConcern:181
+isConcern:150
 **relay** · `in 2` · `out 1`
 calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [concernRunOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [shapeError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
 
-isDeclaredSubject:193
+isDeclaredSubject:162
 **relay** · `in 2` · `out 1`
 calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [headSlotsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [slotError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
 
-isDeclaredVariant:197
+isDeclaredVariant:166
 **relay** · `in 2` · `out 1`
 calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [headSlotsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [slotError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
 
-isTestRoot:49
-**leaf** · `in 2` · `out 0`
-calls: none
-called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
-
-testMarkerOf:58
-**leaf** · `in 2` · `out 0`
-calls: none
-called by: [mirroredFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
-
-containersFor:72
+containersFor:41
 **leaf** · `in 2` · `out 0`
 calls: none
 called by: [containerPath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts), [containerPaths](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts)
 
-isSpecialContainer:89
+isSpecialContainer:58
 **leaf** · `in 2` · `out 0`
 calls: none
 called by: [containerFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [isDeclaredContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 
-fixtureMarkerOf:63
-**relay** · `in 1` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
-
-isConcernFolder:185
+isConcernFolder:154
 **relay** · `in 1` · `out 1`
 calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [holdsRole](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
 
-taxonomyRoots:29
-**leaf** · `in 1` · `out 0`
-calls: none
-called by: [coverageFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
-
-testMarkers:68
-**leaf** · `in 1` · `out 0`
-calls: none
-called by: [testFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts)
-
-isContainer:85
+isContainer:54
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [isDeclaredContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 
-isGeneratedFolder:109
+isGeneratedFolder:78
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
-excludedTrees:118
+excludedTrees:87
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [coverageFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
-markerFolderOf:141
+markerFolderOf:110
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [placementFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts)
 
-tagForFolder:209
+tagForFolder:178
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [concernForPath](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 
-isEnforced:81
+isEnforced:50
 **entry** · `in 0` · `out 1`
 calls: [rootFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
-placementOf:161
+placementOf:130
 **entry** · `in 0` · `out 1`
 calls: [isDeclaredContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
-layerFor:205
+layerFor:174
 **entry** · `in 0` · `out 1`
 calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
-concernSuffix:235
+concernSuffix:204
 **entry** · `in 0` · `out 1`
 calls: [undeclaredConcernTag](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
 called by: none
@@ -27792,165 +28382,155 @@ posix:25
 calls: none
 called by: none
 
-mirrorSourceOf:37
+isForeignContainer:62
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-markerSegmentOf:53
+isNestedRoot:70
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-isForeignContainer:93
+form:79
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-isNestedRoot:101
+suffix:83
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-form:110
+splitterFor:95
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-suffix:114
+dialect:97
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-splitterFor:126
+segmentsBelowRoot:120
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-dialect:128
+marker:122
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-segmentsBelowRoot:151
+at:123
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-marker:153
+root:131
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-at:154
+segments:135
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-root:162
+container:136
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-segments:166
+firstBelow:141
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-container:167
+kind:145
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-firstBelow:172
+depth:146
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-kind:176
+folderFor:170
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-depth:177
+tail:180
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-folderFor:201
+tagsForFolder:184
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-tail:211
+vocabulary:185
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-tagsForFolder:215
+concern:186
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-vocabulary:216
+norm:194
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-concern:217
+cut:195
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-norm:225
+parent:199
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-cut:226
+start:200
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-parent:230
+concernTags:211
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-start:231
+legalSubjects:215
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-concernTags:242
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-legalSubjects:246
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-the file's walk 1009 steps
+the file's walk 897 steps
 
 ### Syntax kinds
 
-identifier 419
+identifier 372
 
-property_identifier 128
+property_identifier 116
 
-member_expression 122
+member_expression 110
 
-type_annotation 108
+type_annotation 95
 
-predefined_type 102
+arguments 91
 
-arguments 100
+call_expression 90
 
-call_expression 99
+predefined_type 89
 
-lexical_declaration 81
+lexical_declaration 71
 
 ### Once only
 
@@ -27966,7 +28546,129 @@ object 1
 
 throw_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.78126cd85cbff7d0d638dbe4fe6c1b8db8f94b16c72547cd9cb209449cb3ce1c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c1186d617f65294eaff1385fb1abcb4c7055d2549fb018df4fb0390f972d5cf3.generated.txt)
+
+[root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
+
+## taxonomy.root.manifest.ts
+
+- Subject: taxonomy
+- Concern: manifest
+- Variant: root
+- Layer: infrastructure
+
+### Stats
+
+Files 1
+
+Lines of code 28
+
+Blank lines 8
+
+Bytes 1408
+
+Definitions 11
+
+Exported 8
+
+Callable 7
+
+Call edges 2
+
+isolated flow 6
+
+leaf flow 3
+
+relay flow 2
+
+Findings no anomalies
+
+testMarkerOf:23
+**relay** · `in 2` · `out 1`
+calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [mirroredFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+
+isTestRoot:14
+**leaf** · `in 2` · `out 0`
+calls: none
+called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+
+fixtureMarkerOf:28
+**relay** · `in 1` · `out 1`
+calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+
+taxonomyRoots:6
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [coverageFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
+
+testMarkers:33
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [testFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts)
+
+{ mirrors: MIRRORS, roots: TAXONOMY_ROOTS }:4
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+mirrorSourceOf:10
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+markerSegmentOf:18
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+segments:19
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+marker:29
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+host:34
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 130 steps
+
+### Syntax kinds
+
+identifier 54
+
+property_identifier 14
+
+type_annotation 13
+
+predefined_type 13
+
+lexical_declaration 12
+
+variable_declarator 12
+
+call_expression 12
+
+member_expression 12
+
+### Once only
+
+program 1
+
+object_pattern 1
+
+parenthesized_expression 1
+
+unary_expression 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3ef74359678567667aa9e548d642468a2217e72c322becad4044240b0d1853c3.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28061,7 +28763,7 @@ import_specifier 1
 
 arrow_function 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.27e8fb8e35fdef1936805aad4875e5484fc99890c94579fc7c299058aa325211.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.27e8fb8e35fdef1936805aad4875e5484fc99890c94579fc7c299058aa325211.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28192,7 +28894,7 @@ import_specifier 1
 
 union_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.88958bc7024a46f7c4b72909ee8e94bb11c75242e996ce64efd4b15fab0ee9a6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.88958bc7024a46f7c4b72909ee8e94bb11c75242e996ce64efd4b15fab0ee9a6.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28286,7 +28988,151 @@ function_expression 1
 
 predefined_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e8da7de2365ebd8d3f9837d3fa14938a4799e12275fd34cc7f0ff5fc358deafe.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e8da7de2365ebd8d3f9837d3fa14938a4799e12275fd34cc7f0ff5fc358deafe.generated.txt)
+
+[root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
+
+## writing.card.manifest.ts
+
+- Subject: writing
+- Concern: manifest
+- Variant: card
+- Layer: infrastructure
+
+### Stats
+
+Files 1
+
+Lines of code 103
+
+Blank lines 1
+
+Bytes 5534
+
+Definitions 1
+
+Exported 1
+
+Callable 0
+
+Call edges 0
+
+isolated flow 1
+
+Findings no anomalies
+
+CARD_RULES:3
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 55 steps
+
+### Syntax kinds
+
+string 50
+
+string_fragment 50
+
+pair 49
+
+property_identifier 49
+
+object 13
+
+null 10
+
+array 9
+
+identifier 2
+
+### Once only
+
+program 1
+
+import_statement 1
+
+import_clause 1
+
+named_imports 1
+
+import_specifier 1
+
+export_statement 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.14fa787fd4a4e6b9d6b18fb09f8619efc8ff695f207caa634a3c983805b8de40.generated.txt)
+
+[root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
+
+## writing.composition.manifest.ts
+
+- Subject: writing
+- Concern: manifest
+- Variant: composition
+- Layer: infrastructure
+
+### Stats
+
+Files 1
+
+Lines of code 57
+
+Blank lines 1
+
+Bytes 3428
+
+Definitions 1
+
+Exported 1
+
+Callable 0
+
+Call edges 0
+
+isolated flow 1
+
+Findings no anomalies
+
+COMPOSITION_RULES:3
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 35 steps
+
+### Syntax kinds
+
+pair 29
+
+property_identifier 29
+
+string 25
+
+string_fragment 25
+
+object 8
+
+array 5
+
+null 4
+
+identifier 2
+
+### Once only
+
+program 1
+
+import_statement 1
+
+import_clause 1
+
+named_imports 1
+
+import_specifier 1
+
+export_statement 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0be170ef8c3e9dc51a5a66f116cc3e0b3128667adf684ae7475d64ca40de18d1.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28363,7 +29209,7 @@ type_annotation 1
 
 type_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c006d2112b72043b676605df4902cb467b74c05502b4d94b0842c7cdf807ecf8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c006d2112b72043b676605df4902cb467b74c05502b4d94b0842c7cdf807ecf8.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28438,7 +29284,7 @@ type_identifier 1
 
 member_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fc8e34c56e33e6ae38766516f64c7ad5ec5316bbb281b82fcf74eaca45d4d32c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fc8e34c56e33e6ae38766516f64c7ad5ec5316bbb281b82fcf74eaca45d4d32c.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28510,7 +29356,7 @@ type_annotation 1
 
 type_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9118bfccf6064f2fedf21c6d29acf1812d2f44e053f82e14c7754bde1219b317.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9118bfccf6064f2fedf21c6d29acf1812d2f44e053f82e14c7754bde1219b317.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28587,7 +29433,7 @@ type_annotation 1
 
 type_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.d796d9f3d28e20cfcfd65553ad14b83c9e2bee822fc77b06a63824b3f2569eb5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d796d9f3d28e20cfcfd65553ad14b83c9e2bee822fc77b06a63824b3f2569eb5.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28660,7 +29506,7 @@ escape_sequence 1
 
 member_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8bb4a4191270a635c967ec8ebcb7c1acfe025bc69d11dd640110bd2a5d5c2079.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8bb4a4191270a635c967ec8ebcb7c1acfe025bc69d11dd640110bd2a5d5c2079.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28675,11 +29521,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 220
+Lines of code 167
 
 Blank lines 2
 
-Bytes 11639
+Bytes 8196
 
 Definitions 2
 
@@ -28693,35 +29539,35 @@ isolated flow 2
 
 Findings no anomalies
 
-MANIFESTS:7
+MANIFESTS:8
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ROOT_LAYER:9
+ROOT_LAYER:10
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 144 steps
+the file's walk 118 steps
 
 ### Syntax kinds
 
-property_identifier 120
+property_identifier 91
 
-pair 119
+pair 90
 
-string_fragment 111
+string_fragment 88
 
-string 108
+string 85
 
-array 37
+array 33
 
-object 26
+object 18
 
-identifier 13
+identifier 15
 
-null 9
+import_statement 6
 
 ### Once only
 
@@ -28737,7 +29583,7 @@ type_annotation 1
 
 type_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.1b7a2c8f6cc56f5e55d6b94b53a24f45b05dbc22d7b5460a9f52ec1ef2607fde.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bbecf268b55788c7eb1b99c2a224dbeca56515de1c4061474554f07f17dc39c0.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28809,7 +29655,7 @@ import_specifier 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c84d596c728636a0ee97352c04a0550f0920424ad5261289e20257f1e66f925f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c84d596c728636a0ee97352c04a0550f0920424ad5261289e20257f1e66f925f.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28824,11 +29670,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 206
+Lines of code 108
 
 Blank lines 1
 
-Bytes 11465
+Bytes 5728
 
 Definitions 1
 
@@ -28842,30 +29688,30 @@ isolated flow 1
 
 Findings no anomalies
 
-SHORT_LAYER:4
+SHORT_LAYER:5
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 112 steps
+the file's walk 66 steps
 
 ### Syntax kinds
 
-string 107
+string 59
 
-string_fragment 107
+string_fragment 59
 
-property_identifier 103
+property_identifier 54
 
-pair 102
+pair 53
 
-object 28
+object 15
 
-array 15
+array 7
 
-null 15
+identifier 6
 
-identifier 4
+null 5
 
 ### Once only
 
@@ -28881,7 +29727,7 @@ type_annotation 1
 
 type_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.ced5971241be1842ce359de3842b47228285b94d14723d89ce4fafbb6ae2121a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.12565cd895fddcf98bff9770428b52360e8d010f0cc0455cf5f3b7e2bddd864f.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -28953,7 +29799,7 @@ import_specifier 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.727811bd8fbf3084e338fa9f3b324ae1b15f1b35fdde3d2f883fef23860a0bfb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.727811bd8fbf3084e338fa9f3b324ae1b15f1b35fdde3d2f883fef23860a0bfb.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -29025,7 +29871,7 @@ import_specifier 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.55889e4f8bd0b194dcc68cf954deeb4a15a0fbd71fea3d0986a295398d732943.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.55889e4f8bd0b194dcc68cf954deeb4a15a0fbd71fea3d0986a295398d732943.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -29097,43 +29943,43 @@ import_specifier 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.638a85315bb3246170e546c6141a31325e5318742b9d3ed51c9f268bbf9352b0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.638a85315bb3246170e546c6141a31325e5318742b9d3ed51c9f268bbf9352b0.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
 ## matchers
 
-A **concern** on the **processing** layer holding **7** files, **786** lines of code, **201** definitions and **90** call edges.
+A **concern** on the **processing** layer holding **7** files, **801** lines of code, **205** definitions and **90** call edges.
 
 ### Stats
 
 Files 7
 
-Lines of code 786
+Lines of code 801
 
-Blank lines 92
+Blank lines 93
 
-Bytes 29860
+Bytes 30508
 
-Definitions 201
+Definitions 205
 
-Exported 81
+Exported 82
 
-Callable 76
+Callable 77
 
 Call edges 90
 
-isolated flow 130
+isolated flow 133
 
-relay flow 29
+relay flow 28
 
 leaf flow 25
 
-entry flow 17
+entry flow 19
 
 Findings no anomalies
 
-the folder's walk 3201 steps
+the folder's walk 3250 steps
 
 ### Files
 
@@ -29151,8 +29997,8 @@ the folder's walk 3201 steps
 - Subject: folder
 - Concern: matcher
 - Layer: processing
-- 89 lines of code
-- 19 definitions
+- 99 lines of code
+- 23 definitions
 - 10 call edges
 
 [location.matcher.ts](#file-governance-shared-matchers-location-matcher-ts)
@@ -29178,7 +30024,7 @@ the folder's walk 3201 steps
 - Subject: segment
 - Concern: matcher
 - Layer: processing
-- 58 lines of code
+- 63 lines of code
 - 18 definitions
 - 15 call edges
 
@@ -29228,9 +30074,9 @@ Call edges 23
 
 isolated flow 35
 
-entry flow 5
+entry flow 6
 
-relay flow 5
+relay flow 4
 
 leaf flow 3
 
@@ -29256,11 +30102,6 @@ slotError:72
 calls: [isDeclaredSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredVariant](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: [parseDialect](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
 
-isKebab:31
-**relay** · `in 1` · `out 3`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [hasKebabEdges](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [isKebabChar](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
-called by: [folderPathError](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
-
 parseDialect:117
 **relay** · `in 1` · `out 3`
 calls: [isCompoundMarker](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [slotError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [noSplitter](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
@@ -29279,6 +30120,11 @@ called by: [isKebab](31-Anatomy.Governance-tree#file-governance-shared-matchers-
 headSlotsOf:99
 **entry** · `in 0` · `out 4`
 calls: [isDeclaredSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredVariant](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: none
+
+isKebab:31
+**entry** · `in 0` · `out 3`
+calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [hasKebabEdges](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [isKebabChar](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
 called by: none
 
 concernRunOf:90
@@ -29503,7 +30349,7 @@ program 1
 
 array_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e5cef033111f79415d5cd042a4254f805077f0282fb96ba6cf06c43e8dce0a7d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e5cef033111f79415d5cd042a4254f805077f0282fb96ba6cf06c43e8dce0a7d.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [matchers](#folder-governance-shared-matchers)
 
@@ -29517,25 +30363,25 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 89
+Lines of code 99
 
-Blank lines 7
+Blank lines 8
 
-Bytes 3735
+Bytes 4325
 
-Definitions 19
+Definitions 23
 
-Exported 7
+Exported 8
 
-Callable 7
+Callable 8
 
 Call edges 10
 
-isolated flow 13
+isolated flow 16
+
+entry flow 3
 
 relay flow 3
-
-entry flow 2
 
 leaf flow 1
 
@@ -29561,14 +30407,19 @@ terminalRankOf:39
 calls: none
 called by: [assignRoles](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
 
-folderPathError:75
-**entry** · `in 0` · `out 2`
-calls: [isKebab](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [assignRoles](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
-called by: none
-
 roleAtDepth:35
 **entry** · `in 0` · `out 1`
 calls: [ranksAtDepth](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
+called by: none
+
+labelError:75
+**entry** · `in 0` · `out 1`
+calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: none
+
+folderPathError:87
+**entry** · `in 0` · `out 1`
+calls: [assignRoles](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
 called by: none
 
 { roleOrder, rolesAtDepth }:24
@@ -29611,50 +30462,65 @@ rank:66
 calls: none
 called by: none
 
-vocabulary:76
+unkebab:76
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ roleOrder, rolesAtDepth, terminalRole }:77
+repeated:80
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ at, after }:89
+vocabulary:88
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-allowed:91
+{ roleOrder, rolesAtDepth, terminalRole }:89
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-later:92
+label:93
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 320 steps
+{ at, after }:100
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+allowed:102
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+later:103
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 370 steps
 
 ### Syntax kinds
 
-identifier 158
+identifier 180
 
-type_annotation 30
+type_annotation 33
 
-predefined_type 29
+predefined_type 32
 
-binary_expression 25
+binary_expression 29
 
-string_fragment 24
+call_expression 28
 
-call_expression 23
+arguments 28
 
-arguments 23
+string_fragment 26
 
-statement_block 22
+required_parameter 25
 
 ### Once only
 
@@ -29670,7 +30536,7 @@ object_type 1
 
 array_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.dd05d39950557a1d2facb1e72831bc79c382a0995a06678b4e2f0077655f0251.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b59cf1d6237fd741f2ec2377e5d10f473beb254dadda458f3466c1dba3113e4f.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [matchers](#folder-governance-shared-matchers)
 
@@ -29911,7 +30777,7 @@ continue_statement 1
 
 break_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.0ca5c42e1b9646e5d7fb6b3df0026fc3e210cd378267215252eda5ba5064ce38.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0ca5c42e1b9646e5d7fb6b3df0026fc3e210cd378267215252eda5ba5064ce38.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [matchers](#folder-governance-shared-matchers)
 
@@ -30014,7 +30880,7 @@ formal_parameters 1
 
 subscript_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.fdbf171cb29187bce5823a2fac3beedefc1fb6d8aa36610e57a8cb7dae785550.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fdbf171cb29187bce5823a2fac3beedefc1fb6d8aa36610e57a8cb7dae785550.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [matchers](#folder-governance-shared-matchers)
 
@@ -30028,11 +30894,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 58
+Lines of code 63
 
 Blank lines 11
 
-Bytes 2477
+Bytes 2535
 
 Definitions 18
 
@@ -30097,12 +30963,12 @@ isLetter:25
 calls: none
 called by: [fitsLetters](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
 
-slotWordOf:67
+slotWordOf:72
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [concernRunOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
 
-wordsOf:61
+wordsOf:66
 **entry** · `in 0` · `out 2`
 calls: [humpedWords](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [joinedWords](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
 called by: none
@@ -30142,25 +31008,25 @@ current:40
 calls: none
 called by: none
 
-the file's walk 275 steps
+the file's walk 274 steps
 
 ### Syntax kinds
 
 identifier 125
 
-call_expression 30
+call_expression 29
 
-arguments 30
+arguments 29
 
 type_annotation 26
 
 predefined_type 23
 
-binary_expression 23
+binary_expression 22
 
-member_expression 22
+member_expression 21
 
-property_identifier 22
+property_identifier 21
 
 ### Once only
 
@@ -30172,11 +31038,11 @@ import_clause 1
 
 named_imports 1
 
-for_in_statement 1
+unary_expression 1
 
-assignment_expression 1
+array 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.97e68415c55d040a8ca0079a9c3b67368f1b84d476904bb7d9eb2f2a546ef426.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.56b857ea035d2089f28d785760b9b53290424bdb72b8203379ff12dd130049c3.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [matchers](#folder-governance-shared-matchers)
 
@@ -30383,7 +31249,7 @@ false 1
 
 spread_element 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.a55b02d796375811993e72b173371001f5bf357f39ba8b70cf45d1e4069cb8ff.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a55b02d796375811993e72b173371001f5bf357f39ba8b70cf45d1e4069cb8ff.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [matchers](#folder-governance-shared-matchers)
 
@@ -30690,43 +31556,43 @@ interface_declaration 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.5cbb5ca3812920dc4a4d7c43a748a1266c0766575d663cdb2b5f6100193f7f14.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5cbb5ca3812920dc4a4d7c43a748a1266c0766575d663cdb2b5f6100193f7f14.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
 ## predicates
 
-A **concern** on the **infrastructure** layer holding **2** files, **194** lines of code, **44** definitions and **12** call edges.
+A **concern** on the **infrastructure** layer holding **1** file, **196** lines of code, **42** definitions and **13** call edges.
 
 ### Stats
 
-Files 2
+Files 1
 
-Lines of code 194
+Lines of code 196
 
-Blank lines 22
+Blank lines 23
 
-Bytes 6883
+Bytes 7012
 
-Definitions 44
+Definitions 42
 
-Exported 15
+Exported 14
 
-Callable 13
+Callable 14
 
-Call edges 12
+Call edges 13
 
-isolated flow 34
+isolated flow 31
 
 leaf flow 5
 
-relay flow 4
+relay flow 5
 
 entry flow 1
 
 Findings no anomalies
 
-the folder's walk 601 steps
+the folder's walk 606 steps
 
 ### Files
 
@@ -30735,18 +31601,9 @@ the folder's walk 601 steps
 - Subject: location
 - Concern: predicate
 - Layer: infrastructure
-- 181 lines of code
-- 38 definitions
-- 12 call edges
-
-[text.predicate.ts](#file-governance-shared-predicates-text-predicate-ts)
-
-- Subject: text
-- Concern: predicate
-- Layer: infrastructure
-- 13 lines of code
-- 6 definitions
-- 0 call edges
+- 196 lines of code
+- 42 definitions
+- 13 call edges
 
 [root](#folder-governance) [shared](#folder-governance-shared) [predicates](#folder-governance-shared-predicates)
 
@@ -30760,239 +31617,259 @@ the folder's walk 601 steps
 
 Files 1
 
-Lines of code 181
+Lines of code 196
 
-Blank lines 20
+Blank lines 23
 
-Bytes 6439
+Bytes 7012
 
-Definitions 38
+Definitions 42
 
-Exported 11
+Exported 14
 
-Callable 12
+Callable 14
 
-Call edges 12
+Call edges 13
 
-isolated flow 29
+isolated flow 31
 
-leaf flow 4
+leaf flow 5
 
-relay flow 4
+relay flow 5
 
 entry flow 1
 
 Findings no anomalies
 
-isProseContext:70
+isProseContext:88
 **relay** · `in 2` · `out 3`
 calls: [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
 called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [templateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
-holdsSsotCall:169
+isStandaloneScript:51
+**leaf** · `in 2` · `out 0`
+calls: none
+called by: [isExempt](31-Anatomy.Governance-tree#file-governance-rules-eslint-file-length-eslint-rule-ts), [isAllowedFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
+
+holdsSsotCall:187
 **leaf** · `in 2` · `out 0`
 calls: none
 called by: [anchoredBySsot](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [anchoredBySsot](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 
-anchoredBySsot:185
+anchoredBySsot:203
 **relay** · `in 1` · `out 4`
 calls: [holdsSsotCall](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [holdsSsotCall](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
 called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
-isPathShaped:154
+isPathShaped:172
 **relay** · `in 1` · `out 2`
 calls: [isDisqualified](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [resolvesOnDisk](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
-isDisqualified:144
+isMemberPathsSource:55
+**relay** · `in 1` · `out 1`
+calls: [collapsePath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [importDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
+
+isDisqualified:162
 **relay** · `in 1` · `out 1`
 calls: [isSystemPath](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 called by: [isPathShaped](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 
-isSsotExemptFile:36
+isSsotExemptFile:40
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
-isSystemPath:106
+isSystemPath:124
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [isDisqualified](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 
-resolvesOnDisk:128
+resolvesOnDisk:146
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [isPathShaped](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 
-exemptBasenames:21
+exemptBasenames:27
 **entry** · `in 0` · `out 2`
 calls: [resolveFile](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [resolveFile](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
 called by: none
 
-SSOT_RULE_FILE:17
+SSOT_RULE_FILE:18
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-EXEMPT_SEGMENTS:18
+EXEMPT_SEGMENTS:19
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SPECIFIER_PARENTS:19
+SPECIFIER_PARENTS:25
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-files:22
+files:28
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-EXEMPT_BASENAMES:34
+EXEMPT_BASENAMES:38
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-posix:37
+posix:41
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-isModuleSpecifier:45
+STANDALONE_SCRIPTS:49
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-parent:46
+target:59
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PROSE_KEYS:50
+isModuleSpecifier:63
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PROSE_CALLEES:68
+parent:64
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-NON_PATH_PREFIXES:90
+PROSE_KEYS:68
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-MIN_PATH_SEGMENTS:91
+PROSE_CALLEES:86
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-MEDIA_TYPES:93
+NON_PATH_PREFIXES:108
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-EXISTS_CACHE:110
+MIN_PATH_SEGMENTS:109
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-probeBases:112
+MEDIA_TYPES:111
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-root:113
+EXISTS_CACHE:128
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-bases:114
+probeBases:130
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-cut:117
+root:131
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PROBE_BASES:125
+bases:132
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PROBE_SUFFIXES:126
+cut:135
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-cached:129
+PROBE_BASES:143
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-found:133
+PROBE_SUFFIXES:144
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-literalHead:138
+cached:147
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-wild:140
+found:151
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-head:158
+literalHead:156
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-segments:159
+wild:158
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-children:176
+head:176
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-cursor:186
+segments:177
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-composable:188
+children:194
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 549 steps
+cursor:204
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+composable:206
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 606 steps
 
 ### Syntax kinds
 
-identifier 238
+identifier 263
 
-string_fragment 97
+string_fragment 103
 
-string 94
+string 95
 
-arguments 73
+arguments 82
 
-call_expression 66
+call_expression 75
 
-member_expression 48
+member_expression 51
 
-property_identifier 48
+property_identifier 51
 
-lexical_declaration 40
+lexical_declaration 44
 
 ### Once only
 
@@ -31008,105 +31885,7 @@ ternary_expression 1
 
 subscript_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.43817bc1b41e382fc3c5e96b814d5c9f5b15cadf63c89d7da9c0332ee3c11289.generated.txt)
-
-[root](#folder-governance) [shared](#folder-governance-shared) [predicates](#folder-governance-shared-predicates)
-
-## text.predicate.ts
-
-- Subject: text
-- Concern: predicate
-- Layer: infrastructure
-
-### Stats
-
-Files 1
-
-Lines of code 13
-
-Blank lines 2
-
-Bytes 444
-
-Definitions 6
-
-Exported 4
-
-Callable 1
-
-Call edges 0
-
-isolated flow 5
-
-leaf flow 1
-
-Findings no anomalies
-
-isTextFile:6
-**leaf** · `in 2` · `out 0`
-calls: none
-called by: [fileFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [textFileCount](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
-
-PROBE_BYTES:3
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-NUL:4
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-probe:7
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-handle:8
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-read:10
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-the file's walk 52 steps
-
-### Syntax kinds
-
-identifier 24
-
-lexical_declaration 6
-
-variable_declarator 6
-
-call_expression 6
-
-arguments 6
-
-number 5
-
-import_specifier 3
-
-statement_block 3
-
-### Once only
-
-program 1
-
-import_statement 1
-
-import_clause 1
-
-named_imports 1
-
-export_statement 1
-
-function_expression 1
-
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e20f45a4b68638738cc97b1918aee7a6ed9aadbe76b1db86c6f58fdcbacbb8cf.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.630363e0c90533cf7aa55e02c912edcbde919b9d736c73240f5b23e3aa4cbeac.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
@@ -31344,7 +32123,7 @@ ternary_expression 1
 
 array_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.8844ca7a743ea494de35d05013acd6bf24f9f9edb16e05d8071b96504ff155d7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8844ca7a743ea494de35d05013acd6bf24f9f9edb16e05d8071b96504ff155d7.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [registries](#folder-governance-shared-registries)
 
@@ -31499,33 +32278,33 @@ undefined 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.751f10f0d4794a96e7bbf8ec3e494e8f78560c013eacd860b6d64a0fc3581c67.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1ddabfa479363f5df57ff1b29e3083f77f604700afe462e5f081d7025faca404.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
 ## resolvers
 
-A **concern** on the **infrastructure** layer holding **4** files, **236** lines of code, **76** definitions and **23** call edges.
+A **concern** on the **infrastructure** layer holding **4** files, **249** lines of code, **82** definitions and **23** call edges.
 
 ### Stats
 
 Files 4
 
-Lines of code 236
+Lines of code 249
 
-Blank lines 53
+Blank lines 56
 
-Bytes 10310
+Bytes 11023
 
-Definitions 76
+Definitions 82
 
-Exported 51
+Exported 56
 
-Callable 27
+Callable 28
 
 Call edges 23
 
-isolated flow 53
+isolated flow 59
 
 relay flow 10
 
@@ -31535,7 +32314,7 @@ entry flow 4
 
 Findings no anomalies
 
-the folder's walk 1011 steps
+the folder's walk 1095 steps
 
 ### Files
 
@@ -31562,8 +32341,8 @@ the folder's walk 1011 steps
 - Subject: location
 - Concern: resolver
 - Layer: infrastructure
-- 29 lines of code
-- 9 definitions
+- 42 lines of code
+- 15 definitions
 - 0 call edges
 
 [scope.resolver.ts](#file-governance-shared-resolvers-scope-resolver-ts)
@@ -31612,9 +32391,9 @@ entry flow 1
 Findings no anomalies
 
 collapsePath:72
-**leaf** · `in 5` · `out 0`
+**leaf** · `in 6` · `out 0`
 calls: none
-called by: [resolveFromMember](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts), [gateTargets](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [scriptTargets](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [specifierTarget](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [resolveImportPath](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts)
+called by: [resolveFromMember](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts), [gateTargets](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [scriptTargets](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [specifierTarget](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [resolveImportPath](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts), [isMemberPathsSource](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
 
 normalizePath:48
 **leaf** · `in 3` · `out 0`
@@ -31875,7 +32654,7 @@ union_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.2dde575a85683d158f49c0f86ffdca472e77d5fc5af517ba4bd51bdec97f999c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2dde575a85683d158f49c0f86ffdca472e77d5fc5af517ba4bd51bdec97f999c.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [resolvers](#folder-governance-shared-resolvers)
 
@@ -31997,7 +32776,7 @@ unary_expression 1
 
 continue_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f64c125a37c002fe97b14e45d416a8bd2ab521d93dd77fe60e2a236284029f12.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f64c125a37c002fe97b14e45d416a8bd2ab521d93dd77fe60e2a236284029f12.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [resolvers](#folder-governance-shared-resolvers)
 
@@ -32011,21 +32790,21 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 29
+Lines of code 42
 
-Blank lines 4
+Blank lines 7
 
-Bytes 1328
+Bytes 2041
 
-Definitions 9
+Definitions 15
 
-Exported 1
+Exported 6
 
-Callable 2
+Callable 3
 
 Call edges 0
 
-isolated flow 9
+isolated flow 15
 
 Findings no anomalies
 
@@ -32044,71 +32823,101 @@ PATHS_FIELD:8
 calls: none
 called by: none
 
-declaredPaths:10
+WRITES_FIELD:9
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-paths:18
+declaredField:11
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-memberPathsConfig:22
+value:19
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-manifest:23
+memberDeclaration:23
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-declared:27
+manifest:24
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-MEMBER_PATHS_CONFIGS:31
+MEMBERS:32
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 108 steps
+MEMBER_PATHS_CONFIGS:34
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+declared:36
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+WRITE_GOVERNED_MEMBERS:41
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+gate:42
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+governsOwnWrites:46
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+posix:47
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 192 steps
 
 ### Syntax kinds
 
-identifier 55
+identifier 92
 
-binary_expression 12
+arguments 21
 
-string 10
+call_expression 20
 
-string_fragment 10
+lexical_declaration 17
 
-lexical_declaration 10
+variable_declarator 17
 
-variable_declarator 10
+binary_expression 14
 
-arguments 10
+type_annotation 13
 
-call_expression 9
+predefined_type 13
 
 ### Once only
 
 program 1
 
-union_type 1
+array_pattern 1
 
-literal_type 1
+optional_chain 1
 
-array_type 1
-
-export_statement 1
+number 1
 
 generic_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.e220239b1411e6430a6f5df09d2995cae3907487db887cef33366ea2a3fceee8.generated.txt)
+type_identifier 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.aafff5578a05152238147d863edae4c71b80be84ecdaaaa80c26216ae47318af.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [resolvers](#folder-governance-shared-resolvers)
 
@@ -32235,43 +33044,43 @@ expression_statement 1
 
 assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.7f0f2e633c7216f182a9aec558c9133d05154a450fc11e3ab80a1bcfe0363954.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7f0f2e633c7216f182a9aec558c9133d05154a450fc11e3ab80a1bcfe0363954.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
 ## selectors
 
-A **concern** on the **application** layer holding **5** files, **477** lines of code, **145** definitions and **86** call edges.
+A **concern** on the **application** layer holding **5** files, **488** lines of code, **146** definitions and **87** call edges.
 
 ### Stats
 
 Files 5
 
-Lines of code 477
+Lines of code 488
 
-Blank lines 65
+Blank lines 66
 
-Bytes 19605
+Bytes 19969
 
-Definitions 145
+Definitions 146
 
 Exported 73
 
-Callable 60
+Callable 61
 
-Call edges 86
+Call edges 87
 
 isolated flow 92
 
 relay flow 25
 
-leaf flow 15
+leaf flow 16
 
 entry flow 13
 
 Findings no anomalies
 
-the folder's walk 2100 steps
+the folder's walk 2142 steps
 
 ### Files
 
@@ -32280,9 +33089,9 @@ the folder's walk 2100 steps
 - Subject: document
 - Concern: selector
 - Layer: application
-- 81 lines of code
-- 28 definitions
-- 3 call edges
+- 92 lines of code
+- 29 definitions
+- 4 call edges
 
 [literal.selector.ts](#file-governance-shared-selectors-literal-selector-ts)
 
@@ -32332,23 +33141,23 @@ the folder's walk 2100 steps
 
 Files 1
 
-Lines of code 81
+Lines of code 92
 
-Blank lines 7
+Blank lines 8
 
-Bytes 2928
+Bytes 3292
 
-Definitions 28
+Definitions 29
 
 Exported 12
 
-Callable 6
+Callable 7
 
-Call edges 3
+Call edges 4
 
 isolated flow 23
 
-leaf flow 2
+leaf flow 3
 
 relay flow 2
 
@@ -32376,9 +33185,14 @@ isRuleCell:30
 calls: none
 called by: [lineTexts](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
 
-jsonTexts:71
-**entry** · `in 0` · `out 1`
-calls: [withoutCode](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
+unfencedLines:71
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [jsonTexts](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
+
+jsonTexts:84
+**entry** · `in 0` · `out 2`
+calls: [unfencedLines](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts), [withoutCode](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
 called by: none
 
 LINE:3
@@ -32461,11 +33275,6 @@ frontmatterEnd:50
 calls: none
 called by: none
 
-lines:55
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
 start:56
 **isolated** · `in 0` · `out 0`
 calls: none
@@ -32476,43 +33285,48 @@ texts:57
 calls: none
 called by: none
 
-fenced:58
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
 body:60
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-fence:61
+lines:72
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-at:73
+fenced:73
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 351 steps
+fence:75
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+at:86
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 393 steps
 
 ### Syntax kinds
 
-identifier 152
+identifier 172
 
-arguments 37
+arguments 41
 
-call_expression 36
+call_expression 40
 
-property_identifier 31
+lexical_declaration 34
 
-lexical_declaration 30
+variable_declarator 34
 
-variable_declarator 30
+property_identifier 34
 
-member_expression 30
+member_expression 33
 
 string 21
 
@@ -32530,7 +33344,7 @@ import_specifier 1
 
 escape_sequence 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.44228f5bb418df282ebcff9e7b1f1b8c12b81e653b7c31d38c58bd19b5ebc55c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.10ad4bad4181ccda27d0e7408860655115ba7b417cfd7a683871ce53dae62ca0.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [selectors](#folder-governance-shared-selectors)
 
@@ -32823,7 +33637,7 @@ for_statement 1
 
 array_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.f12c73fed4065d50ca4e9ff542e35d856c3a79fe44b6383352bba10d6e46d6c4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f12c73fed4065d50ca4e9ff542e35d856c3a79fe44b6383352bba10d6e46d6c4.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [selectors](#folder-governance-shared-selectors)
 
@@ -33030,7 +33844,7 @@ shorthand_property_identifier 1
 
 subscript_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4f3ed20148713603df09da4079d7bfd3514d9ea3a94bb09279ba282b18d54828.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4f3ed20148713603df09da4079d7bfd3514d9ea3a94bb09279ba282b18d54828.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [selectors](#folder-governance-shared-selectors)
 
@@ -33133,7 +33947,7 @@ string_fragment 1
 
 array 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9953d4c191ac5a006de8aded19eedffede377923b75e9fdf050e296fecd7dd62.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9953d4c191ac5a006de8aded19eedffede377923b75e9fdf050e296fecd7dd62.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [selectors](#folder-governance-shared-selectors)
 
@@ -33177,9 +33991,9 @@ calls: none
 called by: [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [callsNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [declaresNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [memberKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [declaresRealEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [hasOnlyPlaceholderEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [hasOnlyPlaceholderEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [boundLifecycleName](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [calleeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isReturnDiscarded](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [extendedClassName](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [constructorNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [exportNamedDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [importDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [viaSsot](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts), [functionDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts), [functionDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts), [flaggedName](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [flaggedName](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isMarkerSource](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isMarkerSource](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsSsotCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isDeclarationCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAccessor](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAttributeCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [callsValues](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [callsValues](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [callsValues](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [isRegistryMetadataObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [isRegistryMetadataObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [userVisibleArrayLiterals](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [serverBlocksOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [serverBlocksOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [serverBlocksOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [namesPort](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isDocumentCreateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isDocumentCreateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isDocumentCreateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupAssignment](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupAssignment](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupParser](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [idProperty](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [dropsFailure](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [readsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [rejectionHandlerOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isRawFactoryCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts), [hasRegisterPoolCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [poolConstructorName](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [poolConstructorName](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [isTopLevelCallTo](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-self-registration-eslint-rule-ts), [calledMethodNames](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [calledMethodNames](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [calledMethodNames](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [fieldNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isMethod](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [bindingIsValidated](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [boundNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [boundNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [composedKeyOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [arrayJoinObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [codeSlotValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [kindedTextValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [side](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [templateShapeOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [wordedTemplateOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [consoleCall](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [errorMessageSink](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [renderableTextAssignment](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [streamWrite](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [terminalSink](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [exportedNamesOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
 
 nodeAt:19
-**relay** · `in 84` · `out 1`
+**relay** · `in 83` · `out 1`
 calls: [asNode](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [declaresNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [hasOnlyPlaceholderEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [calleeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isReturnDiscarded](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [checkClass](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [importDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [declaresAtModule](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [docsField](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [binaryExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [logicalExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [derivedFrom](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isDeclarationCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isDeclarationCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAccessor](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [forOfStatement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [forOfStatement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [isUnderMetadataKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [property](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [serverBlocksOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [idProperty](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [catchClause](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [catchClause](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [countMapFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [calledMethodNames](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isLesson](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [isLessonObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [bindingIsValidated](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [bindingIsValidated](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [holdsMeta](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [collectRuleFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [collectRuleObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [declaredIds](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [keyNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [arrayJoinObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [arrayJoinObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [anchoredBySsot](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isProseContext](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isProseContext](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [boundInitOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [codeSlotValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [propertyOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [calleeName](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [propertyKeyName](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [declaresNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [hasOnlyPlaceholderEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [calleeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isReturnDiscarded](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [checkClass](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [declaresAtModule](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [docsField](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [binaryExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [logicalExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [derivedFrom](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isDeclarationCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isDeclarationCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAccessor](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [forOfStatement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [forOfStatement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [isUnderMetadataKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [property](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [serverBlocksOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [idProperty](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [catchClause](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [catchClause](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [countMapFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [calledMethodNames](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isLesson](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [isLessonObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [bindingIsValidated](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [bindingIsValidated](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [holdsMeta](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [collectRuleFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [collectRuleObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [declaredIds](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [keyNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [arrayJoinObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [arrayJoinObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [anchoredBySsot](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isProseContext](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isProseContext](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [boundInitOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [codeSlotValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [propertyOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [calleeName](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [propertyKeyName](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
 
 nameOf:90
 **relay** · `in 73` · `out 2`
@@ -33207,9 +34021,9 @@ calls: none
 called by: [literalsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [staticText](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [literalTag](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts), [textOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [quasiText](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [cookedOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [templatePartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [staticTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
 
 literalString:68
-**relay** · `in 16` · `out 1`
+**relay** · `in 15` · `out 1`
 calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [importDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [isPresentationAttributeCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [propertyKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [staticText](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [fieldNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isLesson](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [keyOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [textOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [sourceOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [isLessonObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [propertyKeyOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [textOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [side](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [staticTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isPresentationAttributeCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [propertyKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [staticText](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [fieldNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isLesson](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [keyOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [textOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [sourceOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [isLessonObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [propertyKeyOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [textOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [side](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [staticTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
 
 stringAt:28
 **leaf** · `in 9` · `out 0`
@@ -33396,7 +34210,7 @@ false 1
 
 as_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.61afc7d0cb8d79baf6f240a9478ad589aa24833c4a4ca6ec7e2b8422faaacff6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.61afc7d0cb8d79baf6f240a9478ad589aa24833c4a4ca6ec7e2b8422faaacff6.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
@@ -33412,7 +34226,7 @@ Lines of code 223
 
 Blank lines 52
 
-Bytes 17971
+Bytes 17977
 
 Definitions 57
 
@@ -33546,7 +34360,7 @@ function_expression 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.c1dcec976fd1e58723d574d712ea02c4267091de45afdcf28b4736fae0ac1b6e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c1dcec976fd1e58723d574d712ea02c4267091de45afdcf28b4736fae0ac1b6e.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [strings](#folder-governance-shared-strings)
 
@@ -33617,7 +34431,7 @@ function_expression 3
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.01e8f088e2581584662ffbb0c08711b958a54acab00e1e6d79ab776c007daa52.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.01e8f088e2581584662ffbb0c08711b958a54acab00e1e6d79ab776c007daa52.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [strings](#folder-governance-shared-strings)
 
@@ -33715,7 +34529,7 @@ lexical_declaration 8
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.63d6f1b65c304203bd63c8795eff326da6f8fdead5f39c9b0415397f4038983d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.63d6f1b65c304203bd63c8795eff326da6f8fdead5f39c9b0415397f4038983d.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [strings](#folder-governance-shared-strings)
 
@@ -33733,7 +34547,7 @@ Lines of code 142
 
 Blank lines 36
 
-Bytes 13168
+Bytes 13174
 
 Definitions 37
 
@@ -33757,7 +34571,7 @@ called by: [assetFolder](31-Anatomy.Governance-tree#file-governance-shared-manif
 unboundMarkerFolder:19
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
 
 redundantSubject:11
 **leaf** · `in 1` · `out 0`
@@ -33767,12 +34581,12 @@ called by: [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-va
 markerShadowsConcern:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
 
 unboundTestMarker:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
 
 unknownMirrorSource:27
 **leaf** · `in 1` · `out 0`
@@ -33787,7 +34601,7 @@ called by: [assertMirrors](31-Anatomy.Governance-tree#file-governance-shared-val
 markerFolderShadowsConcern:35
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
 
 emptyRoot:39
 **leaf** · `in 1` · `out 0`
@@ -33968,7 +34782,7 @@ function_type 1
 
 object 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.bfa37480e661c0a9ae816278475493601b5b978f9feb3692fb0399ad2b4d9179.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.355ffb387a2ce80d238fdcaa49c12de7c899409774fb7244e0ab4f03b5b1f250.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [strings](#folder-governance-shared-strings)
 
@@ -34074,33 +34888,33 @@ as_expression 1
 
 object 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.86fa4a36bd7f1612a226013e36c98a799b2a4a898039aeb54a9a2d41da259689.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.86fa4a36bd7f1612a226013e36c98a799b2a4a898039aeb54a9a2d41da259689.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
 ## validators
 
-A **concern** on the **processing** layer holding **1** file, **151** lines of code, **13** definitions and **27** call edges.
+A **concern** on the **processing** layer holding **1** file, **156** lines of code, **14** definitions and **28** call edges.
 
 ### Stats
 
 Files 1
 
-Lines of code 151
+Lines of code 156
 
-Blank lines 9
+Blank lines 10
 
-Bytes 5543
+Bytes 5661
 
-Definitions 13
+Definitions 14
 
 Exported 2
 
-Callable 8
+Callable 9
 
-Call edges 27
+Call edges 28
 
-relay flow 6
+relay flow 7
 
 isolated flow 5
 
@@ -34110,7 +34924,7 @@ leaf flow 1
 
 Findings no anomalies
 
-the folder's walk 530 steps
+the folder's walk 541 steps
 
 ### Files
 
@@ -34119,9 +34933,9 @@ the folder's walk 530 steps
 - Subject: taxonomy
 - Concern: validator
 - Layer: processing
-- 151 lines of code
-- 13 definitions
-- 27 call edges
+- 156 lines of code
+- 14 definitions
+- 28 call edges
 
 [root](#folder-governance) [shared](#folder-governance-shared) [validators](#folder-governance-shared-validators)
 
@@ -34135,21 +34949,21 @@ the folder's walk 530 steps
 
 Files 1
 
-Lines of code 151
+Lines of code 156
 
-Blank lines 9
+Blank lines 10
 
-Bytes 5543
+Bytes 5661
 
-Definitions 13
+Definitions 14
 
 Exported 2
 
-Callable 8
+Callable 9
 
-Call edges 27
+Call edges 28
 
-relay flow 6
+relay flow 7
 
 isolated flow 5
 
@@ -34159,32 +34973,37 @@ leaf flow 1
 
 Findings no anomalies
 
-assertConcerns:34
+assertTaxonomy:150
 **relay** · `in 1` · `out 7`
-calls: [markerFolderShadowsConcern](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [markerShadowsConcern](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [redundantSubject](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unboundMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unboundMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unboundTestMarker](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [tagCountOf](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
-called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
-
-assertTaxonomy:145
-**relay** · `in 1` · `out 6`
-calls: [shallowCap](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [undeclaredBucketRoot](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertDialects](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertIgnored](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertRoot](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+calls: [shallowCap](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [undeclaredBucketRoot](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertDialects](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertIgnored](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertRoot](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
 called by: [assertHost](31-Anatomy.Governance-tree#file-governance-shared-registries-taxonomy-registry-ts)
 
-assertRoot:69
+assertMarkers:50
+**relay** · `in 1` · `out 5`
+calls: [markerFolderShadowsConcern](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [markerShadowsConcern](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unboundMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unboundMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unboundTestMarker](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
+called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+
+assertRoot:74
 **relay** · `in 1` · `out 4`
 calls: [bucketNotConcern](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [containerAndBucket](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [duplicateContainer](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [emptyRoot](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
 called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
 
-assertDialects:112
+assertDialects:117
 **relay** · `in 1` · `out 3`
 calls: [doubleBoundExtension](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unboundDialect](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unknownSplitter](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
 called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
 
-assertIgnored:86
+assertConcerns:36
+**relay** · `in 1` · `out 2`
+calls: [redundantSubject](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [tagCountOf](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+
+assertIgnored:91
 **relay** · `in 1` · `out 2`
 calls: [extensionIgnore](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [wildcardIgnore](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
 called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
 
-assertMirrors:131
+assertMirrors:136
 **relay** · `in 1` · `out 2`
 calls: [mirrorIsRoot](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unknownMirrorSource](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
 called by: [buildJurisdiction](31-Anatomy.Governance-tree#file-governance-shared-registries-taxonomy-registry-ts)
@@ -34194,7 +35013,7 @@ tagCountOf:30
 calls: none
 called by: [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
 
-assertSplitters:98
+assertSplitters:103
 **entry** · `in 0` · `out 3`
 calls: [isWellFormedJoiner](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [duplicateSplitter](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [malformedJoiner](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
 called by: none
@@ -34204,41 +35023,41 @@ MIN_DEPTH:28
 calls: none
 called by: none
 
-literal:88
+literal:93
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-names:99
+names:104
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-declared:113
+declared:118
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-claimed:114
+claimed:119
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 530 steps
+the file's walk 541 steps
 
 ### Syntax kinds
 
-identifier 241
+identifier 246
+
+arguments 85
 
 member_expression 84
 
 property_identifier 84
 
-arguments 84
+call_expression 60
 
-call_expression 59
-
-statement_block 43
+statement_block 44
 
 new_expression 25
 
@@ -34258,37 +35077,37 @@ array_type 1
 
 true 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.cb253433add8523a4033d214b0349c235a82ad1ed0f05c8c5042a3c69c51ba0c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d22764e13e6fe43a34597e2d05f7d333916d643dba916bd7d563698b16ce3dbd.generated.txt)
 
 [root](#folder-governance)
 
 ## types
 
-A **container** holding **14** files, **572** lines of code, **105** definitions and **0** call edges.
+A **container** holding **14** files, **589** lines of code, **107** definitions and **0** call edges.
 
 ### Stats
 
 Files 14
 
-Lines of code 572
+Lines of code 589
 
-Blank lines 93
+Blank lines 95
 
-Bytes 16275
+Bytes 16679
 
-Definitions 105
+Definitions 107
 
-Exported 105
+Exported 107
 
 Callable 0
 
 Call edges 0
 
-isolated flow 105
+isolated flow 107
 
 Findings no anomalies
 
-the folder's walk 815 steps
+the folder's walk 835 steps
 
 ### Files
 
@@ -34297,8 +35116,8 @@ the folder's walk 815 steps
 - Subject: analyzer
 - Concern: types
 - Layer: infrastructure
-- 122 lines of code
-- 17 definitions
+- 137 lines of code
+- 19 definitions
 - 0 call edges
 
 [check.types.ts](#file-governance-types-check-types-ts)
@@ -34405,7 +35224,7 @@ the folder's walk 815 steps
 - Subject: taxonomy
 - Concern: types
 - Layer: infrastructure
-- 140 lines of code
+- 142 lines of code
 - 22 definitions
 - 0 call edges
 
@@ -34430,144 +35249,150 @@ the folder's walk 815 steps
 
 Files 1
 
-Lines of code 122
+Lines of code 137
 
-Blank lines 17
+Blank lines 19
 
-Bytes 2730
+Bytes 3128
 
-Definitions 17
+Definitions 19
 
-Exported 17
+Exported 19
 
 Callable 0
 
 Call edges 0
 
-isolated flow 17
+isolated flow 19
 
 Findings no anomalies
 
-CodePointFinding:3
+CodePointFinding:4
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-IncrementFinding:14
+IncrementFinding:15
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-RenameLocation:25
+WriteFinding:26
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-IdentifierFinding:31
+WriteScope:37
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-BindingFinding:41
+RenameLocation:42
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-BindingContext:55
+IdentifierFinding:48
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SpecifierFinding:62
+BindingFinding:58
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-WorkspaceMember:72
+BindingContext:72
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-LocationFinding:78
+SpecifierFinding:79
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-LiteralSite:90
+WorkspaceMember:89
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-LiteralPair:95
+LocationFinding:95
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-LiteralFinding:100
+LiteralSite:107
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ReferenceFinding:111
+LiteralPair:112
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-WordScope:118
+LiteralFinding:117
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-VocabularyScope:124
+ReferenceFinding:128
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-RenameReach:129
+WordScope:135
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PlainClosedValue:134
+VocabularyScope:141
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 151 steps
+RenameReach:146
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+PlainClosedValue:151
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 172 steps
 
 ### Syntax kinds
 
-type_annotation 88
+type_annotation 99
 
-property_signature 87
+property_signature 97
 
-property_identifier 87
+property_identifier 97
 
-predefined_type 82
+predefined_type 92
 
-type_identifier 29
+type_identifier 33
 
-export_statement 17
+export_statement 19
 
-interface_declaration 17
+interface_declaration 19
 
-interface_body 17
+interface_body 19
 
 ### Once only
 
 program 1
 
-import_statement 1
+named_imports 1
 
-import_clause 1
+import_specifier 1
 
-string 1
+extends_type_clause 1
 
-string_fragment 1
-
-function_type 1
-
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.85f45661c66962a975212ebd68826415becba3da0474632f9b7bfeb575746a7f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8c71ebddc7ec9cef0a81ca13c386076bf3c39da725168ffb6ad41db7e2e543f6.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -34636,7 +35461,7 @@ type_identifier 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.4af83ccc240d15c2db5f829e0a6f3992e03f3d9e09b1e6d68e2662b402110a48.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4af83ccc240d15c2db5f829e0a6f3992e03f3d9e09b1e6d68e2662b402110a48.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -34756,7 +35581,7 @@ object_type 1
 
 type_alias_declaration 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.71cdd0554d369bdae428fef6325f2d0395e5afce68f939b8ab042ebded9579af.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.71cdd0554d369bdae428fef6325f2d0395e5afce68f939b8ab042ebded9579af.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -34837,7 +35662,7 @@ import_specifier 1
 
 string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.94218dcc080cae2913de011d19fd7a7f3bac76d93e5d93e994cb5d3f8763ae75.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.94218dcc080cae2913de011d19fd7a7f3bac76d93e5d93e994cb5d3f8763ae75.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -34906,7 +35731,7 @@ type_identifier 1
 
 interface_body 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.398d64617404f01fa943f7cf1cde1dd495c32544cbb70ddd7e92724a89833c96.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.398d64617404f01fa943f7cf1cde1dd495c32544cbb70ddd7e92724a89833c96.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -34986,7 +35811,7 @@ generic_type 1
 
 type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.bb1a07f3c16e81578748d5e52331a5e778463c542742f85d688c150a07f5d0fc.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bb1a07f3c16e81578748d5e52331a5e778463c542742f85d688c150a07f5d0fc.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -35072,7 +35897,7 @@ import_specifier 1
 
 string 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.62e88dbcdff77e65e352e82f3b1d15dfc01147a202105c9c9e43be4ef2e8b5f6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.62e88dbcdff77e65e352e82f3b1d15dfc01147a202105c9c9e43be4ef2e8b5f6.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -35150,7 +35975,7 @@ program 1
 
 type_alias_declaration 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.6c32eea6003eacab02e7397cf3b979656a2846fee6b33165709cc743a651b772.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6c32eea6003eacab02e7397cf3b979656a2846fee6b33165709cc743a651b772.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -35225,7 +36050,7 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.3f61d5435ab8bef46914f376e51cf13012a939e65a73bb234ea888083c528d1c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3f61d5435ab8bef46914f376e51cf13012a939e65a73bb234ea888083c528d1c.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -35339,7 +36164,7 @@ lookup_type 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.1ba538a91c12ee1ec9c4bac725b717a5dbd56d40717dfc41af0c8a891b2e6cf5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1ba538a91c12ee1ec9c4bac725b717a5dbd56d40717dfc41af0c8a891b2e6cf5.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -35415,7 +36240,7 @@ import_specifier 1
 
 identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.9b9c29f2a1be6dd30a5b20771d75b82aacf03b0767cdc761dc4cb8cc2d0fdb65.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9b9c29f2a1be6dd30a5b20771d75b82aacf03b0767cdc761dc4cb8cc2d0fdb65.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -35506,7 +36331,7 @@ formal_parameters 1
 
 required_parameter 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.b93ec844907353a42c93976fe0c1ee996394a0cb35322ea869c2a2e933642cb9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b93ec844907353a42c93976fe0c1ee996394a0cb35322ea869c2a2e933642cb9.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -35520,11 +36345,11 @@ The source is served as text at [the source](https://banes-lab.com/assets/source
 
 Files 1
 
-Lines of code 140
+Lines of code 142
 
 Blank lines 21
 
-Bytes 5148
+Bytes 5154
 
 Definitions 22
 
@@ -35633,38 +36458,38 @@ TaxonomySource:102
 calls: none
 called by: none
 
-TaxonomyShape:104
+TaxonomyShape:106
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-Vocabulary:130
+Vocabulary:132
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-Jurisdiction:153
+Jurisdiction:155
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 213 steps
+the file's walk 212 steps
 
 ### Syntax kinds
 
-property_signature 99
+property_signature 100
 
-property_identifier 99
+property_identifier 100
 
-type_annotation 99
+type_annotation 100
 
 predefined_type 99
 
-type_identifier 92
+type_identifier 90
 
-generic_type 43
+generic_type 41
 
-type_arguments 43
+type_arguments 41
 
 readonly_type 37
 
@@ -35674,15 +36499,11 @@ program 1
 
 true 1
 
-extends_type_clause 1
-
 parenthesized_type 1
-
-intersection_type 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.74982f09c80d2e1bb69a21c21301cbf8b3ec361ffb426fe21dae59ac2cbe0333.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.760eedf017ed40e3af0a988e401c17638d8cbc97e643e613ca9ff8c51b894911.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -35823,7 +36644,7 @@ union_type 31
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/assets/source/generated/source.afafaaddef7b35d78e8a842db4b137684e47880d4361e5bd5b4018c7df3f82d5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.afafaaddef7b35d78e8a842db4b137684e47880d4361e5bd5b4018c7df3f82d5.generated.txt)
 
 ---
 
