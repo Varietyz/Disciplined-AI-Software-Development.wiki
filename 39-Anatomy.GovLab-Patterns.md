@@ -1,6 +1,6 @@
 # GovLab Patterns — Anatomy — Bane's Lab
 
-> A member holding 148 files, 7357 lines of code, 1678 definitions and 507 call edges.
+> A member holding 148 files, 7358 lines of code, 1678 definitions and 507 call edges.
 
 Canonical: https://banes-lab.com/anatomy/patterns
 
@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # GovLab Patterns
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/govlab.patterns)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/govlab.patterns)
 
 ## Files
 
@@ -235,17 +235,17 @@ Source trees, walks and definitions
 
 ## root
 
-A **member** holding **148** files, **7357** lines of code, **1678** definitions and **507** call edges.
+A **member** holding **148** files, **7358** lines of code, **1678** definitions and **507** call edges.
 
 ### Stats
 
 Files 148
 
-Lines of code 7357
+Lines of code 7358
 
 Blank lines 905
 
-Bytes 315633
+Bytes 315697
 
 Definitions 1678
 
@@ -265,7 +265,7 @@ relay flow 111
 
 Findings no anomalies
 
-the folder's walk 332 steps
+the folder's walk 334 steps
 
 ### Folders
 
@@ -297,7 +297,7 @@ A **container** holding **16** files, **696** lines of code, **116** definitions
 [index.ts](#file-patterns-index-ts)
 
 - outside the naming grammar
-- 121 lines of code
+- 122 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -372,11 +372,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 121
+Lines of code 122
 
 Blank lines 11
 
-Bytes 6640
+Bytes 6704
 
 Definitions 0
 
@@ -390,21 +390,21 @@ Flow classes none found
 
 Findings no anomalies
 
-the file's walk 332 steps
+the file's walk 334 steps
 
 ### Syntax kinds
 
-export_specifier 166
+export_specifier 167
 
-identifier 166
+identifier 167
 
-export_statement 77
+export_statement 78
 
-export_clause 77
+export_clause 78
 
-string 77
+string 78
 
-string_fragment 77
+string_fragment 78
 
 program 1
 
@@ -412,7 +412,7 @@ program 1
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a62c12cc6dcd35b277374c6d462ef8c27ba9c19e0e5bcb552bf11d6a3c530666.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f8545a6723938456ac4b46bb719ac7f68991ff884ef2ba29850d911b2a8e3f36.generated.txt)
 
 [root](#folder-patterns)
 

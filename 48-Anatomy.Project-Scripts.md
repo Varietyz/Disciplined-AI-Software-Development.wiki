@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # Project Scripts
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/project.scripts)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/project.scripts)
 
 ## Files
 

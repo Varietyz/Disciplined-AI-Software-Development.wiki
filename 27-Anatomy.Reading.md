@@ -12,7 +12,7 @@ Source trees, walks and definitions
 
 ## This page is derived
 
-This section covers what the rest of the page is made of. This tab is the one part of the page I wrote, and everything else, every panel, every number and the whole tree tab, comes out of the build, which parsed every source file of the site's client, built the call graph, ran the diagnoses and laid every syntax node on a grid. The page renders that output by shape, as described in [derived state](12-Methodology.Verify#derived-state) on the methodology page. The module's totals are shown in the measurements, and the edges between its containers in [A1·b the import graph](#this-page-is-derived-panel-b).
+This section covers what the rest of the page is made of. This tab is the one part of the page I wrote, and everything else, every panel, every number and the whole tree tab, comes out of the build, which parsed every source file of every published tree, built the call graph, ran the diagnoses and laid every syntax node on a grid. The page renders that output by shape, as described in [derived state](12-Methodology.Verify#derived-state) on the methodology page. The totals across every tree, then each tree on its own line, are shown in the measurements, and the edges between the site's containers in [A1·b the import graph](#this-page-is-derived-panel-b).
 
 ### What the reader is seeing
 
@@ -28,35 +28,83 @@ The import graph folds every import a file makes to the container that owns the 
 
 A1·a the measurements
 
-Files 553
+Files 5576
 
-Lines of code 257299
+Lines of code 1404357
 
-Definitions 5204
+Definitions 35874
 
-Exported 3179
+Exported 18296
 
-Callable 1178
+Callable 11548
 
-Call edges 1551
+Call edges 11360
 
-Unresolved calls 103
+Unresolved calls 2362
 
-Resolution rate 0.94
+Resolution rate 0.83
 
 Highest in-degree 210
 
-Highest out-degree 15
+Highest out-degree 53
 
-isolated flow 4260
+isolated flow 26955
 
-relay flow 369
+leaf flow 3629
 
-leaf flow 291
+entry flow 2722
 
-entry flow 284
+relay flow 2568
 
 Findings no anomalies
+
+Bane's Lab Site 554 files, 5211 definitions
+
+GovLab Extension Host 229 files, 3671 definitions
+
+Bane's Lab Build Scripts 325 files, 3944 definitions
+
+Bane's Lab Content 97 files, 1175 definitions
+
+Coordination Surface 391 files, 5195 definitions
+
+Bane's Lab Deploy 46 files, 780 definitions
+
+Bane's Lab Server 59 files, 998 definitions
+
+Bane's Lab Social Share 643 files, 794 definitions
+
+Codebase Testing 1587 files, 183 definitions
+
+GovLab Constants 12 files, 85 definitions
+
+GovLab Context 291 files, 1865 definitions
+
+GovLab Docs 234 files, 3166 definitions
+
+GovLab Patterns 148 files, 1678 definitions
+
+GovLab Pipeline 37 files, 348 definitions
+
+GovLab Quality 597 files, 5103 definitions
+
+GovLab Stats 72 files, 496 definitions
+
+Argv Contract 14 files, 66 definitions
+
+Canonical Write 11 files, 44 definitions
+
+Code Parse 69 files, 173 definitions
+
+Content Fingerprint 13 files, 41 definitions
+
+GovLab Paths 15 files, 45 definitions
+
+Project Scripts 96 files, 696 definitions
+
+Secrets 28 files, 117 definitions
+
+Configs 8 files, 0 definitions
 
 A1·b the import graph
 
@@ -68,14 +116,14 @@ flowchart LR
     n_presentation["presentation"]
     n_runtime["runtime"]
     n_types["types"]
-    n_configuration -- 194 imports --> n_core
+    n_configuration -- 195 imports --> n_core
     n_configuration -- 28 imports --> n_domain
     n_configuration -- 111 imports --> n_types
     n_core -- 65 imports --> n_configuration
-    n_core -- 120 imports --> n_types
+    n_core -- 121 imports --> n_types
     n_domain -- 109 imports --> n_configuration
     n_domain -- 58 imports --> n_core
-    n_domain -- 94 imports --> n_types
+    n_domain -- 95 imports --> n_types
     n_presentation -- 246 imports --> n_configuration
     n_presentation -- 205 imports --> n_core
     n_presentation -- 37 imports --> n_domain
@@ -101,9 +149,9 @@ B1·a structure
 
 ```mermaid
 flowchart LR
-    n_root["root · 553 files"]
+    n_root["root · 554 files"]
     n_configuration["configuration · 167 files"]
-    n_core["core · 155 files"]
+    n_core["core · 156 files"]
     n_domain["domain · 43 files"]
     n_presentation["presentation · 139 files"]
     n_runtime["runtime · 2 files"]
@@ -125,7 +173,7 @@ flowchart LR
     n_core_buses["buses · 1 file · infrastructure"]
     n_core_converters["converters · 11 files · processing"]
     n_core_factories["factories · 2 files · infrastructure"]
-    n_core_generated["generated · 73 files"]
+    n_core_generated["generated · 74 files"]
     n_core_ids["ids · 33 files · infrastructure"]
     n_core_loaders["loaders · 5 files · infrastructure"]
     n_core_matchers["matchers · 3 files · processing"]
@@ -213,7 +261,7 @@ flowchart TD
     cellOf_754424["cellOf"]
     centredTop_59bb46["centredTop"]
     chapterOf_3ef030["chapterOf"]
-    chunkKeyOf_19a898["chunkKeyOf"]
+    chunkKeyOf_1df68b["chunkKeyOf"]
     citedPanelOf_2a178b["citedPanelOf"]
     clearChildren_6214ed["clearChildren"]
     close_6094d4["close"]
@@ -477,8 +525,8 @@ flowchart TD
     chapterOf_3ef030 --> plainMarkdown_6d94a3
     chapterOf_3ef030 --> principleOf_40a4f5
     chapterOf_3ef030 --> sectionsOf_1e21c4
-    chunkKeyOf_19a898 --> n1042_354d15
-    chunkKeyOf_19a898 --> n1058_16cd0d
+    chunkKeyOf_1df68b --> n1042_354d15
+    chunkKeyOf_1df68b --> n1058_16cd0d
     citedPanelOf_2a178b -->|getElementById| document_2367c9
     citedPanelOf_2a178b -->|getAttribute| link_22df6e
     citedPanelOf_2a178b --> n1042_354d15
@@ -550,7 +598,7 @@ flowchart TD
     framedOf_776b5b --> n1058_16cd0d
     glideBack_3ecd34 --> ease_4ba3ac
     glideBack_3ecd34 --> n1058_16cd0d
-    graphRelations_4eabe1 --> chunkKeyOf_19a898
+    graphRelations_4eabe1 --> chunkKeyOf_1df68b
     graphRelations_4eabe1 --> n1042_354d15
     graphRelations_4eabe1 --> n2351_1042c3
     graphRelations_4eabe1 -->|has| TOOLTIPRELATIONS_51898b
@@ -791,7 +839,7 @@ flowchart TD
     class ts_423ccd kEntry;
     class n1042_354d15,n1058_16cd0d kGate;
     class n1038_18d5ef,n1054_43f9b0,n1091_18d5f0,n1143_18d5f4,n1194_18d5f4,n1301_ba0a41,n2425_405c15,n3721_16ce43,n3787_16ce44,n4620_124a15 kHook;
-    class aimOf_4f14c0,anatomyRecord_777bfa,appendChildren_465e2c,applyAttributes_186f0e,attachHome_74edef,attachLearningMap_2b8293,attachPrerequisites_3c28b3,attachSearchToggle_5b2542,bindRail_22b93d,bracketedAt_7864f9,cameraFit_2ac18b,cancel_1980a6,cellOf_754424,centredTop_59bb46,chapterOf_3ef030,chunkKeyOf_19a898,citedPanelOf_2a178b,clearChildren_6214ed,close_6094d4,copyrightText_5c1111,countUp_24a966,createAnchorLink_1dad9f,createBackdrop_2462c7,createChapterPanel_5a10f3,createCloseButton_3a4300,createDialog_2c0d08,createElement_66e0a5,createFilterBox_2f3a5a,createLink_1ceb1c,declarationOf_460c7b,declareStyle_eca53a,ease_4ba3ac,easeOut_6a60fc,edgeNode_577cb7,emitEvent_5872bb,entryY_1248a9,expand_515dea,fetchPayload_25514b,fragmentOf_4aa345,framedOf_776b5b,glideBack_3ecd34,graphRelations_4eabe1,hide_3be2ab,iconButton_95a2eb,isBox_b89abf,isDashed_536c88,isGeometry_284176,isNamed_1abe41,isRecord_786bbe,isStaticRender_1b5a95,jumpTo_450a97,labeledRow_1bc7a4,layoutLearning_1ce1d7,light_32ae7f,lightRequired_677481,listPages_404b8d,loadContent_697f3a,loadPayload_48806f,loadReference_577c63,loadReferences_525842,markActive_4eb13b,marksOf_749574,measurable_6242e0,metaRow_6184e7,midpoint_4189b3,missingElement_37255f,mountCite_3afc0d,mountCopyright_521dc4,mountHome_6d9756,mountMenu_5267ed,mountOverlay_7eb685,nonceOf_6da68b,numberAt_6e4b0e,observeCounts_4d0a7a,observeRail_1d1679,onSearchPage_4c169e,open_2dfad1,openSheet_3705e2,paceAt_81f08c,pageFromPath_2db7a5,pagePath_6a23cf,panelsOf_71a107,pathOnly_51b45b,pause_53df21,payloadOfHref_41a2d4,payloadPath_24424e,pixelsOfLength_15d356,placedOf_7cbf55,placeStops_1faa57,plainMarkdown_6d94a3,play_300633,principleOf_40a4f5,progress_34f224,queryPath_1faaaf,queryValue_fa617a,railMeter_a4f1a1,reportFailure_67cb78,requestResults_10d1bf,reveal_162fc2,routeMap_11e87d,samplesOf_1544f7,scroller_226541,scrollToId_3385d5,sectionsOf_1e21c4,segmentsOf_16cbe6,settle_2bce80,settleAfter_7a0574,shiftBlock_640182,shortestOf_622bda,showButtons_697b49,showField_c9dcae,sideFor_451ea2,spansOf_325ee6,specOf_3f76de,subscribeEvent_3e8bde,tabFromPath_4562e8,teardown_980b37,touchTargetOf_410c9f,travel_7108f0,viewOf_4a8ab7,widestOf_45d12d,wire_780a91 kMethod;
+    class aimOf_4f14c0,anatomyRecord_777bfa,appendChildren_465e2c,applyAttributes_186f0e,attachHome_74edef,attachLearningMap_2b8293,attachPrerequisites_3c28b3,attachSearchToggle_5b2542,bindRail_22b93d,bracketedAt_7864f9,cameraFit_2ac18b,cancel_1980a6,cellOf_754424,centredTop_59bb46,chapterOf_3ef030,chunkKeyOf_1df68b,citedPanelOf_2a178b,clearChildren_6214ed,close_6094d4,copyrightText_5c1111,countUp_24a966,createAnchorLink_1dad9f,createBackdrop_2462c7,createChapterPanel_5a10f3,createCloseButton_3a4300,createDialog_2c0d08,createElement_66e0a5,createFilterBox_2f3a5a,createLink_1ceb1c,declarationOf_460c7b,declareStyle_eca53a,ease_4ba3ac,easeOut_6a60fc,edgeNode_577cb7,emitEvent_5872bb,entryY_1248a9,expand_515dea,fetchPayload_25514b,fragmentOf_4aa345,framedOf_776b5b,glideBack_3ecd34,graphRelations_4eabe1,hide_3be2ab,iconButton_95a2eb,isBox_b89abf,isDashed_536c88,isGeometry_284176,isNamed_1abe41,isRecord_786bbe,isStaticRender_1b5a95,jumpTo_450a97,labeledRow_1bc7a4,layoutLearning_1ce1d7,light_32ae7f,lightRequired_677481,listPages_404b8d,loadContent_697f3a,loadPayload_48806f,loadReference_577c63,loadReferences_525842,markActive_4eb13b,marksOf_749574,measurable_6242e0,metaRow_6184e7,midpoint_4189b3,missingElement_37255f,mountCite_3afc0d,mountCopyright_521dc4,mountHome_6d9756,mountMenu_5267ed,mountOverlay_7eb685,nonceOf_6da68b,numberAt_6e4b0e,observeCounts_4d0a7a,observeRail_1d1679,onSearchPage_4c169e,open_2dfad1,openSheet_3705e2,paceAt_81f08c,pageFromPath_2db7a5,pagePath_6a23cf,panelsOf_71a107,pathOnly_51b45b,pause_53df21,payloadOfHref_41a2d4,payloadPath_24424e,pixelsOfLength_15d356,placedOf_7cbf55,placeStops_1faa57,plainMarkdown_6d94a3,play_300633,principleOf_40a4f5,progress_34f224,queryPath_1faaaf,queryValue_fa617a,railMeter_a4f1a1,reportFailure_67cb78,requestResults_10d1bf,reveal_162fc2,routeMap_11e87d,samplesOf_1544f7,scroller_226541,scrollToId_3385d5,sectionsOf_1e21c4,segmentsOf_16cbe6,settle_2bce80,settleAfter_7a0574,shiftBlock_640182,shortestOf_622bda,showButtons_697b49,showField_c9dcae,sideFor_451ea2,spansOf_325ee6,specOf_3f76de,subscribeEvent_3e8bde,tabFromPath_4562e8,teardown_980b37,touchTargetOf_410c9f,travel_7108f0,viewOf_4a8ab7,widestOf_45d12d,wire_780a91 kMethod;
     class n1203_6a5187,n217_30489f,n2621_234fbc,n3383_12497d,n687_5a4974,n847_2abee5 kState;
 ```
 

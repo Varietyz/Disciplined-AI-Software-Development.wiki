@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # Argv Contract
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/govlab.argv)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/govlab.argv)
 
 ## Files
 

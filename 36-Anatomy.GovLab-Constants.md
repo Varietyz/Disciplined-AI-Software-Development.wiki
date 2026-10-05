@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # GovLab Constants
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/govlab.constants)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/govlab.constants)
 
 ## Files
 

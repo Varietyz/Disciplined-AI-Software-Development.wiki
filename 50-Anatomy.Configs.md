@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # Configs
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/tool.configs)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/tool.configs)
 
 ## Files
 

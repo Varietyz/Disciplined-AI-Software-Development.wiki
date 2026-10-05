@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # GovLab Quality
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/govlab.quality)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/govlab.quality)
 
 ## Files
 

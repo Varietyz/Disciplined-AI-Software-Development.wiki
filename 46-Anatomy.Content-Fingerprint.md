@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # Content Fingerprint
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/govlab.content-fingerprint)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/govlab.content-fingerprint)
 
 ## Files
 

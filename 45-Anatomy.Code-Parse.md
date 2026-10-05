@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # Code Parse
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/govlab.code-parse)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/govlab.code-parse)
 
 ## Files
 

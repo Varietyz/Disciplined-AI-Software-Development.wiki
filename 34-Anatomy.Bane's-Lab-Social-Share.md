@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # Bane's Lab Social Share
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/banes-lab.social-share)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/banes-lab.social-share)
 
 ## Files
 

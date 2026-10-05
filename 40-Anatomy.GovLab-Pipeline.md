@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # GovLab Pipeline
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/govlab.pipeline)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/govlab.pipeline)
 
 ## Files
 

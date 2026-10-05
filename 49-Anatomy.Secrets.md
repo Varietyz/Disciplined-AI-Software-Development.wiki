@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # Secrets
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/project.secrets)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/project.secrets)
 
 ## Files
 

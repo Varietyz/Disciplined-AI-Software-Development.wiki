@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # GovLab Docs
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/govlab.docs)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/govlab.docs)
 
 ## Files
 

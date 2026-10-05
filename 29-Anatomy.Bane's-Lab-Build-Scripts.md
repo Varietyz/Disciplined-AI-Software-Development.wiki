@@ -1,6 +1,6 @@
 # Bane's Lab Build Scripts — Anatomy — Bane's Lab
 
-> A member holding 323 files, 17873 lines of code, 3927 definitions and 1143 call edges.
+> A member holding 325 files, 17976 lines of code, 3944 definitions and 1149 call edges.
 
 Canonical: https://banes-lab.com/anatomy/build-scripts
 
@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # Bane's Lab Build Scripts
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/banes-lab.build.scripts)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/banes-lab.build.scripts)
 
 ## Files
 
@@ -81,6 +81,7 @@ Source trees, walks and definitions
 - [converters](#folder-build-scripts-core-converters)
 
 - [anatomy.converter.ts](#file-build-scripts-core-converters-anatomy-converter-ts)
+- [anatomy.index.converter.ts](#file-build-scripts-core-converters-anatomy-index-converter-ts)
 - [architecture.index.converter.ts](#file-build-scripts-core-converters-architecture-index-converter-ts)
 - [base.converter.ts](#file-build-scripts-core-converters-base-converter-ts)
 - [baseline.converter.ts](#file-build-scripts-core-converters-baseline-converter-ts)
@@ -121,6 +122,7 @@ Source trees, walks and definitions
 - [link.converter.ts](#file-build-scripts-core-converters-link-converter-ts)
 - [location.converter.ts](#file-build-scripts-core-converters-location-converter-ts)
 - [markup.converter.ts](#file-build-scripts-core-converters-markup-converter-ts)
+- [metric.converter.ts](#file-build-scripts-core-converters-metric-converter-ts)
 - [ontology.converter.ts](#file-build-scripts-core-converters-ontology-converter-ts)
 - [ontology.index.converter.ts](#file-build-scripts-core-converters-ontology-index-converter-ts)
 - [ontology.reference.converter.ts](#file-build-scripts-core-converters-ontology-reference-converter-ts)
@@ -400,33 +402,33 @@ Source trees, walks and definitions
 
 ## root
 
-A **member** holding **323** files, **17873** lines of code, **3927** definitions and **1143** call edges.
+A **member** holding **325** files, **17976** lines of code, **3944** definitions and **1149** call edges.
 
 ### Stats
 
-Files 323
+Files 325
 
-Lines of code 17873
+Lines of code 17976
 
-Blank lines 1883
+Blank lines 1892
 
-Bytes 782053
+Bytes 786758
 
-Definitions 3927
+Definitions 3944
 
-Exported 2283
+Exported 2298
 
-Callable 1309
+Callable 1316
 
-Call edges 1143
+Call edges 1149
 
-isolated flow 2929
+isolated flow 2942
 
-leaf flow 452
+leaf flow 454
 
-relay flow 293
+relay flow 294
 
-entry flow 253
+entry flow 254
 
 Findings no anomalies
 
@@ -434,11 +436,11 @@ Findings no anomalies
 
 [configuration](#folder-build-scripts-configuration)
 
-A **container** holding **42** files, **1489** lines of code, **490** definitions and **5** call edges.
+A **container** holding **42** files, **1493** lines of code, **492** definitions and **5** call edges.
 
 [core](#folder-build-scripts-core)
 
-A **container** holding **242** files, **14801** lines of code, **3218** definitions and **1138** call edges.
+A **container** holding **244** files, **14883** lines of code, **3232** definitions and **1144** call edges.
 
 [runtime](#folder-build-scripts-runtime)
 
@@ -446,7 +448,7 @@ A **container** holding **3** files, **32** lines of code, **4** definitions and
 
 [types](#folder-build-scripts-types)
 
-A **container** holding **31** files, **1238** lines of code, **215** definitions and **0** call edges.
+A **container** holding **31** files, **1255** lines of code, **216** definitions and **0** call edges.
 
 ### Files
 
@@ -665,27 +667,27 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## configuration
 
-A **container** holding **42** files, **1489** lines of code, **490** definitions and **5** call edges.
+A **container** holding **42** files, **1493** lines of code, **492** definitions and **5** call edges.
 
 ### Stats
 
 Files 42
 
-Lines of code 1489
+Lines of code 1493
 
-Blank lines 309
+Blank lines 311
 
-Bytes 80326
+Bytes 80513
 
-Definitions 490
+Definitions 492
 
-Exported 471
+Exported 473
 
-Callable 170
+Callable 171
 
 Call edges 5
 
-isolated flow 355
+isolated flow 357
 
 leaf flow 132
 
@@ -697,37 +699,37 @@ Findings no anomalies
 
 [constants](#folder-build-scripts-configuration-constants)
 
-A **concern** on the **infrastructure** layer holding **19** files, **742** lines of code, **240** definitions and **3** call edges.
+A **concern** on the **infrastructure** layer holding **19** files, **743** lines of code, **241** definitions and **3** call edges.
 
 [strings](#folder-build-scripts-configuration-strings)
 
-A **concern** on the **product** layer holding **23** files, **747** lines of code, **250** definitions and **2** call edges.
+A **concern** on the **product** layer holding **23** files, **750** lines of code, **251** definitions and **2** call edges.
 
 [root](#folder-build-scripts) [configuration](#folder-build-scripts-configuration)
 
 ## constants
 
-A **concern** on the **infrastructure** layer holding **19** files, **742** lines of code, **240** definitions and **3** call edges.
+A **concern** on the **infrastructure** layer holding **19** files, **743** lines of code, **241** definitions and **3** call edges.
 
 ### Stats
 
 Files 19
 
-Lines of code 742
+Lines of code 743
 
-Blank lines 97
+Blank lines 98
 
-Bytes 30174
+Bytes 30230
 
-Definitions 240
+Definitions 241
 
-Exported 223
+Exported 224
 
 Callable 7
 
 Call edges 3
 
-isolated flow 238
+isolated flow 239
 
 entry flow 1
 
@@ -735,7 +737,7 @@ leaf flow 1
 
 Findings no anomalies
 
-the folder's walk 1731 steps
+the folder's walk 1734 steps
 
 ### Files
 
@@ -906,8 +908,8 @@ the folder's walk 1731 steps
 - Subject: tree
 - Concern: constants
 - Layer: infrastructure
-- 24 lines of code
-- 15 definitions
+- 25 lines of code
+- 16 definitions
 - 0 call edges
 
 [root](#folder-build-scripts) [configuration](#folder-build-scripts-configuration) [constants](#folder-build-scripts-configuration-constants)
@@ -3186,21 +3188,21 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 24
+Lines of code 25
 
-Blank lines 15
+Blank lines 16
 
-Bytes 1001
+Bytes 1057
 
-Definitions 15
+Definitions 16
 
-Exported 15
+Exported 16
 
 Callable 0
 
 Call edges 0
 
-isolated flow 15
+isolated flow 16
 
 Findings no anomalies
 
@@ -3274,26 +3276,31 @@ METHODOLOGY_BRANCH:32
 calls: none
 called by: none
 
-CONFIG_TREE:34
+INFRASTRUCTURE_BRANCH:34
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 63 steps
+CONFIG_TREE:36
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 66 steps
 
 ### Syntax kinds
 
-identifier 21
+identifier 22
 
-string 21
+string 22
 
-string_fragment 21
+string_fragment 22
 
-export_statement 15
+export_statement 16
 
-lexical_declaration 15
+lexical_declaration 16
 
-variable_declarator 15
+variable_declarator 16
 
 pair 7
 
@@ -3313,41 +3320,41 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dff2bf1fa0e40e0b080886bcdc9aced8ab556888c04dc379a5c5c5447c01e650.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.396b4ce4b2f283e35daff3984a23479e752a58f6e23fd5bf20d6c342f37a1392.generated.txt)
 
 [root](#folder-build-scripts) [configuration](#folder-build-scripts-configuration)
 
 ## strings
 
-A **concern** on the **product** layer holding **23** files, **747** lines of code, **250** definitions and **2** call edges.
+A **concern** on the **product** layer holding **23** files, **750** lines of code, **251** definitions and **2** call edges.
 
 ### Stats
 
 Files 23
 
-Lines of code 747
+Lines of code 750
 
-Blank lines 212
+Blank lines 213
 
-Bytes 50152
+Bytes 50283
 
-Definitions 250
+Definitions 251
 
-Exported 248
+Exported 249
 
-Callable 163
+Callable 164
 
 Call edges 2
 
 leaf flow 131
 
-isolated flow 117
+isolated flow 118
 
 entry flow 2
 
 Findings no anomalies
 
-the folder's walk 2566 steps
+the folder's walk 2575 steps
 
 ### Files
 
@@ -3356,8 +3363,8 @@ the folder's walk 2566 steps
 - Subject: anatomy
 - Concern: strings
 - Layer: product
-- 30 lines of code
-- 10 definitions
+- 33 lines of code
+- 11 definitions
 - 0 call edges
 
 [asset.strings.ts](#file-build-scripts-configuration-strings-asset-strings-ts)
@@ -3570,21 +3577,21 @@ the folder's walk 2566 steps
 
 Files 1
 
-Lines of code 30
+Lines of code 33
 
-Blank lines 8
+Blank lines 9
 
-Bytes 2073
+Bytes 2204
 
-Definitions 10
+Definitions 11
 
-Exported 10
+Exported 11
 
-Callable 7
+Callable 8
 
 Call edges 0
 
-isolated flow 5
+isolated flow 6
 
 leaf flow 5
 
@@ -3605,12 +3612,12 @@ unlicensedTree:17
 calls: none
 called by: [declarationOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-tree-loader-ts)
 
-lostReferencesLine:31
+lostReferencesLine:35
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [buildAnatomy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-coordinators-anatomy-coordinator-ts)
 
-treeSummaryLine:35
+treeSummaryLine:39
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [deriveAnatomy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-coordinators-anatomy-coordinator-ts)
@@ -3625,40 +3632,45 @@ treesLine:9
 calls: none
 called by: none
 
-lostReference:21
+unlabeledTree:21
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-now:27
+lostReference:25
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ snapshot }:36
+now:31
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 143 steps
+{ snapshot }:40
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 152 steps
 
 ### Syntax kinds
 
-identifier 62
+identifier 66
 
-string_fragment 29
+string_fragment 31
 
-type_annotation 22
+type_annotation 24
 
-predefined_type 20
+predefined_type 22
 
-template_substitution 20
+template_substitution 21
+
+required_parameter 16
 
 member_expression 16
 
 property_identifier 16
-
-required_parameter 15
 
 ### Once only
 
@@ -3674,7 +3686,7 @@ ternary_expression 1
 
 binary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.95c90c178f405b36cc3776d319985f4d441ea8715a0645941fc8bed101f33f07.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.006c93b615dd55c208a62ba7a4eba74cbf319e8e147fa01461e750f6521df58c.generated.txt)
 
 [root](#folder-build-scripts) [configuration](#folder-build-scripts-configuration) [strings](#folder-build-scripts-configuration-strings)
 
@@ -6284,33 +6296,33 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## core
 
-A **container** holding **242** files, **14801** lines of code, **3218** definitions and **1138** call edges.
+A **container** holding **244** files, **14883** lines of code, **3232** definitions and **1144** call edges.
 
 ### Stats
 
-Files 242
+Files 244
 
-Lines of code 14801
+Lines of code 14883
 
-Blank lines 1312
+Blank lines 1318
 
-Bytes 638926
+Bytes 642917
 
-Definitions 3218
+Definitions 3232
 
-Exported 1597
+Exported 1609
 
-Callable 1139
+Callable 1145
 
-Call edges 1138
+Call edges 1144
 
-isolated flow 2355
+isolated flow 2365
 
-leaf flow 320
+leaf flow 322
 
-relay flow 293
+relay flow 294
 
-entry flow 250
+entry flow 251
 
 Findings no anomalies
 
@@ -6326,11 +6338,11 @@ A **concern** on the **processing** layer holding **3** files, **285** lines of 
 
 [converters](#folder-build-scripts-core-converters)
 
-A **concern** on the **processing** layer holding **74** files, **6853** lines of code, **1412** definitions and **489** call edges.
+A **concern** on the **processing** layer holding **76** files, **6899** lines of code, **1418** definitions and **494** call edges.
 
 [coordinators](#folder-build-scripts-core-coordinators)
 
-A **concern** on the **application** layer holding **17** files, **1568** lines of code, **345** definitions and **163** call edges.
+A **concern** on the **application** layer holding **17** files, **1579** lines of code, **348** definitions and **164** call edges.
 
 [counters](#folder-build-scripts-core-counters)
 
@@ -6342,7 +6354,7 @@ A **concern** on the **infrastructure** layer holding **8** files, **193** lines
 
 [formatters](#folder-build-scripts-core-formatters)
 
-A **concern** on the **processing** layer holding **26** files, **862** lines of code, **175** definitions and **55** call edges.
+A **concern** on the **processing** layer holding **26** files, **871** lines of code, **176** definitions and **55** call edges.
 
 [guards](#folder-build-scripts-core-guards)
 
@@ -6354,7 +6366,7 @@ A **concern** on the **infrastructure** layer holding **1** file, **5** lines of
 
 [loaders](#folder-build-scripts-core-loaders)
 
-A **concern** on the **infrastructure** layer holding **18** files, **705** lines of code, **183** definitions and **32** call edges.
+A **concern** on the **infrastructure** layer holding **18** files, **719** lines of code, **186** definitions and **32** call edges.
 
 [persistence](#folder-build-scripts-core-persistence)
 
@@ -6390,7 +6402,7 @@ A **concern** on the **application** layer holding **5** files, **120** lines of
 
 [steps](#folder-build-scripts-core-steps)
 
-A **concern** on the **application** layer holding **12** files, **201** lines of code, **24** definitions and **19** call edges.
+A **concern** on the **application** layer holding **12** files, **203** lines of code, **25** definitions and **19** call edges.
 
 [stores](#folder-build-scripts-core-stores)
 
@@ -8251,37 +8263,37 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## converters
 
-A **concern** on the **processing** layer holding **74** files, **6853** lines of code, **1412** definitions and **489** call edges.
+A **concern** on the **processing** layer holding **76** files, **6899** lines of code, **1418** definitions and **494** call edges.
 
 ### Stats
 
-Files 74
+Files 76
 
-Lines of code 6853
+Lines of code 6899
 
-Blank lines 551
+Blank lines 555
 
-Bytes 293159
+Bytes 295738
 
-Definitions 1412
+Definitions 1418
 
-Exported 677
+Exported 682
 
-Callable 484
+Callable 488
 
-Call edges 489
+Call edges 494
 
-isolated flow 1049
+isolated flow 1052
 
-leaf flow 146
+leaf flow 147
 
-relay flow 117
+relay flow 118
 
-entry flow 100
+entry flow 101
 
 Findings no anomalies
 
-the folder's walk 30330 steps
+the folder's walk 30601 steps
 
 ### Files
 
@@ -8290,9 +8302,19 @@ the folder's walk 30330 steps
 - Subject: anatomy
 - Concern: converter
 - Layer: processing
-- 198 lines of code
-- 33 definitions
-- 21 call edges
+- 155 lines of code
+- 25 definitions
+- 17 call edges
+
+[anatomy.index.converter.ts](#file-build-scripts-core-converters-anatomy-index-converter-ts)
+
+- Subject: anatomy
+- Concern: converter
+- Variant: index
+- Layer: processing
+- 47 lines of code
+- 8 definitions
+- 4 call edges
 
 [architecture.index.converter.ts](#file-build-scripts-core-converters-architecture-index-converter-ts)
 
@@ -8670,6 +8692,15 @@ the folder's walk 30330 steps
 - 36 definitions
 - 4 call edges
 
+[metric.converter.ts](#file-build-scripts-core-converters-metric-converter-ts)
+
+- Subject: metric
+- Concern: converter
+- Layer: processing
+- 40 lines of code
+- 6 definitions
+- 7 call edges
+
 [ontology.converter.ts](#file-build-scripts-core-converters-ontology-converter-ts)
 
 - Subject: ontology
@@ -8790,7 +8821,7 @@ the folder's walk 30330 steps
 - Subject: reference
 - Concern: converter
 - Layer: processing
-- 172 lines of code
+- 178 lines of code
 - 24 definitions
 - 28 call edges
 
@@ -8920,9 +8951,9 @@ the folder's walk 30330 steps
 - Subject: structure
 - Concern: converter
 - Layer: processing
-- 64 lines of code
+- 60 lines of code
 - 16 definitions
-- 11 call edges
+- 9 call edges
 
 [style.converter.ts](#file-build-scripts-core-converters-style-converter-ts)
 
@@ -8990,214 +9021,174 @@ the folder's walk 30330 steps
 
 Files 1
 
-Lines of code 198
+Lines of code 155
 
-Blank lines 17
+Blank lines 13
 
-Bytes 8387
+Bytes 6729
 
-Definitions 33
+Definitions 25
 
 Exported 7
 
-Callable 14
+Callable 11
 
-Call edges 21
+Call edges 17
 
-isolated flow 20
+isolated flow 15
 
-entry flow 6
-
-leaf flow 4
+entry flow 5
 
 relay flow 3
 
+leaf flow 2
+
 Findings no anomalies
 
-recordedTrees:181
+recordedTrees:134
 **relay** · `in 2` · `out 1`
 calls: [withRecords](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
 called by: [referencedTrees](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts), [referencedTrees](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
 
-repositoryPath:131
+repositoryPath:84
 **leaf** · `in 2` · `out 0`
 calls: none
 called by: [withRepository](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts), [withRepository](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
 
-folderOf:101
+folderOf:54
 **relay** · `in 1` · `out 3`
 calls: [folderLayerOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [folderWalkOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-walk-converter-ts)
 called by: [convertAnatomy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
 
-withRecords:172
+withRecords:125
 **relay** · `in 1` · `out 2`
 calls: [recordsAssetOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-walk-converter-ts), [recordsAssetOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-walk-converter-ts)
 called by: [recordedTrees](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
 
-groupBy:38
-**leaf** · `in 1` · `out 0`
-calls: none
-called by: [lookupsOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
-
-countBy:46
-**leaf** · `in 1` · `out 0`
-calls: none
-called by: [lookupsOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
-
-countFolders:213
+countFolders:166
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [deriveAnatomy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-coordinators-anatomy-coordinator-ts)
 
-lookupsOf:54
-**entry** · `in 0` · `out 4`
-calls: [countBy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts), [groupBy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts), [definitionsByFile](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-report-converter-ts), [flaggedOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-report-converter-ts)
-called by: none
-
-fileOf:75
+fileOf:30
 **entry** · `in 0` · `out 4`
 calls: [fileStatsOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-report-converter-ts), [fileLayerOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [fileWalkOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-walk-converter-ts), [sourceOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-walk-converter-ts)
 called by: none
 
-withRepository:135
+withRepository:88
 **entry** · `in 0` · `out 3`
 calls: [repositoryPath](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts), [repositoryPath](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts), [isPublished](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-predicates-exclusion-predicate-ts)
 called by: none
 
-referencedTrees:196
+referencedTrees:149
 **entry** · `in 0` · `out 2`
 calls: [recordedTrees](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts), [recordedTrees](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
 called by: none
 
-convertAnatomy:118
+convertAnatomy:71
 **entry** · `in 0` · `out 1`
 calls: [folderOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
 called by: none
 
-withReferences:156
+withReferences:109
 **entry** · `in 0` · `out 1`
 calls: [referencesAssetOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-walk-converter-ts)
 called by: none
 
-PATH_SEPARATOR:25
+PATH_SEPARATOR:20
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-Lookups:27
+isHiddenSource:22
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-groups:39
+{ definitions, entry, findings }:31
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-counts:47
+slots:32
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-isHiddenSource:67
+document:33
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-definitions:76
+hidden:34
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-findings:77
+folders:55
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-entry:78
+files:56
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-slots:79
+lookups:72
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-document:80
+ReferenceScope:103
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-hidden:81
+text:113
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-folders:102
+references:117
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-files:103
+read:142
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-lookups:119
+scope:158
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ReferenceScope:150
+referenced:159
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-text:160
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-references:164
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-read:189
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-scope:205
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-referenced:206
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-the file's walk 925 steps
+the file's walk 731 steps
 
 ### Syntax kinds
 
-identifier 356
+identifier 292
 
-property_identifier 197
+property_identifier 156
 
-member_expression 135
+member_expression 108
 
-arguments 76
+call_expression 57
 
-call_expression 73
+arguments 57
 
-type_identifier 62
+required_parameter 46
 
-type_annotation 61
+pair 45
 
-required_parameter 57
+type_annotation 42
 
 ### Once only
 
@@ -9209,11 +9200,122 @@ unary_expression 1
 
 optional_parameter 1
 
+object_pattern 1
+
 true 1
 
-optional_chain 1
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.84942d39a40f0adfa201e38a18fa0020cf2bc35797c74220863a9519e77a3373.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1470a180cfc53bcdffdbb7981b073da96a96a132ac548807d99d4cb9493922e3.generated.txt)
+[root](#folder-build-scripts) [core](#folder-build-scripts-core) [converters](#folder-build-scripts-core-converters)
+
+## anatomy.index.converter.ts
+
+- Subject: anatomy
+- Concern: converter
+- Variant: index
+- Layer: processing
+
+### Stats
+
+Files 1
+
+Lines of code 47
+
+Blank lines 6
+
+Bytes 2131
+
+Definitions 8
+
+Exported 2
+
+Callable 4
+
+Call edges 4
+
+isolated flow 5
+
+leaf flow 2
+
+entry flow 1
+
+Findings no anomalies
+
+groupBy:15
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [lookupsOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-index-converter-ts)
+
+countBy:23
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [lookupsOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-index-converter-ts)
+
+lookupsOf:31
+**entry** · `in 0` · `out 4`
+calls: [countBy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-index-converter-ts), [groupBy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-index-converter-ts), [definitionsByFile](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-report-converter-ts), [flaggedOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-report-converter-ts)
+called by: none
+
+ParsedParts:7
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+UNPARSED:13
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+groups:16
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+counts:24
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+parsedPartsOf:44
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 224 steps
+
+### Syntax kinds
+
+identifier 79
+
+property_identifier 43
+
+member_expression 28
+
+type_identifier 21
+
+arguments 20
+
+type_annotation 18
+
+call_expression 17
+
+required_parameter 13
+
+### Once only
+
+program 1
+
+interface_declaration 1
+
+interface_body 1
+
+union_type 1
+
+literal_type 1
+
+spread_element 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e5b85e9b2aa150768e5f6054ec5d416c059705f6e85174c5ccddddf029347f40.generated.txt)
 
 [root](#folder-build-scripts) [core](#folder-build-scripts-core) [converters](#folder-build-scripts-core-converters)
 
@@ -15701,6 +15803,104 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 [root](#folder-build-scripts) [core](#folder-build-scripts-core) [converters](#folder-build-scripts-core-converters)
 
+## metric.converter.ts
+
+- Subject: metric
+- Concern: converter
+- Layer: processing
+
+### Stats
+
+Files 1
+
+Lines of code 40
+
+Blank lines 2
+
+Bytes 1798
+
+Definitions 6
+
+Exported 2
+
+Callable 3
+
+Call edges 7
+
+isolated flow 3
+
+entry flow 1
+
+leaf flow 1
+
+relay flow 1
+
+Findings no anomalies
+
+total:8
+**leaf** · `in 3` · `out 0`
+calls: none
+called by: [summed](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-metric-converter-ts), [summed](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-metric-converter-ts), [summed](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-metric-converter-ts)
+
+summed:7
+**relay** · `in 1` · `out 5`
+calls: [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-metric-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-metric-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-metric-converter-ts), [tallyOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [tallyOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts)
+called by: [anatomyMeasures](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-metric-converter-ts)
+
+anatomyMeasures:27
+**entry** · `in 0` · `out 2`
+calls: [summed](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-metric-converter-ts), [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts)
+called by: none
+
+edges:11
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+unresolvedCalls:12
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+measured:31
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 211 steps
+
+### Syntax kinds
+
+identifier 78
+
+property_identifier 43
+
+member_expression 28
+
+call_expression 22
+
+arguments 22
+
+required_parameter 20
+
+formal_parameters 18
+
+pair 15
+
+### Once only
+
+program 1
+
+binary_expression 1
+
+export_statement 1
+
+parenthesized_expression 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.324743d57db2acb10d4fcca046608ec98f355fdade346b1e33e6ed0443645d48.generated.txt)
+
+[root](#folder-build-scripts) [core](#folder-build-scripts-core) [converters](#folder-build-scripts-core-converters)
+
 ## ontology.converter.ts
 
 - Subject: ontology
@@ -17435,11 +17635,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 172
+Lines of code 178
 
 Blank lines 8
 
-Bytes 6974
+Bytes 7308
 
 Definitions 24
 
@@ -17457,143 +17657,143 @@ relay flow 4
 
 Findings no anomalies
 
-withChecks:130
+withChecks:136
 **leaf** · `in 5` · `out 0`
 calls: none
 called by: [referencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [referencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [referencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [referencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [referencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts)
 
-codeOf:56
+codeOf:59
 **leaf** · `in 2` · `out 0`
 calls: none
 called by: [principleRecord](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [termRecord](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts)
 
-plainOf:62
+plainOf:65
 **leaf** · `in 2` · `out 0`
 calls: none
 called by: [principleRecord](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [termRecord](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts)
 
-check:133
+check:139
 **leaf** · `in 2` · `out 0`
 calls: none
 called by: [checkFile](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-validators-build-validator-ts), [graphFindings](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-validators-graph-validator-ts)
 
-referencesOf:139
+referencesOf:145
 **relay** · `in 1` · `out 14`
 calls: [pagReferencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-grammar-reference-converter-ts), [layerRecord](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-layer-reference-converter-ts), [tensionRecord](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-layer-reference-converter-ts), [groupReferencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-ontology-reference-converter-ts), [reasonReferencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reason-reference-converter-ts), [stageReferencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reason-reference-converter-ts), [contractRecord](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [principleRecord](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [termRecord](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [withChecks](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [withChecks](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [withChecks](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [withChecks](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [withChecks](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts)
 called by: [composeOntology](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-coordinators-ontology-coordinator-ts)
 
-termRecord:90
+termRecord:96
 **relay** · `in 1` · `out 5`
 calls: [codeOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [plainOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [singleRelation](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-factories-reference-factory-ts), [singleRelation](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-factories-reference-factory-ts), [singleRelation](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-factories-reference-factory-ts)
 called by: [referencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts)
 
-contractRecord:106
+contractRecord:112
 **relay** · `in 1` · `out 5`
 calls: [singleRelation](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-factories-reference-factory-ts), [singleRelation](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-factories-reference-factory-ts), [singleRelation](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-factories-reference-factory-ts), [singleRelation](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-factories-reference-factory-ts), [singleRelation](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-factories-reference-factory-ts)
 called by: [referencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts)
 
-principleRecord:68
+principleRecord:71
 **relay** · `in 1` · `out 4`
 calls: [codeOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [plainOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts), [singleRelation](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-factories-reference-factory-ts), [singleRelation](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-factories-reference-factory-ts)
 called by: [referencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-reference-converter-ts)
 
-PAREN_OPEN:49
+PAREN_OPEN:52
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PAREN_CLOSE:50
+PAREN_CLOSE:53
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ALGORITHM_KIND:51
+ALGORITHM_KIND:54
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-DOMAIN_RELATION:52
+DOMAIN_RELATION:55
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SEVERITY_RELATION:53
+SEVERITY_RELATION:56
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-TIER_RELATION:54
+TIER_RELATION:57
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-open:63
+open:66
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-close:64
+close:67
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-domainId:107
+domainId:113
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-lex:140
+lex:146
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-algo:141
+algo:147
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-arch:142
+arch:148
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-layer:143
+layer:149
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-tension:144
+tension:150
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-intents:145
+intents:151
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-checks:168
+checks:174
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 643 steps
+the file's walk 664 steps
 
 ### Syntax kinds
 
-identifier 309
+identifier 321
 
-property_identifier 103
+property_identifier 106
 
-member_expression 84
+member_expression 87
 
-arguments 68
+arguments 71
 
-call_expression 66
+call_expression 69
 
-import_specifier 48
+import_specifier 51
 
-spread_element 28
+spread_element 31
 
 lexical_declaration 26
 
@@ -17611,7 +17811,7 @@ arrow_function 1
 
 array_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a0168670170cef922e8d2f4260105c8287d316eb514ee5ce139841b0736eeae3.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.406d598684e815eadd003cfb8cbf0b390a9d9cf5b25dd8c0cf0ab5b671df2474.generated.txt)
 
 [root](#folder-build-scripts) [core](#folder-build-scripts-core) [converters](#folder-build-scripts-core-converters)
 
@@ -17843,12 +18043,12 @@ called by: [definitionsByFile](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-sc
 definitionsByFile:35
 **relay** · `in 1` · `out 1`
 calls: [definitionView](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-report-converter-ts)
-called by: [lookupsOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
+called by: [lookupsOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-index-converter-ts)
 
 flaggedOf:56
 **relay** · `in 1` · `out 1`
 calls: [definitionKey](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-report-converter-ts)
-called by: [lookupsOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
+called by: [lookupsOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-index-converter-ts)
 
 KEY_SEPARATOR:5
 **isolated** · `in 0` · `out 0`
@@ -19816,19 +20016,19 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 64
+Lines of code 60
 
 Blank lines 6
 
-Bytes 2663
+Bytes 2647
 
 Definitions 16
 
-Exported 12
+Exported 13
 
 Callable 6
 
-Call edges 11
+Call edges 9
 
 isolated flow 11
 
@@ -19838,20 +20038,20 @@ relay flow 1
 
 Findings no anomalies
 
-total:52
+total:48
 **leaf** · `in 9` · `out 0`
 calls: none
 called by: [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts)
 
-tallyInto:35
+sumStats:45
+**relay** · `in 2` · `out 9`
+calls: [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts)
+called by: [folderOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts), [anatomyMeasures](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-metric-converter-ts)
+
+tallyOf:35
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [sumStats](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts)
-
-sumStats:45
-**relay** · `in 1` · `out 11`
-calls: [tallyInto](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [tallyInto](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts), [total](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-structure-converter-ts)
-called by: [folderOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
+called by: [summed](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-metric-converter-ts), [summed](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-metric-converter-ts)
 
 fileLayerOf:23
 **leaf** · `in 1` · `out 0`
@@ -19918,25 +20118,25 @@ findings:47
 calls: none
 called by: none
 
-the file's walk 292 steps
+the file's walk 301 steps
 
 ### Syntax kinds
 
-identifier 120
+identifier 122
 
-property_identifier 38
+property_identifier 40
 
-member_expression 27
+member_expression 29
 
-call_expression 23
+call_expression 25
 
-arguments 23
+arguments 25
 
-required_parameter 19
+required_parameter 20
 
-type_annotation 18
+formal_parameters 19
 
-formal_parameters 17
+lexical_declaration 17
 
 ### Once only
 
@@ -19946,13 +20146,13 @@ undefined 1
 
 array_pattern 1
 
+expression_statement 1
+
 assignment_expression 1
 
-readonly_type 1
+function_type 1
 
-array_type 1
-
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c35e1cff0f8e3b97f7d358b55439b1f604f4a1a142904ade58469666005a0ad7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.52c83b08098a405b31a5d4e812e883de21465785c7ef46700aaa0324aa264a01.generated.txt)
 
 [root](#folder-build-scripts) [core](#folder-build-scripts-core) [converters](#folder-build-scripts-core-converters)
 
@@ -21008,7 +21208,7 @@ Lines of code 91
 
 Blank lines 11
 
-Bytes 3962
+Bytes 3952
 
 Definitions 30
 
@@ -21204,33 +21404,33 @@ shorthand_property_identifier 1
 
 array 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a53d5fcc2f7731b6f749a0850c9f88563f6f835454e7dd94d40b5b14b49af28e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.42eb710e45227e8b1414b059e5a635d9c39a2e88d5fbe1e1b2391dd4c817e635.generated.txt)
 
 [root](#folder-build-scripts) [core](#folder-build-scripts-core)
 
 ## coordinators
 
-A **concern** on the **application** layer holding **17** files, **1568** lines of code, **345** definitions and **163** call edges.
+A **concern** on the **application** layer holding **17** files, **1579** lines of code, **348** definitions and **164** call edges.
 
 ### Stats
 
 Files 17
 
-Lines of code 1568
+Lines of code 1579
 
 Blank lines 93
 
-Bytes 72969
+Bytes 73499
 
-Definitions 345
+Definitions 348
 
-Exported 193
+Exported 196
 
 Callable 83
 
-Call edges 163
+Call edges 164
 
-isolated flow 275
+isolated flow 278
 
 relay flow 29
 
@@ -21240,7 +21440,7 @@ leaf flow 16
 
 Findings no anomalies
 
-the folder's walk 6658 steps
+the folder's walk 6711 steps
 
 ### Files
 
@@ -21249,9 +21449,9 @@ the folder's walk 6658 steps
 - Subject: anatomy
 - Concern: coordinator
 - Layer: application
-- 118 lines of code
-- 21 definitions
-- 13 call edges
+- 129 lines of code
+- 24 definitions
+- 14 call edges
 
 [catalog.coordinator.ts](#file-build-scripts-core-coordinators-catalog-coordinator-ts)
 
@@ -21410,21 +21610,21 @@ the folder's walk 6658 steps
 
 Files 1
 
-Lines of code 118
+Lines of code 129
 
 Blank lines 3
 
-Bytes 5712
+Bytes 6242
 
-Definitions 21
+Definitions 24
 
-Exported 13
+Exported 16
 
 Callable 4
 
-Call edges 13
+Call edges 14
 
-isolated flow 17
+isolated flow 20
 
 entry flow 3
 
@@ -21432,130 +21632,145 @@ leaf flow 1
 
 Findings no anomalies
 
-qualify:66
+qualify:68
 **leaf** · `in 11` · `out 0`
 calls: none
 called by: [qualifiedDefinition](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts), [qualifiedDefinition](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts), [qualifiedFile](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts), [qualifiedFile](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts), [qualifiedFinding](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts), [qualifiedFolder](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts), [qualifiedFolder](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts), [qualifiedRef](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts), [qualifiedRef](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts), [qualifiedSnapshot](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts), [qualifiedSnapshot](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts)
 
-buildAnatomy:73
-**entry** · `in 0` · `out 8`
-calls: [lostReferencesLine](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-configuration-strings-anatomy-strings-ts), [exactReferencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-baseline-converter-ts), [extractConfigs](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-coordinators-config-coordinator-ts), [renderAnatomy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-formatters-anatomy-formatter-ts), [replaceFolderFiles](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-persistence-asset-persistence-ts), [replaceFolderFiles](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-persistence-asset-persistence-ts), [persistBaseline](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-persistence-baseline-persistence-ts), [persistTreeDeclarations](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-persistence-tree-persistence-ts)
+buildAnatomy:75
+**entry** · `in 0` · `out 9`
+calls: [lostReferencesLine](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-configuration-strings-anatomy-strings-ts), [exactReferencesOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-baseline-converter-ts), [extractConfigs](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-coordinators-config-coordinator-ts), [renderAnatomy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-formatters-anatomy-formatter-ts), [renderAnatomyMeasures](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-formatters-anatomy-formatter-ts), [replaceFolderFiles](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-persistence-asset-persistence-ts), [replaceFolderFiles](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-persistence-asset-persistence-ts), [persistBaseline](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-persistence-baseline-persistence-ts), [persistTreeDeclarations](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-persistence-tree-persistence-ts)
 called by: none
 
-deriveAnatomy:109
+deriveAnatomy:120
 **entry** · `in 0` · `out 3`
 calls: [anatomyLine](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-configuration-strings-anatomy-strings-ts), [treeSummaryLine](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-configuration-strings-anatomy-strings-ts), [countFolders](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-anatomy-converter-ts)
 called by: none
 
-deriveTree:35
+deriveTree:37
 **entry** · `in 0` · `out 2`
 calls: [qualifiedSnapshot](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-snapshot-converter-ts), [qualifyWalks](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-converters-walk-converter-ts)
 called by: none
 
-moduleDir:39
+moduleDir:41
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-report:40
+report:42
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ built, entries }:41
+{ built, entries }:43
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-tree:42
+tree:44
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ repository, tab }:58
+{ repository, tab }:60
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-linked:59
+linked:61
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-pruned:77
+pruned:79
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-scope:78
+scope:80
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-declarations:85
+declarations:87
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-derived:87
+derived:89
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-done:88
+done:90
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-snapshot:89
+snapshot:91
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-sites:92
+sites:94
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-baselineFile:94
+baselineFile:96
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-lost:95
+lost:97
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-lines:97
+lines:99
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-trees:110
+labels:106
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 465 steps
+measures:107
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+label:108
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+trees:121
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 518 steps
 
 ### Syntax kinds
 
-identifier 212
+identifier 237
 
-property_identifier 60
+property_identifier 64
 
-arguments 52
+arguments 61
 
-call_expression 50
+call_expression 57
 
-import_specifier 46
+import_specifier 49
 
-member_expression 41
+member_expression 45
 
-string 34
+string 36
 
-string_fragment 34
+string_fragment 36
 
 ### Once only
 
@@ -21563,9 +21778,9 @@ program 1
 
 number 1
 
-throw_statement 1
+undefined 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5e93e0f94dbd09d3d1edb42a340a5487f12a66ba9ba149cfd395c9bd8b047f2c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e1955aa6325ad71c64a97a1b6a7302d5f2ee661129f905e1fcf470f2061eecb3.generated.txt)
 
 [root](#folder-build-scripts) [core](#folder-build-scripts-core) [coordinators](#folder-build-scripts-core-coordinators)
 
@@ -25292,29 +25507,29 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## formatters
 
-A **concern** on the **processing** layer holding **26** files, **862** lines of code, **175** definitions and **55** call edges.
+A **concern** on the **processing** layer holding **26** files, **871** lines of code, **176** definitions and **55** call edges.
 
 ### Stats
 
 Files 26
 
-Lines of code 862
+Lines of code 871
 
-Blank lines 83
+Blank lines 84
 
-Bytes 37137
+Bytes 37566
 
-Definitions 175
+Definitions 176
 
-Exported 103
+Exported 104
 
-Callable 74
+Callable 75
 
 Call edges 55
 
 isolated flow 115
 
-leaf flow 34
+leaf flow 35
 
 relay flow 19
 
@@ -25322,7 +25537,7 @@ entry flow 7
 
 Findings no anomalies
 
-the folder's walk 3067 steps
+the folder's walk 3087 steps
 
 ### Files
 
@@ -25331,8 +25546,8 @@ the folder's walk 3067 steps
 - Subject: anatomy
 - Concern: formatter
 - Layer: processing
-- 24 lines of code
-- 2 definitions
+- 33 lines of code
+- 3 definitions
 - 0 call edges
 
 [catalog.formatter.ts](#file-build-scripts-core-formatters-catalog-formatter-ts)
@@ -25572,53 +25787,58 @@ the folder's walk 3067 steps
 
 Files 1
 
-Lines of code 24
+Lines of code 33
 
-Blank lines 2
+Blank lines 3
 
-Bytes 1073
+Bytes 1502
 
-Definitions 2
+Definitions 3
 
-Exported 2
+Exported 3
 
-Callable 2
+Callable 3
 
 Call edges 0
 
-leaf flow 2
+leaf flow 3
 
 Findings no anomalies
 
-renderAnatomyIndex:4
-**leaf** · `in 1` · `out 0`
-calls: none
-called by: [writeLinkedPages](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-coordinators-link-coordinator-ts)
-
-renderAnatomy:13
+renderAnatomyMeasures:5
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [buildAnatomy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-coordinators-anatomy-coordinator-ts)
 
-the file's walk 62 steps
+renderAnatomyIndex:14
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [writeLinkedPages](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-coordinators-link-coordinator-ts)
+
+renderAnatomy:23
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [buildAnatomy](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-coordinators-anatomy-coordinator-ts)
+
+the file's walk 82 steps
 
 ### Syntax kinds
 
-identifier 22
+identifier 29
 
-string_fragment 14
+string 18
 
-string 13
+string_fragment 18
 
-member_expression 13
+member_expression 16
 
-property_identifier 13
+property_identifier 16
 
-call_expression 9
+call_expression 12
 
-arguments 9
+arguments 12
 
-template_substitution 5
+type_annotation 6
 
 ### Once only
 
@@ -25628,7 +25848,7 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c9ecc59f4a8e5925e3bb69cc5d74f2b1c41383f5c9967fc46fe46e8c4ebd9143.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1668a1a4e66a9793335bb5178fd8964524a7666c0242f2b3801999e8cb95942c.generated.txt)
 
 [root](#folder-build-scripts) [core](#folder-build-scripts-core) [formatters](#folder-build-scripts-core-formatters)
 
@@ -28493,27 +28713,27 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## loaders
 
-A **concern** on the **infrastructure** layer holding **18** files, **705** lines of code, **183** definitions and **32** call edges.
+A **concern** on the **infrastructure** layer holding **18** files, **719** lines of code, **186** definitions and **32** call edges.
 
 ### Stats
 
 Files 18
 
-Lines of code 705
+Lines of code 719
 
-Blank lines 77
+Blank lines 78
 
-Bytes 32224
+Bytes 32668
 
-Definitions 183
+Definitions 186
 
-Exported 87
+Exported 90
 
-Callable 62
+Callable 63
 
 Call edges 32
 
-isolated flow 146
+isolated flow 149
 
 leaf flow 18
 
@@ -28523,7 +28743,7 @@ relay flow 9
 
 Findings no anomalies
 
-the folder's walk 3167 steps
+the folder's walk 3205 steps
 
 ### Files
 
@@ -28685,8 +28905,8 @@ the folder's walk 3167 steps
 - Subject: tree
 - Concern: loader
 - Layer: infrastructure
-- 133 lines of code
-- 32 definitions
+- 147 lines of code
+- 35 definitions
 - 8 call edges
 
 [root](#folder-build-scripts) [core](#folder-build-scripts-core) [loaders](#folder-build-scripts-core-loaders)
@@ -30620,21 +30840,21 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 133
+Lines of code 147
 
-Blank lines 13
+Blank lines 14
 
-Bytes 6067
+Bytes 6511
 
-Definitions 32
+Definitions 35
 
-Exported 9
+Exported 12
 
-Callable 11
+Callable 12
 
 Call edges 8
 
-isolated flow 25
+isolated flow 28
 
 leaf flow 3
 
@@ -30644,185 +30864,200 @@ relay flow 2
 
 Findings no anomalies
 
-readDeclaredTree:107
+readDeclaredTree:122
 **relay** · `in 1` · `out 1`
 calls: [readTree](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-structure-loader-ts)
 called by: [publishedPaths](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-tree-loader-ts)
 
-publishedIn:116
+publishedIn:131
 **relay** · `in 1` · `out 1`
 calls: [isPublished](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-predicates-exclusion-predicate-ts)
 called by: [publishedPaths](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-tree-loader-ts)
 
-textIn:40
+textIn:41
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [declarationOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-tree-loader-ts)
 
-exportsIn:45
+exportsIn:46
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [declarationOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-tree-loader-ts)
 
-exportNameOf:65
+exportNameOf:66
 **leaf** · `in 1` · `out 0`
 calls: none
 called by: [declarationOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-tree-loader-ts)
 
-declarationOf:86
+declarationOf:101
 **entry** · `in 0` · `out 4`
 calls: [unlicensedTree](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-configuration-strings-anatomy-strings-ts), [exportNameOf](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-tree-loader-ts), [exportsIn](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-tree-loader-ts), [textIn](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-tree-loader-ts)
 called by: none
 
-publishedPaths:123
+publishedPaths:138
 **entry** · `in 0` · `out 2`
 calls: [publishedIn](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-tree-loader-ts), [readDeclaredTree](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-loaders-tree-loader-ts)
 called by: none
 
-manifestOf:34
+manifestOf:35
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-file:35
+file:36
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-parsed:36
+parsed:37
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-value:41
+value:42
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-map:46
+map:47
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-overrides:53
+overrides:54
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-tabOf:55
+tabOf:56
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-override:56
+override:57
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-name:60
+name:61
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-prefix:61
+prefix:62
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-repositoryOf:69
+publishedKeyOf:70
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-branch:70
+branch:71
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-published:74
+nested:78
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-TreeFacts:78
+repositoryOf:84
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ folder, generatedSources, label, licenseFolder, tab }:87
+key:85
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-repository:88
+root:89
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-license:89
+TreeFacts:93
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-own:93
+{ folder, generatedSources, label, licenseFolder, tab }:102
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-moduleDir:111
+repository:103
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-shipped:112
+license:104
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-treeDeclarations:130
+own:108
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-members:131
+moduleDir:126
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-label:132
+shipped:127
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-configs:137
+treeDeclarations:145
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-site:144
+members:146
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 564 steps
+label:147
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+configs:152
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+site:159
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 602 steps
 
 ### Syntax kinds
 
-identifier 244
+identifier 264
 
-arguments 59
+arguments 61
 
-property_identifier 57
+call_expression 58
 
-call_expression 56
+property_identifier 58
 
-member_expression 39
+member_expression 40
 
-import_specifier 35
+import_specifier 36
 
-type_annotation 34
+type_annotation 36
 
-lexical_declaration 31
+lexical_declaration 34
 
 ### Once only
 
@@ -30830,15 +31065,15 @@ program 1
 
 undefined 1
 
-template_string 1
-
 interface_declaration 1
 
 interface_body 1
 
 object_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.da04ca0ab85947b0fd01103ef586acc9bb214d689f6a4611d3bf7327056c046f.generated.txt)
+throw_statement 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.47a680edac02dbbb301e5c70b1553cb728d20936c66249ac1cb3250420ea16b3.generated.txt)
 
 [root](#folder-build-scripts) [core](#folder-build-scripts-core)
 
@@ -37828,19 +38063,19 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## steps
 
-A **concern** on the **application** layer holding **12** files, **201** lines of code, **24** definitions and **19** call edges.
+A **concern** on the **application** layer holding **12** files, **203** lines of code, **25** definitions and **19** call edges.
 
 ### Stats
 
 Files 12
 
-Lines of code 201
+Lines of code 203
 
 Blank lines 14
 
-Bytes 7613
+Bytes 7622
 
-Definitions 24
+Definitions 25
 
 Exported 0
 
@@ -37848,13 +38083,13 @@ Callable 12
 
 Call edges 19
 
-entry flow 12
+isolated flow 13
 
-isolated flow 12
+entry flow 12
 
 Findings no anomalies
 
-the folder's walk 485 steps
+the folder's walk 494 steps
 
 ### Files
 
@@ -37962,8 +38197,8 @@ the folder's walk 485 steps
 - Subject: tree
 - Concern: step
 - Layer: application
-- 35 lines of code
-- 5 definitions
+- 37 lines of code
+- 6 definitions
 - 1 call edges
 
 [root](#folder-build-scripts) [core](#folder-build-scripts-core) [steps](#folder-build-scripts-core-steps)
@@ -38811,13 +39046,13 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 35
+Lines of code 37
 
 Blank lines 1
 
-Bytes 1485
+Bytes 1494
 
-Definitions 5
+Definitions 6
 
 Exported 0
 
@@ -38825,56 +39060,61 @@ Callable 1
 
 Call edges 1
 
-isolated flow 4
+isolated flow 5
 
 entry flow 1
 
 Findings no anomalies
 
-run:18
+run:17
 **entry** · `in 0` · `out 1`
 calls: [extractConfigs](29-Anatomy.Bane's-Lab-Build-Scripts#file-build-scripts-core-coordinators-config-coordinator-ts)
 called by: none
 
-pruned:22
+pruned:21
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-published:23
+published:22
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-lines:24
+key:23
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-sync:26
+lines:26
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 102 steps
+sync:28
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 111 steps
 
 ### Syntax kinds
 
-identifier 42
+identifier 43
 
-string 16
+call_expression 16
 
-string_fragment 16
+arguments 16
 
-property_identifier 16
+string 15
 
-call_expression 15
+property_identifier 15
 
-arguments 15
+string_fragment 14
 
 import_specifier 12
 
-import_statement 10
+import_statement 9
 
 ### Once only
 
@@ -38888,9 +39128,9 @@ parenthesized_expression 1
 
 unary_expression 1
 
-binary_expression 1
+ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f8c9b8ab4d1baf6b3f934acc418373a17e6c95ba545ec84c6918d8019a0a62ef.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.92bccf47fee5325439a1eaf4292a0b29bce358ac9232a13251be786957a421d8.generated.txt)
 
 [root](#folder-build-scripts) [core](#folder-build-scripts-core)
 
@@ -42420,31 +42660,31 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## types
 
-A **container** holding **31** files, **1238** lines of code, **215** definitions and **0** call edges.
+A **container** holding **31** files, **1255** lines of code, **216** definitions and **0** call edges.
 
 ### Stats
 
 Files 31
 
-Lines of code 1238
+Lines of code 1255
 
-Blank lines 202
+Blank lines 203
 
-Bytes 43319
+Bytes 43846
 
-Definitions 215
+Definitions 216
 
-Exported 215
+Exported 216
 
 Callable 0
 
 Call edges 0
 
-isolated flow 215
+isolated flow 216
 
 Findings no anomalies
 
-the folder's walk 2310 steps
+the folder's walk 2336 steps
 
 ### Files
 
@@ -42453,8 +42693,8 @@ the folder's walk 2310 steps
 - Subject: anatomy
 - Concern: types
 - Layer: infrastructure
-- 65 lines of code
-- 13 definitions
+- 82 lines of code
+- 14 definitions
 - 0 call edges
 
 [browser.types.ts](#file-build-scripts-types-browser-types-ts)
@@ -42739,108 +42979,113 @@ the folder's walk 2310 steps
 
 Files 1
 
-Lines of code 65
+Lines of code 82
 
-Blank lines 13
+Blank lines 14
 
-Bytes 2744
+Bytes 3271
 
-Definitions 13
+Definitions 14
 
-Exported 13
+Exported 14
 
 Callable 0
 
 Call edges 0
 
-isolated flow 13
+isolated flow 14
 
 Findings no anomalies
 
-WalkAssets:8
+WalkAssets:15
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-AnatomyInputs:14
+AnatomyInputs:21
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ReferenceReader:26
+AnatomyLookups:33
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ReferenceChannel:28
+ReferenceReader:44
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-CatalogRule:30
+ReferenceChannel:46
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ReferenceSite:35
+CatalogRule:48
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ExactReference:40
+ReferenceSite:53
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-RecordReader:46
+ExactReference:58
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SpecifierResolver:51
+RecordReader:64
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-TreeOptions:53
+SpecifierResolver:69
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-DerivedTree:60
+TreeOptions:71
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-AnatomyFiles:66
+DerivedTree:78
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-AnatomyScope:72
+AnatomyFiles:84
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 157 steps
+AnatomyScope:90
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 183 steps
 
 ### Syntax kinds
 
-type_annotation 49
+type_identifier 61
 
-type_identifier 48
+type_annotation 57
 
-property_signature 36
+property_signature 44
 
-property_identifier 36
+property_identifier 44
 
-predefined_type 32
+predefined_type 40
 
-identifier 26
+identifier 28
 
-export_statement 13
+generic_type 16
 
-required_parameter 13
+type_arguments 16
 
 ### Once only
 
@@ -42852,7 +43097,7 @@ undefined 1
 
 type_query 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.00f1fe49226962c86575774793cbfd45da492870d40898bb5f4b2a52e71104f4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.20b2ae79221988d09ebe83ba3ddc1c452a516dfe11ab146a8d97e0e10d858685.generated.txt)
 
 [root](#folder-build-scripts) [types](#folder-build-scripts-types)
 

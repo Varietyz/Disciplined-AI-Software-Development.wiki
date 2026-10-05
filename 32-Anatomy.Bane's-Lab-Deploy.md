@@ -1,6 +1,6 @@
 # Bane's Lab Deploy — Anatomy — Bane's Lab
 
-> A member holding 46 files, 3127 lines of code, 780 definitions and 205 call edges.
+> A member holding 46 files, 3122 lines of code, 780 definitions and 205 call edges.
 
 Canonical: https://banes-lab.com/anatomy/deploy
 
@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # Bane's Lab Deploy
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/banes-lab.deploy)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/banes-lab.deploy)
 
 ## Files
 
@@ -95,21 +95,21 @@ Source trees, walks and definitions
 
 ## root
 
-A **member** holding **46** files, **3127** lines of code, **780** definitions and **205** call edges.
+A **member** holding **46** files, **3122** lines of code, **780** definitions and **205** call edges.
 
 ### Stats
 
 Files 46
 
-Lines of code 3127
+Lines of code 3122
 
 Blank lines 556
 
-Bytes 129135
+Bytes 129298
 
 Definitions 780
 
-Exported 534
+Exported 540
 
 Callable 191
 
@@ -133,7 +133,7 @@ A **container** holding **7** files, **314** lines of code, **272** definitions 
 
 [core](#folder-deploy-core)
 
-A **container** holding **30** files, **2164** lines of code, **441** definitions and **171** call edges.
+A **container** holding **30** files, **2159** lines of code, **441** definitions and **171** call edges.
 
 [runtime](#folder-deploy-runtime)
 
@@ -2307,21 +2307,21 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## core
 
-A **container** holding **30** files, **2164** lines of code, **441** definitions and **171** call edges.
+A **container** holding **30** files, **2159** lines of code, **441** definitions and **171** call edges.
 
 ### Stats
 
 Files 30
 
-Lines of code 2164
+Lines of code 2159
 
 Blank lines 190
 
-Bytes 84653
+Bytes 84816
 
 Definitions 441
 
-Exported 230
+Exported 236
 
 Callable 181
 
@@ -2365,7 +2365,7 @@ A **concern** on the **operations** layer holding **2** files, **91** lines of c
 
 [reporters](#folder-deploy-core-reporters)
 
-A **concern** on the **operations** layer holding **4** files, **383** lines of code, **56** definitions and **69** call edges.
+A **concern** on the **operations** layer holding **4** files, **378** lines of code, **56** definitions and **69** call edges.
 
 [steps](#folder-deploy-core-steps)
 
@@ -3711,7 +3711,7 @@ called by: [entry](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-probes-system-p
 lines:32
 **leaf** · `in 5` · `out 0`
 calls: none
-called by: [describeSystem](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-probes-system-probe-ts), [describeCheckout](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-probes-vcs-probe-ts), [failureField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [monitoringLinks](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [summaryOf](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts)
+called by: [describeSystem](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-probes-system-probe-ts), [describeCheckout](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-probes-vcs-probe-ts), [monitoringLinks](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [summaryOf](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [failureField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 
 bullet:8
 **leaf** · `in 4` · `out 0`
@@ -3721,7 +3721,7 @@ called by: [entry](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-probes-system-p
 fenced:16
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [failureField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [fitsField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts)
+called by: [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [failureField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [fitsField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 
 link:24
 **leaf** · `in 1` · `out 0`
@@ -4901,21 +4901,21 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## reporters
 
-A **concern** on the **operations** layer holding **4** files, **383** lines of code, **56** definitions and **69** call edges.
+A **concern** on the **operations** layer holding **4** files, **378** lines of code, **56** definitions and **69** call edges.
 
 ### Stats
 
 Files 4
 
-Lines of code 383
+Lines of code 378
 
 Blank lines 23
 
-Bytes 14382
+Bytes 14545
 
 Definitions 56
 
-Exported 38
+Exported 44
 
 Callable 28
 
@@ -4931,7 +4931,7 @@ leaf flow 5
 
 Findings no anomalies
 
-the folder's walk 1370 steps
+the folder's walk 1386 steps
 
 ### Files
 
@@ -4940,9 +4940,9 @@ the folder's walk 1370 steps
 - Subject: deployment
 - Concern: reporter
 - Layer: operations
-- 103 lines of code
-- 14 definitions
-- 30 call edges
+- 79 lines of code
+- 7 definitions
+- 23 call edges
 
 [journal.reporter.ts](#file-deploy-core-reporters-journal-reporter-ts)
 
@@ -4958,7 +4958,7 @@ the folder's walk 1370 steps
 - Subject: nginx
 - Concern: reporter
 - Layer: operations
-- 113 lines of code
+- 109 lines of code
 - 13 definitions
 - 11 call edges
 
@@ -4967,9 +4967,9 @@ the folder's walk 1370 steps
 - Subject: notification
 - Concern: reporter
 - Layer: operations
-- 38 lines of code
-- 4 definitions
-- 7 call edges
+- 61 lines of code
+- 11 definitions
+- 14 call edges
 
 [root](#folder-deploy) [core](#folder-deploy-core) [reporters](#folder-deploy-core-reporters)
 
@@ -4983,133 +4983,98 @@ the folder's walk 1370 steps
 
 Files 1
 
-Lines of code 103
+Lines of code 79
 
-Blank lines 7
+Blank lines 4
 
-Bytes 3924
+Bytes 3059
 
-Definitions 14
+Definitions 7
 
 Exported 2
 
-Callable 7
+Callable 4
 
-Call edges 30
+Call edges 23
 
-isolated flow 7
+isolated flow 3
 
-relay flow 4
+entry flow 2
 
-entry flow 3
+relay flow 2
 
 Findings no anomalies
 
-fitsField:66
-**relay** · `in 2` · `out 1`
-calls: [fenced](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts)
-called by: [attachmentOf](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [failureField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts)
-
-summaryOf:40
+summaryOf:32
 **relay** · `in 1` · `out 5`
 calls: [bullet](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [bullet](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [code](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [code](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [lines](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts)
 called by: [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts)
 
-reportDeployment:89
+reportDeployment:62
 **relay** · `in 1` · `out 5`
-calls: [attachmentOf](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [embed](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [embed](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [notify](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [notify](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
+calls: [embed](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [embed](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [failureAttachment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [notify](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [notify](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 called by: [run](32-Anatomy.Bane's-Lab-Deploy#file-deploy-runtime-entrypoints-deployment-entrypoint-ts)
 
-attachmentOf:81
-**relay** · `in 1` · `out 1`
-calls: [fitsField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts)
-called by: [reportDeployment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts)
-
-sharedFields:55
+sharedFields:47
 **entry** · `in 0` · `out 11`
 calls: [code](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [fenced](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [describeSystem](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-probes-system-probe-ts), [describeCheckout](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-probes-vcs-probe-ts), [summaryOf](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [timing](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 called by: none
 
-failureField:70
-**entry** · `in 0` · `out 5`
-calls: [fenced](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [lines](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [fitsField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
-called by: none
-
-monitoringLinks:85
+monitoringLinks:58
 **entry** · `in 0` · `out 2`
 calls: [lines](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [link](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts)
 called by: none
 
-files:44
+files:36
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-size:51
+size:43
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-room:74
+fields:75
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-head:75
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-cut:76
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-shown:77
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-fields:102
-**isolated** · `in 0` · `out 0`
-calls: none
-called by: none
-
-the file's walk 381 steps
+the file's walk 279 steps
 
 ### Syntax kinds
 
-identifier 191
+identifier 143
 
-call_expression 48
+import_specifier 39
 
-arguments 48
+call_expression 36
 
-import_specifier 43
+arguments 36
 
-property_identifier 26
+member_expression 17
 
-member_expression 24
+property_identifier 17
 
-type_annotation 16
+string 13
 
-lexical_declaration 15
+import_statement 12
 
 ### Once only
 
 program 1
 
+union_type 1
+
+literal_type 1
+
 readonly_type 1
 
 array_type 1
 
-object 1
+ternary_expression 1
 
-arrow_function 1
-
-array_pattern 1
-
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2b366f73b23a758abdafd569efae49bae9705ef6c2645fd7b4111a853dd6d8bf.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.22a41174b23d0504f567b53211c279cdc2cb49ada580de0ee6013e61b3f9c497.generated.txt)
 
 [root](#folder-deploy) [core](#folder-deploy-core) [reporters](#folder-deploy-core-reporters)
 
@@ -5320,11 +5285,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 113
+Lines of code 109
 
 Blank lines 7
 
-Bytes 4212
+Bytes 4257
 
 Definitions 13
 
@@ -5342,91 +5307,91 @@ relay flow 2
 
 Findings no anomalies
 
-reportPullFailure:64
+reportPullFailure:63
 **relay** · `in 1` · `out 2`
-calls: [embed](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [notify](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
+calls: [failureAttachment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [notify](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 called by: [pull](32-Anatomy.Bane's-Lab-Deploy#file-deploy-runtime-entrypoints-nginx-entrypoint-ts)
 
-reportPushFailure:104
+reportPushFailure:99
 **relay** · `in 1` · `out 2`
-calls: [embed](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [notify](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
+calls: [failureAttachment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [notify](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 called by: [push](32-Anatomy.Bane's-Lab-Deploy#file-deploy-runtime-entrypoints-nginx-entrypoint-ts)
 
-tail:40
+tail:39
 **entry** · `in 0` · `out 2`
 calls: [describeSystem](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-probes-system-probe-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 called by: none
 
-backupField:44
+backupField:43
 **entry** · `in 0` · `out 2`
 calls: [code](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 called by: none
 
-reportPull:48
+reportPull:47
 **entry** · `in 0` · `out 2`
 calls: [embed](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [notify](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 called by: none
 
-reportPush:79
+reportPush:74
 **entry** · `in 0` · `out 1`
 calls: [notify](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 called by: none
 
-PULL:37
+PULL:36
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PUSH:38
+PUSH:37
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-content:86
+content:81
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-[security]: 87
+[security]: 82
 
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-preview:88
+preview:83
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-message:100
+fields:106
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-fields:111
+message:114
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 396 steps
+the file's walk 406 steps
 
 ### Syntax kinds
 
-identifier 215
+identifier 220
 
 call_expression 53
 
 arguments 53
 
-import_specifier 44
+import_specifier 45
 
 type_annotation 25
 
-string 19
-
 required_parameter 19
 
-string_fragment 17
+lexical_declaration 18
+
+variable_declarator 18
 
 ### Once only
 
@@ -5442,7 +5407,7 @@ shorthand_property_identifier 1
 
 pair 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f74692c387bc1ff1e4d157fb4c22c690e0ea3bcbcc0897a5f736e805170b7677.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1a01114d4a687a8ed1d7dcf3b13336f984ba3ead0b445bc19d20f0b571740d35.generated.txt)
 
 [root](#folder-deploy) [core](#folder-deploy-core) [reporters](#folder-deploy-core-reporters)
 
@@ -5456,81 +5421,120 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 38
+Lines of code 61
 
-Blank lines 4
+Blank lines 7
 
-Bytes 1879
+Bytes 2862
 
-Definitions 4
+Definitions 11
 
-Exported 4
+Exported 10
 
-Callable 4
+Callable 7
 
-Call edges 7
+Call edges 14
+
+isolated flow 4
+
+relay flow 4
 
 leaf flow 2
 
-relay flow 2
+entry flow 1
 
 Findings no anomalies
 
-field:11
+field:18
 **leaf** · `in 11` · `out 0`
 calls: none
-called by: [failureField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [failureField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [backupField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts), [tail](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts), [timing](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [timing](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
+called by: [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [backupField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts), [tail](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts), [failureField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [failureField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [timing](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [timing](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 
-notify:26
+notify:52
 **relay** · `in 6` · `out 2`
 calls: [postWebhook](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-adapters-webhook-adapter-ts), [messageOf](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-failure-converter-ts)
 called by: [reportDeployment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [reportDeployment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [reportPull](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts), [reportPullFailure](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts), [reportPush](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts), [reportPushFailure](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts)
 
-embed:22
-**leaf** · `in 5` · `out 0`
-calls: none
-called by: [reportDeployment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [reportDeployment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [reportPull](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts), [reportPullFailure](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts), [reportPushFailure](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts)
+failureAttachment:44
+**relay** · `in 3` · `out 1`
+calls: [fitsField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
+called by: [reportDeployment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [reportPullFailure](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts), [reportPushFailure](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts)
 
-timing:15
+embed:48
+**leaf** · `in 3` · `out 0`
+calls: none
+called by: [reportDeployment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [reportDeployment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts), [reportPull](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-nginx-reporter-ts)
+
+fitsField:29
+**relay** · `in 2` · `out 1`
+calls: [fenced](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts)
+called by: [failureAttachment](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [failureField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
+
+timing:22
 **relay** · `in 1` · `out 5`
 calls: [code](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [relative](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [formatDuration](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-text-converter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
 called by: [sharedFields](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-deployment-reporter-ts)
 
-the file's walk 163 steps
+failureField:33
+**entry** · `in 0` · `out 5`
+calls: [fenced](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [lines](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-converters-markdown-converter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [field](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts), [fitsField](32-Anatomy.Bane's-Lab-Deploy#file-deploy-core-reporters-notification-reporter-ts)
+called by: none
+
+room:37
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+head:38
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+cut:39
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+shown:40
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 271 steps
 
 ### Syntax kinds
 
-identifier 69
+identifier 120
 
-import_specifier 19
+import_specifier 26
 
-type_annotation 17
+arguments 25
 
-required_parameter 13
+call_expression 24
 
-arguments 13
+type_annotation 23
 
-call_expression 12
+property_identifier 21
 
-property_identifier 12
+required_parameter 16
 
-import_statement 9
+member_expression 15
 
 ### Once only
 
 program 1
 
-array 1
+if_statement 1
 
-ternary_expression 1
+parenthesized_expression 1
 
 new_expression 1
 
-union_type 1
+generic_type 1
 
-literal_type 1
+type_arguments 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f369c2c7431787812abd02cc016aff456fcca92fff436d40c90450c9152a91a2.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.10c24f01ec776f3a064139063a0f765547c6ab5435a50d888349360b3c6f0dd4.generated.txt)
 
 [root](#folder-deploy) [core](#folder-deploy-core)
 

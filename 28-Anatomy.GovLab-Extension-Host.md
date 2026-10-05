@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # GovLab Extension Host
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/governance.host)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/governance.host)
 
 ## Files
 

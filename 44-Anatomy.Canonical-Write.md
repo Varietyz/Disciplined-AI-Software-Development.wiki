@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # Canonical Write
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/govlab.canonical-write)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/govlab.canonical-write)
 
 ## Files
 

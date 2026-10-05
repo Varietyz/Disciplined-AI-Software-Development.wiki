@@ -1,6 +1,6 @@
 # GovLab Paths — Anatomy — Bane's Lab
 
-> A member holding 15 files, 607 lines of code, 45 definitions and 20 call edges.
+> A member holding 15 files, 610 lines of code, 45 definitions and 20 call edges.
 
 Canonical: https://banes-lab.com/anatomy/paths
 
@@ -10,7 +10,7 @@ Source trees, walks and definitions
 
 # GovLab Paths
 
-[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/project.paths)
+[View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/infrastructure/project.paths)
 
 ## Files
 
@@ -52,17 +52,17 @@ Source trees, walks and definitions
 
 ## root
 
-A **member** holding **15** files, **607** lines of code, **45** definitions and **20** call edges.
+A **member** holding **15** files, **610** lines of code, **45** definitions and **20** call edges.
 
 ### Stats
 
 Files 15
 
-Lines of code 607
+Lines of code 610
 
 Blank lines 87
 
-Bytes 30068
+Bytes 30283
 
 Definitions 45
 
@@ -124,7 +124,7 @@ A **container** holding **1** file, **1** line of code, **1** definition and **0
 [paths.yaml](#file-paths-paths-yaml)
 
 - outside the naming grammar
-- 219 lines of code
+- 222 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -274,11 +274,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 219
+Lines of code 222
 
 Blank lines 9
 
-Bytes 7878
+Bytes 8093
 
 Definitions 0
 
@@ -292,7 +292,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8209a2262cdfaa723701fce39561669bffdab52d9bf00881002617089c1d37a9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1fd42713d53324f01b84119d2992e866686dda66e4a420998f01dfb820ca8d65.generated.txt)
 
 [root](#folder-paths)
 
