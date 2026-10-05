@@ -1,222 +1,222 @@
-# Build tree — Anatomy — Bane's Lab
+# Bane's Lab Content — Anatomy — Bane's Lab
 
-> A member holding 97 files, 5505 lines of code, 1168 definitions and 239 call edges.
+> A member holding 97 files, 5519 lines of code, 1175 definitions and 241 call edges.
 
-Canonical: https://banes-lab.com/anatomy/build
+Canonical: https://banes-lab.com/anatomy/content
 
 # The Anatomy
 
 Source trees, walks and definitions
 
-# Build tree
+# Bane's Lab Content
 
 ## Files
 
-- [root](#folder-build)
+- [root](#folder-content)
 
-- [configuration](#folder-build-configuration)
+- [configuration](#folder-content-configuration)
 
-- [constants](#folder-build-configuration-constants)
+- [constants](#folder-content-configuration-constants)
 
-- [chapter.constants.ts](#file-build-configuration-constants-chapter-constants-ts)
-- [contract.constants.ts](#file-build-configuration-constants-contract-constants-ts)
-- [coordination.constants.ts](#file-build-configuration-constants-coordination-constants-ts)
-- [coverage.constants.ts](#file-build-configuration-constants-coverage-constants-ts)
-- [evidence.architecture.constants.ts](#file-build-configuration-constants-evidence-architecture-constants-ts)
-- [evidence.chapter.constants.ts](#file-build-configuration-constants-evidence-chapter-constants-ts)
-- [evidence.constants.ts](#file-build-configuration-constants-evidence-constants-ts)
-- [evidence.ontology.constants.ts](#file-build-configuration-constants-evidence-ontology-constants-ts)
-- [evidence.pattern.constants.ts](#file-build-configuration-constants-evidence-pattern-constants-ts)
-- [inventory.constants.ts](#file-build-configuration-constants-inventory-constants-ts)
-- [leak.constants.ts](#file-build-configuration-constants-leak-constants-ts)
-- [panel.constants.ts](#file-build-configuration-constants-panel-constants-ts)
-- [readme.constants.ts](#file-build-configuration-constants-readme-constants-ts)
-- [seed.constants.ts](#file-build-configuration-constants-seed-constants-ts)
-- [source.constants.ts](#file-build-configuration-constants-source-constants-ts)
-- [template.constants.ts](#file-build-configuration-constants-template-constants-ts)
-- [tone.constants.ts](#file-build-configuration-constants-tone-constants-ts)
-- [writing.constants.ts](#file-build-configuration-constants-writing-constants-ts)
-- [records](#folder-build-configuration-records)
+- [chapter.constants.ts](#file-content-configuration-constants-chapter-constants-ts)
+- [contract.constants.ts](#file-content-configuration-constants-contract-constants-ts)
+- [coordination.constants.ts](#file-content-configuration-constants-coordination-constants-ts)
+- [coverage.constants.ts](#file-content-configuration-constants-coverage-constants-ts)
+- [evidence.architecture.constants.ts](#file-content-configuration-constants-evidence-architecture-constants-ts)
+- [evidence.chapter.constants.ts](#file-content-configuration-constants-evidence-chapter-constants-ts)
+- [evidence.constants.ts](#file-content-configuration-constants-evidence-constants-ts)
+- [evidence.ontology.constants.ts](#file-content-configuration-constants-evidence-ontology-constants-ts)
+- [evidence.pattern.constants.ts](#file-content-configuration-constants-evidence-pattern-constants-ts)
+- [inventory.constants.ts](#file-content-configuration-constants-inventory-constants-ts)
+- [leak.constants.ts](#file-content-configuration-constants-leak-constants-ts)
+- [panel.constants.ts](#file-content-configuration-constants-panel-constants-ts)
+- [readme.constants.ts](#file-content-configuration-constants-readme-constants-ts)
+- [seed.constants.ts](#file-content-configuration-constants-seed-constants-ts)
+- [source.constants.ts](#file-content-configuration-constants-source-constants-ts)
+- [template.constants.ts](#file-content-configuration-constants-template-constants-ts)
+- [tone.constants.ts](#file-content-configuration-constants-tone-constants-ts)
+- [writing.constants.ts](#file-content-configuration-constants-writing-constants-ts)
+- [records](#folder-content-configuration-records)
 
-- [coordination.record.ts](#file-build-configuration-records-coordination-record-ts)
-- [writing.record.ts](#file-build-configuration-records-writing-record-ts)
-- [strings](#folder-build-configuration-strings)
+- [coordination.record.ts](#file-content-configuration-records-coordination-record-ts)
+- [writing.record.ts](#file-content-configuration-records-writing-record-ts)
+- [strings](#folder-content-configuration-strings)
 
-- [baseline.strings.ts](#file-build-configuration-strings-baseline-strings-ts)
-- [chapter.strings.ts](#file-build-configuration-strings-chapter-strings-ts)
-- [contract.strings.ts](#file-build-configuration-strings-contract-strings-ts)
-- [coordination.strings.ts](#file-build-configuration-strings-coordination-strings-ts)
-- [coverage.strings.ts](#file-build-configuration-strings-coverage-strings-ts)
-- [derivation.strings.ts](#file-build-configuration-strings-derivation-strings-ts)
-- [panel.strings.ts](#file-build-configuration-strings-panel-strings-ts)
-- [readme.strings.ts](#file-build-configuration-strings-readme-strings-ts)
-- [template.strings.ts](#file-build-configuration-strings-template-strings-ts)
-- [core](#folder-build-core)
+- [baseline.strings.ts](#file-content-configuration-strings-baseline-strings-ts)
+- [chapter.strings.ts](#file-content-configuration-strings-chapter-strings-ts)
+- [contract.strings.ts](#file-content-configuration-strings-contract-strings-ts)
+- [coordination.strings.ts](#file-content-configuration-strings-coordination-strings-ts)
+- [coverage.strings.ts](#file-content-configuration-strings-coverage-strings-ts)
+- [derivation.strings.ts](#file-content-configuration-strings-derivation-strings-ts)
+- [panel.strings.ts](#file-content-configuration-strings-panel-strings-ts)
+- [readme.strings.ts](#file-content-configuration-strings-readme-strings-ts)
+- [template.strings.ts](#file-content-configuration-strings-template-strings-ts)
+- [core](#folder-content-core)
 
-- [analyzers](#folder-build-core-analyzers)
+- [analyzers](#folder-content-core-analyzers)
 
-- [tone.analyzer.ts](#file-build-core-analyzers-tone-analyzer-ts)
-- [converters](#folder-build-core-converters)
+- [tone.analyzer.ts](#file-content-core-analyzers-tone-analyzer-ts)
+- [converters](#folder-content-core-converters)
 
-- [invariant.converter.ts](#file-build-core-converters-invariant-converter-ts)
-- [inventory.converter.ts](#file-build-core-converters-inventory-converter-ts)
-- [lesson.converter.ts](#file-build-core-converters-lesson-converter-ts)
-- [principle.converter.ts](#file-build-core-converters-principle-converter-ts)
-- [section.converter.ts](#file-build-core-converters-section-converter-ts)
-- [coordinators](#folder-build-core-coordinators)
+- [invariant.converter.ts](#file-content-core-converters-invariant-converter-ts)
+- [inventory.converter.ts](#file-content-core-converters-inventory-converter-ts)
+- [lesson.converter.ts](#file-content-core-converters-lesson-converter-ts)
+- [principle.converter.ts](#file-content-core-converters-principle-converter-ts)
+- [section.converter.ts](#file-content-core-converters-section-converter-ts)
+- [coordinators](#folder-content-core-coordinators)
 
-- [chapter.coordinator.ts](#file-build-core-coordinators-chapter-coordinator-ts)
-- [loaders](#folder-build-core-loaders)
+- [chapter.coordinator.ts](#file-content-core-coordinators-chapter-coordinator-ts)
+- [loaders](#folder-content-core-loaders)
 
-- [chapter.loader.ts](#file-build-core-loaders-chapter-loader-ts)
-- [coordination.loader.ts](#file-build-core-loaders-coordination-loader-ts)
-- [coverage.loader.ts](#file-build-core-loaders-coverage-loader-ts)
-- [inventory.loader.ts](#file-build-core-loaders-inventory-loader-ts)
-- [leak.loader.ts](#file-build-core-loaders-leak-loader-ts)
-- [leak.output.loader.ts](#file-build-core-loaders-leak-output-loader-ts)
-- [link.loader.ts](#file-build-core-loaders-link-loader-ts)
-- [panel.loader.ts](#file-build-core-loaders-panel-loader-ts)
-- [payload.loader.ts](#file-build-core-loaders-payload-loader-ts)
-- [readme.loader.ts](#file-build-core-loaders-readme-loader-ts)
-- [section.loader.ts](#file-build-core-loaders-section-loader-ts)
-- [seed.loader.ts](#file-build-core-loaders-seed-loader-ts)
-- [strings.loader.ts](#file-build-core-loaders-strings-loader-ts)
-- [matchers](#folder-build-core-matchers)
+- [chapter.loader.ts](#file-content-core-loaders-chapter-loader-ts)
+- [coordination.loader.ts](#file-content-core-loaders-coordination-loader-ts)
+- [coverage.loader.ts](#file-content-core-loaders-coverage-loader-ts)
+- [inventory.loader.ts](#file-content-core-loaders-inventory-loader-ts)
+- [leak.loader.ts](#file-content-core-loaders-leak-loader-ts)
+- [leak.output.loader.ts](#file-content-core-loaders-leak-output-loader-ts)
+- [link.loader.ts](#file-content-core-loaders-link-loader-ts)
+- [panel.loader.ts](#file-content-core-loaders-panel-loader-ts)
+- [payload.loader.ts](#file-content-core-loaders-payload-loader-ts)
+- [readme.loader.ts](#file-content-core-loaders-readme-loader-ts)
+- [section.loader.ts](#file-content-core-loaders-section-loader-ts)
+- [seed.loader.ts](#file-content-core-loaders-seed-loader-ts)
+- [strings.loader.ts](#file-content-core-loaders-strings-loader-ts)
+- [matchers](#folder-content-core-matchers)
 
-- [leak.matcher.ts](#file-build-core-matchers-leak-matcher-ts)
-- [normalizers](#folder-build-core-normalizers)
+- [leak.matcher.ts](#file-content-core-matchers-leak-matcher-ts)
+- [normalizers](#folder-content-core-normalizers)
 
-- [link.normalizer.ts](#file-build-core-normalizers-link-normalizer-ts)
-- [readme.normalizer.ts](#file-build-core-normalizers-readme-normalizer-ts)
-- [sentence.normalizer.ts](#file-build-core-normalizers-sentence-normalizer-ts)
-- [word.normalizer.ts](#file-build-core-normalizers-word-normalizer-ts)
-- [persistence](#folder-build-core-persistence)
+- [link.normalizer.ts](#file-content-core-normalizers-link-normalizer-ts)
+- [readme.normalizer.ts](#file-content-core-normalizers-readme-normalizer-ts)
+- [sentence.normalizer.ts](#file-content-core-normalizers-sentence-normalizer-ts)
+- [word.normalizer.ts](#file-content-core-normalizers-word-normalizer-ts)
+- [persistence](#folder-content-core-persistence)
 
-- [chapter.persistence.ts](#file-build-core-persistence-chapter-persistence-ts)
-- [report.persistence.ts](#file-build-core-persistence-report-persistence-ts)
-- [renderers](#folder-build-core-renderers)
+- [chapter.persistence.ts](#file-content-core-persistence-chapter-persistence-ts)
+- [report.persistence.ts](#file-content-core-persistence-report-persistence-ts)
+- [renderers](#folder-content-core-renderers)
 
-- [baseline.renderer.ts](#file-build-core-renderers-baseline-renderer-ts)
-- [chapter.renderer.ts](#file-build-core-renderers-chapter-renderer-ts)
-- [faq.renderer.ts](#file-build-core-renderers-faq-renderer-ts)
-- [markdown.renderer.ts](#file-build-core-renderers-markdown-renderer-ts)
-- [readme.renderer.ts](#file-build-core-renderers-readme-renderer-ts)
-- [wiki.renderer.ts](#file-build-core-renderers-wiki-renderer-ts)
-- [reporters](#folder-build-core-reporters)
+- [baseline.renderer.ts](#file-content-core-renderers-baseline-renderer-ts)
+- [chapter.renderer.ts](#file-content-core-renderers-chapter-renderer-ts)
+- [faq.renderer.ts](#file-content-core-renderers-faq-renderer-ts)
+- [markdown.renderer.ts](#file-content-core-renderers-markdown-renderer-ts)
+- [readme.renderer.ts](#file-content-core-renderers-readme-renderer-ts)
+- [wiki.renderer.ts](#file-content-core-renderers-wiki-renderer-ts)
+- [reporters](#folder-content-core-reporters)
 
-- [derivation.reporter.ts](#file-build-core-reporters-derivation-reporter-ts)
-- [selectors](#folder-build-core-selectors)
+- [derivation.reporter.ts](#file-content-core-reporters-derivation-reporter-ts)
+- [selectors](#folder-content-core-selectors)
 
-- [payload.selector.ts](#file-build-core-selectors-payload-selector-ts)
-- [validators](#folder-build-core-validators)
+- [payload.selector.ts](#file-content-core-selectors-payload-selector-ts)
+- [validators](#folder-content-core-validators)
 
-- [chapter.validator.ts](#file-build-core-validators-chapter-validator-ts)
-- [coordination.validator.ts](#file-build-core-validators-coordination-validator-ts)
-- [coverage.validator.ts](#file-build-core-validators-coverage-validator-ts)
-- [evidence.validator.ts](#file-build-core-validators-evidence-validator-ts)
-- [leak.validator.ts](#file-build-core-validators-leak-validator-ts)
-- [link.validator.ts](#file-build-core-validators-link-validator-ts)
-- [panel.validator.ts](#file-build-core-validators-panel-validator-ts)
-- [writing.validator.ts](#file-build-core-validators-writing-validator-ts)
-- [runtime](#folder-build-runtime)
+- [chapter.validator.ts](#file-content-core-validators-chapter-validator-ts)
+- [coordination.validator.ts](#file-content-core-validators-coordination-validator-ts)
+- [coverage.validator.ts](#file-content-core-validators-coverage-validator-ts)
+- [evidence.validator.ts](#file-content-core-validators-evidence-validator-ts)
+- [leak.validator.ts](#file-content-core-validators-leak-validator-ts)
+- [link.validator.ts](#file-content-core-validators-link-validator-ts)
+- [panel.validator.ts](#file-content-core-validators-panel-validator-ts)
+- [writing.validator.ts](#file-content-core-validators-writing-validator-ts)
+- [runtime](#folder-content-runtime)
 
-- [entrypoints](#folder-build-runtime-entrypoints)
+- [entrypoints](#folder-content-runtime-entrypoints)
 
-- [chapter.entrypoint.ts](#file-build-runtime-entrypoints-chapter-entrypoint-ts)
-- [coordination.entrypoint.ts](#file-build-runtime-entrypoints-coordination-entrypoint-ts)
-- [coverage.entrypoint.ts](#file-build-runtime-entrypoints-coverage-entrypoint-ts)
-- [inventory.entrypoint.ts](#file-build-runtime-entrypoints-inventory-entrypoint-ts)
-- [leak.entrypoint.ts](#file-build-runtime-entrypoints-leak-entrypoint-ts)
-- [link.entrypoint.ts](#file-build-runtime-entrypoints-link-entrypoint-ts)
-- [seed.entrypoint.ts](#file-build-runtime-entrypoints-seed-entrypoint-ts)
-- [template.entrypoint.ts](#file-build-runtime-entrypoints-template-entrypoint-ts)
-- [tone.entrypoint.ts](#file-build-runtime-entrypoints-tone-entrypoint-ts)
-- [writing.entrypoint.ts](#file-build-runtime-entrypoints-writing-entrypoint-ts)
-- [types](#folder-build-types)
+- [chapter.entrypoint.ts](#file-content-runtime-entrypoints-chapter-entrypoint-ts)
+- [coordination.entrypoint.ts](#file-content-runtime-entrypoints-coordination-entrypoint-ts)
+- [coverage.entrypoint.ts](#file-content-runtime-entrypoints-coverage-entrypoint-ts)
+- [inventory.entrypoint.ts](#file-content-runtime-entrypoints-inventory-entrypoint-ts)
+- [leak.entrypoint.ts](#file-content-runtime-entrypoints-leak-entrypoint-ts)
+- [link.entrypoint.ts](#file-content-runtime-entrypoints-link-entrypoint-ts)
+- [seed.entrypoint.ts](#file-content-runtime-entrypoints-seed-entrypoint-ts)
+- [template.entrypoint.ts](#file-content-runtime-entrypoints-template-entrypoint-ts)
+- [tone.entrypoint.ts](#file-content-runtime-entrypoints-tone-entrypoint-ts)
+- [writing.entrypoint.ts](#file-content-runtime-entrypoints-writing-entrypoint-ts)
+- [types](#folder-content-types)
 
-- [chapter.types.ts](#file-build-types-chapter-types-ts)
-- [coverage.types.ts](#file-build-types-coverage-types-ts)
-- [derivation.types.ts](#file-build-types-derivation-types-ts)
-- [inventory.types.ts](#file-build-types-inventory-types-ts)
-- [leak.types.ts](#file-build-types-leak-types-ts)
-- [lesson.types.ts](#file-build-types-lesson-types-ts)
-- [panel.types.ts](#file-build-types-panel-types-ts)
-- [readme.types.ts](#file-build-types-readme-types-ts)
-- [tone.types.ts](#file-build-types-tone-types-ts)
-- [writing.types.ts](#file-build-types-writing-types-ts)
-- [_manifest.json](#file-build-manifest-json)
-- [package.json](#file-build-package-json)
-- [README.md](#file-build-readme-md)
-- [tsconfig.json](#file-build-tsconfig-json)
-- [tsconfig.base.json](#file-build-tsconfig-base-json)
+- [chapter.types.ts](#file-content-types-chapter-types-ts)
+- [coverage.types.ts](#file-content-types-coverage-types-ts)
+- [derivation.types.ts](#file-content-types-derivation-types-ts)
+- [inventory.types.ts](#file-content-types-inventory-types-ts)
+- [leak.types.ts](#file-content-types-leak-types-ts)
+- [lesson.types.ts](#file-content-types-lesson-types-ts)
+- [panel.types.ts](#file-content-types-panel-types-ts)
+- [readme.types.ts](#file-content-types-readme-types-ts)
+- [tone.types.ts](#file-content-types-tone-types-ts)
+- [writing.types.ts](#file-content-types-writing-types-ts)
+- [_manifest.json](#file-content-manifest-json)
+- [package.json](#file-content-package-json)
+- [README.md](#file-content-readme-md)
+- [tsconfig.json](#file-content-tsconfig-json)
+- [tsconfig.base.json](#file-content-tsconfig-base-json)
 
 ## root
 
-A **member** holding **97** files, **5505** lines of code, **1168** definitions and **239** call edges.
+A **member** holding **97** files, **5519** lines of code, **1175** definitions and **241** call edges.
 
 ### Stats
 
 Files 97
 
-Lines of code 5505
+Lines of code 5519
 
-Blank lines 836
+Blank lines 841
 
-Bytes 254152
+Bytes 255372
 
-Definitions 1168
+Definitions 1175
 
-Exported 724
+Exported 725
 
-Callable 306
+Callable 308
 
-Call edges 239
+Call edges 241
 
-isolated flow 949
+isolated flow 954
 
-leaf flow 86
+leaf flow 87
 
 entry flow 81
 
-relay flow 52
+relay flow 53
 
 Findings no anomalies
 
 ### Folders
 
-[configuration](#folder-build-configuration)
+[configuration](#folder-content-configuration)
 
-A **container** holding **29** files, **1454** lines of code, **375** definitions and **0** call edges.
+A **container** holding **29** files, **1445** lines of code, **377** definitions and **0** call edges.
 
-[core](#folder-build-core)
+[core](#folder-content-core)
 
-A **container** holding **43** files, **2976** lines of code, **654** definitions and **215** call edges.
+A **container** holding **43** files, **2998** lines of code, **659** definitions and **217** call edges.
 
-[runtime](#folder-build-runtime)
+[runtime](#folder-content-runtime)
 
 A **container** holding **10** files, **482** lines of code, **80** definitions and **24** call edges.
 
-[types](#folder-build-types)
+[types](#folder-content-types)
 
-A **container** holding **10** files, **284** lines of code, **59** definitions and **0** call edges.
+A **container** holding **10** files, **285** lines of code, **59** definitions and **0** call edges.
 
 ### Files
 
-[_manifest.json](#file-build-manifest-json)
+[_manifest.json](#file-content-manifest-json)
 
 - outside the naming grammar
 - 107 lines of code
 - 0 definitions
 - 0 call edges
 
-[package.json](#file-build-package-json)
+[package.json](#file-content-package-json)
 
 - outside the naming grammar
 - 45 lines of code
 - 0 definitions
 - 0 call edges
 
-[README.md](#file-build-readme-md)
+[README.md](#file-content-readme-md)
 
 - outside the naming grammar
 - generated on build
@@ -225,14 +225,14 @@ A **container** holding **10** files, **284** lines of code, **59** definitions 
 - 0 definitions
 - 0 call edges
 
-[tsconfig.json](#file-build-tsconfig-json)
+[tsconfig.json](#file-content-tsconfig-json)
 
 - outside the naming grammar
 - 17 lines of code
 - 0 definitions
 - 0 call edges
 
-[tsconfig.base.json](#file-build-tsconfig-base-json)
+[tsconfig.base.json](#file-content-tsconfig-base-json)
 
 - outside the naming grammar
 - inherited from above the member
@@ -240,7 +240,7 @@ A **container** holding **10** files, **284** lines of code, **59** definitions 
 - 0 definitions
 - 0 call edges
 
-[root](#folder-build)
+[root](#folder-content)
 
 ## _manifest.json
 
@@ -270,7 +270,7 @@ Findings no anomalies
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b47fa661bf9bd6416026b747388f4e152da42e8cc1ad5310e443c7ffd569e4d7.generated.txt)
 
-[root](#folder-build)
+[root](#folder-content)
 
 ## package.json
 
@@ -300,7 +300,7 @@ Findings no anomalies
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.51d1e246aa0a10bbb0859019d4a996a5352ecb6d706c3782e20518d1359ad3b5.generated.txt)
 
-[root](#folder-build)
+[root](#folder-content)
 
 ## README.md
 
@@ -352,7 +352,7 @@ The source is served as text at [the document](https://banes-lab.com/static/sour
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.87c35b6735b16e6b674a4c74027184013a74683aec4a8723a7b45bbf1d05d735.generated.txt)
 
-[root](#folder-build)
+[root](#folder-content)
 
 ## tsconfig.json
 
@@ -382,7 +382,7 @@ Findings no anomalies
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b7a369d8465cf5acb3f0f9b3db224cf169ad2c8020aea17dd81e667fdd360036.generated.txt)
 
-[root](#folder-build)
+[root](#folder-content)
 
 ## tsconfig.base.json
 
@@ -413,67 +413,67 @@ Findings no anomalies
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.00151b1910aba049ec2b7f4abec0275996b93d456b095cf573e2d1fbfad87396.generated.txt)
 
-[root](#folder-build)
+[root](#folder-content)
 
 ## configuration
 
-A **container** holding **29** files, **1454** lines of code, **375** definitions and **0** call edges.
+A **container** holding **29** files, **1445** lines of code, **377** definitions and **0** call edges.
 
 ### Stats
 
 Files 29
 
-Lines of code 1454
+Lines of code 1445
 
-Blank lines 351
+Blank lines 353
 
-Bytes 78158
+Bytes 78191
 
-Definitions 375
+Definitions 377
 
-Exported 360
+Exported 361
 
 Callable 5
 
 Call edges 0
 
-isolated flow 374
+isolated flow 376
 
 leaf flow 1
 
 Findings no anomalies
 
-the folder's walk 1858 steps
+the folder's walk 1881 steps
 
 ### Folders
 
-[constants](#folder-build-configuration-constants)
+[constants](#folder-content-configuration-constants)
 
-A **concern** on the **infrastructure** layer holding **18** files, **859** lines of code, **204** definitions and **0** call edges.
+A **concern** on the **infrastructure** layer holding **18** files, **844** lines of code, **204** definitions and **0** call edges.
 
-[records](#folder-build-configuration-records)
+[records](#folder-content-configuration-records)
 
-A **concern** on the **domain** layer holding **2** files, **271** lines of code, **5** definitions and **0** call edges.
+A **concern** on the **domain** layer holding **2** files, **277** lines of code, **7** definitions and **0** call edges.
 
-[strings](#folder-build-configuration-strings)
+[strings](#folder-content-configuration-strings)
 
 A **concern** on the **product** layer holding **9** files, **324** lines of code, **166** definitions and **0** call edges.
 
-[root](#folder-build) [configuration](#folder-build-configuration)
+[root](#folder-content) [configuration](#folder-content-configuration)
 
 ## constants
 
-A **concern** on the **infrastructure** layer holding **18** files, **859** lines of code, **204** definitions and **0** call edges.
+A **concern** on the **infrastructure** layer holding **18** files, **844** lines of code, **204** definitions and **0** call edges.
 
 ### Stats
 
 Files 18
 
-Lines of code 859
+Lines of code 844
 
 Blank lines 190
 
-Bytes 30087
+Bytes 29718
 
 Definitions 204
 
@@ -489,7 +489,7 @@ Findings no anomalies
 
 ### Files
 
-[chapter.constants.ts](#file-build-configuration-constants-chapter-constants-ts)
+[chapter.constants.ts](#file-content-configuration-constants-chapter-constants-ts)
 
 - Subject: chapter
 - Concern: constants
@@ -498,7 +498,7 @@ Findings no anomalies
 - 26 definitions
 - 0 call edges
 
-[contract.constants.ts](#file-build-configuration-constants-contract-constants-ts)
+[contract.constants.ts](#file-content-configuration-constants-contract-constants-ts)
 
 - Subject: contract
 - Concern: constants
@@ -507,7 +507,7 @@ Findings no anomalies
 - 10 definitions
 - 0 call edges
 
-[coordination.constants.ts](#file-build-configuration-constants-coordination-constants-ts)
+[coordination.constants.ts](#file-content-configuration-constants-coordination-constants-ts)
 
 - Subject: coordination
 - Concern: constants
@@ -516,7 +516,7 @@ Findings no anomalies
 - 14 definitions
 - 0 call edges
 
-[coverage.constants.ts](#file-build-configuration-constants-coverage-constants-ts)
+[coverage.constants.ts](#file-content-configuration-constants-coverage-constants-ts)
 
 - Subject: coverage
 - Concern: constants
@@ -525,17 +525,17 @@ Findings no anomalies
 - 3 definitions
 - 0 call edges
 
-[evidence.architecture.constants.ts](#file-build-configuration-constants-evidence-architecture-constants-ts)
+[evidence.architecture.constants.ts](#file-content-configuration-constants-evidence-architecture-constants-ts)
 
 - Subject: evidence
 - Concern: constants
 - Variant: architecture
 - Layer: infrastructure
-- 116 lines of code
+- 99 lines of code
 - 3 definitions
 - 0 call edges
 
-[evidence.chapter.constants.ts](#file-build-configuration-constants-evidence-chapter-constants-ts)
+[evidence.chapter.constants.ts](#file-content-configuration-constants-evidence-chapter-constants-ts)
 
 - Subject: evidence
 - Concern: constants
@@ -545,7 +545,7 @@ Findings no anomalies
 - 4 definitions
 - 0 call edges
 
-[evidence.constants.ts](#file-build-configuration-constants-evidence-constants-ts)
+[evidence.constants.ts](#file-content-configuration-constants-evidence-constants-ts)
 
 - Subject: evidence
 - Concern: constants
@@ -554,7 +554,7 @@ Findings no anomalies
 - 3 definitions
 - 0 call edges
 
-[evidence.ontology.constants.ts](#file-build-configuration-constants-evidence-ontology-constants-ts)
+[evidence.ontology.constants.ts](#file-content-configuration-constants-evidence-ontology-constants-ts)
 
 - Subject: evidence
 - Concern: constants
@@ -564,17 +564,17 @@ Findings no anomalies
 - 3 definitions
 - 0 call edges
 
-[evidence.pattern.constants.ts](#file-build-configuration-constants-evidence-pattern-constants-ts)
+[evidence.pattern.constants.ts](#file-content-configuration-constants-evidence-pattern-constants-ts)
 
 - Subject: evidence
 - Concern: constants
 - Variant: pattern
 - Layer: infrastructure
-- 101 lines of code
+- 100 lines of code
 - 2 definitions
 - 0 call edges
 
-[inventory.constants.ts](#file-build-configuration-constants-inventory-constants-ts)
+[inventory.constants.ts](#file-content-configuration-constants-inventory-constants-ts)
 
 - Subject: inventory
 - Concern: constants
@@ -583,16 +583,16 @@ Findings no anomalies
 - 15 definitions
 - 0 call edges
 
-[leak.constants.ts](#file-build-configuration-constants-leak-constants-ts)
+[leak.constants.ts](#file-content-configuration-constants-leak-constants-ts)
 
 - Subject: leak
 - Concern: constants
 - Layer: infrastructure
-- 86 lines of code
+- 89 lines of code
 - 35 definitions
 - 0 call edges
 
-[panel.constants.ts](#file-build-configuration-constants-panel-constants-ts)
+[panel.constants.ts](#file-content-configuration-constants-panel-constants-ts)
 
 - Subject: panel
 - Concern: constants
@@ -601,7 +601,7 @@ Findings no anomalies
 - 11 definitions
 - 0 call edges
 
-[readme.constants.ts](#file-build-configuration-constants-readme-constants-ts)
+[readme.constants.ts](#file-content-configuration-constants-readme-constants-ts)
 
 - Subject: readme
 - Concern: constants
@@ -610,7 +610,7 @@ Findings no anomalies
 - 39 definitions
 - 0 call edges
 
-[seed.constants.ts](#file-build-configuration-constants-seed-constants-ts)
+[seed.constants.ts](#file-content-configuration-constants-seed-constants-ts)
 
 - Subject: seed
 - Concern: constants
@@ -619,7 +619,7 @@ Findings no anomalies
 - 11 definitions
 - 0 call edges
 
-[source.constants.ts](#file-build-configuration-constants-source-constants-ts)
+[source.constants.ts](#file-content-configuration-constants-source-constants-ts)
 
 - Subject: source
 - Concern: constants
@@ -628,7 +628,7 @@ Findings no anomalies
 - 5 definitions
 - 0 call edges
 
-[template.constants.ts](#file-build-configuration-constants-template-constants-ts)
+[template.constants.ts](#file-content-configuration-constants-template-constants-ts)
 
 - Subject: template
 - Concern: constants
@@ -637,7 +637,7 @@ Findings no anomalies
 - 1 definitions
 - 0 call edges
 
-[tone.constants.ts](#file-build-configuration-constants-tone-constants-ts)
+[tone.constants.ts](#file-content-configuration-constants-tone-constants-ts)
 
 - Subject: tone
 - Concern: constants
@@ -646,7 +646,7 @@ Findings no anomalies
 - 14 definitions
 - 0 call edges
 
-[writing.constants.ts](#file-build-configuration-constants-writing-constants-ts)
+[writing.constants.ts](#file-content-configuration-constants-writing-constants-ts)
 
 - Subject: writing
 - Concern: constants
@@ -655,7 +655,7 @@ Findings no anomalies
 - 5 definitions
 - 0 call edges
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## chapter.constants.ts
 
@@ -847,7 +847,7 @@ number 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.975ca1f9b79b4dc9bda5f6bec1cb1d4933e57b1280af72831672087c9f2503aa.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## contract.constants.ts
 
@@ -951,7 +951,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5bb3903b49b1ee1bf65090b46e074c02e27f7ee2853837d6f00002065c16aa7c.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## coordination.constants.ts
 
@@ -1077,7 +1077,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.958d7999b732d3f6fd2b5394c3c3080fa7f4ba0f3cc505f90e93be7ceaa11a97.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## coverage.constants.ts
 
@@ -1146,7 +1146,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b463a25bf49604dee6394558265a353f50da7ece932ece175d87841538066212.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## evidence.architecture.constants.ts
 
@@ -1159,11 +1159,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 116
+Lines of code 99
 
 Blank lines 2
 
-Bytes 3444
+Bytes 3068
 
 Definitions 3
 
@@ -1196,9 +1196,9 @@ the file's walk 26 steps
 
 ### Syntax kinds
 
-string 112
+string 100
 
-string_fragment 112
+string_fragment 100
 
 identifier 12
 
@@ -1222,9 +1222,9 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.43694d36e51733bd1ede6b224ab886f8b07896f8674da7f9fb05deab0d7f9092.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8878f1326bff8c2c4b78d8f736c4463f594c952c41d59b46fa7ef1e8a4738324.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## evidence.chapter.constants.ts
 
@@ -1307,7 +1307,7 @@ array_type 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c06afecd15798aac27ca0cbfc7696f8b681a3e1b5d935181fa5bc04be086b344.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## evidence.constants.ts
 
@@ -1388,7 +1388,7 @@ return_statement 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9ae69b4beba3a81ee7cf988322215e9d6c46fd2eec9c7dd1b753a02f75c3fe8f.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## evidence.ontology.constants.ts
 
@@ -1466,7 +1466,7 @@ array_type 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8016abacf11c2111e770e55e152af3f736b11aea902d29fc60daea917a1008d9.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## evidence.pattern.constants.ts
 
@@ -1479,11 +1479,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 101
+Lines of code 100
 
 Blank lines 2
 
-Bytes 2834
+Bytes 2804
 
 Definitions 2
 
@@ -1511,9 +1511,9 @@ the file's walk 18 steps
 
 ### Syntax kinds
 
-string 100
+string 99
 
-string_fragment 100
+string_fragment 99
 
 identifier 8
 
@@ -1541,9 +1541,9 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4d3b42cfb6d1dae63af6ea034bf7b78401d37b0b3942aa7e3986d761f27f55a5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5f2f96bf77230eaa85ec03a967e748af8984cabfcf4e3492be1d09d9680f3b22.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## inventory.constants.ts
 
@@ -1684,7 +1684,7 @@ predefined_type 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fca5e41efbe54d4664dc85f466544923b648d50cc3ac089def4ba6aaa681dd70.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## leak.constants.ts
 
@@ -1696,11 +1696,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 86
+Lines of code 89
 
 Blank lines 35
 
-Bytes 2761
+Bytes 2798
 
 Definitions 35
 
@@ -1819,72 +1819,72 @@ PUBLISHED_TEXT_EXTENSIONS:84
 calls: none
 called by: none
 
-VCS_FOLDER:95
+VCS_FOLDER:98
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PUBLISHED_ROOT_KEYS:97
+PUBLISHED_ROOT_KEYS:100
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ESCAPED_SEPARATOR:99
+ESCAPED_SEPARATOR:102
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-DERIVE_FLAG:101
+DERIVE_FLAG:104
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SOURCE_INVENTORY:103
+SOURCE_INVENTORY:106
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SOURCE_SEEDS:105
+SOURCE_SEEDS:108
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SOURCE_SURFACE_RULES:107
+SOURCE_SURFACE_RULES:110
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SOURCE_PATHS:109
+SOURCE_PATHS:112
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SOURCE_SCRIPTS:111
+SOURCE_SCRIPTS:114
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SOURCE_MEMBERS:113
+SOURCE_MEMBERS:116
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SOURCE_STAGES:115
+SOURCE_STAGES:118
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SOURCE_LOCAL_RULES:117
+SOURCE_LOCAL_RULES:120
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SOURCE_TAXONOMY:119
+SOURCE_TAXONOMY:122
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SOURCE_HARNESS:121
+SOURCE_HARNESS:124
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -1893,9 +1893,9 @@ the file's walk 129 steps
 
 ### Syntax kinds
 
-string 66
+string 69
 
-string_fragment 64
+string_fragment 67
 
 identifier 39
 
@@ -1923,9 +1923,9 @@ import_specifier 1
 
 call_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1ff5eb46c058a7784ff7d6dd7000df04ba084b2f3fe3c204dd5092b9bd45ee82.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b032b20bfac4a1967d881a4639b7ba834727b26db0b7ddbe11b17c80246a232c.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## panel.constants.ts
 
@@ -2038,7 +2038,7 @@ number 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.07c39ef06a5fa916df791ef0fb1a7c21a16f452797cc3abd64fc8bcd0d2961a8.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## readme.constants.ts
 
@@ -2295,7 +2295,7 @@ spread_element 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ce4c86f00e5c24fee403abf13ad153315e8ea6e620b566b385947b3f1f853f19.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## seed.constants.ts
 
@@ -2416,7 +2416,7 @@ array_type 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bbf6c3942b993a2f406382babec33b1c2b7d8d0fcfb517b3053a46eef877ff77.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## source.constants.ts
 
@@ -2495,7 +2495,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.df73e0507c8f3b163b612a2a4e7ab9532487ed45b9463d44750ba8d6055a63f3.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## template.constants.ts
 
@@ -2564,7 +2564,7 @@ string 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.700a7c6f3c714f9c6d10fa61e53fb477f089d4ffa92023180ca3046c70e63796.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## tone.constants.ts
 
@@ -2694,7 +2694,7 @@ array_type 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.80d97305eef10d8a8cd03ba6897236b3b5d758d1e55901354c123aef249c8205.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [constants](#folder-build-configuration-constants)
+[root](#folder-content) [configuration](#folder-content-configuration) [constants](#folder-content-configuration-constants)
 
 ## writing.constants.ts
 
@@ -2773,55 +2773,55 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8cc4a6f371205c86834f70c528fd8bf2a968cd472f1c66dd0ad6b762d4ca288d.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration)
+[root](#folder-content) [configuration](#folder-content-configuration)
 
 ## records
 
-A **concern** on the **domain** layer holding **2** files, **271** lines of code, **5** definitions and **0** call edges.
+A **concern** on the **domain** layer holding **2** files, **277** lines of code, **7** definitions and **0** call edges.
 
 ### Stats
 
 Files 2
 
-Lines of code 271
+Lines of code 277
 
-Blank lines 4
+Blank lines 6
 
-Bytes 22409
+Bytes 22806
 
-Definitions 5
+Definitions 7
 
-Exported 3
+Exported 4
 
 Callable 0
 
 Call edges 0
 
-isolated flow 5
+isolated flow 7
 
 Findings no anomalies
 
 ### Files
 
-[coordination.record.ts](#file-build-configuration-records-coordination-record-ts)
+[coordination.record.ts](#file-content-configuration-records-coordination-record-ts)
 
 - Subject: coordination
 - Concern: record
 - Layer: domain
-- 100 lines of code
-- 1 definitions
+- 102 lines of code
+- 2 definitions
 - 0 call edges
 
-[writing.record.ts](#file-build-configuration-records-writing-record-ts)
+[writing.record.ts](#file-content-configuration-records-writing-record-ts)
 
 - Subject: writing
 - Concern: record
 - Layer: domain
-- 171 lines of code
-- 4 definitions
+- 175 lines of code
+- 5 definitions
 - 0 call edges
 
-[root](#folder-build) [configuration](#folder-build-configuration) [records](#folder-build-configuration-records)
+[root](#folder-content) [configuration](#folder-content-configuration) [records](#folder-content-configuration-records)
 
 ## coordination.record.ts
 
@@ -2833,21 +2833,21 @@ Findings no anomalies
 
 Files 1
 
-Lines of code 100
+Lines of code 102
 
-Blank lines 0
+Blank lines 1
 
-Bytes 8216
+Bytes 8300
 
-Definitions 1
+Definitions 2
 
-Exported 1
+Exported 2
 
 Callable 0
 
 Call edges 0
 
-isolated flow 1
+isolated flow 2
 
 Findings no anomalies
 
@@ -2856,7 +2856,12 @@ PACKAGE_FINGERPRINTS:1
 calls: none
 called by: none
 
-the file's walk 5 steps
+REVISED_PACKAGE_FINGERPRINTS:88
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 10 steps
 
 ### Syntax kinds
 
@@ -2866,33 +2871,23 @@ string_fragment 126
 
 pair 63
 
-generic_type 2
+generic_type 4
 
-type_identifier 2
+type_identifier 4
 
-type_arguments 2
+type_arguments 4
 
-predefined_type 2
+predefined_type 4
 
-program 1
+export_statement 2
 
 ### Once only
 
 program 1
 
-export_statement 1
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bf492a6d09aa8eb2e4c9a7d2a735da19ea29af8869b22c7bfd87b023b9084152.generated.txt)
 
-lexical_declaration 1
-
-variable_declarator 1
-
-identifier 1
-
-type_annotation 1
-
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8891b5fe95bf72f145aa52178b545ec3aa5227fcc1cd80af0f66a8672932bda4.generated.txt)
-
-[root](#folder-build) [configuration](#folder-build-configuration) [records](#folder-build-configuration-records)
+[root](#folder-content) [configuration](#folder-content-configuration) [records](#folder-content-configuration-records)
 
 ## writing.record.ts
 
@@ -2904,13 +2899,13 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 171
+Lines of code 175
 
-Blank lines 4
+Blank lines 5
 
-Bytes 14193
+Bytes 14506
 
-Definitions 4
+Definitions 5
 
 Exported 2
 
@@ -2918,7 +2913,7 @@ Callable 0
 
 Call edges 0
 
-isolated flow 4
+isolated flow 5
 
 Findings no anomalies
 
@@ -2927,58 +2922,59 @@ READING_SCOPE:5
 calls: none
 called by: none
 
-SIGNED_ON:15
+SIGNED_FINGERPRINTS:15
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SIGNED_FINGERPRINTS:17
+REVISED_FINGERPRINTS:124
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-READING_SIGNOFFS:172
+SIGNED_GROUPS:173
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 41 steps
+READING_SIGNOFFS:178
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 59 steps
 
 ### Syntax kinds
 
-string 244
+string 245
 
-string_fragment 244
+string_fragment 245
 
-pair 120
+pair 119
 
-identifier 14
+identifier 21
+
+predefined_type 8
+
+type_identifier 7
 
 property_identifier 7
 
-lexical_declaration 4
-
-variable_declarator 4
-
-import_statement 3
+generic_type 6
 
 ### Once only
 
 program 1
 
-array 1
+parenthesized_type 1
 
-arrow_function 1
+tuple_type 1
 
-formal_parameters 1
+parenthesized_expression 1
 
-required_parameter 1
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.45a029b58ae815b91d148e2803f99813cc3dbfc6fa46c6a6d65a3c58033ed81f.generated.txt)
 
-array_pattern 1
-
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e22b7408a9961a9227707ece660a3eb841173902c95ff413673b60e099a4aa19.generated.txt)
-
-[root](#folder-build) [configuration](#folder-build-configuration)
+[root](#folder-content) [configuration](#folder-content-configuration)
 
 ## strings
 
@@ -2992,7 +2988,7 @@ Lines of code 324
 
 Blank lines 157
 
-Bytes 25662
+Bytes 25667
 
 Definitions 166
 
@@ -3010,7 +3006,7 @@ Findings no anomalies
 
 ### Files
 
-[baseline.strings.ts](#file-build-configuration-strings-baseline-strings-ts)
+[baseline.strings.ts](#file-content-configuration-strings-baseline-strings-ts)
 
 - Subject: baseline
 - Concern: strings
@@ -3019,7 +3015,7 @@ Findings no anomalies
 - 4 definitions
 - 0 call edges
 
-[chapter.strings.ts](#file-build-configuration-strings-chapter-strings-ts)
+[chapter.strings.ts](#file-content-configuration-strings-chapter-strings-ts)
 
 - Subject: chapter
 - Concern: strings
@@ -3028,7 +3024,7 @@ Findings no anomalies
 - 14 definitions
 - 0 call edges
 
-[contract.strings.ts](#file-build-configuration-strings-contract-strings-ts)
+[contract.strings.ts](#file-content-configuration-strings-contract-strings-ts)
 
 - Subject: contract
 - Concern: strings
@@ -3037,7 +3033,7 @@ Findings no anomalies
 - 14 definitions
 - 0 call edges
 
-[coordination.strings.ts](#file-build-configuration-strings-coordination-strings-ts)
+[coordination.strings.ts](#file-content-configuration-strings-coordination-strings-ts)
 
 - Subject: coordination
 - Concern: strings
@@ -3046,7 +3042,7 @@ Findings no anomalies
 - 7 definitions
 - 0 call edges
 
-[coverage.strings.ts](#file-build-configuration-strings-coverage-strings-ts)
+[coverage.strings.ts](#file-content-configuration-strings-coverage-strings-ts)
 
 - Subject: coverage
 - Concern: strings
@@ -3055,7 +3051,7 @@ Findings no anomalies
 - 27 definitions
 - 0 call edges
 
-[derivation.strings.ts](#file-build-configuration-strings-derivation-strings-ts)
+[derivation.strings.ts](#file-content-configuration-strings-derivation-strings-ts)
 
 - Subject: derivation
 - Concern: strings
@@ -3064,7 +3060,7 @@ Findings no anomalies
 - 41 definitions
 - 0 call edges
 
-[panel.strings.ts](#file-build-configuration-strings-panel-strings-ts)
+[panel.strings.ts](#file-content-configuration-strings-panel-strings-ts)
 
 - Subject: panel
 - Concern: strings
@@ -3073,7 +3069,7 @@ Findings no anomalies
 - 7 definitions
 - 0 call edges
 
-[readme.strings.ts](#file-build-configuration-strings-readme-strings-ts)
+[readme.strings.ts](#file-content-configuration-strings-readme-strings-ts)
 
 - Subject: readme
 - Concern: strings
@@ -3082,7 +3078,7 @@ Findings no anomalies
 - 49 definitions
 - 0 call edges
 
-[template.strings.ts](#file-build-configuration-strings-template-strings-ts)
+[template.strings.ts](#file-content-configuration-strings-template-strings-ts)
 
 - Subject: template
 - Concern: strings
@@ -3091,7 +3087,7 @@ Findings no anomalies
 - 3 definitions
 - 0 call edges
 
-[root](#folder-build) [configuration](#folder-build-configuration) [strings](#folder-build-configuration-strings)
+[root](#folder-content) [configuration](#folder-content-configuration) [strings](#folder-content-configuration-strings)
 
 ## baseline.strings.ts
 
@@ -3177,7 +3173,7 @@ array 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1a3f23e27fa32a150ec4f4260510f9b3065f365f62daa67f652429be1c98a4d1.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [strings](#folder-build-configuration-strings)
+[root](#folder-content) [configuration](#folder-content-configuration) [strings](#folder-content-configuration-strings)
 
 ## chapter.strings.ts
 
@@ -3301,7 +3297,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d7c5010704a502312c906554ad1db4e7b721b5ea1f46a51be390f0b3cba10303.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [strings](#folder-build-configuration-strings)
+[root](#folder-content) [configuration](#folder-content-configuration) [strings](#folder-content-configuration-strings)
 
 ## contract.strings.ts
 
@@ -3425,7 +3421,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.96da17bda4313e248586dbd8b20f61f72a3cdbd1941ac84ab0e20ab0ef4f584f.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [strings](#folder-build-configuration-strings)
+[root](#folder-content) [configuration](#folder-content-configuration) [strings](#folder-content-configuration-strings)
 
 ## coordination.strings.ts
 
@@ -3514,7 +3510,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3d1cceaf6859beea43f05864ec79882cf274374823b5ecb0d951008c4dfe5538.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [strings](#folder-build-configuration-strings)
+[root](#folder-content) [configuration](#folder-content-configuration) [strings](#folder-content-configuration-strings)
 
 ## coverage.strings.ts
 
@@ -3530,7 +3526,7 @@ Lines of code 41
 
 Blank lines 25
 
-Bytes 3172
+Bytes 3177
 
 Definitions 27
 
@@ -3549,7 +3545,7 @@ Findings no anomalies
 citeUnresolved:35
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [citeFinding](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts)
+called by: [citeFinding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts)
 
 DIGEST_SHOWN:1
 **isolated** · `in 0` · `out 0`
@@ -3711,9 +3707,9 @@ array_type 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7ccefb2fe4c4c862792e5540ac917ff430a2fb9a78a0a571ef5785880970b77f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f35331a48e93da3296ddb9d92f48b5b61719f7ee0daa22610a98eac8dda223b1.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [strings](#folder-build-configuration-strings)
+[root](#folder-content) [configuration](#folder-content-configuration) [strings](#folder-content-configuration-strings)
 
 ## derivation.strings.ts
 
@@ -3972,7 +3968,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.cc10b16e5226bf33457b33428b41f8c65785f821ba2afab0b5b02ac7f3ad50d8.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [strings](#folder-build-configuration-strings)
+[root](#folder-content) [configuration](#folder-content-configuration) [strings](#folder-content-configuration-strings)
 
 ## panel.strings.ts
 
@@ -4061,7 +4057,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7f2ea4ea93ad4353680b4285d245710a196f9280062b55c301c820b4eba5fbf0.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [strings](#folder-build-configuration-strings)
+[root](#folder-content) [configuration](#folder-content-configuration) [strings](#folder-content-configuration-strings)
 
 ## readme.strings.ts
 
@@ -4362,7 +4358,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c58c008c9d698d6df4144d3a3e48ec31158db0fca04c3647b1cb5bc0c13a3c6b.generated.txt)
 
-[root](#folder-build) [configuration](#folder-build-configuration) [strings](#folder-build-configuration-strings)
+[root](#folder-content) [configuration](#folder-content-configuration) [strings](#folder-content-configuration-strings)
 
 ## template.strings.ts
 
@@ -4443,87 +4439,87 @@ template_string 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f21d9a1e6f4905900d2b986b17825bad119aab3f63e74fefc312ba29b603588f.generated.txt)
 
-[root](#folder-build)
+[root](#folder-content)
 
 ## core
 
-A **container** holding **43** files, **2976** lines of code, **654** definitions and **215** call edges.
+A **container** holding **43** files, **2998** lines of code, **659** definitions and **217** call edges.
 
 ### Stats
 
 Files 43
 
-Lines of code 2976
+Lines of code 2998
 
-Blank lines 313
+Blank lines 316
 
-Bytes 124117
+Bytes 125269
 
-Definitions 654
+Definitions 659
 
 Exported 305
 
-Callable 292
+Callable 294
 
-Call edges 215
+Call edges 217
 
-isolated flow 444
+isolated flow 447
 
-leaf flow 84
+leaf flow 85
 
 entry flow 74
 
-relay flow 52
+relay flow 53
 
 Findings no anomalies
 
 ### Folders
 
-[analyzers](#folder-build-core-analyzers)
+[analyzers](#folder-content-core-analyzers)
 
 A **concern** on the **processing** layer holding **1** file, **43** lines of code, **9** definitions and **7** call edges.
 
-[converters](#folder-build-core-converters)
+[converters](#folder-content-core-converters)
 
-A **concern** on the **processing** layer holding **5** files, **584** lines of code, **143** definitions and **29** call edges.
+A **concern** on the **processing** layer holding **5** files, **603** lines of code, **148** definitions and **31** call edges.
 
-[coordinators](#folder-build-core-coordinators)
+[coordinators](#folder-content-core-coordinators)
 
 A **concern** on the **application** layer holding **1** file, **29** lines of code, **9** definitions and **1** call edge.
 
-[loaders](#folder-build-core-loaders)
+[loaders](#folder-content-core-loaders)
 
-A **concern** on the **infrastructure** layer holding **13** files, **832** lines of code, **175** definitions and **73** call edges.
+A **concern** on the **infrastructure** layer holding **13** files, **834** lines of code, **175** definitions and **73** call edges.
 
-[matchers](#folder-build-core-matchers)
+[matchers](#folder-content-core-matchers)
 
 A **concern** on the **processing** layer holding **1** file, **153** lines of code, **42** definitions and **10** call edges.
 
-[normalizers](#folder-build-core-normalizers)
+[normalizers](#folder-content-core-normalizers)
 
 A **concern** on the **processing** layer holding **4** files, **145** lines of code, **42** definitions and **10** call edges.
 
-[persistence](#folder-build-core-persistence)
+[persistence](#folder-content-core-persistence)
 
 A **concern** on the **infrastructure** layer holding **2** files, **62** lines of code, **14** definitions and **5** call edges.
 
-[renderers](#folder-build-core-renderers)
+[renderers](#folder-content-core-renderers)
 
 A **concern** on the **product** layer holding **6** files, **590** lines of code, **108** definitions and **39** call edges.
 
-[reporters](#folder-build-core-reporters)
+[reporters](#folder-content-core-reporters)
 
 A **concern** on the **operations** layer holding **1** file, **24** lines of code, **5** definitions and **3** call edges.
 
-[selectors](#folder-build-core-selectors)
+[selectors](#folder-content-core-selectors)
 
 A **concern** on the **application** layer holding **1** file, **19** lines of code, **8** definitions and **2** call edges.
 
-[validators](#folder-build-core-validators)
+[validators](#folder-content-core-validators)
 
-A **concern** on the **processing** layer holding **8** files, **495** lines of code, **99** definitions and **36** call edges.
+A **concern** on the **processing** layer holding **8** files, **496** lines of code, **99** definitions and **36** call edges.
 
-[root](#folder-build) [core](#folder-build-core)
+[root](#folder-content) [core](#folder-content-core)
 
 ## analyzers
 
@@ -4537,7 +4533,7 @@ Lines of code 43
 
 Blank lines 3
 
-Bytes 2219
+Bytes 2216
 
 Definitions 9
 
@@ -4559,7 +4555,7 @@ the folder's walk 198 steps
 
 ### Files
 
-[tone.analyzer.ts](#file-build-core-analyzers-tone-analyzer-ts)
+[tone.analyzer.ts](#file-content-core-analyzers-tone-analyzer-ts)
 
 - Subject: tone
 - Concern: analyzer
@@ -4568,7 +4564,7 @@ the folder's walk 198 steps
 - 9 definitions
 - 7 call edges
 
-[root](#folder-build) [core](#folder-build-core) [analyzers](#folder-build-core-analyzers)
+[root](#folder-content) [core](#folder-content-core) [analyzers](#folder-content-core-analyzers)
 
 ## tone.analyzer.ts
 
@@ -4584,7 +4580,7 @@ Lines of code 43
 
 Blank lines 3
 
-Bytes 2219
+Bytes 2216
 
 Definitions 9
 
@@ -4605,16 +4601,16 @@ Findings no anomalies
 countPersons:10
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [measureLiterals](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts), [measureLiterals](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts), [measureLiterals](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts)
+called by: [measureLiterals](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts), [measureLiterals](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts), [measureLiterals](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts)
 
 occurrences:14
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [measureLiterals](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts), [measureLiterals](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts)
+called by: [measureLiterals](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts), [measureLiterals](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts)
 
 measureLiterals:24
 **entry** · `in 0` · `out 7`
-calls: [countPersons](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts), [countPersons](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts), [countPersons](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts), [occurrences](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts), [occurrences](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts), [countAny](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts), [digitMetricsOf](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
+calls: [countPersons](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts), [countPersons](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts), [countPersons](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts), [occurrences](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts), [occurrences](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts), [countAny](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts), [digitMetricsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
 called by: none
 
 count:15
@@ -4681,47 +4677,47 @@ parenthesized_expression 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.16493d2949bdc53f2ed3887560879d07e96ca2547e765e08bf7d9fed15af407b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.53e5c5c096dcd3c47bb1a0786a855e7f838c7e781d8bbf9ec62896b0d2573555.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core)
+[root](#folder-content) [core](#folder-content-core)
 
 ## converters
 
-A **concern** on the **processing** layer holding **5** files, **584** lines of code, **143** definitions and **29** call edges.
+A **concern** on the **processing** layer holding **5** files, **603** lines of code, **148** definitions and **31** call edges.
 
 ### Stats
 
 Files 5
 
-Lines of code 584
+Lines of code 603
 
-Blank lines 63
+Blank lines 66
 
-Bytes 23217
+Bytes 24138
 
-Definitions 143
+Definitions 148
 
 Exported 40
 
-Callable 52
+Callable 54
 
-Call edges 29
+Call edges 31
 
-isolated flow 112
+isolated flow 115
 
-leaf flow 14
+leaf flow 15
 
 entry flow 10
 
-relay flow 7
+relay flow 8
 
 Findings no anomalies
 
-the folder's walk 2486 steps
+the folder's walk 2592 steps
 
 ### Files
 
-[invariant.converter.ts](#file-build-core-converters-invariant-converter-ts)
+[invariant.converter.ts](#file-content-core-converters-invariant-converter-ts)
 
 - Subject: invariant
 - Concern: converter
@@ -4730,7 +4726,7 @@ the folder's walk 2486 steps
 - 45 definitions
 - 5 call edges
 
-[inventory.converter.ts](#file-build-core-converters-inventory-converter-ts)
+[inventory.converter.ts](#file-content-core-converters-inventory-converter-ts)
 
 - Subject: inventory
 - Concern: converter
@@ -4739,16 +4735,16 @@ the folder's walk 2486 steps
 - 35 definitions
 - 1 call edges
 
-[lesson.converter.ts](#file-build-core-converters-lesson-converter-ts)
+[lesson.converter.ts](#file-content-core-converters-lesson-converter-ts)
 
 - Subject: lesson
 - Concern: converter
 - Layer: processing
-- 80 lines of code
-- 22 definitions
-- 10 call edges
+- 99 lines of code
+- 27 definitions
+- 12 call edges
 
-[principle.converter.ts](#file-build-core-converters-principle-converter-ts)
+[principle.converter.ts](#file-content-core-converters-principle-converter-ts)
 
 - Subject: principle
 - Concern: converter
@@ -4757,7 +4753,7 @@ the folder's walk 2486 steps
 - 11 definitions
 - 1 call edges
 
-[section.converter.ts](#file-build-core-converters-section-converter-ts)
+[section.converter.ts](#file-content-core-converters-section-converter-ts)
 
 - Subject: section
 - Concern: converter
@@ -4766,7 +4762,7 @@ the folder's walk 2486 steps
 - 30 definitions
 - 12 call edges
 
-[root](#folder-build) [core](#folder-build-core) [converters](#folder-build-core-converters)
+[root](#folder-content) [core](#folder-content-core) [converters](#folder-content-core-converters)
 
 ## invariant.converter.ts
 
@@ -4805,31 +4801,31 @@ Findings no anomalies
 modelStem:165
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [modelSeeds](28-Anatomy.Build-tree#file-build-core-converters-invariant-converter-ts), [modelSeeds](28-Anatomy.Build-tree#file-build-core-converters-invariant-converter-ts)
+called by: [modelSeeds](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-invariant-converter-ts), [modelSeeds](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-invariant-converter-ts)
 
 invariantsOf:153
 **relay** · `in 1` · `out 1`
-calls: [blocksOf](28-Anatomy.Build-tree#file-build-core-converters-invariant-converter-ts)
-called by: [modelSeeds](28-Anatomy.Build-tree#file-build-core-converters-invariant-converter-ts)
+calls: [blocksOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-invariant-converter-ts)
+called by: [modelSeeds](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-invariant-converter-ts)
 
 unitsOf:105
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [statementsOf](28-Anatomy.Build-tree#file-build-core-converters-invariant-converter-ts)
+called by: [statementsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-invariant-converter-ts)
 
 blocksOf:134
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [invariantsOf](28-Anatomy.Build-tree#file-build-core-converters-invariant-converter-ts)
+called by: [invariantsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-invariant-converter-ts)
 
 modelSeeds:170
 **entry** · `in 0` · `out 3`
-calls: [invariantsOf](28-Anatomy.Build-tree#file-build-core-converters-invariant-converter-ts), [modelStem](28-Anatomy.Build-tree#file-build-core-converters-invariant-converter-ts), [modelStem](28-Anatomy.Build-tree#file-build-core-converters-invariant-converter-ts)
+calls: [invariantsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-invariant-converter-ts), [modelStem](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-invariant-converter-ts), [modelStem](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-invariant-converter-ts)
 called by: none
 
 statementsOf:119
 **entry** · `in 0` · `out 1`
-calls: [unitsOf](28-Anatomy.Build-tree#file-build-core-converters-invariant-converter-ts)
+calls: [unitsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-invariant-converter-ts)
 called by: none
 
 SOURCE:20
@@ -5064,7 +5060,7 @@ for_statement 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3f211ca461b2b97f6dd2d81f733185c5f747aeeac8bcbbf0191c5ef4d990a8fb.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [converters](#folder-build-core-converters)
+[root](#folder-content) [core](#folder-content-core) [converters](#folder-content-core-converters)
 
 ## inventory.converter.ts
 
@@ -5101,11 +5097,11 @@ Findings no anomalies
 slugPrefixAccepted:33
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [slugOf](28-Anatomy.Build-tree#file-build-core-converters-inventory-converter-ts)
+called by: [slugOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-inventory-converter-ts)
 
 slugOf:45
 **entry** · `in 0` · `out 1`
-calls: [slugPrefixAccepted](28-Anatomy.Build-tree#file-build-core-converters-inventory-converter-ts)
+calls: [slugPrefixAccepted](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-inventory-converter-ts)
 called by: none
 
 NOT_FOUND:20
@@ -5309,7 +5305,7 @@ continue_statement 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fb152c9c60262a9689291f7b29d7be85367dbc4cd8732063013966395a8c33a9.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [converters](#folder-build-core-converters)
+[root](#folder-content) [core](#folder-content-core) [converters](#folder-content-core-converters)
 
 ## lesson.converter.ts
 
@@ -5321,159 +5317,184 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 80
+Lines of code 99
 
-Blank lines 14
+Blank lines 17
 
-Bytes 3956
+Bytes 4877
 
-Definitions 22
+Definitions 27
 
 Exported 6
 
-Callable 11
+Callable 13
 
-Call edges 10
+Call edges 12
 
-isolated flow 13
+isolated flow 16
 
-leaf flow 5
+leaf flow 6
 
-relay flow 3
+relay flow 4
 
 entry flow 1
 
 Findings no anomalies
 
-textOrNull:34
+textOrNull:36
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [clusterSeedOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts), [clusterSeedOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts), [clusterSeedOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
+called by: [clusterSeedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts), [clusterSeedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts), [clusterSeedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
 
-seedOf:51
+clusterSeedOf:62
 **relay** · `in 1` · `out 4`
-calls: [causesOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts), [clusterSeedOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts), [governingOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts), [kernelSeedOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
-called by: [algoSeeds](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
+calls: [formationOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts), [textOrNull](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts), [textOrNull](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts), [textOrNull](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
+called by: [seedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
 
-clusterSeedOf:43
-**relay** · `in 1` · `out 3`
-calls: [textOrNull](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts), [textOrNull](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts), [textOrNull](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
-called by: [seedOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
+seedOf:73
+**relay** · `in 1` · `out 4`
+calls: [causesOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts), [clusterSeedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts), [governingOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts), [kernelSeedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
+called by: [algoSeeds](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
 
-kernelSeedOf:38
+formationOf:50
 **relay** · `in 1` · `out 1`
-calls: [validationOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
-called by: [seedOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
+calls: [violationTextOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
+called by: [clusterSeedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
 
-kernelOf:9
+kernelSeedOf:57
+**relay** · `in 1` · `out 1`
+calls: [validationOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
+called by: [seedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
+
+kernelOf:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [algoSeeds](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
+called by: [algoSeeds](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
 
-validationOf:13
+validationOf:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [kernelSeedOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
+called by: [kernelSeedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
 
-causesOf:22
+causesOf:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [seedOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
+called by: [seedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
 
-governingOf:30
+governingOf:32
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [seedOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
+called by: [seedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
 
-algoSeeds:88
+violationTextOf:43
+**leaf** · `in 1` · `out 0`
+calls: none
+called by: [formationOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
+
+algoSeeds:110
 **entry** · `in 0` · `out 2`
-calls: [kernelOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts), [seedOf](28-Anatomy.Build-tree#file-build-core-converters-lesson-converter-ts)
+calls: [kernelOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts), [seedOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-lesson-converter-ts)
 called by: none
 
-SOURCE:5
+SOURCE:6
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SourcedField:7
+LABEL_JOINER:7
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-entry:14
+SourcedField:9
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-record:18
+entry:16
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-refs:23
+record:20
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-names:26
+refs:25
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-before:39
+names:28
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-FIELD_ABSENT:66
+ARCH_PREFIX:40
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-missingFieldsOf:73
+LEX_PREFIX:41
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-reportOf:77
+before:58
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-incomplete:78
+FIELD_ABSENT:88
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-missing:80
+missingFieldsOf:95
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-contracts:89
+reportOf:99
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 460 steps
+incomplete:100
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+missing:102
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+contracts:111
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 566 steps
 
 ### Syntax kinds
 
-identifier 171
+identifier 214
 
-property_identifier 84
+property_identifier 101
 
-member_expression 63
+member_expression 80
 
-required_parameter 36
+arguments 44
 
-type_identifier 34
+required_parameter 43
 
-type_annotation 33
+call_expression 43
 
-arguments 33
+type_annotation 40
 
-call_expression 32
+type_identifier 38
 
 ### Once only
 
@@ -5489,9 +5510,9 @@ new_expression 1
 
 function_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ba26242d893c250ad6db37891fffc665e7a74376672383cb05b44d86bf57bffd.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.84b745a47950b85b977eba4ef41ddf6e1894129014c1049150a92923f811e681.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [converters](#folder-build-core-converters)
+[root](#folder-content) [core](#folder-content-core) [converters](#folder-content-core-converters)
 
 ## principle.converter.ts
 
@@ -5528,11 +5549,11 @@ Findings no anomalies
 profilePrinciples:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [profileSeeds](28-Anatomy.Build-tree#file-build-core-converters-principle-converter-ts)
+called by: [profileSeeds](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-principle-converter-ts)
 
 profileSeeds:43
 **entry** · `in 0` · `out 1`
-calls: [profilePrinciples](28-Anatomy.Build-tree#file-build-core-converters-principle-converter-ts)
+calls: [profilePrinciples](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-principle-converter-ts)
 called by: none
 
 SOURCE:11
@@ -5616,7 +5637,7 @@ ternary_expression 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.14ed487ae8f254cc711184443f2e5b60df73f29896be9173fa49e3e40d56e99a.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [converters](#folder-build-core-converters)
+[root](#folder-content) [core](#folder-content-core) [converters](#folder-content-core-converters)
 
 ## section.converter.ts
 
@@ -5655,61 +5676,61 @@ Findings no anomalies
 nodeOf:11
 **leaf** · `in 8` · `out 0`
 calls: none
-called by: [conceptTeachers](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [markdownSectionsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [moduleSectionOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [sectionsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [teachingNodes](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [validateUnion](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [chapterNodes](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts), [asFinding](28-Anatomy.Build-tree#file-build-runtime-entrypoints-coverage-entrypoint-ts)
+called by: [conceptTeachers](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [markdownSectionsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [moduleSectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [sectionsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [teachingNodes](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [validateUnion](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [chapterNodes](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts), [asFinding](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-coverage-entrypoint-ts)
 
 sectionOf:122
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [markdownSectionsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [moduleSectionOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [sectionsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [sectionsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
+called by: [markdownSectionsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [moduleSectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [sectionsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [sectionsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
 
 stringsOf:42
 **relay** · `in 2` · `out 1`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
-called by: [ontologyVocabulary](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [sectionOf](28-Anatomy.Build-tree#file-build-core-loaders-panel-loader-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
+called by: [ontologyVocabulary](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [sectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-panel-loader-ts)
 
 nodePartsOf:23
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [teachersOf](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [finding](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts)
+called by: [teachersOf](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [finding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts)
 
 markdownSectionsOf:133
 **relay** · `in 1` · `out 2`
-calls: [nodeOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [sectionOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
-called by: [packageSections](28-Anatomy.Build-tree#file-build-core-loaders-section-loader-ts)
+calls: [nodeOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [sectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
+called by: [packageSections](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-section-loader-ts)
 
 conceptTeachers:28
 **relay** · `in 1` · `out 1`
-calls: [nodeOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
-called by: [teachersOf](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+calls: [nodeOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
+called by: [teachersOf](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 
 lineTargetsOf:58
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [linkTargetsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
+called by: [linkTargetsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
 
 sectionsOf:128
 **entry** · `in 0` · `out 3`
-calls: [nodeOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [sectionOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [sectionOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
+calls: [nodeOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [sectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [sectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
 called by: none
 
 moduleSectionOf:144
 **entry** · `in 0` · `out 2`
-calls: [nodeOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [sectionOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
+calls: [nodeOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [sectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
 called by: none
 
 teachingNodes:15
 **entry** · `in 0` · `out 1`
-calls: [nodeOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
+calls: [nodeOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
 called by: none
 
 linkTargetsOf:73
 **entry** · `in 0` · `out 1`
-calls: [lineTargetsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
+calls: [lineTargetsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
 called by: none
 
 splitSections:101
 **entry** · `in 0` · `out 1`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 LINE_END:9
@@ -5838,7 +5859,7 @@ while_statement 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2b3ddbcd0770e5a532498fb5b88f0922e119f84408fbc236a89f765f0135d365.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core)
+[root](#folder-content) [core](#folder-content-core)
 
 ## coordinators
 
@@ -5872,7 +5893,7 @@ the folder's walk 125 steps
 
 ### Files
 
-[chapter.coordinator.ts](#file-build-core-coordinators-chapter-coordinator-ts)
+[chapter.coordinator.ts](#file-content-core-coordinators-chapter-coordinator-ts)
 
 - Subject: chapter
 - Concern: coordinator
@@ -5881,7 +5902,7 @@ the folder's walk 125 steps
 - 9 definitions
 - 1 call edges
 
-[root](#folder-build) [core](#folder-build-core) [coordinators](#folder-build-core-coordinators)
+[root](#folder-content) [core](#folder-content-core) [coordinators](#folder-content-core-coordinators)
 
 ## chapter.coordinator.ts
 
@@ -5915,7 +5936,7 @@ Findings no anomalies
 
 renderSurface:10
 **entry** · `in 0` · `out 1`
-calls: [pagesFor](28-Anatomy.Build-tree#file-build-core-loaders-chapter-loader-ts)
+calls: [pagesFor](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-chapter-loader-ts)
 called by: none
 
 LIST_JOIN:8
@@ -5994,21 +6015,21 @@ predefined_type 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.67e74014c617ffd97f64a990894ca5fa5bd65bc85e0394dfa8eaf900c60360fc.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core)
+[root](#folder-content) [core](#folder-content-core)
 
 ## loaders
 
-A **concern** on the **infrastructure** layer holding **13** files, **832** lines of code, **175** definitions and **73** call edges.
+A **concern** on the **infrastructure** layer holding **13** files, **834** lines of code, **175** definitions and **73** call edges.
 
 ### Stats
 
 Files 13
 
-Lines of code 832
+Lines of code 834
 
 Blank lines 100
 
-Bytes 36971
+Bytes 37092
 
 Definitions 175
 
@@ -6028,11 +6049,11 @@ relay flow 18
 
 Findings no anomalies
 
-the folder's walk 3475 steps
+the folder's walk 3488 steps
 
 ### Files
 
-[chapter.loader.ts](#file-build-core-loaders-chapter-loader-ts)
+[chapter.loader.ts](#file-content-core-loaders-chapter-loader-ts)
 
 - Subject: chapter
 - Concern: loader
@@ -6041,7 +6062,7 @@ the folder's walk 3475 steps
 - 19 definitions
 - 3 call edges
 
-[coordination.loader.ts](#file-build-core-loaders-coordination-loader-ts)
+[coordination.loader.ts](#file-content-core-loaders-coordination-loader-ts)
 
 - Subject: coordination
 - Concern: loader
@@ -6050,7 +6071,7 @@ the folder's walk 3475 steps
 - 10 definitions
 - 4 call edges
 
-[coverage.loader.ts](#file-build-core-loaders-coverage-loader-ts)
+[coverage.loader.ts](#file-content-core-loaders-coverage-loader-ts)
 
 - Subject: coverage
 - Concern: loader
@@ -6059,7 +6080,7 @@ the folder's walk 3475 steps
 - 10 definitions
 - 5 call edges
 
-[inventory.loader.ts](#file-build-core-loaders-inventory-loader-ts)
+[inventory.loader.ts](#file-content-core-loaders-inventory-loader-ts)
 
 - Subject: inventory
 - Concern: loader
@@ -6068,16 +6089,16 @@ the folder's walk 3475 steps
 - 9 definitions
 - 3 call edges
 
-[leak.loader.ts](#file-build-core-loaders-leak-loader-ts)
+[leak.loader.ts](#file-content-core-loaders-leak-loader-ts)
 
 - Subject: leak
 - Concern: loader
 - Layer: infrastructure
-- 171 lines of code
+- 173 lines of code
 - 40 definitions
 - 17 call edges
 
-[leak.output.loader.ts](#file-build-core-loaders-leak-output-loader-ts)
+[leak.output.loader.ts](#file-content-core-loaders-leak-output-loader-ts)
 
 - Subject: leak
 - Concern: loader
@@ -6087,7 +6108,7 @@ the folder's walk 3475 steps
 - 7 definitions
 - 0 call edges
 
-[link.loader.ts](#file-build-core-loaders-link-loader-ts)
+[link.loader.ts](#file-content-core-loaders-link-loader-ts)
 
 - Subject: link
 - Concern: loader
@@ -6096,7 +6117,7 @@ the folder's walk 3475 steps
 - 5 definitions
 - 1 call edges
 
-[panel.loader.ts](#file-build-core-loaders-panel-loader-ts)
+[panel.loader.ts](#file-content-core-loaders-panel-loader-ts)
 
 - Subject: panel
 - Concern: loader
@@ -6105,7 +6126,7 @@ the folder's walk 3475 steps
 - 10 definitions
 - 7 call edges
 
-[payload.loader.ts](#file-build-core-loaders-payload-loader-ts)
+[payload.loader.ts](#file-content-core-loaders-payload-loader-ts)
 
 - Subject: payload
 - Concern: loader
@@ -6114,7 +6135,7 @@ the folder's walk 3475 steps
 - 15 definitions
 - 8 call edges
 
-[readme.loader.ts](#file-build-core-loaders-readme-loader-ts)
+[readme.loader.ts](#file-content-core-loaders-readme-loader-ts)
 
 - Subject: readme
 - Concern: loader
@@ -6123,7 +6144,7 @@ the folder's walk 3475 steps
 - 22 definitions
 - 20 call edges
 
-[section.loader.ts](#file-build-core-loaders-section-loader-ts)
+[section.loader.ts](#file-content-core-loaders-section-loader-ts)
 
 - Subject: section
 - Concern: loader
@@ -6132,7 +6153,7 @@ the folder's walk 3475 steps
 - 8 definitions
 - 1 call edges
 
-[seed.loader.ts](#file-build-core-loaders-seed-loader-ts)
+[seed.loader.ts](#file-content-core-loaders-seed-loader-ts)
 
 - Subject: seed
 - Concern: loader
@@ -6141,7 +6162,7 @@ the folder's walk 3475 steps
 - 9 definitions
 - 1 call edges
 
-[strings.loader.ts](#file-build-core-loaders-strings-loader-ts)
+[strings.loader.ts](#file-content-core-loaders-strings-loader-ts)
 
 - Subject: strings
 - Concern: loader
@@ -6150,7 +6171,7 @@ the folder's walk 3475 steps
 - 11 definitions
 - 3 call edges
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## chapter.loader.ts
 
@@ -6187,21 +6208,21 @@ Findings no anomalies
 twinFilesOf:45
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [surfaceInputFiles](28-Anatomy.Build-tree#file-build-core-loaders-chapter-loader-ts)
+called by: [surfaceInputFiles](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-chapter-loader-ts)
 
 pagesFor:81
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renderSurface](28-Anatomy.Build-tree#file-build-core-coordinators-chapter-coordinator-ts)
+called by: [renderSurface](30-Anatomy.Bane's-Lab-Content#file-content-core-coordinators-chapter-coordinator-ts)
 
 surfaceInputFiles:109
 **entry** · `in 0` · `out 2`
-calls: [twinFilesOf](28-Anatomy.Build-tree#file-build-core-loaders-chapter-loader-ts), [payloadFileOf](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts)
+calls: [twinFilesOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-chapter-loader-ts), [payloadFileOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts)
 called by: none
 
 shapeInputOf:85
 **entry** · `in 0` · `out 1`
-calls: [readmeInputsOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts)
+calls: [readmeInputsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts)
 called by: none
 
 shapeOf:27
@@ -6315,7 +6336,7 @@ undefined 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.87786243d59a3cca3821ec9285e61c530b114a85b1aa6d086b9bb832dd921cd1.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## coordination.loader.ts
 
@@ -6353,27 +6374,27 @@ Findings no anomalies
 
 shippedEntries:23
 **relay** · `in 1` · `out 1`
-calls: [listedFiles](28-Anatomy.Build-tree#file-build-core-loaders-coordination-loader-ts)
-called by: [packageFiles](28-Anatomy.Build-tree#file-build-core-loaders-coordination-loader-ts)
+calls: [listedFiles](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coordination-loader-ts)
+called by: [packageFiles](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coordination-loader-ts)
 
 filesUnder:28
 **relay** · `in 1` · `out 1`
-calls: [isText](28-Anatomy.Build-tree#file-build-core-loaders-coordination-loader-ts)
-called by: [packageFiles](28-Anatomy.Build-tree#file-build-core-loaders-coordination-loader-ts)
+calls: [isText](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coordination-loader-ts)
+called by: [packageFiles](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coordination-loader-ts)
 
 isText:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [filesUnder](28-Anatomy.Build-tree#file-build-core-loaders-coordination-loader-ts)
+called by: [filesUnder](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coordination-loader-ts)
 
 listedFiles:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [shippedEntries](28-Anatomy.Build-tree#file-build-core-loaders-coordination-loader-ts)
+called by: [shippedEntries](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coordination-loader-ts)
 
 packageFiles:35
 **entry** · `in 0` · `out 2`
-calls: [filesUnder](28-Anatomy.Build-tree#file-build-core-loaders-coordination-loader-ts), [shippedEntries](28-Anatomy.Build-tree#file-build-core-loaders-coordination-loader-ts)
+calls: [filesUnder](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coordination-loader-ts), [shippedEntries](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coordination-loader-ts)
 called by: none
 
 listed:19
@@ -6437,7 +6458,7 @@ spread_element 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b7f1df364f88c561792a3452c522440701cab574719083caf2855a888486600e.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## coverage.loader.ts
 
@@ -6473,17 +6494,17 @@ Findings no anomalies
 
 isGraph:14
 **relay** · `in 1` · `out 2`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
-called by: [graphsOf](28-Anatomy.Build-tree#file-build-core-loaders-coverage-loader-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
+called by: [graphsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coverage-loader-ts)
 
 graphsOf:18
 **relay** · `in 1` · `out 1`
-calls: [isGraph](28-Anatomy.Build-tree#file-build-core-loaders-coverage-loader-ts)
-called by: [loadModule](28-Anatomy.Build-tree#file-build-core-loaders-coverage-loader-ts)
+calls: [isGraph](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coverage-loader-ts)
+called by: [loadModule](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coverage-loader-ts)
 
 loadModule:29
 **entry** · `in 0` · `out 2`
-calls: [graphsOf](28-Anatomy.Build-tree#file-build-core-loaders-coverage-loader-ts), [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [graphsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coverage-loader-ts), [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 constantsFolder:24
@@ -6557,7 +6578,7 @@ import 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.edf109e4951f8f674ee7920656f92f1e7c83d7b1560edd8c6a8700927a62c2fe.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## inventory.loader.ts
 
@@ -6595,32 +6616,32 @@ Findings no anomalies
 
 inventorySourcePaths:18
 **relay** · `in 1` · `out 1`
-calls: [boundaryDocsPresent](28-Anatomy.Build-tree#file-build-core-loaders-inventory-loader-ts)
-called by: [readInventorySources](28-Anatomy.Build-tree#file-build-core-loaders-inventory-loader-ts)
+calls: [boundaryDocsPresent](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-inventory-loader-ts)
+called by: [readInventorySources](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-inventory-loader-ts)
 
 boundaryDocsPresent:13
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inventorySourcePaths](28-Anatomy.Build-tree#file-build-core-loaders-inventory-loader-ts)
+called by: [inventorySourcePaths](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-inventory-loader-ts)
 
 inventoryTarget:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [derive](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts)
+called by: [derive](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts)
 
 isInventory:34
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readInventory](28-Anatomy.Build-tree#file-build-core-loaders-inventory-loader-ts)
+called by: [readInventory](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-inventory-loader-ts)
 
 readInventorySources:26
 **entry** · `in 0` · `out 1`
-calls: [inventorySourcePaths](28-Anatomy.Build-tree#file-build-core-loaders-inventory-loader-ts)
+calls: [inventorySourcePaths](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-inventory-loader-ts)
 called by: none
 
 readInventory:38
 **entry** · `in 0` · `out 1`
-calls: [isInventory](28-Anatomy.Build-tree#file-build-core-loaders-inventory-loader-ts)
+calls: [isInventory](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-inventory-loader-ts)
 called by: none
 
 readSource:9
@@ -6674,7 +6695,7 @@ array 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8fe224ef89b98329c7ef38facb1861cce06f68d3146d577dcf5e160acbda548e.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## leak.loader.ts
 
@@ -6686,11 +6707,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 171
+Lines of code 173
 
 Blank lines 21
 
-Bytes 7788
+Bytes 7872
 
 Definitions 40
 
@@ -6713,81 +6734,81 @@ Findings no anomalies
 segmentsOf:50
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [memberTokens](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [relativeSegments](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+called by: [memberTokens](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [relativeSegments](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 
-firstSegments:182
+firstSegments:184
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [workspaceRoots](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [workspaceRoots](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+called by: [workspaceRoots](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [workspaceRoots](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 
 ontologyVocabulary:116
 **relay** · `in 1` · `out 2`
-calls: [stringsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [idsOf](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
-called by: [publishedVocabulary](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+calls: [stringsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [idsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
+called by: [publishedVocabulary](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 
 anatomyVocabulary:130
 **relay** · `in 1` · `out 2`
-calls: [treeVocabulary](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [identifierTokens](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
-called by: [publishedVocabulary](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+calls: [treeVocabulary](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [identifierTokens](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
+called by: [publishedVocabulary](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 
 relativeSegments:54
 **relay** · `in 1` · `out 1`
-calls: [segmentsOf](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
-called by: [pathTokens](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+calls: [segmentsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
+called by: [pathTokens](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 
 idsOf:105
 **relay** · `in 1` · `out 1`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
-called by: [ontologyVocabulary](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
+called by: [ontologyVocabulary](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 
-isLeakSet:173
+isLeakSet:175
 **relay** · `in 1` · `out 1`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
-called by: [readLeakSet](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
+called by: [readLeakSet](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 
 treeVocabulary:120
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [anatomyVocabulary](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+called by: [anatomyVocabulary](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 
-leakTarget:169
+leakTarget:171
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts)
+called by: [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts)
 
 pathTokens:58
 **entry** · `in 0` · `out 2`
-calls: [relativeSegments](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [relativeSegments](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
-publishedVocabulary:134
+publishedVocabulary:136
 **entry** · `in 0` · `out 2`
-calls: [anatomyVocabulary](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [ontologyVocabulary](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+calls: [anatomyVocabulary](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [ontologyVocabulary](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 called by: none
 
-workspaceRoots:189
+workspaceRoots:191
 **entry** · `in 0` · `out 2`
-calls: [firstSegments](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [firstSegments](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+calls: [firstSegments](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [firstSegments](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 called by: none
 
 readPackage:68
 **entry** · `in 0` · `out 1`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 scriptNames:74
 **entry** · `in 0` · `out 1`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 memberTokens:79
 **entry** · `in 0` · `out 1`
-calls: [segmentsOf](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+calls: [segmentsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 called by: none
 
-readLeakSet:177
+readLeakSet:179
 **entry** · `in 0` · `out 1`
-calls: [isLeakSet](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+calls: [isLeakSet](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 called by: none
 
 stemsOf:44
@@ -6861,76 +6882,76 @@ files:122
 calls: none
 called by: none
 
-avoidance:135
+avoidance:137
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-deriveLeakSet:141
+deriveLeakSet:143
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-groups:142
+groups:144
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-published:154
+published:156
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-tokens:155
+tokens:157
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-sources:156
+sources:158
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-unique:158
+unique:160
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-parsed:178
+parsed:180
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-[first]: 184
+[first]: 186
 
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-declared:190
+declared:192
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 786 steps
+the file's walk 794 steps
 
 ### Syntax kinds
 
-identifier 344
+identifier 346
 
-arguments 105
+arguments 107
 
-call_expression 100
+call_expression 102
 
-property_identifier 77
+property_identifier 79
 
-member_expression 71
+member_expression 73
 
 import_specifier 44
 
-lexical_declaration 42
+array 43
 
-variable_declarator 42
+lexical_declaration 42
 
 ### Once only
 
@@ -6944,9 +6965,9 @@ type_predicate 1
 
 readonly_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1b4681b618a6ab78cc78c73e1052e82cf67be32ef68a531f155d03ff0a1b7447.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0d258a72aedaec9ae13f274d84e0ddd31d43eadc854b87691e2809a7336d5c8c.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## leak.output.loader.ts
 
@@ -6982,12 +7003,12 @@ Findings no anomalies
 publishedPaths:26
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts)
+called by: [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts)
 
 readPublished:32
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts)
+called by: [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts)
 
 WINDOWS_SEPARATOR:14
 **isolated** · `in 0` · `out 0`
@@ -7050,7 +7071,7 @@ type_identifier 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5f8ee8a655936adff467670b60651553881d1574d05594de68da9b53b61a6755.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## link.loader.ts
 
@@ -7087,21 +7108,21 @@ Findings no anomalies
 isLinkSet:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readLinkSet](28-Anatomy.Build-tree#file-build-core-loaders-link-loader-ts)
+called by: [readLinkSet](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-link-loader-ts)
 
 linkTarget:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-link-entrypoint-ts)
+called by: [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-link-entrypoint-ts)
 
 linkSetOf:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [derive](28-Anatomy.Build-tree#file-build-runtime-entrypoints-link-entrypoint-ts)
+called by: [derive](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-link-entrypoint-ts)
 
 readLinkSet:19
 **entry** · `in 0` · `out 1`
-calls: [isLinkSet](28-Anatomy.Build-tree#file-build-core-loaders-link-loader-ts)
+calls: [isLinkSet](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-link-loader-ts)
 called by: none
 
 parsed:20
@@ -7145,7 +7166,7 @@ literal_type 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5a89d28e63bfd07f57c2f20750537b5d0ca67ae8b03e8e5519962598876920c4.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## panel.loader.ts
 
@@ -7181,17 +7202,17 @@ Findings no anomalies
 
 blocksOf:31
 **relay** · `in 1` · `out 3`
-calls: [listAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [listAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [listAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
-called by: [sectionOf](28-Anatomy.Build-tree#file-build-core-loaders-panel-loader-ts)
+calls: [listAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [listAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [listAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
+called by: [sectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-panel-loader-ts)
 
 sectionOf:38
 **entry** · `in 0` · `out 2`
-calls: [stringsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [blocksOf](28-Anatomy.Build-tree#file-build-core-loaders-panel-loader-ts)
+calls: [stringsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [blocksOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-panel-loader-ts)
 called by: none
 
 readPanelSections:51
 **entry** · `in 0` · `out 2`
-calls: [listAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [tabsIn](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [listAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [tabsIn](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 isPanel:21
@@ -7265,7 +7286,7 @@ union_type 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.494a345aeebd07e0e04b36538d6e95317ad76f32b378345bc19ae0956dbf8612.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## payload.loader.ts
 
@@ -7303,37 +7324,37 @@ Findings no anomalies
 
 collectStrings:22
 **relay** · `in 1` · `out 2`
-calls: [isCodeSample](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts), [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
-called by: [readPagePayload](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts)
+calls: [isCodeSample](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts), [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
+called by: [readPagePayload](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts)
 
 tabsOf:44
 **relay** · `in 1` · `out 1`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
-called by: [readPagePayload](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
+called by: [readPagePayload](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts)
 
 isCodeSample:18
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [collectStrings](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts)
+called by: [collectStrings](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts)
 
 payloadFileOf:58
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [surfaceInputFiles](28-Anatomy.Build-tree#file-build-core-loaders-chapter-loader-ts)
+called by: [surfaceInputFiles](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-chapter-loader-ts)
 
 readPagePayload:67
 **entry** · `in 0` · `out 3`
-calls: [collectStrings](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts), [tabsOf](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts), [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [collectStrings](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts), [tabsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts), [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 idsOf:35
 **entry** · `in 0` · `out 1`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 readPageContent:62
 **entry** · `in 0` · `out 1`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 id:52
@@ -7412,7 +7433,7 @@ literal_type 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.afa19e9e78912c529b3df67f645bb9f0d2ca32248af15b2aa397ee0e3b7eb75b.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## readme.loader.ts
 
@@ -7450,47 +7471,47 @@ Findings no anomalies
 
 metaOf:101
 **relay** · `in 2` · `out 2`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [textAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
-called by: [readmeInputsOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [readmeInputsOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [textAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
+called by: [readmeInputsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [readmeInputsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts)
 
 readmeInputsOf:107
 **relay** · `in 1` · `out 2`
-calls: [metaOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [metaOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts)
-called by: [shapeInputOf](28-Anatomy.Build-tree#file-build-core-loaders-chapter-loader-ts)
+calls: [metaOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [metaOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts)
+called by: [shapeInputOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-chapter-loader-ts)
 
 diagramOf:50
 **relay** · `in 1` · `out 1`
-calls: [textAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
-called by: [sectionOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts)
+calls: [textAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
+called by: [sectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts)
 
 tabsOf:79
 **relay** · `in 1` · `out 1`
-calls: [listAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
-called by: [readStructuredPage](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts)
+calls: [listAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
+called by: [readStructuredPage](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts)
 
 lessonsOf:36
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [sectionOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts)
+called by: [sectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts)
 
 sectionOf:55
 **entry** · `in 0` · `out 5`
-calls: [diagramOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [lessonsOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [textAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [textAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [textAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [diagramOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [lessonsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [textAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [textAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [textAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 readStructuredPage:87
 **entry** · `in 0` · `out 4`
-calls: [tabsOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [textAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [textAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [tabsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [textAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [textAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 tabOf:71
 **entry** · `in 0` · `out 3`
-calls: [listAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [textAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [textAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [listAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [textAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [textAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 subsectionOf:46
 **entry** · `in 0` · `out 2`
-calls: [textAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts), [textAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [textAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts), [textAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 problem:38
@@ -7594,7 +7615,7 @@ type_predicate 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f96bc194055eb84464513fa88e686553477ff3f10687284b79ce4de11d366b13.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## section.loader.ts
 
@@ -7628,7 +7649,7 @@ Findings no anomalies
 
 packageSections:32
 **entry** · `in 0` · `out 1`
-calls: [markdownSectionsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
+calls: [markdownSectionsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
 called by: none
 
 PAGE_IDS_MODULE:12
@@ -7702,7 +7723,7 @@ shorthand_property_identifier 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e10225f6e8718f867c2abb31989739366ce9cca325a95ff9b313accd4bc677d6.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## seed.loader.ts
 
@@ -7718,7 +7739,7 @@ Lines of code 41
 
 Blank lines 7
 
-Bytes 2068
+Bytes 2105
 
 Definitions 9
 
@@ -7739,16 +7760,16 @@ Findings no anomalies
 seedsTarget:37
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [derive](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts)
+called by: [derive](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts)
 
 isSeedReport:41
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readSeeds](28-Anatomy.Build-tree#file-build-core-loaders-seed-loader-ts)
+called by: [readSeeds](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-seed-loader-ts)
 
 readSeeds:45
 **entry** · `in 0` · `out 1`
-calls: [isSeedReport](28-Anatomy.Build-tree#file-build-core-loaders-seed-loader-ts)
+calls: [isSeedReport](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-seed-loader-ts)
 called by: none
 
 loadFaces:11
@@ -7781,23 +7802,23 @@ parsed:46
 calls: none
 called by: none
 
-the file's walk 172 steps
+the file's walk 177 steps
 
 ### Syntax kinds
 
-identifier 75
+identifier 77
 
-call_expression 23
+call_expression 24
 
-arguments 23
+arguments 24
 
 string 18
 
 string_fragment 18
 
-import_specifier 15
+import_specifier 16
 
-property_identifier 13
+property_identifier 14
 
 formal_parameters 10
 
@@ -7815,9 +7836,9 @@ type_predicate 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.df67ecad0aa8f4c2732aec706f12d8a71a489ca97352256ae27eef932083b276.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.91b32bbecae0e7d4fd2f772b1ae1433c0258f8504c0750f51d7ffd360a714115.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [loaders](#folder-build-core-loaders)
+[root](#folder-content) [core](#folder-content-core) [loaders](#folder-content-core-loaders)
 
 ## strings.loader.ts
 
@@ -7855,22 +7876,22 @@ Findings no anomalies
 
 moduleFiles:35
 **relay** · `in 1` · `out 1`
-calls: [stringsFolders](28-Anatomy.Build-tree#file-build-core-loaders-strings-loader-ts)
-called by: [readStringsModules](28-Anatomy.Build-tree#file-build-core-loaders-strings-loader-ts)
+calls: [stringsFolders](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-strings-loader-ts)
+called by: [readStringsModules](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-strings-loader-ts)
 
 literalsOf:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readStringsModules](28-Anatomy.Build-tree#file-build-core-loaders-strings-loader-ts)
+called by: [readStringsModules](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-strings-loader-ts)
 
 stringsFolders:29
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [moduleFiles](28-Anatomy.Build-tree#file-build-core-loaders-strings-loader-ts)
+called by: [moduleFiles](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-strings-loader-ts)
 
 readStringsModules:44
 **entry** · `in 0` · `out 2`
-calls: [literalsOf](28-Anatomy.Build-tree#file-build-core-loaders-strings-loader-ts), [moduleFiles](28-Anatomy.Build-tree#file-build-core-loaders-strings-loader-ts)
+calls: [literalsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-strings-loader-ts), [moduleFiles](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-strings-loader-ts)
 called by: none
 
 STRINGS_CONCERN:11
@@ -7944,7 +7965,7 @@ object_type 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a93bb0cd51e47189d04453e274f7957f61a6c622c7695498739dd99388e1de56.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core)
+[root](#folder-content) [core](#folder-content-core)
 
 ## matchers
 
@@ -7982,7 +8003,7 @@ the folder's walk 646 steps
 
 ### Files
 
-[leak.matcher.ts](#file-build-core-matchers-leak-matcher-ts)
+[leak.matcher.ts](#file-content-core-matchers-leak-matcher-ts)
 
 - Subject: leak
 - Concern: matcher
@@ -7991,7 +8012,7 @@ the folder's walk 646 steps
 - 42 definitions
 - 10 call edges
 
-[root](#folder-build) [core](#folder-build-core) [matchers](#folder-build-core-matchers)
+[root](#folder-content) [core](#folder-content-core) [matchers](#folder-content-core-matchers)
 
 ## leak.matcher.ts
 
@@ -8030,66 +8051,66 @@ Findings no anomalies
 within:105
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [isWordCode](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts), [isWordCode](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts), [isWordCode](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
+called by: [isWordCode](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts), [isWordCode](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts), [isWordCode](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
 
 isWorkspacePath:67
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [spanReason](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts), [tokenReason](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
+called by: [spanReason](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts), [tokenReason](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
 
 isWordCode:109
 **relay** · `in 1` · `out 3`
-calls: [within](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts), [within](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts), [within](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
-called by: [wordsOf](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
+calls: [within](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts), [within](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts), [within](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
+called by: [wordsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
 
 identifierTokens:63
 **relay** · `in 1` · `out 1`
-calls: [plainTokens](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
-called by: [anatomyVocabulary](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts)
+calls: [plainTokens](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
+called by: [anatomyVocabulary](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts)
 
 matchAt:148
 **relay** · `in 1` · `out 1`
-calls: [digestOf](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
-called by: [privateTermScanner](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
+calls: [digestOf](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
+called by: [privateTermScanner](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
 
 plainTokens:35
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [identifierTokens](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
+called by: [identifierTokens](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
 
 hasIdentifierShape:54
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [tokenReason](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
+called by: [tokenReason](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
 
 leaksIn:72
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [validatePayload](28-Anatomy.Build-tree#file-build-core-validators-leak-validator-ts)
+called by: [validatePayload](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-leak-validator-ts)
 
 digestOf:141
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [matchAt](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
+called by: [matchAt](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
 
 tokenReason:83
 **entry** · `in 0` · `out 2`
-calls: [hasIdentifierShape](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts), [isWorkspacePath](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
+calls: [hasIdentifierShape](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts), [isWorkspacePath](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
 called by: none
 
 spanReason:77
 **entry** · `in 0` · `out 1`
-calls: [isWorkspacePath](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
+calls: [isWorkspacePath](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
 called by: none
 
 wordsOf:113
 **entry** · `in 0` · `out 1`
-calls: [isWordCode](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
+calls: [isWordCode](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
 called by: none
 
 privateTermScanner:136
 **entry** · `in 0` · `out 1`
-calls: [matchAt](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
+calls: [matchAt](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
 called by: none
 
 Word:6
@@ -8273,7 +8294,7 @@ else_clause 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a1a6104c1facbc3dc75bbcc287928cd0d4d07a5e1a6e399efc48bd5db0f7008c.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core)
+[root](#folder-content) [core](#folder-content-core)
 
 ## normalizers
 
@@ -8287,7 +8308,7 @@ Lines of code 145
 
 Blank lines 18
 
-Bytes 5847
+Bytes 5845
 
 Definitions 42
 
@@ -8309,7 +8330,7 @@ the folder's walk 619 steps
 
 ### Files
 
-[link.normalizer.ts](#file-build-core-normalizers-link-normalizer-ts)
+[link.normalizer.ts](#file-content-core-normalizers-link-normalizer-ts)
 
 - Subject: link
 - Concern: normalizer
@@ -8318,7 +8339,7 @@ the folder's walk 619 steps
 - 15 definitions
 - 2 call edges
 
-[readme.normalizer.ts](#file-build-core-normalizers-readme-normalizer-ts)
+[readme.normalizer.ts](#file-content-core-normalizers-readme-normalizer-ts)
 
 - Subject: readme
 - Concern: normalizer
@@ -8327,7 +8348,7 @@ the folder's walk 619 steps
 - 7 definitions
 - 0 call edges
 
-[sentence.normalizer.ts](#file-build-core-normalizers-sentence-normalizer-ts)
+[sentence.normalizer.ts](#file-content-core-normalizers-sentence-normalizer-ts)
 
 - Subject: sentence
 - Concern: normalizer
@@ -8336,7 +8357,7 @@ the folder's walk 619 steps
 - 4 definitions
 - 0 call edges
 
-[word.normalizer.ts](#file-build-core-normalizers-word-normalizer-ts)
+[word.normalizer.ts](#file-content-core-normalizers-word-normalizer-ts)
 
 - Subject: word
 - Concern: normalizer
@@ -8345,7 +8366,7 @@ the folder's walk 619 steps
 - 16 definitions
 - 8 call edges
 
-[root](#folder-build) [core](#folder-build-core) [normalizers](#folder-build-core-normalizers)
+[root](#folder-content) [core](#folder-content-core) [normalizers](#folder-content-core-normalizers)
 
 ## link.normalizer.ts
 
@@ -8381,18 +8402,18 @@ Findings no anomalies
 
 relinked:34
 **relay** · `in 2` · `out 1`
-calls: [relinkLine](28-Anatomy.Build-tree#file-build-core-normalizers-link-normalizer-ts)
-called by: [renderChapters](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts), [renderWiki](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts)
+calls: [relinkLine](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-link-normalizer-ts)
+called by: [renderChapters](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts), [renderWiki](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts)
 
 relinkLine:18
 **relay** · `in 1` · `out 1`
-calls: [targetOf](28-Anatomy.Build-tree#file-build-core-normalizers-link-normalizer-ts)
-called by: [relinked](28-Anatomy.Build-tree#file-build-core-normalizers-link-normalizer-ts)
+calls: [targetOf](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-link-normalizer-ts)
+called by: [relinked](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-link-normalizer-ts)
 
 targetOf:9
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [relinkLine](28-Anatomy.Build-tree#file-build-core-normalizers-link-normalizer-ts)
+called by: [relinkLine](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-link-normalizer-ts)
 
 ROOT_LINK:7
 **isolated** · `in 0` · `out 0`
@@ -8491,7 +8512,7 @@ false 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.aa99ce530267d676f99eb32fe1db8d4bb8d317b1f41c5abdf41450d499b7eb8f.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [normalizers](#folder-build-core-normalizers)
+[root](#folder-content) [core](#folder-content-core) [normalizers](#folder-content-core-normalizers)
 
 ## readme.normalizer.ts
 
@@ -8526,12 +8547,12 @@ Findings no anomalies
 isRepositoryPage:12
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [exhibitChapters](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts)
+called by: [exhibitChapters](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts)
 
 pageFolderOf:16
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [folderOf](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts)
+called by: [folderOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts)
 
 anchorOf:20
 **isolated** · `in 0` · `out 0`
@@ -8594,7 +8615,7 @@ unary_expression 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dc8b137927cb13457b12b5a5afc27740c06f4ba0c36bf6a5219bbb0eb4e250ea.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [normalizers](#folder-build-core-normalizers)
+[root](#folder-content) [core](#folder-content-core) [normalizers](#folder-content-core-normalizers)
 
 ## sentence.normalizer.ts
 
@@ -8610,7 +8631,7 @@ Lines of code 13
 
 Blank lines 1
 
-Bytes 531
+Bytes 529
 
 Definitions 4
 
@@ -8624,7 +8645,7 @@ isolated flow 4
 
 Findings no anomalies
 
-isLabelledItem:3
+isLabeledItem:3
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -8678,9 +8699,9 @@ string 1
 
 string_fragment 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1d253fb6a2102da39e81a764ce3df0715aa3096310ac2d56924c9e4b9815dac5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d13639a4daaad45a5f17e03b8cfa164a0cccfb83774d94ef02cd3cc1e78d2f95.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [normalizers](#folder-build-core-normalizers)
+[root](#folder-content) [core](#folder-content-core) [normalizers](#folder-content-core-normalizers)
 
 ## word.normalizer.ts
 
@@ -8717,47 +8738,47 @@ Findings no anomalies
 isBoundary:26
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [countTerm](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts), [countTerm](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
+called by: [countTerm](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts), [countTerm](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
 
 countTerm:30
 **relay** · `in 1` · `out 2`
-calls: [isBoundary](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts), [isBoundary](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
-called by: [countAny](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
+calls: [isBoundary](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts), [isBoundary](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
+called by: [countAny](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
 
 digitMetricsOf:69
 **relay** · `in 1` · `out 2`
-calls: [isDigitMetric](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts), [lowerWordsOf](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
-called by: [measureLiterals](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts)
+calls: [isDigitMetric](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts), [lowerWordsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
+called by: [measureLiterals](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts)
 
 lowerWordsOf:22
 **relay** · `in 1` · `out 1`
-calls: [wordsOf](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
-called by: [digitMetricsOf](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
+calls: [wordsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
+called by: [digitMetricsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
 
 countAny:44
 **relay** · `in 1` · `out 1`
-calls: [countTerm](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
-called by: [measureLiterals](28-Anatomy.Build-tree#file-build-core-analyzers-tone-analyzer-ts)
+calls: [countTerm](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
+called by: [measureLiterals](30-Anatomy.Bane's-Lab-Content#file-content-core-analyzers-tone-analyzer-ts)
 
 isNumeric:52
 **relay** · `in 1` · `out 1`
-calls: [isDigit](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
-called by: [isDigitMetric](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
+calls: [isDigit](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
+called by: [isDigitMetric](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
 
 isDigitMetric:64
 **relay** · `in 1` · `out 1`
-calls: [isNumeric](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
-called by: [digitMetricsOf](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
+calls: [isNumeric](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
+called by: [digitMetricsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
 
 wordsOf:3
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [lowerWordsOf](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
+called by: [lowerWordsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
 
 isDigit:48
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isNumeric](28-Anatomy.Build-tree#file-build-core-normalizers-word-normalizer-ts)
+called by: [isNumeric](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-word-normalizer-ts)
 
 words:4
 **isolated** · `in 0` · `out 0`
@@ -8830,7 +8851,7 @@ array 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ea73d92e84f694f1d8167c80ffa8e3ea5954b0d9227dfea9621198085533dcae.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core)
+[root](#folder-content) [core](#folder-content-core)
 
 ## persistence
 
@@ -8868,7 +8889,7 @@ the folder's walk 295 steps
 
 ### Files
 
-[chapter.persistence.ts](#file-build-core-persistence-chapter-persistence-ts)
+[chapter.persistence.ts](#file-content-core-persistence-chapter-persistence-ts)
 
 - Subject: chapter
 - Concern: persistence
@@ -8877,7 +8898,7 @@ the folder's walk 295 steps
 - 9 definitions
 - 2 call edges
 
-[report.persistence.ts](#file-build-core-persistence-report-persistence-ts)
+[report.persistence.ts](#file-content-core-persistence-report-persistence-ts)
 
 - Subject: report
 - Concern: persistence
@@ -8886,7 +8907,7 @@ the folder's walk 295 steps
 - 5 definitions
 - 3 call edges
 
-[root](#folder-build) [core](#folder-build-core) [persistence](#folder-build-core-persistence)
+[root](#folder-content) [core](#folder-content-core) [persistence](#folder-content-core-persistence)
 
 ## chapter.persistence.ts
 
@@ -8923,16 +8944,16 @@ Findings no anomalies
 markdownIn:12
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [staleChaptersOf](28-Anatomy.Build-tree#file-build-core-persistence-chapter-persistence-ts)
+called by: [staleChaptersOf](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-chapter-persistence-ts)
 
 staleChaptersOf:22
 **entry** · `in 0` · `out 1`
-calls: [markdownIn](28-Anatomy.Build-tree#file-build-core-persistence-chapter-persistence-ts)
+calls: [markdownIn](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-chapter-persistence-ts)
 called by: none
 
 persistChapters:28
 **entry** · `in 0` · `out 1`
-calls: [persistText](28-Anatomy.Build-tree#file-build-core-persistence-report-persistence-ts)
+calls: [persistText](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-report-persistence-ts)
 called by: none
 
 folderOf:7
@@ -9001,7 +9022,7 @@ spread_element 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.97b3106c98ce24b594c86c34e54d23aec61b3f6188c0b3529d966506d024ce48.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [persistence](#folder-build-core-persistence)
+[root](#folder-content) [core](#folder-content-core) [persistence](#folder-content-core-persistence)
 
 ## report.persistence.ts
 
@@ -9040,21 +9061,21 @@ Findings no anomalies
 ensureFolder:6
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [persistGeneratedMarkdown](28-Anatomy.Build-tree#file-build-core-persistence-report-persistence-ts), [persistJson](28-Anatomy.Build-tree#file-build-core-persistence-report-persistence-ts), [persistText](28-Anatomy.Build-tree#file-build-core-persistence-report-persistence-ts)
+called by: [persistGeneratedMarkdown](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-report-persistence-ts), [persistJson](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-report-persistence-ts), [persistText](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-report-persistence-ts)
 
 persistJson:10
 **relay** · `in 2` · `out 1`
-calls: [ensureFolder](28-Anatomy.Build-tree#file-build-core-persistence-report-persistence-ts)
-called by: [derive](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts), [derive](28-Anatomy.Build-tree#file-build-runtime-entrypoints-link-entrypoint-ts)
+calls: [ensureFolder](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-report-persistence-ts)
+called by: [derive](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts), [derive](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-link-entrypoint-ts)
 
 persistText:15
 **relay** · `in 1` · `out 1`
-calls: [ensureFolder](28-Anatomy.Build-tree#file-build-core-persistence-report-persistence-ts)
-called by: [persistChapters](28-Anatomy.Build-tree#file-build-core-persistence-chapter-persistence-ts)
+calls: [ensureFolder](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-report-persistence-ts)
+called by: [persistChapters](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-chapter-persistence-ts)
 
 persistGeneratedMarkdown:20
 **entry** · `in 0` · `out 1`
-calls: [ensureFolder](28-Anatomy.Build-tree#file-build-core-persistence-report-persistence-ts)
+calls: [ensureFolder](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-report-persistence-ts)
 called by: none
 
 readJsonOrNull:28
@@ -9098,7 +9119,7 @@ parenthesized_expression 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.46ea4aecdec7c21d467b5668fab1a120c84e31a07ac3652c4da2f68c8ecdb23d.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core)
+[root](#folder-content) [core](#folder-content-core)
 
 ## renderers
 
@@ -9112,7 +9133,7 @@ Lines of code 590
 
 Blank lines 49
 
-Bytes 23043
+Bytes 23042
 
 Definitions 108
 
@@ -9136,7 +9157,7 @@ the folder's walk 2324 steps
 
 ### Files
 
-[baseline.renderer.ts](#file-build-core-renderers-baseline-renderer-ts)
+[baseline.renderer.ts](#file-content-core-renderers-baseline-renderer-ts)
 
 - Subject: baseline
 - Concern: renderer
@@ -9145,7 +9166,7 @@ the folder's walk 2324 steps
 - 11 definitions
 - 2 call edges
 
-[chapter.renderer.ts](#file-build-core-renderers-chapter-renderer-ts)
+[chapter.renderer.ts](#file-content-core-renderers-chapter-renderer-ts)
 
 - Subject: chapter
 - Concern: renderer
@@ -9154,7 +9175,7 @@ the folder's walk 2324 steps
 - 24 definitions
 - 9 call edges
 
-[faq.renderer.ts](#file-build-core-renderers-faq-renderer-ts)
+[faq.renderer.ts](#file-content-core-renderers-faq-renderer-ts)
 
 - Subject: faq
 - Concern: renderer
@@ -9163,7 +9184,7 @@ the folder's walk 2324 steps
 - 4 definitions
 - 1 call edges
 
-[markdown.renderer.ts](#file-build-core-renderers-markdown-renderer-ts)
+[markdown.renderer.ts](#file-content-core-renderers-markdown-renderer-ts)
 
 - Subject: markdown
 - Concern: renderer
@@ -9172,7 +9193,7 @@ the folder's walk 2324 steps
 - 11 definitions
 - 1 call edges
 
-[readme.renderer.ts](#file-build-core-renderers-readme-renderer-ts)
+[readme.renderer.ts](#file-content-core-renderers-readme-renderer-ts)
 
 - Subject: readme
 - Concern: renderer
@@ -9181,7 +9202,7 @@ the folder's walk 2324 steps
 - 27 definitions
 - 16 call edges
 
-[wiki.renderer.ts](#file-build-core-renderers-wiki-renderer-ts)
+[wiki.renderer.ts](#file-content-core-renderers-wiki-renderer-ts)
 
 - Subject: wiki
 - Concern: renderer
@@ -9190,7 +9211,7 @@ the folder's walk 2324 steps
 - 31 definitions
 - 10 call edges
 
-[root](#folder-build) [core](#folder-build-core) [renderers](#folder-build-core-renderers)
+[root](#folder-content) [core](#folder-content-core) [renderers](#folder-content-core-renderers)
 
 ## baseline.renderer.ts
 
@@ -9206,7 +9227,7 @@ Lines of code 62
 
 Blank lines 4
 
-Bytes 2199
+Bytes 2198
 
 Definitions 11
 
@@ -9227,16 +9248,16 @@ Findings no anomalies
 row:19
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renderBaseline](28-Anatomy.Build-tree#file-build-core-renderers-baseline-renderer-ts)
+called by: [renderBaseline](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-baseline-renderer-ts)
 
 wordsPerSentence:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renderBaseline](28-Anatomy.Build-tree#file-build-core-renderers-baseline-renderer-ts)
+called by: [renderBaseline](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-baseline-renderer-ts)
 
 renderBaseline:27
 **entry** · `in 0` · `out 2`
-calls: [row](28-Anatomy.Build-tree#file-build-core-renderers-baseline-renderer-ts), [wordsPerSentence](28-Anatomy.Build-tree#file-build-core-renderers-baseline-renderer-ts)
+calls: [row](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-baseline-renderer-ts), [wordsPerSentence](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-baseline-renderer-ts)
 called by: none
 
 FRONTMATTER:11
@@ -9313,9 +9334,9 @@ parenthesized_expression 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ce14210536a057a601cd87e1b1183e20db59b96aeb2da4edba311fb6aac017f7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4f6ce1fbd988174fc7ec6979a9d1ca596eae68f04d93ed5b1fee71cb22d36c2b.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [renderers](#folder-build-core-renderers)
+[root](#folder-content) [core](#folder-content-core) [renderers](#folder-content-core-renderers)
 
 ## chapter.renderer.ts
 
@@ -9354,41 +9375,41 @@ Findings no anomalies
 chapterPathOf:26
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [chapterOf](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts), [repositoryResolver](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts)
+called by: [chapterOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts), [repositoryResolver](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts)
 
 repositoryResolver:44
 **relay** · `in 1` · `out 2`
-calls: [chapterPathOf](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts), [relativeTo](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts)
-called by: [renderChapters](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts)
+calls: [chapterPathOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts), [relativeTo](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts)
+called by: [renderChapters](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts)
 
 relativeTo:36
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [repositoryResolver](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts)
+called by: [repositoryResolver](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts)
 
 chapterList:67
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [chapterOf](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts)
+called by: [chapterOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts)
 
 folderOfFile:89
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renderChapters](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts)
+called by: [renderChapters](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts)
 
 renderChapters:94
 **entry** · `in 0` · `out 4`
-calls: [relinked](28-Anatomy.Build-tree#file-build-core-normalizers-link-normalizer-ts), [folderOfFile](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts), [repositoryResolver](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts), [renderReadme](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts)
+calls: [relinked](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-link-normalizer-ts), [folderOfFile](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts), [repositoryResolver](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts), [renderReadme](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts)
 called by: none
 
 chapterOf:74
 **entry** · `in 0` · `out 2`
-calls: [chapterList](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts), [chapterPathOf](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts)
+calls: [chapterList](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts), [chapterPathOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts)
 called by: none
 
 folderOf:22
 **entry** · `in 0` · `out 1`
-calls: [pageFolderOf](28-Anatomy.Build-tree#file-build-core-normalizers-readme-normalizer-ts)
+calls: [pageFolderOf](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-readme-normalizer-ts)
 called by: none
 
 folder:31
@@ -9503,7 +9524,7 @@ shorthand_property_identifier 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9bf73960ef72abd2647bbc8d93407da6d572d105b29cfebcd867d67f42459d41.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [renderers](#folder-build-core-renderers)
+[root](#folder-content) [core](#folder-content-core) [renderers](#folder-content-core-renderers)
 
 ## faq.renderer.ts
 
@@ -9537,7 +9558,7 @@ Findings no anomalies
 
 renderFaq:30
 **entry** · `in 0` · `out 1`
-calls: [section](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
+calls: [section](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
 called by: none
 
 question:14
@@ -9591,7 +9612,7 @@ type_identifier 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.49723c59dfabde54c4bbd57c2e4645238fc2d8d1dca3caaf89a590b7886d65a1.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [renderers](#folder-build-core-renderers)
+[root](#folder-content) [core](#folder-content-core) [renderers](#folder-content-core-renderers)
 
 ## markdown.renderer.ts
 
@@ -9628,31 +9649,31 @@ Findings no anomalies
 link:16
 **leaf** · `in 6` · `out 0`
 calls: none
-called by: [note](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts), [chapterEntry](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [exhibitChapters](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [reading](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [pageLink](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts), [pageLink](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts)
+called by: [note](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts), [chapterEntry](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [exhibitChapters](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [reading](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [pageLink](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts), [pageLink](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts)
 
 section:38
 **leaf** · `in 6` · `out 0`
 calls: none
-called by: [renderFaq](28-Anatomy.Build-tree#file-build-core-renderers-faq-renderer-ts), [exhibits](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [loop](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [reading](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [stance](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [works](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts)
+called by: [renderFaq](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-faq-renderer-ts), [exhibits](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [loop](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [reading](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [stance](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [works](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts)
 
 tabFileOf:20
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [chapterEntry](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [exhibitChapters](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [reading](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts)
+called by: [chapterEntry](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [exhibitChapters](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [reading](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts)
 
 numbered:46
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [reading](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [stance](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [stepGroup](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts)
+called by: [reading](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [stance](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [stepGroup](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts)
 
 attributionLine:24
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [renderReadme](28-Anatomy.Build-tree#file-build-core-renderers-readme-renderer-ts), [renderWiki](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts)
+called by: [renderReadme](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-readme-renderer-ts), [renderWiki](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts)
 
 note:34
 **entry** · `in 0` · `out 1`
-calls: [link](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
+calls: [link](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
 called by: none
 
 ITALIC:14
@@ -9716,7 +9737,7 @@ spread_element 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.cffa34a69d0815e2bf25c212fa09de08e00fb54f3d2a8dab4eec08b3195a6e36.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [renderers](#folder-build-core-renderers)
+[root](#folder-content) [core](#folder-content-core) [renderers](#folder-content-core-renderers)
 
 ## readme.renderer.ts
 
@@ -9752,47 +9773,47 @@ Findings no anomalies
 
 renderReadme:176
 **relay** · `in 1` · `out 1`
-calls: [attributionLine](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
-called by: [renderChapters](28-Anatomy.Build-tree#file-build-core-renderers-chapter-renderer-ts)
+calls: [attributionLine](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
+called by: [renderChapters](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-chapter-renderer-ts)
 
 reading:164
 **entry** · `in 0` · `out 4`
-calls: [link](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts), [numbered](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts), [section](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts), [tabFileOf](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
+calls: [link](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts), [numbered](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts), [section](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts), [tabFileOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
 called by: none
 
 exhibitChapters:144
 **entry** · `in 0` · `out 3`
-calls: [isRepositoryPage](28-Anatomy.Build-tree#file-build-core-normalizers-readme-normalizer-ts), [link](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts), [tabFileOf](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
+calls: [isRepositoryPage](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-readme-normalizer-ts), [link](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts), [tabFileOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
 called by: none
 
 chapterEntry:129
 **entry** · `in 0` · `out 2`
-calls: [link](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts), [tabFileOf](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
+calls: [link](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts), [tabFileOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
 called by: none
 
 stance:138
 **entry** · `in 0` · `out 2`
-calls: [numbered](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts), [section](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
+calls: [numbered](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts), [section](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
 called by: none
 
 works:134
 **entry** · `in 0` · `out 1`
-calls: [section](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
+calls: [section](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
 called by: none
 
 exhibits:152
 **entry** · `in 0` · `out 1`
-calls: [section](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
+calls: [section](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
 called by: none
 
 stepGroup:160
 **entry** · `in 0` · `out 1`
-calls: [numbered](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
+calls: [numbered](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
 called by: none
 
 loop:168
 **entry** · `in 0` · `out 1`
-calls: [section](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
+calls: [section](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
 called by: none
 
 ATTRIBUTION_SPACE:93
@@ -9921,7 +9942,7 @@ undefined 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d85d28dbe2daf974e5e3fcb1221e8ce96a3c3d7cf86f90ac70617f473e7a9283.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [renderers](#folder-build-core-renderers)
+[root](#folder-content) [core](#folder-content-core) [renderers](#folder-content-core-renderers)
 
 ## wiki.renderer.ts
 
@@ -9959,42 +9980,42 @@ Findings no anomalies
 
 pageLink:112
 **relay** · `in 2` · `out 2`
-calls: [link](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts), [link](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts)
-called by: [readingList](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts), [readingList](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts)
+calls: [link](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts), [link](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts)
+called by: [readingList](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts), [readingList](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts)
 
 pageStemOf:54
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [pagesOf](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts)
+called by: [pagesOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts)
 
 isSiteOnly:67
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [pagesOf](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts)
+called by: [pagesOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts)
 
 sidebarOf:131
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renderWiki](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts)
+called by: [renderWiki](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts)
 
 homeOf:155
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renderWiki](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts)
+called by: [renderWiki](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts)
 
 renderWiki:164
 **entry** · `in 0` · `out 4`
-calls: [relinked](28-Anatomy.Build-tree#file-build-core-normalizers-link-normalizer-ts), [attributionLine](28-Anatomy.Build-tree#file-build-core-renderers-markdown-renderer-ts), [homeOf](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts), [sidebarOf](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts)
+calls: [relinked](30-Anatomy.Bane's-Lab-Content#file-content-core-normalizers-link-normalizer-ts), [attributionLine](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-markdown-renderer-ts), [homeOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts), [sidebarOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts)
 called by: none
 
 pagesOf:71
 **entry** · `in 0` · `out 2`
-calls: [isSiteOnly](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts), [pageStemOf](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts)
+calls: [isSiteOnly](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts), [pageStemOf](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts)
 called by: none
 
 readingList:116
 **entry** · `in 0` · `out 2`
-calls: [pageLink](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts), [pageLink](28-Anatomy.Build-tree#file-build-core-renderers-wiki-renderer-ts)
+calls: [pageLink](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts), [pageLink](30-Anatomy.Bane's-Lab-Content#file-content-core-renderers-wiki-renderer-ts)
 called by: none
 
 HOME_STEM:43
@@ -10148,7 +10169,7 @@ new_expression 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c6126deea40378d78c5925acf87bad80a5274f7297d3383815ee27b90e5de031.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core)
+[root](#folder-content) [core](#folder-content-core)
 
 ## reporters
 
@@ -10184,7 +10205,7 @@ the folder's walk 92 steps
 
 ### Files
 
-[derivation.reporter.ts](#file-build-core-reporters-derivation-reporter-ts)
+[derivation.reporter.ts](#file-content-core-reporters-derivation-reporter-ts)
 
 - Subject: derivation
 - Concern: reporter
@@ -10193,7 +10214,7 @@ the folder's walk 92 steps
 - 5 definitions
 - 3 call edges
 
-[root](#folder-build) [core](#folder-build-core) [reporters](#folder-build-core-reporters)
+[root](#folder-content) [core](#folder-content-core) [reporters](#folder-content-core-reporters)
 
 ## derivation.reporter.ts
 
@@ -10230,17 +10251,17 @@ Findings no anomalies
 say:9
 **leaf** · `in 7` · `out 0`
 calls: none
-called by: [conclude](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [conclude](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [conclude](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [derive](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts), [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts), [derive](28-Anatomy.Build-tree#file-build-runtime-entrypoints-link-entrypoint-ts), [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-link-entrypoint-ts)
+called by: [conclude](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [conclude](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [conclude](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [derive](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts), [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts), [derive](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-link-entrypoint-ts), [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-link-entrypoint-ts)
 
 refuse:13
 **leaf** · `in 5` · `out 0`
 calls: none
-called by: [derive](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts), [derive](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts), [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts), [builtSections](28-Anatomy.Build-tree#file-build-runtime-entrypoints-link-entrypoint-ts), [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-link-entrypoint-ts)
+called by: [derive](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts), [derive](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts), [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts), [builtSections](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-link-entrypoint-ts), [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-link-entrypoint-ts)
 
 conclude:18
 **relay** · `in 2` · `out 3`
-calls: [say](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [say](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [say](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts)
-called by: [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts), [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-link-entrypoint-ts)
+calls: [say](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [say](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [say](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts)
+called by: [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts), [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-link-entrypoint-ts)
 
 EXIT_CLEAN:6
 **isolated** · `in 0` · `out 0`
@@ -10288,7 +10309,7 @@ if_statement 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.29a0bdbaf83f7612454f06b64d0294f8a15de6109e4c9ea0541621980bda7d3e.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core)
+[root](#folder-content) [core](#folder-content-core)
 
 ## selectors
 
@@ -10326,7 +10347,7 @@ the folder's walk 100 steps
 
 ### Files
 
-[payload.selector.ts](#file-build-core-selectors-payload-selector-ts)
+[payload.selector.ts](#file-content-core-selectors-payload-selector-ts)
 
 - Subject: payload
 - Concern: selector
@@ -10335,7 +10356,7 @@ the folder's walk 100 steps
 - 8 definitions
 - 2 call edges
 
-[root](#folder-build) [core](#folder-build-core) [selectors](#folder-build-core-selectors)
+[root](#folder-content) [core](#folder-content-core) [selectors](#folder-content-core-selectors)
 
 ## payload.selector.ts
 
@@ -10374,26 +10395,26 @@ Findings no anomalies
 isRecord:3
 **leaf** · `in 18` · `out 0`
 calls: none
-called by: [splitSections](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [stringsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [isGraph](28-Anatomy.Build-tree#file-build-core-loaders-coverage-loader-ts), [isGraph](28-Anatomy.Build-tree#file-build-core-loaders-coverage-loader-ts), [loadModule](28-Anatomy.Build-tree#file-build-core-loaders-coverage-loader-ts), [idsOf](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [isLeakSet](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [pathTokens](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [readPackage](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [scriptNames](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [collectStrings](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts), [idsOf](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts), [readPageContent](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts), [readPagePayload](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts), [tabsOf](28-Anatomy.Build-tree#file-build-core-loaders-payload-loader-ts), [metaOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [readStructuredPage](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [contentOf](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+called by: [splitSections](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [stringsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [isGraph](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coverage-loader-ts), [isGraph](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coverage-loader-ts), [loadModule](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-coverage-loader-ts), [idsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [isLeakSet](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [pathTokens](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [readPackage](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [scriptNames](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [collectStrings](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts), [idsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts), [readPageContent](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts), [readPagePayload](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts), [tabsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-payload-loader-ts), [metaOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [readStructuredPage](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [contentOf](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 
 textAt:7
 **leaf** · `in 11` · `out 0`
 calls: none
-called by: [diagramOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [metaOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [readStructuredPage](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [readStructuredPage](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [sectionOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [sectionOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [sectionOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [subsectionOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [subsectionOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [tabOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [tabOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts)
+called by: [diagramOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [metaOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [readStructuredPage](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [readStructuredPage](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [sectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [sectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [sectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [subsectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [subsectionOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [tabOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [tabOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts)
 
 listAt:12
 **leaf** · `in 7` · `out 0`
 calls: none
-called by: [blocksOf](28-Anatomy.Build-tree#file-build-core-loaders-panel-loader-ts), [blocksOf](28-Anatomy.Build-tree#file-build-core-loaders-panel-loader-ts), [blocksOf](28-Anatomy.Build-tree#file-build-core-loaders-panel-loader-ts), [readPanelSections](28-Anatomy.Build-tree#file-build-core-loaders-panel-loader-ts), [tabOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [tabsOf](28-Anatomy.Build-tree#file-build-core-loaders-readme-loader-ts), [tabsIn](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+called by: [blocksOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-panel-loader-ts), [blocksOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-panel-loader-ts), [blocksOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-panel-loader-ts), [readPanelSections](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-panel-loader-ts), [tabOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [tabsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-readme-loader-ts), [tabsIn](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 
 tabsIn:22
 **relay** · `in 1` · `out 1`
-calls: [listAt](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
-called by: [readPanelSections](28-Anatomy.Build-tree#file-build-core-loaders-panel-loader-ts)
+calls: [listAt](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
+called by: [readPanelSections](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-panel-loader-ts)
 
 contentOf:17
 **entry** · `in 0` · `out 1`
-calls: [isRecord](28-Anatomy.Build-tree#file-build-core-selectors-payload-selector-ts)
+calls: [isRecord](30-Anatomy.Bane's-Lab-Content#file-content-core-selectors-payload-selector-ts)
 called by: none
 
 value:8
@@ -10447,21 +10468,21 @@ type_predicate 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dc77ce1edc0c391dc02162c9bdd2816dcf974ce5851d57d3c87fa9fa812470d4.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core)
+[root](#folder-content) [core](#folder-content-core)
 
 ## validators
 
-A **concern** on the **processing** layer holding **8** files, **495** lines of code, **99** definitions and **36** call edges.
+A **concern** on the **processing** layer holding **8** files, **496** lines of code, **99** definitions and **36** call edges.
 
 ### Stats
 
 Files 8
 
-Lines of code 495
+Lines of code 496
 
 Blank lines 46
 
-Bytes 20603
+Bytes 20719
 
 Definitions 99
 
@@ -10481,11 +10502,11 @@ relay flow 9
 
 Findings no anomalies
 
-the folder's walk 2219 steps
+the folder's walk 2225 steps
 
 ### Files
 
-[chapter.validator.ts](#file-build-core-validators-chapter-validator-ts)
+[chapter.validator.ts](#file-content-core-validators-chapter-validator-ts)
 
 - Subject: chapter
 - Concern: validator
@@ -10494,7 +10515,7 @@ the folder's walk 2219 steps
 - 4 definitions
 - 1 call edges
 
-[coordination.validator.ts](#file-build-core-validators-coordination-validator-ts)
+[coordination.validator.ts](#file-content-core-validators-coordination-validator-ts)
 
 - Subject: coordination
 - Concern: validator
@@ -10503,7 +10524,7 @@ the folder's walk 2219 steps
 - 9 definitions
 - 1 call edges
 
-[coverage.validator.ts](#file-build-core-validators-coverage-validator-ts)
+[coverage.validator.ts](#file-content-core-validators-coverage-validator-ts)
 
 - Subject: coverage
 - Concern: validator
@@ -10512,16 +10533,16 @@ the folder's walk 2219 steps
 - 29 definitions
 - 19 call edges
 
-[evidence.validator.ts](#file-build-core-validators-evidence-validator-ts)
+[evidence.validator.ts](#file-content-core-validators-evidence-validator-ts)
 
 - Subject: evidence
 - Concern: validator
 - Layer: processing
-- 93 lines of code
+- 94 lines of code
 - 16 definitions
 - 8 call edges
 
-[leak.validator.ts](#file-build-core-validators-leak-validator-ts)
+[leak.validator.ts](#file-content-core-validators-leak-validator-ts)
 
 - Subject: leak
 - Concern: validator
@@ -10530,7 +10551,7 @@ the folder's walk 2219 steps
 - 12 definitions
 - 1 call edges
 
-[link.validator.ts](#file-build-core-validators-link-validator-ts)
+[link.validator.ts](#file-content-core-validators-link-validator-ts)
 
 - Subject: link
 - Concern: validator
@@ -10539,7 +10560,7 @@ the folder's walk 2219 steps
 - 9 definitions
 - 0 call edges
 
-[panel.validator.ts](#file-build-core-validators-panel-validator-ts)
+[panel.validator.ts](#file-content-core-validators-panel-validator-ts)
 
 - Subject: panel
 - Concern: validator
@@ -10548,7 +10569,7 @@ the folder's walk 2219 steps
 - 14 definitions
 - 5 call edges
 
-[writing.validator.ts](#file-build-core-validators-writing-validator-ts)
+[writing.validator.ts](#file-content-core-validators-writing-validator-ts)
 
 - Subject: writing
 - Concern: validator
@@ -10557,7 +10578,7 @@ the folder's walk 2219 steps
 - 6 definitions
 - 1 call edges
 
-[root](#folder-build) [core](#folder-build-core) [validators](#folder-build-core-validators)
+[root](#folder-content) [core](#folder-content-core) [validators](#folder-content-core-validators)
 
 ## chapter.validator.ts
 
@@ -10594,11 +10615,11 @@ Findings no anomalies
 differs:3
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unstableChapters](28-Anatomy.Build-tree#file-build-core-validators-chapter-validator-ts)
+called by: [unstableChapters](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-chapter-validator-ts)
 
 unstableChapters:7
 **entry** · `in 0` · `out 1`
-calls: [differs](28-Anatomy.Build-tree#file-build-core-validators-chapter-validator-ts)
+calls: [differs](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-chapter-validator-ts)
 called by: none
 
 first:12
@@ -10647,7 +10668,7 @@ string_fragment 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1313bd74290cc296131b327778fb2697241196471ac455d61135a3b3d79f272a.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [validators](#folder-build-core-validators)
+[root](#folder-content) [core](#folder-content-core) [validators](#folder-content-core-validators)
 
 ## coordination.validator.ts
 
@@ -10684,11 +10705,11 @@ Findings no anomalies
 isSeatLetter:18
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [boundSeats](28-Anatomy.Build-tree#file-build-core-validators-coordination-validator-ts)
+called by: [boundSeats](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coordination-validator-ts)
 
 boundSeats:23
 **entry** · `in 0` · `out 1`
-calls: [isSeatLetter](28-Anatomy.Build-tree#file-build-core-validators-coordination-validator-ts)
+calls: [isSeatLetter](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coordination-validator-ts)
 called by: none
 
 hostTermsIn:9
@@ -10763,7 +10784,7 @@ array_pattern 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.170edc2a8adee7914bb80c76290d63e501a506ee855a793f4700457bd1ce4191.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [validators](#folder-build-core-validators)
+[root](#folder-content) [core](#folder-content-core) [validators](#folder-content-core-validators)
 
 ## coverage.validator.ts
 
@@ -10802,56 +10823,56 @@ Findings no anomalies
 finding:29
 **leaf** · `in 8` · `out 0`
 calls: none
-called by: [conceptsTaughtAcross](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [cycleFindings](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [requirementFindings](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [requirementFindings](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [shapeFindings](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [shapeFindings](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [shapeFindings](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [validateUnion](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+called by: [conceptsTaughtAcross](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [cycleFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [requirementFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [requirementFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [shapeFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [shapeFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [shapeFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [validateUnion](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 
 cyclesIn:93
 **relay** · `in 2` · `out 1`
-calls: [visit](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
-called by: [cycleFindings](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [validateUnion](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+calls: [visit](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
+called by: [cycleFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [validateUnion](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 
 shapeFindings:33
 **relay** · `in 1` · `out 3`
-calls: [finding](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [finding](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [finding](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
-called by: [validateGraph](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+calls: [finding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [finding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [finding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
+called by: [validateGraph](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 
 requirementFindings:73
 **relay** · `in 1` · `out 3`
-calls: [finding](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [finding](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [localRequirements](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
-called by: [validateGraph](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+calls: [finding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [finding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [localRequirements](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
+called by: [validateGraph](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 
 teachersOf:20
 **relay** · `in 1` · `out 2`
-calls: [conceptTeachers](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [nodePartsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
-called by: [conceptsTaughtAcross](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+calls: [conceptTeachers](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [nodePartsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
+called by: [conceptsTaughtAcross](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 
 cycleFindings:118
 **relay** · `in 1` · `out 2`
-calls: [cyclesIn](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [finding](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
-called by: [validateGraph](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+calls: [cyclesIn](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [finding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
+called by: [validateGraph](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 
 localRequirements:65
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [requirementFindings](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+called by: [requirementFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 
 visit:97
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [cyclesIn](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+called by: [cyclesIn](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 
 validateUnion:134
 **entry** · `in 0` · `out 3`
-calls: [nodeOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts), [cyclesIn](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [finding](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+calls: [nodeOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts), [cyclesIn](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [finding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 called by: none
 
 validateGraph:151
 **entry** · `in 0` · `out 3`
-calls: [cycleFindings](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [requirementFindings](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [shapeFindings](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+calls: [cycleFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [requirementFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [shapeFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 called by: none
 
 conceptsTaughtAcross:160
 **entry** · `in 0` · `out 2`
-calls: [finding](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts), [teachersOf](28-Anatomy.Build-tree#file-build-core-validators-coverage-validator-ts)
+calls: [finding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts), [teachersOf](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-coverage-validator-ts)
 called by: none
 
 orderedSections:13
@@ -10978,7 +10999,7 @@ object_pattern 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9b0df0cbefb1419e4caee5bcc516bc9248b9ed28b034b14fc7e67d4a3912c7e7.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [validators](#folder-build-core-validators)
+[root](#folder-content) [core](#folder-content-core) [validators](#folder-content-core-validators)
 
 ## evidence.validator.ts
 
@@ -10990,11 +11011,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 93
+Lines of code 94
 
 Blank lines 7
 
-Bytes 3999
+Bytes 4115
 
 Definitions 16
 
@@ -11014,105 +11035,105 @@ relay flow 1
 
 Findings no anomalies
 
-labelOf:68
+labelOf:69
 **relay** · `in 3` · `out 1`
-calls: [writtenOf](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts)
-called by: [citeFinding](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts), [citeFinding](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts), [citeFindings](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts)
+calls: [writtenOf](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts)
+called by: [citeFinding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts), [citeFinding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts), [citeFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts)
 
-writtenOf:61
+writtenOf:62
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [citeFinding](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts), [labelOf](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts)
+called by: [citeFinding](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts), [labelOf](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts)
 
-citeFinding:72
+citeFinding:73
 **entry** · `in 0` · `out 4`
-calls: [citeUnresolved](28-Anatomy.Build-tree#file-build-configuration-strings-coverage-strings-ts), [labelOf](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts), [labelOf](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts), [writtenOf](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts)
+calls: [citeUnresolved](30-Anatomy.Bane's-Lab-Content#file-content-configuration-strings-coverage-strings-ts), [labelOf](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts), [labelOf](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts), [writtenOf](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts)
 called by: none
 
-finding:18
+finding:19
 **entry** · `in 0` · `out 1`
-calls: [nodePartsOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
+calls: [nodePartsOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
 called by: none
 
-chapterNodes:22
+chapterNodes:23
 **entry** · `in 0` · `out 1`
-calls: [nodeOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
+calls: [nodeOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
 called by: none
 
-citeFindings:82
+citeFindings:83
 **entry** · `in 0` · `out 1`
-calls: [labelOf](28-Anatomy.Build-tree#file-build-core-validators-evidence-validator-ts)
+calls: [labelOf](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-evidence-validator-ts)
 called by: none
 
-groundingOf:30
+groundingOf:31
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-teaching:35
+teaching:36
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-declared:36
+declared:37
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-grounded:39
+grounded:40
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-absent:40
+absent:41
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-unassessed:45
+unassessed:46
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-findings:46
+findings:47
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-tree:76
+tree:77
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-message:88
+message:89
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ subject }:92
+{ subject }:93
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 414 steps
+the file's walk 420 steps
 
 ### Syntax kinds
 
-identifier 171
+identifier 172
 
-property_identifier 57
+property_identifier 58
 
-member_expression 51
+member_expression 52
 
-arguments 45
+arguments 46
 
-call_expression 42
+call_expression 43
 
-required_parameter 27
+required_parameter 28
 
-formal_parameters 22
+formal_parameters 23
 
-import_specifier 21
+import_specifier 22
 
 ### Once only
 
@@ -11124,13 +11145,13 @@ type_arguments 1
 
 template_string 1
 
-subscript_expression 1
-
 function_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5a886bf354f9896d5817d566cc7fb1ac2c90ea7b6ff4d9e308a3f90729f64936.generated.txt)
+object_pattern 1
 
-[root](#folder-build) [core](#folder-build-core) [validators](#folder-build-core-validators)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.72502ffa9bba7e9c3472df3d26245d645882c3588e017af45a73dc30c2341982.generated.txt)
+
+[root](#folder-content) [core](#folder-content-core) [validators](#folder-content-core-validators)
 
 ## leak.validator.ts
 
@@ -11166,13 +11187,13 @@ Findings no anomalies
 
 validatePayload:40
 **relay** · `in 1` · `out 1`
-calls: [leaksIn](28-Anatomy.Build-tree#file-build-core-matchers-leak-matcher-ts)
-called by: [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts)
+calls: [leaksIn](30-Anatomy.Bane's-Lab-Content#file-content-core-matchers-leak-matcher-ts)
+called by: [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts)
 
 validatePublished:18
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [validate](28-Anatomy.Build-tree#file-build-runtime-entrypoints-leak-entrypoint-ts)
+called by: [validate](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-leak-entrypoint-ts)
 
 NEWLINE:12
 **isolated** · `in 0` · `out 0`
@@ -11260,7 +11281,7 @@ if_statement 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9e49433a2dfae77b7f2efb62d239b7ee8f951af3cb325cd21f8fb380f7f737ae.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [validators](#folder-build-core-validators)
+[root](#folder-content) [core](#folder-content-core) [validators](#folder-content-core-validators)
 
 ## link.validator.ts
 
@@ -11371,7 +11392,7 @@ string_fragment 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.673798623c9fd131e469b3402049f4deb250eb263f2330f103f7666f7056117d.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [validators](#folder-build-core-validators)
+[root](#folder-content) [core](#folder-content-core) [validators](#folder-content-core-validators)
 
 ## panel.validator.ts
 
@@ -11409,32 +11430,32 @@ Findings no anomalies
 
 tagFindings:24
 **relay** · `in 1` · `out 1`
-calls: [wordCount](28-Anatomy.Build-tree#file-build-core-validators-panel-validator-ts)
-called by: [validatePanels](28-Anatomy.Build-tree#file-build-core-validators-panel-validator-ts)
+calls: [wordCount](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-panel-validator-ts)
+called by: [validatePanels](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-panel-validator-ts)
 
 unknownCites:71
 **relay** · `in 1` · `out 1`
-calls: [citesIn](28-Anatomy.Build-tree#file-build-core-validators-panel-validator-ts)
-called by: [validatePanels](28-Anatomy.Build-tree#file-build-core-validators-panel-validator-ts)
+calls: [citesIn](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-panel-validator-ts)
+called by: [validatePanels](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-panel-validator-ts)
 
 wordCount:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [tagFindings](28-Anatomy.Build-tree#file-build-core-validators-panel-validator-ts)
+called by: [tagFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-panel-validator-ts)
 
 duplicateTags:41
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [validatePanels](28-Anatomy.Build-tree#file-build-core-validators-panel-validator-ts)
+called by: [validatePanels](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-panel-validator-ts)
 
 citesIn:55
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unknownCites](28-Anatomy.Build-tree#file-build-core-validators-panel-validator-ts)
+called by: [unknownCites](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-panel-validator-ts)
 
 validatePanels:76
 **entry** · `in 0` · `out 3`
-calls: [duplicateTags](28-Anatomy.Build-tree#file-build-core-validators-panel-validator-ts), [tagFindings](28-Anatomy.Build-tree#file-build-core-validators-panel-validator-ts), [unknownCites](28-Anatomy.Build-tree#file-build-core-validators-panel-validator-ts)
+calls: [duplicateTags](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-panel-validator-ts), [tagFindings](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-panel-validator-ts), [unknownCites](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-panel-validator-ts)
 called by: none
 
 messages:28
@@ -11513,7 +11534,7 @@ assignment_expression 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1e1ab5a646d3f6e2768cbf8aa61806d0ba7b2788cbc8f85c4a540a9ca4eccb1b.generated.txt)
 
-[root](#folder-build) [core](#folder-build-core) [validators](#folder-build-core-validators)
+[root](#folder-content) [core](#folder-content-core) [validators](#folder-content-core-validators)
 
 ## writing.validator.ts
 
@@ -11550,11 +11571,11 @@ Findings no anomalies
 signoffKey:6
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unsignedSections](28-Anatomy.Build-tree#file-build-core-validators-writing-validator-ts)
+called by: [unsignedSections](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-writing-validator-ts)
 
 unsignedSections:10
 **entry** · `in 0` · `out 1`
-calls: [signoffKey](28-Anatomy.Build-tree#file-build-core-validators-writing-validator-ts)
+calls: [signoffKey](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-writing-validator-ts)
 called by: none
 
 signed:16
@@ -11611,7 +11632,7 @@ ternary_expression 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fa94fe5a9e573c005604e352041138128a6e364f8dec76d6c83e7ac61b36d3fa.generated.txt)
 
-[root](#folder-build)
+[root](#folder-content)
 
 ## runtime
 
@@ -11647,11 +11668,11 @@ the folder's walk 1914 steps
 
 ### Folders
 
-[entrypoints](#folder-build-runtime-entrypoints)
+[entrypoints](#folder-content-runtime-entrypoints)
 
 A **concern** on the **runtime** layer holding **10** files, **482** lines of code, **80** definitions and **24** call edges.
 
-[root](#folder-build) [runtime](#folder-build-runtime)
+[root](#folder-content) [runtime](#folder-content-runtime)
 
 ## entrypoints
 
@@ -11685,7 +11706,7 @@ Findings no anomalies
 
 ### Files
 
-[chapter.entrypoint.ts](#file-build-runtime-entrypoints-chapter-entrypoint-ts)
+[chapter.entrypoint.ts](#file-content-runtime-entrypoints-chapter-entrypoint-ts)
 
 - Subject: chapter
 - Concern: entrypoint
@@ -11694,7 +11715,7 @@ Findings no anomalies
 - 4 definitions
 - 0 call edges
 
-[coordination.entrypoint.ts](#file-build-runtime-entrypoints-coordination-entrypoint-ts)
+[coordination.entrypoint.ts](#file-content-runtime-entrypoints-coordination-entrypoint-ts)
 
 - Subject: coordination
 - Concern: entrypoint
@@ -11703,7 +11724,7 @@ Findings no anomalies
 - 6 definitions
 - 1 call edges
 
-[coverage.entrypoint.ts](#file-build-runtime-entrypoints-coverage-entrypoint-ts)
+[coverage.entrypoint.ts](#file-content-runtime-entrypoints-coverage-entrypoint-ts)
 
 - Subject: coverage
 - Concern: entrypoint
@@ -11712,7 +11733,7 @@ Findings no anomalies
 - 16 definitions
 - 1 call edges
 
-[inventory.entrypoint.ts](#file-build-runtime-entrypoints-inventory-entrypoint-ts)
+[inventory.entrypoint.ts](#file-content-runtime-entrypoints-inventory-entrypoint-ts)
 
 - Subject: inventory
 - Concern: entrypoint
@@ -11721,7 +11742,7 @@ Findings no anomalies
 - 7 definitions
 - 0 call edges
 
-[leak.entrypoint.ts](#file-build-runtime-entrypoints-leak-entrypoint-ts)
+[leak.entrypoint.ts](#file-content-runtime-entrypoints-leak-entrypoint-ts)
 
 - Subject: leak
 - Concern: entrypoint
@@ -11730,7 +11751,7 @@ Findings no anomalies
 - 13 definitions
 - 14 call edges
 
-[link.entrypoint.ts](#file-build-runtime-entrypoints-link-entrypoint-ts)
+[link.entrypoint.ts](#file-content-runtime-entrypoints-link-entrypoint-ts)
 
 - Subject: link
 - Concern: entrypoint
@@ -11739,7 +11760,7 @@ Findings no anomalies
 - 11 definitions
 - 8 call edges
 
-[seed.entrypoint.ts](#file-build-runtime-entrypoints-seed-entrypoint-ts)
+[seed.entrypoint.ts](#file-content-runtime-entrypoints-seed-entrypoint-ts)
 
 - Subject: seed
 - Concern: entrypoint
@@ -11748,7 +11769,7 @@ Findings no anomalies
 - 7 definitions
 - 0 call edges
 
-[template.entrypoint.ts](#file-build-runtime-entrypoints-template-entrypoint-ts)
+[template.entrypoint.ts](#file-content-runtime-entrypoints-template-entrypoint-ts)
 
 - Subject: template
 - Concern: entrypoint
@@ -11757,7 +11778,7 @@ Findings no anomalies
 - 8 definitions
 - 0 call edges
 
-[tone.entrypoint.ts](#file-build-runtime-entrypoints-tone-entrypoint-ts)
+[tone.entrypoint.ts](#file-content-runtime-entrypoints-tone-entrypoint-ts)
 
 - Subject: tone
 - Concern: entrypoint
@@ -11766,7 +11787,7 @@ Findings no anomalies
 - 4 definitions
 - 0 call edges
 
-[writing.entrypoint.ts](#file-build-runtime-entrypoints-writing-entrypoint-ts)
+[writing.entrypoint.ts](#file-content-runtime-entrypoints-writing-entrypoint-ts)
 
 - Subject: writing
 - Concern: entrypoint
@@ -11775,7 +11796,7 @@ Findings no anomalies
 - 4 definitions
 - 0 call edges
 
-[root](#folder-build) [runtime](#folder-build-runtime) [entrypoints](#folder-build-runtime-entrypoints)
+[root](#folder-content) [runtime](#folder-content-runtime) [entrypoints](#folder-content-runtime-entrypoints)
 
 ## chapter.entrypoint.ts
 
@@ -11857,7 +11878,7 @@ unary_expression 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b8364b6a2f1650e37abb8c6131becbad29c0a92fdb9d617d64f8b5c20e609435.generated.txt)
 
-[root](#folder-build) [runtime](#folder-build-runtime) [entrypoints](#folder-build-runtime-entrypoints)
+[root](#folder-content) [runtime](#folder-content-runtime) [entrypoints](#folder-content-runtime-entrypoints)
 
 ## coordination.entrypoint.ts
 
@@ -11894,11 +11915,11 @@ Findings no anomalies
 readAt:37
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [read](28-Anatomy.Build-tree#file-build-runtime-entrypoints-coordination-entrypoint-ts)
+called by: [read](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-coordination-entrypoint-ts)
 
 read:41
 **entry** · `in 0` · `out 1`
-calls: [readAt](28-Anatomy.Build-tree#file-build-runtime-entrypoints-coordination-entrypoint-ts)
+calls: [readAt](30-Anatomy.Bane's-Lab-Content#file-content-runtime-entrypoints-coordination-entrypoint-ts)
 called by: none
 
 root:32
@@ -11957,7 +11978,7 @@ arrow_function 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c7163507c68bab819bf9e2ebd23488ea2391271414b3d78b656c8942239f7717.generated.txt)
 
-[root](#folder-build) [runtime](#folder-build-runtime) [entrypoints](#folder-build-runtime-entrypoints)
+[root](#folder-content) [runtime](#folder-content-runtime) [entrypoints](#folder-content-runtime-entrypoints)
 
 ## coverage.entrypoint.ts
 
@@ -11991,7 +12012,7 @@ Findings no anomalies
 
 asFinding:60
 **entry** · `in 0` · `out 1`
-calls: [nodeOf](28-Anatomy.Build-tree#file-build-core-converters-section-converter-ts)
+calls: [nodeOf](30-Anatomy.Bane's-Lab-Content#file-content-core-converters-section-converter-ts)
 called by: none
 
 inventory:46
@@ -12105,7 +12126,7 @@ continue_statement 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.857029a40e617d01a82ccaf855dbf395ab2340f54741c8e171f2374d06bdabe6.generated.txt)
 
-[root](#folder-build) [runtime](#folder-build-runtime) [entrypoints](#folder-build-runtime-entrypoints)
+[root](#folder-content) [runtime](#folder-content-runtime) [entrypoints](#folder-content-runtime-entrypoints)
 
 ## inventory.entrypoint.ts
 
@@ -12206,7 +12227,7 @@ statement_block 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.929a553ef51c39a9dde7982bc6f27785d175ed0b2272c25078aa7ae87b9fed8d.generated.txt)
 
-[root](#folder-build) [runtime](#folder-build-runtime) [entrypoints](#folder-build-runtime-entrypoints)
+[root](#folder-content) [runtime](#folder-content-runtime) [entrypoints](#folder-content-runtime-entrypoints)
 
 ## leak.entrypoint.ts
 
@@ -12240,12 +12261,12 @@ Findings no anomalies
 
 validate:54
 **entry** · `in 0` · `out 8`
-calls: [leakTarget](28-Anatomy.Build-tree#file-build-core-loaders-leak-loader-ts), [publishedPaths](28-Anatomy.Build-tree#file-build-core-loaders-leak-output-loader-ts), [readPublished](28-Anatomy.Build-tree#file-build-core-loaders-leak-output-loader-ts), [conclude](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [refuse](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [say](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [validatePayload](28-Anatomy.Build-tree#file-build-core-validators-leak-validator-ts), [validatePublished](28-Anatomy.Build-tree#file-build-core-validators-leak-validator-ts)
+calls: [leakTarget](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-loader-ts), [publishedPaths](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-output-loader-ts), [readPublished](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-leak-output-loader-ts), [conclude](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [refuse](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [say](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [validatePayload](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-leak-validator-ts), [validatePublished](30-Anatomy.Bane's-Lab-Content#file-content-core-validators-leak-validator-ts)
 called by: none
 
 derive:37
 **entry** · `in 0` · `out 6`
-calls: [inventoryTarget](28-Anatomy.Build-tree#file-build-core-loaders-inventory-loader-ts), [seedsTarget](28-Anatomy.Build-tree#file-build-core-loaders-seed-loader-ts), [persistJson](28-Anatomy.Build-tree#file-build-core-persistence-report-persistence-ts), [refuse](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [refuse](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [say](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts)
+calls: [inventoryTarget](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-inventory-loader-ts), [seedsTarget](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-seed-loader-ts), [persistJson](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-report-persistence-ts), [refuse](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [refuse](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [say](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts)
 called by: none
 
 argv:31
@@ -12339,7 +12360,7 @@ ternary_expression 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fac19dca23e6180f0ab9c89e6bb9160675e4a2ed3b69d32c3ebe8a40b9576aef.generated.txt)
 
-[root](#folder-build) [runtime](#folder-build-runtime) [entrypoints](#folder-build-runtime-entrypoints)
+[root](#folder-content) [runtime](#folder-content-runtime) [entrypoints](#folder-content-runtime-entrypoints)
 
 ## link.entrypoint.ts
 
@@ -12373,17 +12394,17 @@ Findings no anomalies
 
 validate:45
 **entry** · `in 0` · `out 4`
-calls: [linkTarget](28-Anatomy.Build-tree#file-build-core-loaders-link-loader-ts), [conclude](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [refuse](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts), [say](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts)
+calls: [linkTarget](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-link-loader-ts), [conclude](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [refuse](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts), [say](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts)
 called by: none
 
 derive:37
 **entry** · `in 0` · `out 3`
-calls: [linkSetOf](28-Anatomy.Build-tree#file-build-core-loaders-link-loader-ts), [persistJson](28-Anatomy.Build-tree#file-build-core-persistence-report-persistence-ts), [say](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts)
+calls: [linkSetOf](30-Anatomy.Bane's-Lab-Content#file-content-core-loaders-link-loader-ts), [persistJson](30-Anatomy.Bane's-Lab-Content#file-content-core-persistence-report-persistence-ts), [say](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts)
 called by: none
 
 builtSections:28
 **entry** · `in 0` · `out 1`
-calls: [refuse](28-Anatomy.Build-tree#file-build-core-reporters-derivation-reporter-ts)
+calls: [refuse](30-Anatomy.Bane's-Lab-Content#file-content-core-reporters-derivation-reporter-ts)
 called by: none
 
 argv:22
@@ -12463,7 +12484,7 @@ array_pattern 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1672c22b86e31f9265217b351bff3e3d7f9fdb8c51d31c4693c6ee0f62737c02.generated.txt)
 
-[root](#folder-build) [runtime](#folder-build-runtime) [entrypoints](#folder-build-runtime-entrypoints)
+[root](#folder-content) [runtime](#folder-content-runtime) [entrypoints](#folder-content-runtime-entrypoints)
 
 ## seed.entrypoint.ts
 
@@ -12562,7 +12583,7 @@ await_expression 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.71b4f26d0d21deb73449ac2b2df34c722bec9e3230b487dbd8464967d46dc154.generated.txt)
 
-[root](#folder-build) [runtime](#folder-build-runtime) [entrypoints](#folder-build-runtime-entrypoints)
+[root](#folder-content) [runtime](#folder-content-runtime) [entrypoints](#folder-content-runtime-entrypoints)
 
 ## template.entrypoint.ts
 
@@ -12668,7 +12689,7 @@ binary_expression 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b90e61f14787efd556af8e123975fa283c8dff55c233a7d800604b5212d8bd91.generated.txt)
 
-[root](#folder-build) [runtime](#folder-build-runtime) [entrypoints](#folder-build-runtime-entrypoints)
+[root](#folder-content) [runtime](#folder-content-runtime) [entrypoints](#folder-content-runtime-entrypoints)
 
 ## tone.entrypoint.ts
 
@@ -12754,7 +12775,7 @@ formal_parameters 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.26d74d7f1f4bfae998b22591b16c4f48e645bc66e219c3a33d4b607d19f5e761.generated.txt)
 
-[root](#folder-build) [runtime](#folder-build-runtime) [entrypoints](#folder-build-runtime-entrypoints)
+[root](#folder-content) [runtime](#folder-content-runtime) [entrypoints](#folder-content-runtime-entrypoints)
 
 ## writing.entrypoint.ts
 
@@ -12834,21 +12855,21 @@ shorthand_property_identifier_pattern 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.21bfb7d60826db97d53e6779dffb1a33cb3e88a2bf1b325a62710b85223dab17.generated.txt)
 
-[root](#folder-build)
+[root](#folder-content)
 
 ## types
 
-A **container** holding **10** files, **284** lines of code, **59** definitions and **0** call edges.
+A **container** holding **10** files, **285** lines of code, **59** definitions and **0** call edges.
 
 ### Stats
 
 Files 10
 
-Lines of code 284
+Lines of code 285
 
 Blank lines 52
 
-Bytes 8378
+Bytes 8413
 
 Definitions 59
 
@@ -12862,11 +12883,11 @@ isolated flow 59
 
 Findings no anomalies
 
-the folder's walk 353 steps
+the folder's walk 357 steps
 
 ### Files
 
-[chapter.types.ts](#file-build-types-chapter-types-ts)
+[chapter.types.ts](#file-content-types-chapter-types-ts)
 
 - Subject: chapter
 - Concern: types
@@ -12875,7 +12896,7 @@ the folder's walk 353 steps
 - 13 definitions
 - 0 call edges
 
-[coverage.types.ts](#file-build-types-coverage-types-ts)
+[coverage.types.ts](#file-content-types-coverage-types-ts)
 
 - Subject: coverage
 - Concern: types
@@ -12884,7 +12905,7 @@ the folder's walk 353 steps
 - 3 definitions
 - 0 call edges
 
-[derivation.types.ts](#file-build-types-derivation-types-ts)
+[derivation.types.ts](#file-content-types-derivation-types-ts)
 
 - Subject: derivation
 - Concern: types
@@ -12893,7 +12914,7 @@ the folder's walk 353 steps
 - 1 definitions
 - 0 call edges
 
-[inventory.types.ts](#file-build-types-inventory-types-ts)
+[inventory.types.ts](#file-content-types-inventory-types-ts)
 
 - Subject: inventory
 - Concern: types
@@ -12902,7 +12923,7 @@ the folder's walk 353 steps
 - 5 definitions
 - 0 call edges
 
-[leak.types.ts](#file-build-types-leak-types-ts)
+[leak.types.ts](#file-content-types-leak-types-ts)
 
 - Subject: leak
 - Concern: types
@@ -12911,16 +12932,16 @@ the folder's walk 353 steps
 - 9 definitions
 - 0 call edges
 
-[lesson.types.ts](#file-build-types-lesson-types-ts)
+[lesson.types.ts](#file-content-types-lesson-types-ts)
 
 - Subject: lesson
 - Concern: types
 - Layer: infrastructure
-- 48 lines of code
+- 49 lines of code
 - 10 definitions
 - 0 call edges
 
-[panel.types.ts](#file-build-types-panel-types-ts)
+[panel.types.ts](#file-content-types-panel-types-ts)
 
 - Subject: panel
 - Concern: types
@@ -12929,7 +12950,7 @@ the folder's walk 353 steps
 - 2 definitions
 - 0 call edges
 
-[readme.types.ts](#file-build-types-readme-types-ts)
+[readme.types.ts](#file-content-types-readme-types-ts)
 
 - Subject: readme
 - Concern: types
@@ -12938,7 +12959,7 @@ the folder's walk 353 steps
 - 8 definitions
 - 0 call edges
 
-[tone.types.ts](#file-build-types-tone-types-ts)
+[tone.types.ts](#file-content-types-tone-types-ts)
 
 - Subject: tone
 - Concern: types
@@ -12947,7 +12968,7 @@ the folder's walk 353 steps
 - 3 definitions
 - 0 call edges
 
-[writing.types.ts](#file-build-types-writing-types-ts)
+[writing.types.ts](#file-content-types-writing-types-ts)
 
 - Subject: writing
 - Concern: types
@@ -12956,7 +12977,7 @@ the folder's walk 353 steps
 - 5 definitions
 - 0 call edges
 
-[root](#folder-build) [types](#folder-build-types)
+[root](#folder-content) [types](#folder-content-types)
 
 ## chapter.types.ts
 
@@ -13087,7 +13108,7 @@ true 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.804c448a2d4f2d88af47def7f8d5bc1179e6af3609900a09501d0102cb7315b0.generated.txt)
 
-[root](#folder-build) [types](#folder-build-types)
+[root](#folder-content) [types](#folder-content-types)
 
 ## coverage.types.ts
 
@@ -13158,7 +13179,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2ff1ada9dee7c2862fc0d4cfcf7103b129fe023c078d035e889aa4a0e1a404d0.generated.txt)
 
-[root](#folder-build) [types](#folder-build-types)
+[root](#folder-content) [types](#folder-content-types)
 
 ## derivation.types.ts
 
@@ -13227,7 +13248,7 @@ interface_body 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dcb23a4f152b9163c354df1cbe0ae0e20d711e8e26db42e281d05151e7774808.generated.txt)
 
-[root](#folder-build) [types](#folder-build-types)
+[root](#folder-content) [types](#folder-content-types)
 
 ## inventory.types.ts
 
@@ -13310,7 +13331,7 @@ type_alias_declaration 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1308f14a5e55037f46980bff1e08ab67d8181afb54c4d746381736a4ffdc29cb.generated.txt)
 
-[root](#folder-build) [types](#folder-build-types)
+[root](#folder-content) [types](#folder-content-types)
 
 ## leak.types.ts
 
@@ -13413,7 +13434,7 @@ type_alias_declaration 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.aa3f92148f6f1b69b80018e8f4f05049f0cd853b9abd47faabea44dad1ba06b9.generated.txt)
 
-[root](#folder-build) [types](#folder-build-types)
+[root](#folder-content) [types](#folder-content-types)
 
 ## lesson.types.ts
 
@@ -13425,11 +13446,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 48
+Lines of code 49
 
 Blank lines 10
 
-Bytes 1537
+Bytes 1573
 
 Definitions 10
 
@@ -13458,56 +13479,56 @@ Faces:7
 calls: none
 called by: none
 
-SeedLevel:12
+SeedLevel:13
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-LessonSeed:15
+LessonSeed:16
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-IncompleteSeed:30
+IncompleteSeed:31
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SeedReport:35
+SeedReport:36
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-InvariantStatement:40
+InvariantStatement:41
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-SlotWords:48
+SlotWords:49
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ProfilePrinciple:55
+ProfilePrinciple:56
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 59 steps
+the file's walk 63 steps
 
 ### Syntax kinds
 
-property_signature 29
+property_signature 30
 
-property_identifier 29
+property_identifier 30
 
-type_annotation 29
+type_annotation 30
 
 predefined_type 22
 
-literal_type 17
+type_identifier 17
 
-type_identifier 16
+literal_type 17
 
 string 14
 
@@ -13523,9 +13544,9 @@ import_clause 1
 
 named_imports 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2a5c07af16caa8c5e6a70a58cf215f95a44bbecefa8348cbb1e5e6ef81398c55.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2da73c9d9472b83ef58ceb84c12a6bbb484db1ff7479106352ca047ee1c5d074.generated.txt)
 
-[root](#folder-build) [types](#folder-build-types)
+[root](#folder-content) [types](#folder-content-types)
 
 ## panel.types.ts
 
@@ -13601,7 +13622,7 @@ array_type 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2ddd5a31edba50618b44da0f2245f21ca3996113489da30988919df523814a88.generated.txt)
 
-[root](#folder-build) [types](#folder-build-types)
+[root](#folder-content) [types](#folder-content-types)
 
 ## readme.types.ts
 
@@ -13697,7 +13718,7 @@ program 1
 
 The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.422db9e4563f3ec5d271f3414580fa452b72a67ff684accd12249115dfdbbc6b.generated.txt)
 
-[root](#folder-build) [types](#folder-build-types)
+[root](#folder-content) [types](#folder-content-types)
 
 ## tone.types.ts
 
@@ -13713,7 +13734,7 @@ Lines of code 24
 
 Blank lines 2
 
-Bytes 737
+Bytes 736
 
 Definitions 3
 
@@ -13766,9 +13787,9 @@ interface_body 3
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.68648d8dbcd46ff7bed4e0616573c342c5965e850b9c5feb9bc97fc159858e58.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8c8c2c739c350ccad944e5486d745fb0a9d540ec0f7b0e8fc97657928d3fd9eb.generated.txt)
 
-[root](#folder-build) [types](#folder-build-types)
+[root](#folder-content) [types](#folder-content-types)
 
 ## writing.types.ts
 
@@ -13853,4 +13874,4 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ---
 
-[Reading](27-Anatomy.Reading) · [Coordination tree](29-Anatomy.Coordination-tree)
+[Bane's Lab Build Scripts](29-Anatomy.Bane's-Lab-Build-Scripts) · [Coordination Surface](31-Anatomy.Coordination-Surface)

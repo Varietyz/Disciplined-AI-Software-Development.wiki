@@ -1,6 +1,6 @@
 # FAQ — Bane's Lab
 
-> I answer the questions I am asked most often about the methodology, including where it came from, how I practise it and where it stops being useful.
+> I answer the questions I am asked most often about the methodology, including where it came from, how I practice it and where it stops being useful.
 
 Canonical: https://banes-lab.com/faq
 
@@ -25,7 +25,7 @@ Trial and error, a lot of it. A model drifts under any constraint, but it drifts
 
 ### When did you start using LLMs for programming?
 
-August 2024. I had made a theme pack for RuneLite and one plugin overlay did not match my layout. I opened my first GitHub account to file an issue asking for a customisation option, and the answer was that it was not a priority and I should build it myself. So I did, with ChatGPT guiding me through forking the client and writing a plugin. That plugin is where the interest in the principles under software started, rather than in any particular syntax. I read development the way I read a book: the syntax is the cover, the logic is the content. Instead of learning syntax structures I learned how software interacts, how logic flows and what kinds of algorithms exist, and found that all of it reduces to the same thing, sequences of questions and answers.
+August 2024. I had made a theme pack for RuneLite and one plugin overlay did not match my layout. I opened my first GitHub account to file an issue asking for a customization option, and the answer was that it was not a priority and I should build it myself. So I did, with ChatGPT guiding me through forking the client and writing a plugin. That plugin is where the interest in the principles under software started, rather than in any particular syntax. I read development the way I read a book: the syntax is the cover, the logic is the content. Instead of learning syntax structures I learned how software interacts, how logic flows and what kinds of algorithms exist, and found that all of it reduces to the same thing, sequences of questions and answers.
 
 ### How has your approach evolved over time?
 
@@ -81,4 +81,4 @@ Have an open question you would like to ask? Send it to [jay@banes-lab.com](mail
 
 ---
 
-[Governance tree](31-Anatomy.Governance-tree)
+[Configs](50-Anatomy.Configs)

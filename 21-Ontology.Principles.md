@@ -10,7 +10,7 @@ The ontology is a queryable canon of software architecture. It holds every princ
 
 # Principles
 
-477 of 477 shown
+476 of 476 shown
 
 ## Sections
 
@@ -55,84 +55,84 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_big_ball_of_mud["Big Ball of Mud"]
-n_god_object["God Object"]
-n_concrete_coupling["Concrete Coupling"]
-n_schema_drift["Schema Drift"]
-n_implicit_contract["Implicit Contract"]
-n_hardcoded_configuration["Hardcoded Configuration"]
-n_shared_mutable_state["Shared Mutable State"]
-n_boundary_leakage["Boundary Leakage"]
-n_manual_only_governance["Manual-Only Governance"]
-n_opaque_runtime_behavior["Opaque Runtime Behavior"]
-n_unowned_risk["Unowned Risk"]
-n_unobservable_failure["Unobservable Failure"]
-n_unversioned_breaking_change["Unversioned Breaking Change"]
-n_distributed_monolith["Distributed Monolith"]
-n_shotgun_surgery["Shotgun Surgery"]
-n_divergent_change["Divergent Change"]
-n_feature_envy["Feature Envy"]
-n_inappropriate_intimacy["Inappropriate Intimacy"]
-n_message_chain["Message Chain"]
-n_middle_man["Middle Man"]
-n_data_clumps["Data Clumps"]
-n_primitive_obsession["Primitive Obsession"]
-n_stringly_typed_programming["Stringly Typed Programming"]
-n_boolean_trap["Boolean Trap"]
-n_long_parameter_list["Long Parameter List"]
-n_magic_value["Magic Value"]
-n_speculative_generality["Speculative Generality"]
-n_premature_abstraction["Premature Abstraction"]
-n_over_abstraction["Over-Abstraction"]
-n_golden_hammer["Golden Hammer"]
-n_pattern_cargo_cult["Pattern Cargo Cult"]
-n_lava_flow["Lava Flow"]
-n_zombie_code["Zombie Code"]
-n_temporal_coupling["Temporal Coupling"]
-n_hidden_side_effect["Hidden Side Effect"]
-n_action_at_a_distance["Action at a Distance"]
-n_ambient_context["Ambient Context"]
-n_inconsistent_error_model["Inconsistent Error Model"]
-n_exception_control_flow["Exception Control Flow"]
-n_null_semantics_drift["Null Semantics Drift"]
-n_anemic_domain_model["Anemic Domain Model"]
-n_transaction_script_sprawl["Transaction Script Sprawl"]
-n_fat_controller["Fat Controller"]
-n_repository_dump["Repository Dump"]
-n_utility_dump["Utility Dump"]
-n_framework_leakage["Framework Leakage"]
-n_vendor_lock_in_leakage["Vendor Lock-In Leakage"]
-n_circular_dependency["Circular Dependency"]
-n_cyclic_deployment_dependency["Cyclic Deployment Dependency"]
-n_synchronous_chain_trap["Synchronous Chain Trap"]
-n_chatty_interface["Chatty Interface"]
-n_n_plus_one_query["N Plus One Query"]
-n_cache_poisoning_by_design["Cache Poisoning by Design"]
-n_retry_storm["Retry Storm"]
-n_timeout_omission["Timeout Omission"]
-n_missing_backpressure["Missing Backpressure"]
-n_silent_data_corruption["Silent Data Corruption"]
-n_lost_update["Lost Update"]
-n_dual_write["Dual Write"]
-n_read_your_writes_violation["Read-Your-Writes Violation"]
-n_security_theater["Security Theater"]
-n_authorization_scattering["Authorization Scattering"]
-n_secret_sprawl["Secret Sprawl"]
-n_personal_data_oversharing["Personal Data Oversharing"]
-n_observability_noise["Observability Noise"]
-n_log_as_control_flow["Log-as-Control-Flow"]
-n_manual_runbook_dependency["Manual Runbook Dependency"]
-n_big_bang_release["Big-Bang Release"]
-n_irreversible_migration["Irreversible Migration"]
-n_big_upfront_frozen_architecture["Big-Upfront Frozen Architecture"]
-n_architecture_astronaut["Architecture Astronaut"]
-n_feature_only_design["Feature-Only Design"]
-n_test_pyramid_inversion["Test Pyramid Inversion"]
-n_mock_mirage["Mock Mirage"]
-n_flaky_test_normalization["Flaky Test Normalization"]
-n_prompt_sprawl["Prompt Sprawl"]
-n_ungrounded_content["Ungrounded Content"]
-n_model_version_ambiguity["Model Version Ambiguity"]
+    n_big_ball_of_mud["Big Ball of Mud"]
+    n_god_object["God Object"]
+    n_concrete_coupling["Concrete Coupling"]
+    n_schema_drift["Schema Drift"]
+    n_implicit_contract["Implicit Contract"]
+    n_hardcoded_configuration["Hardcoded Configuration"]
+    n_shared_mutable_state["Shared Mutable State"]
+    n_boundary_leakage["Boundary Leakage"]
+    n_manual_only_governance["Manual-Only Governance"]
+    n_opaque_runtime_behavior["Opaque Runtime Behavior"]
+    n_unowned_risk["Unowned Risk"]
+    n_unobservable_failure["Unobservable Failure"]
+    n_unversioned_breaking_change["Unversioned Breaking Change"]
+    n_distributed_monolith["Distributed Monolith"]
+    n_shotgun_surgery["Shotgun Surgery"]
+    n_divergent_change["Divergent Change"]
+    n_feature_envy["Feature Envy"]
+    n_inappropriate_intimacy["Inappropriate Intimacy"]
+    n_message_chain["Message Chain"]
+    n_middle_man["Middle Man"]
+    n_data_clumps["Data Clumps"]
+    n_primitive_obsession["Primitive Obsession"]
+    n_stringly_typed_programming["Stringly Typed Programming"]
+    n_boolean_trap["Boolean Trap"]
+    n_long_parameter_list["Long Parameter List"]
+    n_magic_value["Magic Value"]
+    n_speculative_generality["Speculative Generality"]
+    n_premature_abstraction["Premature Abstraction"]
+    n_over_abstraction["Over-Abstraction"]
+    n_golden_hammer["Golden Hammer"]
+    n_pattern_cargo_cult["Pattern Cargo Cult"]
+    n_lava_flow["Lava Flow"]
+    n_zombie_code["Zombie Code"]
+    n_temporal_coupling["Temporal Coupling"]
+    n_hidden_side_effect["Hidden Side Effect"]
+    n_action_at_a_distance["Action at a Distance"]
+    n_ambient_context["Ambient Context"]
+    n_inconsistent_error_model["Inconsistent Error Model"]
+    n_exception_control_flow["Exception Control Flow"]
+    n_null_semantics_drift["Null Semantics Drift"]
+    n_anemic_domain_model["Anemic Domain Model"]
+    n_transaction_script_sprawl["Transaction Script Sprawl"]
+    n_fat_controller["Fat Controller"]
+    n_repository_dump["Repository Dump"]
+    n_utility_dump["Utility Dump"]
+    n_framework_leakage["Framework Leakage"]
+    n_vendor_lock_in_leakage["Vendor Lock-In Leakage"]
+    n_circular_dependency["Circular Dependency"]
+    n_cyclic_deployment_dependency["Cyclic Deployment Dependency"]
+    n_synchronous_chain_trap["Synchronous Chain Trap"]
+    n_chatty_interface["Chatty Interface"]
+    n_n_plus_one_query["N Plus One Query"]
+    n_cache_poisoning_by_design["Cache Poisoning by Design"]
+    n_retry_storm["Retry Storm"]
+    n_timeout_omission["Timeout Omission"]
+    n_missing_backpressure["Missing Backpressure"]
+    n_silent_data_corruption["Silent Data Corruption"]
+    n_lost_update["Lost Update"]
+    n_dual_write["Dual Write"]
+    n_read_your_writes_violation["Read-Your-Writes Violation"]
+    n_security_theater["Security Theater"]
+    n_authorization_scattering["Authorization Scattering"]
+    n_secret_sprawl["Secret Sprawl"]
+    n_personal_data_oversharing["Personal Data Oversharing"]
+    n_observability_noise["Observability Noise"]
+    n_log_as_control_flow["Log-as-Control-Flow"]
+    n_manual_runbook_dependency["Manual Runbook Dependency"]
+    n_big_bang_release["Big-Bang Release"]
+    n_irreversible_migration["Irreversible Migration"]
+    n_big_upfront_frozen_architecture["Big-Upfront Frozen Architecture"]
+    n_architecture_astronaut["Architecture Astronaut"]
+    n_feature_only_design["Feature-Only Design"]
+    n_test_pyramid_inversion["Test Pyramid Inversion"]
+    n_mock_mirage["Mock Mirage"]
+    n_flaky_test_normalization["Flaky Test Normalization"]
+    n_prompt_sprawl["Prompt Sprawl"]
+    n_ungrounded_content["Ungrounded Content"]
+    n_model_version_ambiguity["Model Version Ambiguity"]
 ```
 
 ### Big Ball of Mud
@@ -164,12 +164,12 @@ Conflicts with
 none
 
 Referenced by
-[Modularity](21-Ontology.Principles#architecture-modularity), [Component-Based Architecture](21-Ontology.Principles#architecture-component-based-architecture)
+[Modularity](21-Ontology.Principles#architecture-modularity), [Component-Based Architecture](21-Ontology.Principles#architecture-component-based-architecture), [Monolith Architecture](21-Ontology.Principles#architecture-monolith-architecture)
 
 Contracts
 [<Architecture Anti-Pattern>](23-Ontology.Algorithms#algorithms-architecture-anti-pattern)
 
-Violated by
+Formed by
 Allow boundaries to remain implicit, permit unrestricted dependencies, mix concerns freely, share mutable state broadly, and accumulate changes without architectural segmentation.
 
 Detected by
@@ -179,7 +179,7 @@ Measured by
 dependency-cycle count, graph density, share of modules without an owner
 
 Refactored by
-define_boundaries, split_modules, enforce_dependency_rules, assign_ownership, add_fitness_functions
+[Define Module Boundaries](22-Ontology.Lexicon#lexicon-define-module-boundaries), [Split Module](22-Ontology.Lexicon#lexicon-split-module), [Architecture Test](22-Ontology.Lexicon#lexicon-architecture-test), [Assign Owner](22-Ontology.Lexicon#lexicon-assign-owner), [Fitness Functions](21-Ontology.Principles#architecture-fitness-functions)
 
 Enforced by
 dependency rules, architecture fitness functions, module ownership map
@@ -247,7 +247,7 @@ Shape it refuses
 - Category: [anti-patterns](21-Ontology.Principles#architecture-category-anti-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [modularity](26-Ontology.Schema#force-modularity), [semantic_consistency](26-Ontology.Schema#force-semantic-consistency), [domain_boundary](26-Ontology.Schema#force-domain-boundary), [control_coordination](26-Ontology.Schema#force-control-coordination)
-- Aliases: Blob Class
+- Aliases: Blob Class, God Class
 - Layer: [Enforcement Core](26-Ontology.Schema#layer-enforcement-core)
 
 Details
@@ -282,7 +282,7 @@ Distinct from
 Distinct from
 [Utility Dump](21-Ontology.Principles#architecture-utility-dump): A god object is a domain object that absorbs every change, while a utility dump is a generic helper module that no one owns.
 
-Violated by
+Formed by
 Centralize unrelated responsibilities into one object, route unrelated behavior through it, accumulate state and dependencies, and make the object the default modification point.
 
 Detected by
@@ -292,7 +292,7 @@ Measured by
 methods and dependencies per class, [fan-in](22-Ontology.Lexicon#lexicon-fan-in), distinct reasons to change
 
 Refactored by
-extract_class, split_responsibilities, move_method, extract_domain_service, introduce_facade_only_if_boundary_needed
+[Extract Class](22-Ontology.Lexicon#lexicon-extract-class), [Move Behavior to Its Owner](22-Ontology.Lexicon#lexicon-move-behavior-to-its-owner), [Domain Service](21-Ontology.Principles#architecture-domain-service), [Facade Pattern](21-Ontology.Principles#architecture-facade-pattern)
 
 Enforced by
 class size and responsibility limits in lint, [design review](21-Ontology.Principles#architecture-design-review)
@@ -359,6 +359,7 @@ Shape it refuses
 - Category: [anti-patterns](21-Ontology.Principles#architecture-category-anti-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [modularity](26-Ontology.Schema#force-modularity)
+- Aliases: Concrete Dependency
 - Layer: [Enforcement Core](26-Ontology.Schema#layer-enforcement-core)
 
 Details
@@ -382,12 +383,12 @@ Conflicts with
 none
 
 Referenced by
-[Interface-Based Design](21-Ontology.Principles#architecture-interface-based-design), [Abstraction](21-Ontology.Principles#architecture-abstraction), [Replaceability](21-Ontology.Principles#architecture-replaceability)
+[Interface-Based Design](21-Ontology.Principles#architecture-interface-based-design), [Abstraction](21-Ontology.Principles#architecture-abstraction), [Replaceability](21-Ontology.Principles#architecture-replaceability), [Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion)
 
 Distinct from
 [Middle Man](21-Ontology.Principles#architecture-middle-man): Concrete coupling depends on an implementation instead of an abstraction, while a middle man is a layer of indirection that adds nothing.
 
-Violated by
+Formed by
 Let high-level policy depend directly on low-level implementations, vendor APIs, framework classes, or concrete constructors, then spread those concrete assumptions across the core.
 
 Detected by
@@ -397,7 +398,7 @@ Measured by
 concrete infrastructure imports in core modules
 
 Refactored by
-extract_interface, introduce_port, extract_adapter, inject_dependency, apply_DIP
+[Extract Interface](22-Ontology.Lexicon#lexicon-extract-interface), [Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), [Invert Dependency](22-Ontology.Lexicon#lexicon-invert-dependency)
 
 Enforced by
 import rules that forbid infrastructure in the core, architecture tests
@@ -481,7 +482,7 @@ none
 Referenced by
 [Data Contract](21-Ontology.Principles#architecture-data-contract), [Canonical Schema](21-Ontology.Principles#architecture-canonical-schema)
 
-Violated by
+Formed by
 Allow producers, consumers, storage models, and documentation to evolve independently without versioned schema governance, then let payload meaning diverge over time.
 
 Detected by
@@ -491,10 +492,10 @@ Measured by
 schema diff failures and consumer parse errors per release
 
 Refactored by
-define_schema_contract, version_schema, add_compatibility_tests, centralize_schema_registry, validate_payloads
+[Define Contract](22-Ontology.Lexicon#lexicon-define-contract), [Versioning](21-Ontology.Principles#architecture-versioning), [Contract Testing](22-Ontology.Lexicon#lexicon-contract-testing), [Schema Registry](22-Ontology.Lexicon#lexicon-schema-registry), [Schema Validation](21-Ontology.Principles#architecture-schema-validation)
 
 Enforced by
-schema registry, compatibility tests in the build
+[schema registry](22-Ontology.Lexicon#lexicon-schema-registry), compatibility tests in the build
 
 Before
 
@@ -573,7 +574,7 @@ none
 Referenced by
 [Explicit Contracts](21-Ontology.Principles#architecture-explicit-contracts)
 
-Violated by
+Formed by
 Encode assumptions in code behavior, naming, ordering, timing, side effects, or undocumented payload shapes instead of declaring them as explicit contracts.
 
 Detected by
@@ -583,7 +584,7 @@ Measured by
 public operations without a declared schema
 
 Refactored by
-add_explicit_contract, define_preconditions, define_postconditions, add_schema, add_contract_tests
+[Define Contract](22-Ontology.Lexicon#lexicon-define-contract), [Precondition Check](22-Ontology.Lexicon#lexicon-precondition-check), [Postcondition Check](22-Ontology.Lexicon#lexicon-postcondition-check), [Schema Validation](21-Ontology.Principles#architecture-schema-validation), [Contract Testing](22-Ontology.Lexicon#lexicon-contract-testing)
 
 Enforced by
 contract tests, schema validation at public boundaries
@@ -668,7 +669,7 @@ none
 Referenced by
 [Configuration Externalization](21-Ontology.Principles#architecture-configuration-externalization), [Declarative Configuration](21-Ontology.Principles#architecture-declarative-configuration)
 
-Violated by
+Formed by
 Embed environment, path, credential, feature, service endpoint, or policy values directly into code, then duplicate those assumptions across runtime contexts.
 
 Detected by
@@ -678,7 +679,7 @@ Measured by
 configuration literals and secrets found in source
 
 Refactored by
-externalize_configuration, add_config_schema, centralize_config_source, validate_environment, remove_secret_from_code
+[Externalize Configuration](22-Ontology.Lexicon#lexicon-externalize-configuration), [Configuration Schema](22-Ontology.Lexicon#lexicon-configuration-schema), [Centralized Configuration](21-Ontology.Principles#architecture-centralized-configuration), [Remove Secret from Code](22-Ontology.Lexicon#lexicon-remove-secret-from-code)
 
 Enforced by
 configuration and secret scans, a configuration schema validated at startup
@@ -759,7 +760,7 @@ none
 Referenced by
 [Immutability](21-Ontology.Principles#architecture-immutability), [State Isolation](21-Ontology.Principles#architecture-state-isolation)
 
-Violated by
+Formed by
 Expose writable state across modules, allow multiple actors to mutate it, omit ownership and synchronization, and let behavior depend on mutation order.
 
 Detected by
@@ -769,7 +770,7 @@ Measured by
 writable state reachable from more than one module, race-detector findings
 
 Refactored by
-encapsulate_state, assign_owner, make_immutable, add_transaction_boundary, apply_concurrency_control
+[Encapsulate State](22-Ontology.Lexicon#lexicon-encapsulate-state), [Assign Owner](22-Ontology.Lexicon#lexicon-assign-owner), [Make Immutable](22-Ontology.Lexicon#lexicon-make-immutable), [Introduce Transaction Boundary](22-Ontology.Lexicon#lexicon-introduce-transaction-boundary), [Apply Concurrency Control](22-Ontology.Lexicon#lexicon-apply-concurrency-control)
 
 Enforced by
 immutability and visibility lint rules, concurrency tests
@@ -857,7 +858,7 @@ none
 Referenced by
 [Explicit Boundaries](21-Ontology.Principles#architecture-explicit-boundaries)
 
-Violated by
+Formed by
 Permit internal models, infrastructure types, persistence structures, or private module APIs to cross intended architectural boundaries.
 
 Detected by
@@ -867,7 +868,7 @@ Measured by
 internal types exposed across boundaries
 
 Refactored by
-restrict_exports, introduce_DTO, add_adapter, add_facade, enforce_import_rules
+[Restrict Exports](22-Ontology.Lexicon#lexicon-restrict-exports), [Introduce Boundary DTO](22-Ontology.Lexicon#lexicon-introduce-boundary-dto), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Facade Pattern](21-Ontology.Principles#architecture-facade-pattern), [Architecture Test](22-Ontology.Lexicon#lexicon-architecture-test)
 
 Enforced by
 export and import restrictions, boundary architecture tests
@@ -952,7 +953,7 @@ Referenced by
 Contracts
 [Quality Governance Loop](23-Ontology.Algorithms#algorithms-quality-governance-loop)
 
-Violated by
+Formed by
 Encode architecture rules in documents, meetings, or reviewer memory without executable checks, metrics, or automated enforcement.
 
 Detected by
@@ -962,7 +963,7 @@ Measured by
 stated rules without an executable check, repeat violations of one rule
 
 Refactored by
-create_fitness_function, add_static_check, add_policy_as_code, add_architecture_test, track_rule_metrics
+[Fitness Functions](21-Ontology.Principles#architecture-fitness-functions), [Static Analysis](21-Ontology.Principles#architecture-static-analysis), [Policy as Code](21-Ontology.Principles#architecture-policy-as-code), [Architecture Test](22-Ontology.Lexicon#lexicon-architecture-test), [Track Rule Metrics](22-Ontology.Lexicon#lexicon-track-rule-metrics)
 
 Enforced by
 a rule-coverage check that requires every stated rule to name its executable gate
@@ -1043,7 +1044,7 @@ none
 Referenced by
 [Introspection](21-Ontology.Principles#architecture-introspection)
 
-Violated by
+Formed by
 Let runtime behavior emerge from hidden reflection, implicit registration, undocumented configuration, side effects, or untraced dynamic binding.
 
 Detected by
@@ -1053,7 +1054,7 @@ Measured by
 dynamic bindings without a manifest entry
 
 Refactored by
-add_manifest, log_binding_decisions, emit_runtime_topology, add_capability_declaration, add_discovery_validation
+[Manifest-Based Design](21-Ontology.Principles#architecture-manifest-based-design), [Binding Decision Log](22-Ontology.Lexicon#lexicon-binding-decision-log), [Runtime Topology Report](22-Ontology.Lexicon#lexicon-runtime-topology-report), [Declare Capability](22-Ontology.Lexicon#lexicon-declare-capability), [Discovery Validation](22-Ontology.Lexicon#lexicon-discovery-validation)
 
 Enforced by
 manifest validation, a startup report that lists every binding
@@ -1137,7 +1138,7 @@ none
 Referenced by
 [Risk Management](21-Ontology.Principles#architecture-risk-management)
 
-Violated by
+Formed by
 Identify a risk without assigning owner, severity, mitigation, review date, acceptance status, or escalation path.
 
 Detected by
@@ -1147,7 +1148,7 @@ Measured by
 risks without an owner, reviews past their date
 
 Refactored by
-assign_owner, classify_severity, define_mitigation, record_acceptance, schedule_review
+[Assign Owner](22-Ontology.Lexicon#lexicon-assign-owner), [Severity Classification](22-Ontology.Lexicon#lexicon-severity-classification), [Mitigation Plan](22-Ontology.Lexicon#lexicon-mitigation-plan), [Accepted Risk Record](22-Ontology.Lexicon#lexicon-accepted-risk-record), [Scheduled Review](22-Ontology.Lexicon#lexicon-scheduled-review)
 
 Enforced by
 a risk register whose entries are validated for owner, severity and review date
@@ -1231,7 +1232,7 @@ none
 Referenced by
 [Observability](21-Ontology.Principles#architecture-observability)
 
-Violated by
+Formed by
 Permit operations to fail without structured logs, metrics, alerts, traces, audit records, or user-visible error contracts.
 
 Detected by
@@ -1241,7 +1242,7 @@ Measured by
 swallowed exceptions, critical paths without error telemetry
 
 Refactored by
-add_error_boundary, emit_structured_log, add_metric, add_alert, add_trace_span, add_audit_log
+[Error Boundaries](21-Ontology.Principles#architecture-error-boundaries), [Structured Log](22-Ontology.Lexicon#lexicon-structured-log), [Metrics](22-Ontology.Lexicon#lexicon-metrics), [Alert on Critical Failure](22-Ontology.Lexicon#lexicon-alert-on-critical-failure), [Trace Span](22-Ontology.Lexicon#lexicon-trace-span), [Audit Logging](21-Ontology.Principles#architecture-audit-logging)
 
 Enforced by
 lint rules against empty and swallowing catch blocks, telemetry coverage checks
@@ -1326,7 +1327,7 @@ none
 Referenced by
 [Consumer-Driven Contracts](21-Ontology.Principles#architecture-consumer-driven-contracts)
 
-Violated by
+Formed by
 Change a public API, schema, event, protocol, behavior, or package contract incompatibly without version bump, deprecation path, compatibility test, or migration notice.
 
 Detected by
@@ -1336,7 +1337,7 @@ Measured by
 breaking diffs released without a version bump
 
 Refactored by
-bump_version, add_compatibility_adapter, deprecate_gradually, add_contract_tests, publish_migration_guide
+[Version Bump](22-Ontology.Lexicon#lexicon-version-bump), [Compatibility Adapter](22-Ontology.Lexicon#lexicon-compatibility-adapter), [Gradual Deprecation](22-Ontology.Lexicon#lexicon-gradual-deprecation), [Contract Testing](22-Ontology.Lexicon#lexicon-contract-testing), [Migration Guide](22-Ontology.Lexicon#lexicon-migration-guide)
 
 Enforced by
 API and schema diff gates in the release pipeline
@@ -1414,7 +1415,7 @@ none
 Referenced by
 [Microservices](21-Ontology.Principles#architecture-microservices)
 
-Violated by
+Formed by
 Split deployment units without splitting data ownership, transaction boundaries, failure isolation, contracts, or autonomous release capability.
 
 Detected by
@@ -1424,7 +1425,7 @@ Measured by
 shared databases, lockstep deployments, cross-service transactions
 
 Refactored by
-own_data_per_service, define_service_contracts, introduce_events, add_outbox, split_bounded_context, enable_independent_deployment
+[Own Data per Service](22-Ontology.Lexicon#lexicon-own-data-per-service), [Define Contract](22-Ontology.Lexicon#lexicon-define-contract), [Domain Events](21-Ontology.Principles#architecture-domain-events), [Outbox Pattern](21-Ontology.Principles#architecture-outbox-pattern), [Split Bounded Context](22-Ontology.Lexicon#lexicon-split-bounded-context), [Backward-Compatible Change](22-Ontology.Lexicon#lexicon-backward-compatible-change)
 
 Enforced by
 service-ownership rules, contract tests, independent-deployment checks
@@ -1509,7 +1510,7 @@ none
 Referenced by
 [High Cohesion](21-Ontology.Principles#architecture-high-cohesion)
 
-Violated by
+Formed by
 Scatter one conceptual responsibility across many files so one change requires many coordinated edits.
 
 Detected by
@@ -1519,7 +1520,7 @@ Measured by
 files touched per logical change, co-change frequency
 
 Refactored by
-centralize_rule, extract_module, move_behavior_to_owner, add_single_source_of_truth
+[Centralize the Rule](22-Ontology.Lexicon#lexicon-centralize-the-rule), [Extract Module](22-Ontology.Lexicon#lexicon-extract-module), [Move Behavior to Its Owner](22-Ontology.Lexicon#lexicon-move-behavior-to-its-owner)
 
 Enforced by
 duplication detection, change-coupling review
@@ -1601,7 +1602,7 @@ none
 Referenced by
 [Single Responsibility Principle (SRP)](21-Ontology.Principles#architecture-single-responsibility)
 
-Violated by
+Formed by
 Place unrelated responsibilities in the same module so unrelated change reasons repeatedly modify one artifact.
 
 Detected by
@@ -1611,7 +1612,7 @@ Measured by
 distinct reasons to change per module in the change history
 
 Refactored by
-split_module, extract_class, separate_concerns, move_method
+[Split Module](22-Ontology.Lexicon#lexicon-split-module), [Extract Class](22-Ontology.Lexicon#lexicon-extract-class), [Move Behavior to Its Owner](22-Ontology.Lexicon#lexicon-move-behavior-to-its-owner)
 
 Enforced by
 module cohesion limits, [design review](21-Ontology.Principles#architecture-design-review)
@@ -1699,7 +1700,7 @@ none
 Referenced by
 [Encapsulation](21-Ontology.Principles#architecture-encapsulation)
 
-Violated by
+Formed by
 Let one module repeatedly inspect or manipulate another module’s data instead of moving behavior to the data owner.
 
 Detected by
@@ -1709,7 +1710,7 @@ Measured by
 foreign field accesses per method
 
 Refactored by
-move_method, encapsulate_state, add_domain_behavior, introduce_service_boundary
+[Move Behavior to Its Owner](22-Ontology.Lexicon#lexicon-move-behavior-to-its-owner), [Encapsulate State](22-Ontology.Lexicon#lexicon-encapsulate-state), [Move Logic to the Domain](22-Ontology.Lexicon#lexicon-move-logic-to-the-domain), [Extract Use Case](22-Ontology.Lexicon#lexicon-extract-use-case)
 
 Enforced by
 coupling analysis in lint, [design review](21-Ontology.Principles#architecture-design-review)
@@ -1795,7 +1796,7 @@ Referenced by
 Distinct from
 [Message Chain](21-Ontology.Principles#architecture-message-chain): Inappropriate intimacy reads another module's internals, while a message chain navigates a chain of public references.
 
-Violated by
+Formed by
 Allow modules or classes to rely on each other’s internals, private structure, lifecycle, or undocumented state.
 
 Detected by
@@ -1805,7 +1806,7 @@ Measured by
 private-member accesses across modules
 
 Refactored by
-hide_internal, introduce_public_contract, add_facade, restrict_exports
+[Restrict Exports](22-Ontology.Lexicon#lexicon-restrict-exports), [Define Contract](22-Ontology.Lexicon#lexicon-define-contract), [Facade Pattern](21-Ontology.Principles#architecture-facade-pattern)
 
 Enforced by
 visibility and export rules, tests limited to public interfaces
@@ -1857,6 +1858,7 @@ Shape it refuses
 - Category: [anti-patterns](21-Ontology.Principles#architecture-category-anti-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [event_messaging](26-Ontology.Schema#force-event-messaging)
+- Aliases: Train Wreck
 - Layer: [Enforcement Core](26-Ontology.Schema#layer-enforcement-core)
 
 Details
@@ -1882,7 +1884,7 @@ none
 Referenced by
 [Low Coupling](21-Ontology.Principles#architecture-low-coupling)
 
-Violated by
+Formed by
 Require clients to traverse a chain of objects to reach behavior or data, exposing internal object graph structure.
 
 Detected by
@@ -1892,7 +1894,7 @@ Measured by
 member-access chain depth at call sites
 
 Refactored by
-hide_delegate, introduce_facade_method, move_behavior_to_owner
+[Hide Delegate](22-Ontology.Lexicon#lexicon-hide-delegate), [Move Behavior to Its Owner](22-Ontology.Lexicon#lexicon-move-behavior-to-its-owner)
 
 Enforced by
 a lint rule on member-access chain depth
@@ -1969,7 +1971,7 @@ none
 Referenced by
 [Abstraction](21-Ontology.Principles#architecture-abstraction)
 
-Violated by
+Formed by
 Insert a module that delegates almost everything without adding policy, abstraction, validation, orchestration, or simplification.
 
 Detected by
@@ -1979,7 +1981,7 @@ Measured by
 share of methods that only delegate
 
 Refactored by
-remove_layer, inline_delegate, promote_to_real_facade_if_boundary_needed
+[Collapse Layers](22-Ontology.Lexicon#lexicon-collapse-layers), [Inline Abstraction](22-Ontology.Lexicon#lexicon-inline-abstraction), [Facade Pattern](21-Ontology.Principles#architecture-facade-pattern)
 
 Enforced by
 delegation-ratio analysis, [design review](21-Ontology.Principles#architecture-design-review)
@@ -2064,9 +2066,9 @@ Referenced by
 [Value Object](21-Ontology.Principles#architecture-value-object)
 
 Distinct from
-[Long Parameter List](21-Ontology.Principles#architecture-long-parameter-list): Data clumps are one group of values travelling together unnamed, while a long parameter list is one signature with too many parameters of any kind.
+[Long Parameter List](21-Ontology.Principles#architecture-long-parameter-list): Data clumps are one group of values traveling together unnamed, while a long parameter list is one signature with too many parameters of any kind.
 
-Violated by
+Formed by
 Pass the same group of fields together repeatedly without naming the group as a value object or contract.
 
 Detected by
@@ -2076,7 +2078,7 @@ Measured by
 repeated parameter groups across signatures
 
 Refactored by
-introduce_value_object, add_DTO, name_concept, validate_as_group
+[Value Object](21-Ontology.Principles#architecture-value-object), [Introduce Boundary DTO](22-Ontology.Lexicon#lexicon-introduce-boundary-dto), [Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept), [Validate as a Group](22-Ontology.Lexicon#lexicon-validate-as-a-group)
 
 Enforced by
 duplicate parameter-group detection in lint
@@ -2165,7 +2167,7 @@ Distinct from
 Distinct from
 [Long Parameter List](21-Ontology.Principles#architecture-long-parameter-list): Primitive obsession is about the type of one value, while a long parameter list is about the number of parameters in one signature.
 
-Violated by
+Formed by
 Represent meaningful domain concepts as raw strings, numbers, booleans, or maps without type, validation, or behavior.
 
 Detected by
@@ -2175,7 +2177,7 @@ Measured by
 domain concepts held in primitive types
 
 Refactored by
-introduce_value_object, narrow_type, add_enum, encapsulate_validation
+[Value Object](21-Ontology.Principles#architecture-value-object), [Narrow Type](22-Ontology.Lexicon#lexicon-narrow-type), [Replace Boolean with Enum](22-Ontology.Lexicon#lexicon-replace-boolean-with-enum), [Encapsulate Validation](22-Ontology.Lexicon#lexicon-encapsulate-validation)
 
 Enforced by
 type checks and a lint rule against primitive-typed domain identifiers
@@ -2258,7 +2260,7 @@ none
 Referenced by
 [Type Safety](21-Ontology.Principles#architecture-type-safety)
 
-Violated by
+Formed by
 Encode behavior, types, states, permissions, or protocols as unchecked strings.
 
 Detected by
@@ -2268,7 +2270,7 @@ Measured by
 string comparisons against values of a closed set
 
 Refactored by
-add_enum, add_discriminated_union, centralize_constants, schema_validate
+[Replace Boolean with Enum](22-Ontology.Lexicon#lexicon-replace-boolean-with-enum), [Introduce Discriminated Union](22-Ontology.Lexicon#lexicon-introduce-discriminated-union), [Centralize the Rule](22-Ontology.Lexicon#lexicon-centralize-the-rule), [Schema Validation](21-Ontology.Principles#architecture-schema-validation)
 
 Enforced by
 lint rules that require an enum or a discriminated union for a closed set
@@ -2324,6 +2326,7 @@ Shape it refuses
 - Category: [anti-patterns](21-Ontology.Principles#architecture-category-anti-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [architecture_evolution](26-Ontology.Schema#force-architecture-evolution)
+- Aliases: Flag Argument
 - Layer: [Enforcement Core](26-Ontology.Schema#layer-enforcement-core)
 
 Details
@@ -2349,17 +2352,17 @@ none
 Referenced by
 [Intent-Revealing Interface](21-Ontology.Principles#architecture-intent-revealing-interface)
 
-Violated by
+Formed by
 Use boolean parameters or flags that hide intent and create ambiguous call sites or combinatorial behavior.
 
 Detected by
-method(true, false), multiple_boolean_params, flag_argument_controls_behavior
+method(true,false), multiple_boolean_params, flag_argument_controls_behavior
 
 Measured by
 calls that pass more than one boolean literal
 
 Refactored by
-replace_boolean_with_enum, split_method, introduce_options_object, name_intent
+[Replace Boolean with Enum](22-Ontology.Lexicon#lexicon-replace-boolean-with-enum), [Split Method](22-Ontology.Lexicon#lexicon-split-method), [Introduce Parameter Object](22-Ontology.Lexicon#lexicon-introduce-parameter-object), [Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept)
 
 Enforced by
 a lint rule against positional boolean parameters
@@ -2439,7 +2442,7 @@ none
 Referenced by
 [Value Object](21-Ontology.Principles#architecture-value-object)
 
-Violated by
+Formed by
 Grow function or constructor signatures until related inputs, optional modes, and dependencies become hard to understand or validate.
 
 Detected by
@@ -2449,7 +2452,7 @@ Measured by
 parameters per signature above the threshold
 
 Refactored by
-introduce_parameter_object, builder, [value_object](21-Ontology.Principles#architecture-value-object), dependency_container
+[Introduce Parameter Object](22-Ontology.Lexicon#lexicon-introduce-parameter-object), [Builder Pattern](21-Ontology.Principles#architecture-builder-pattern), [Value Object](21-Ontology.Principles#architecture-value-object), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection)
 
 Enforced by
 a lint rule on parameter count
@@ -2510,6 +2513,7 @@ Shape it refuses
 - Category: [anti-patterns](21-Ontology.Principles#architecture-category-anti-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [domain_boundary](26-Ontology.Schema#force-domain-boundary)
+- Aliases: Magic Number
 - Layer: [Enforcement Core](26-Ontology.Schema#layer-enforcement-core)
 
 Details
@@ -2535,7 +2539,7 @@ none
 Referenced by
 [Single Source of Truth](21-Ontology.Principles#architecture-single-source-of-truth)
 
-Violated by
+Formed by
 Encode policy, thresholds, status, timing, permissions, or domain rules as unexplained literals.
 
 Detected by
@@ -2545,7 +2549,7 @@ Measured by
 unnamed literals in conditions
 
 Refactored by
-name_constant, centralize_rule, externalize_config_if_runtime_variable, document_semantics
+[Name Constant](22-Ontology.Lexicon#lexicon-name-constant), [Centralize the Rule](22-Ontology.Lexicon#lexicon-centralize-the-rule), [Externalize Configuration](22-Ontology.Lexicon#lexicon-externalize-configuration), [Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept)
 
 Enforced by
 a lint rule against unnamed numeric and string literals in logic
@@ -2623,7 +2627,7 @@ none
 Referenced by
 [Minimum Viable Architecture](21-Ontology.Principles#architecture-minimum-viable-architecture)
 
-Violated by
+Formed by
 Build abstractions, extension points, layers, or configuration for variation that has no evidence of existing or near-term need.
 
 Detected by
@@ -2633,7 +2637,7 @@ Measured by
 interfaces with one implementation, unused extension points
 
 Refactored by
-inline_abstraction, remove_unused_extension, defer_generalization, apply_minimum_viable_architecture
+[Inline Abstraction](22-Ontology.Lexicon#lexicon-inline-abstraction), [Defer Generalization](22-Ontology.Lexicon#lexicon-defer-generalization), [Minimum Viable Architecture](21-Ontology.Principles#architecture-minimum-viable-architecture)
 
 Enforced by
 dead-code and single-implementation analysis, [design review](21-Ontology.Principles#architecture-design-review)
@@ -2720,7 +2724,7 @@ Contracts
 Distinct from
 [Zombie Code](21-Ontology.Principles#architecture-zombie-code): Premature abstraction extracts shared code too early, while zombie code leaves dead code in place.
 
-Violated by
+Formed by
 Extract a shared abstraction before variation is understood, causing the abstraction to fit no use case well.
 
 Detected by
@@ -2730,7 +2734,7 @@ Measured by
 flags and overrides per shared abstraction
 
 Refactored by
-duplicate_until_pattern_stabilizes, split_abstraction, extract_later_from_evidence
+[Duplicate Until the Pattern Stabilizes](22-Ontology.Lexicon#lexicon-duplicate-until-the-pattern-stabilizes), [Split Abstraction](22-Ontology.Lexicon#lexicon-split-abstraction), [Defer Generalization](22-Ontology.Lexicon#lexicon-defer-generalization)
 
 Enforced by
 design review against evidence of recurrence
@@ -2815,7 +2819,7 @@ Referenced by
 Distinct from
 [Speculative Generality](21-Ontology.Principles#architecture-speculative-generality): Over-abstraction is the state of having more layers than variation, while speculative generality is the cause, building for variation not yet seen.
 
-Violated by
+Formed by
 Add too many interfaces, layers, factories, adapters, or generic types relative to actual variability.
 
 Detected by
@@ -2825,7 +2829,7 @@ Measured by
 indirection depth for simple operations, abstraction-to-implementation ratio
 
 Refactored by
-collapse_layers, inline_interface, remove_unused_indirection, preserve_only_real_boundaries
+[Collapse Layers](22-Ontology.Lexicon#lexicon-collapse-layers), [Inline Abstraction](22-Ontology.Lexicon#lexicon-inline-abstraction), [Preserve Only Real Boundaries](22-Ontology.Lexicon#lexicon-preserve-only-real-boundaries)
 
 Enforced by
 abstraction-ratio analysis, [design review](21-Ontology.Principles#architecture-design-review)
@@ -2877,6 +2881,7 @@ Shape it refuses
 - Category: [anti-patterns](21-Ontology.Principles#architecture-category-anti-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [architecture_evolution](26-Ontology.Schema#force-architecture-evolution)
+- Aliases: Law of the Instrument
 - Layer: [Enforcement Core](26-Ontology.Schema#layer-enforcement-core)
 
 Details
@@ -2902,7 +2907,7 @@ none
 Referenced by
 [First-Principles Design](21-Ontology.Principles#architecture-first-principles-design)
 
-Violated by
+Formed by
 Apply a familiar pattern, framework, architecture style, or technology to problems regardless of fit.
 
 Detected by
@@ -2912,7 +2917,7 @@ Measured by
 decisions recorded without alternatives
 
 Refactored by
-force_analysis, tradeoff_matrix, ADR_with_alternatives, contextual_pattern_selection
+[Force Analysis](22-Ontology.Lexicon#lexicon-force-analysis), [Trade-Off Matrix](22-Ontology.Lexicon#lexicon-trade-off-matrix), [Decision Record with Alternatives](22-Ontology.Lexicon#lexicon-decision-record-with-alternatives), [Contextual Pattern Selection](22-Ontology.Lexicon#lexicon-contextual-pattern-selection)
 
 Enforced by
 decision records that require alternatives and the forces they answer
@@ -2993,7 +2998,7 @@ Referenced by
 Distinct from
 [Golden Hammer](21-Ontology.Principles#architecture-golden-hammer): A cargo cult copies a pattern's shape without its forces, while a golden hammer applies one familiar solution to every problem.
 
-Violated by
+Formed by
 Copy named patterns or architecture styles without implementing their required forces, contracts, constraints, or validation gates.
 
 Detected by
@@ -3003,7 +3008,7 @@ Measured by
 patterns missing their required boundary rules or contracts
 
 Refactored by
-validate_required_forces, add_missing_contracts, rename_if_not_pattern, remove_pattern_shell
+[Validate Required Forces](22-Ontology.Lexicon#lexicon-validate-required-forces), [Define Contract](22-Ontology.Lexicon#lexicon-define-contract), [Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept), [Remove Pattern Shell](22-Ontology.Lexicon#lexicon-remove-pattern-shell)
 
 Enforced by
 architecture tests that check each named pattern's required contracts
@@ -3088,7 +3093,7 @@ Distinct from
 Distinct from
 [Zombie Code](21-Ontology.Principles#architecture-zombie-code): Lava flow is code that may still run and whose purpose nobody records, while zombie code is unreachable or disabled.
 
-Violated by
+Formed by
 Preserve obsolete, half-migrated, or unexplained code paths because no record says whether they are still needed.
 
 Detected by
@@ -3098,7 +3103,7 @@ Measured by
 code paths with no runtime hits, deprecated code past its removal date
 
 Refactored by
-usage_instrumentation, owner_assignment, deprecation_plan, delete_after_evidence
+[Usage Instrumentation](22-Ontology.Lexicon#lexicon-usage-instrumentation), [Assign Owner](22-Ontology.Lexicon#lexicon-assign-owner), [Deprecation Plan](22-Ontology.Lexicon#lexicon-deprecation-plan), [Delete After Evidence](22-Ontology.Lexicon#lexicon-delete-after-evidence)
 
 Enforced by
 dead-code analysis, removal dates on deprecated paths
@@ -3156,6 +3161,7 @@ Shape it refuses
 - Category: [anti-patterns](21-Ontology.Principles#architecture-category-anti-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [architecture_evolution](26-Ontology.Schema#force-architecture-evolution)
+- Aliases: Dead Code
 - Layer: [Enforcement Core](26-Ontology.Schema#layer-enforcement-core)
 
 Details
@@ -3181,7 +3187,7 @@ none
 Referenced by
 [Evolutionary Architecture](21-Ontology.Principles#architecture-evolutionary-architecture)
 
-Violated by
+Formed by
 Leave unreachable, unused, or disabled code in the system where it keeps misleading the developer and the model, and can be reactivated by accident.
 
 Detected by
@@ -3191,7 +3197,7 @@ Measured by
 unused exports, unreachable branches
 
 Refactored by
-delete_code, archive_reference, remove_exports, add_dead_code_check
+[Delete After Evidence](22-Ontology.Lexicon#lexicon-delete-after-evidence), [Archive Reference](22-Ontology.Lexicon#lexicon-archive-reference), [Restrict Exports](22-Ontology.Lexicon#lexicon-restrict-exports), [Dead Code Check](22-Ontology.Lexicon#lexicon-dead-code-check)
 
 Enforced by
 unused-export and unreachable-code checks in the build
@@ -3270,7 +3276,7 @@ none
 Referenced by
 [Statelessness](21-Ontology.Principles#architecture-statelessness)
 
-Violated by
+Formed by
 Require operations to be called in a specific undocumented order for correctness.
 
 Detected by
@@ -3280,7 +3286,7 @@ Measured by
 operations that fail when called out of order
 
 Refactored by
-encode_state_machine, constructor_valid_state, make_order_explicit, add_precondition
+[Encode State Machine](22-Ontology.Lexicon#lexicon-encode-state-machine), [Constructor-Valid State](22-Ontology.Lexicon#lexicon-constructor-valid-state), [Make Order Explicit](22-Ontology.Lexicon#lexicon-make-order-explicit), [Precondition Check](22-Ontology.Lexicon#lexicon-precondition-check)
 
 Enforced by
 types or constructors that only produce valid states, precondition checks
@@ -3334,7 +3340,6 @@ Shape it refuses
 - Category: [anti-patterns](21-Ontology.Principles#architecture-category-anti-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [event_messaging](26-Ontology.Schema#force-event-messaging)
-- Aliases: Hidden Side Effects
 - Layer: [Enforcement Core](26-Ontology.Schema#layer-enforcement-core)
 
 Details
@@ -3363,7 +3368,7 @@ Referenced by
 Distinct from
 [Action at a Distance](21-Ontology.Principles#architecture-action-at-a-distance): A hidden side effect is a query that writes, while action at a distance is one part changing behavior elsewhere through globals or listeners.
 
-Violated by
+Formed by
 Make an operation appear like a query or pure function while it mutates state, performs I/O, emits events, or changes global context.
 
 Detected by
@@ -3373,7 +3378,7 @@ Measured by
 queries that write or emit
 
 Refactored by
-rename_command, separate_query_from_command, make_effect_explicit, move_to_effect_boundary
+[Separate Query from Command](22-Ontology.Lexicon#lexicon-separate-query-from-command), [Make Effects Explicit](22-Ontology.Lexicon#lexicon-make-effects-explicit)
 
 Enforced by
 command–query separation rules in lint, effect-boundary review
@@ -3458,7 +3463,7 @@ none
 Referenced by
 [Controlled Side Effects](21-Ontology.Principles#architecture-controlled-side-effects)
 
-Violated by
+Formed by
 Let one part of the system change behavior far away through globals, monkey patches, shared registries, ambient context, or implicit event listeners.
 
 Detected by
@@ -3468,7 +3473,7 @@ Measured by
 global mutations and implicit listener registrations
 
 Refactored by
-explicit_dependency, localize_effect, trace_causation, restrict_global_mutation
+[Explicit Dependency](22-Ontology.Lexicon#lexicon-explicit-dependency), [Localize Effect](22-Ontology.Lexicon#lexicon-localize-effect), [Causation Tracing](22-Ontology.Lexicon#lexicon-causation-tracing), [Restrict Global Mutation](22-Ontology.Lexicon#lexicon-restrict-global-mutation)
 
 Enforced by
 lint rules against global mutation and monkey patching
@@ -3550,7 +3555,7 @@ none
 Referenced by
 [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection)
 
-Violated by
+Formed by
 Read user, tenant, locale, transaction, permissions, or request state from implicit global context instead of explicit parameters or scoped context objects.
 
 Detected by
@@ -3560,7 +3565,7 @@ Measured by
 global context reads outside infrastructure code
 
 Refactored by
-pass_context_explicitly, scope_context_object, inject_request_context, limit_ambient_use_to_infrastructure
+[Pass Context Explicitly](22-Ontology.Lexicon#lexicon-pass-context-explicitly)
 
 Enforced by
 lint rules against global context reads in business logic
@@ -3641,7 +3646,7 @@ none
 Referenced by
 [Semantic Consistency](21-Ontology.Principles#architecture-semantic-consistency)
 
-Violated by
+Formed by
 Mix exceptions, nulls, booleans, strings, partial objects, console logging, and silent failure for the same error class.
 
 Detected by
@@ -3651,7 +3656,7 @@ Measured by
 distinct error shapes per error class
 
 Refactored by
-typed_result, standard_error_contract, [error_boundary](23-Ontology.Algorithms#algorithms-error-boundary), normalize_failure_modes
+[Introduce Typed Result](22-Ontology.Lexicon#lexicon-introduce-typed-result), [Standard Error Contract](22-Ontology.Lexicon#lexicon-standard-error-contract), [Error Boundaries](21-Ontology.Principles#architecture-error-boundaries)
 
 Enforced by
 a typed error contract held by the type checker, lint rules against thrown strings
@@ -3738,7 +3743,7 @@ none
 Referenced by
 [Error Handling](21-Ontology.Principles#architecture-error-handling)
 
-Violated by
+Formed by
 Use exceptions for expected branching, normal absence, validation alternatives, or loop control.
 
 Detected by
@@ -3748,7 +3753,7 @@ Measured by
 catch blocks on expected-absence paths
 
 Refactored by
-return_result_type, use_option_type, validate_before_call, branch_explicitly
+[Introduce Typed Result](22-Ontology.Lexicon#lexicon-introduce-typed-result), [Precondition Check](22-Ontology.Lexicon#lexicon-precondition-check)
 
 Enforced by
 lint rules against catch blocks that choose the normal path
@@ -3830,7 +3835,7 @@ none
 Referenced by
 [Null Object Pattern](21-Ontology.Principles#architecture-null-object-pattern)
 
-Violated by
+Formed by
 Use null, undefined, empty string, zero, false, missing field, and empty collection interchangeably.
 
 Detected by
@@ -3840,7 +3845,7 @@ Measured by
 fields with more than one representation of absence
 
 Refactored by
-define_absence_semantics, use_option_result, schema_nullability, normalize_input
+[Define Absence Semantics](22-Ontology.Lexicon#lexicon-define-absence-semantics), [Introduce Typed Result](22-Ontology.Lexicon#lexicon-introduce-typed-result), [Canonicalization](21-Ontology.Principles#architecture-canonicalization)
 
 Enforced by
 schema nullability rules, strict null checking
@@ -3894,6 +3899,7 @@ Shape it refuses
 - Category: [anti-patterns](21-Ontology.Principles#architecture-category-anti-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [modularity](26-Ontology.Schema#force-modularity), [contract_compatibility](26-Ontology.Schema#force-contract-compatibility), [semantic_consistency](26-Ontology.Schema#force-semantic-consistency), [model_governance](26-Ontology.Schema#force-model-governance), [domain_boundary](26-Ontology.Schema#force-domain-boundary)
+- Aliases: Anemic Model
 - Layer: [Enforcement Core](26-Ontology.Schema#layer-enforcement-core)
 
 Details
@@ -3917,9 +3923,9 @@ Conflicts with
 none
 
 Referenced by
-[Aggregate](21-Ontology.Principles#architecture-aggregate), [Entity](21-Ontology.Principles#architecture-entity)
+[Domain Model](21-Ontology.Principles#architecture-domain-model), [Aggregate](21-Ontology.Principles#architecture-aggregate), [Entity](21-Ontology.Principles#architecture-entity)
 
-Violated by
+Formed by
 Store domain data in passive objects while business rules live in services, controllers, handlers, or scripts.
 
 Detected by
@@ -3929,7 +3935,7 @@ Measured by
 domain types without behavior, rules outside their aggregate
 
 Refactored by
-move_behavior_to_domain, add_value_object, add_aggregate_invariant, encapsulate_state
+[Move Logic to the Domain](22-Ontology.Lexicon#lexicon-move-logic-to-the-domain), [Value Object](21-Ontology.Principles#architecture-value-object), [Add Aggregate Invariant](22-Ontology.Lexicon#lexicon-add-aggregate-invariant), [Encapsulate State](22-Ontology.Lexicon#lexicon-encapsulate-state)
 
 Enforced by
 architecture tests that locate domain rules, [design review](21-Ontology.Principles#architecture-design-review)
@@ -4017,7 +4023,7 @@ none
 Referenced by
 [Domain Service](21-Ontology.Principles#architecture-domain-service)
 
-Violated by
+Formed by
 Encode business processes as procedural scripts that directly coordinate validation, persistence, external calls, and domain decisions.
 
 Detected by
@@ -4027,7 +4033,7 @@ Measured by
 procedure length, business rules in handlers
 
 Refactored by
-extract_domain_model, extract_use_case, separate_ports, move_rules_to_domain
+[Extract Domain Model](22-Ontology.Lexicon#lexicon-extract-domain-model), [Extract Use Case](22-Ontology.Lexicon#lexicon-extract-use-case), [Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port), [Move Logic to the Domain](22-Ontology.Lexicon#lexicon-move-logic-to-the-domain)
 
 Enforced by
 architecture tests on layer responsibilities, method size limits
@@ -4119,7 +4125,7 @@ Referenced by
 Distinct from
 [Transaction Script Sprawl](21-Ontology.Principles#architecture-transaction-script-sprawl): A fat controller puts business logic in the request handler, while transaction script sprawl writes business processes as procedural scripts wherever they live.
 
-Violated by
+Formed by
 Put validation, business rules, persistence orchestration, mapping, authorization, and response formatting in the controller layer.
 
 Detected by
@@ -4129,7 +4135,7 @@ Measured by
 controller method size, repository calls from controllers
 
 Refactored by
-extract_use_case, move_domain_logic, add_request_mapper, add_application_service
+[Extract Use Case](22-Ontology.Lexicon#lexicon-extract-use-case), [Move Logic to the Domain](22-Ontology.Lexicon#lexicon-move-logic-to-the-domain), [Map to Domain Model](22-Ontology.Lexicon#lexicon-map-to-domain-model)
 
 Enforced by
 layer rules that keep domain logic out of controllers, size limits
@@ -4218,7 +4224,7 @@ none
 Referenced by
 [Interface Segregation Principle (ISP)](21-Ontology.Principles#architecture-interface-segregation)
 
-Violated by
+Formed by
 Place business-specific querying, orchestration, mapping, caching, validation, and policy into a repository until it becomes a second service layer.
 
 Detected by
@@ -4228,7 +4234,7 @@ Measured by
 business-specific methods per repository
 
 Refactored by
-extract_query_service, move_policy_to_domain_or_use_case, split_repository, define_persistence_contract
+[Extract Query Service](22-Ontology.Lexicon#lexicon-extract-query-service), [Move Logic to the Domain](22-Ontology.Lexicon#lexicon-move-logic-to-the-domain), [Split Repository](22-Ontology.Lexicon#lexicon-split-repository), [Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port)
 
 Enforced by
 persistence-boundary rules, [design review](21-Ontology.Principles#architecture-design-review)
@@ -4314,7 +4320,7 @@ Referenced by
 Distinct from
 [Shotgun Surgery](21-Ontology.Principles#architecture-shotgun-surgery): A utility dump gathers unrelated helpers in one module, while shotgun surgery spreads one responsibility across many files.
 
-Violated by
+Formed by
 Accumulate unrelated helper functions in generic utility modules without ownership, cohesion, or domain language.
 
 Detected by
@@ -4324,7 +4330,7 @@ Measured by
 unrelated functions per utility module, importers per utility module
 
 Refactored by
-move_helper_to_owner, split_by_domain, extract_value_object, name_concept
+[Move Behavior to Its Owner](22-Ontology.Lexicon#lexicon-move-behavior-to-its-owner), [Split by Domain](22-Ontology.Lexicon#lexicon-split-by-domain), [Value Object](21-Ontology.Principles#architecture-value-object), [Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept)
 
 Enforced by
 naming rules that reject catch-all module names, cohesion analysis
@@ -4379,7 +4385,7 @@ Shape it refuses
 - Category: [anti-patterns](21-Ontology.Principles#architecture-category-anti-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [domain_boundary](26-Ontology.Schema#force-domain-boundary)
-- Aliases: Infrastructure-Centric Design
+- Aliases: Infrastructure-Centric Design, Framework-Centric Core
 - Layer: [Enforcement Core](26-Ontology.Schema#layer-enforcement-core)
 
 Details
@@ -4405,7 +4411,7 @@ none
 Referenced by
 [Ports and Adapters Architecture](21-Ontology.Principles#architecture-ports-and-adapters-architecture)
 
-Violated by
+Formed by
 Let framework classes, decorators, lifecycle assumptions, request objects, ORM entities, or infrastructure annotations enter core domain logic.
 
 Detected by
@@ -4415,7 +4421,7 @@ Measured by
 framework imports in core modules
 
 Refactored by
-add_adapter, map_to_domain_model, introduce_port, move_framework_outward
+[Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Map to Domain Model](22-Ontology.Lexicon#lexicon-map-to-domain-model), [Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port), [Move Framework Outward](22-Ontology.Lexicon#lexicon-move-framework-outward)
 
 Enforced by
 import rules that keep framework packages out of the core
@@ -4504,7 +4510,7 @@ none
 Referenced by
 [Anti-Corruption Layer](21-Ontology.Principles#architecture-anti-corruption-layer)
 
-Violated by
+Formed by
 Spread vendor-specific APIs, models, exceptions, identifiers, or configuration throughout application and domain code.
 
 Detected by
@@ -4514,7 +4520,7 @@ Measured by
 vendor imports outside adapters
 
 Refactored by
-extract_vendor_adapter, define_port, translate_errors, own_canonical_model
+[Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port), [Translate Errors at the Boundary](22-Ontology.Lexicon#lexicon-translate-errors-at-the-boundary), [Canonical Data Model](21-Ontology.Principles#architecture-canonical-data-model)
 
 Enforced by
 import rules that confine vendor packages to adapters
@@ -4606,7 +4612,7 @@ Distinct from
 Distinct from
 [Message Chain](21-Ontology.Principles#architecture-message-chain): A circular dependency is a cycle between modules, while a message chain is a client walking a chain of objects.
 
-Violated by
+Formed by
 Allow modules to depend on each other directly or indirectly until no module can change, test, deploy, or initialize independently.
 
 Detected by
@@ -4616,7 +4622,7 @@ Measured by
 dependency cycles and their length
 
 Refactored by
-invert_dependency, extract_interface, split_shared_contract, introduce_event_or_mediator
+[Invert Dependency](22-Ontology.Lexicon#lexicon-invert-dependency), [Extract Interface](22-Ontology.Lexicon#lexicon-extract-interface), [Split Interface](22-Ontology.Lexicon#lexicon-split-interface), [Domain Events](21-Ontology.Principles#architecture-domain-events), [Mediator Pattern](21-Ontology.Principles#architecture-mediator-pattern)
 
 Enforced by
 a dependency-cycle check in the build
@@ -4701,7 +4707,7 @@ none
 Referenced by
 [Autonomy](21-Ontology.Principles#architecture-autonomy)
 
-Violated by
+Formed by
 Require two or more services or packages to deploy in lockstep because each depends on the other’s current behavior.
 
 Detected by
@@ -4711,10 +4717,10 @@ Measured by
 releases that required coordinated deployment
 
 Refactored by
-version_contract, backward_compatible_change, consumer_driven_contract_tests, adapter_phase_migration
+[Versioning](21-Ontology.Principles#architecture-versioning), [Backward-Compatible Change](22-Ontology.Lexicon#lexicon-backward-compatible-change), [Consumer-Driven Contract Tests](22-Ontology.Lexicon#lexicon-consumer-driven-contract-tests), [Compatibility Adapter](22-Ontology.Lexicon#lexicon-compatibility-adapter)
 
 Enforced by
-consumer-driven contract tests, independent-deployment checks
+[consumer-driven contract tests](22-Ontology.Lexicon#lexicon-consumer-driven-contract-tests), independent-deployment checks
 
 Before
 
@@ -4791,7 +4797,7 @@ none
 Referenced by
 [Asynchronous Communication](21-Ontology.Principles#architecture-asynchronous-communication)
 
-Violated by
+Formed by
 Build deep request-time chains across services or modules, making latency, availability, and failure behavior multiplicative.
 
 Detected by
@@ -4801,7 +4807,7 @@ Measured by
 synchronous call depth per request path
 
 Refactored by
-collapse_reads, introduce_async_event, cache_read_model, apply_timeout_bulkhead
+[Coarse-Grained Endpoint](22-Ontology.Lexicon#lexicon-coarse-grained-endpoint), [Introduce Async Event](22-Ontology.Lexicon#lexicon-introduce-async-event), [Query Projection](22-Ontology.Lexicon#lexicon-query-projection), [Timeout Pattern](21-Ontology.Principles#architecture-timeout-pattern), [Bulkhead Pattern](21-Ontology.Principles#architecture-bulkhead-pattern)
 
 Enforced by
 call-depth limits in architecture review, timeout and bulkhead policies
@@ -4881,7 +4887,7 @@ none
 Referenced by
 [Uniform Interface](21-Ontology.Principles#architecture-uniform-interface)
 
-Violated by
+Formed by
 Require many small remote calls to complete one user or business operation.
 
 Detected by
@@ -4891,7 +4897,7 @@ Measured by
 remote calls per user operation
 
 Refactored by
-coarse_grained_endpoint, batch_api, query_projection, data_loader
+[Coarse-Grained Endpoint](22-Ontology.Lexicon#lexicon-coarse-grained-endpoint), [Query Projection](22-Ontology.Lexicon#lexicon-query-projection), [Batch Fetch](22-Ontology.Lexicon#lexicon-batch-fetch)
 
 Enforced by
 API review, performance tests that bound call counts
@@ -4944,6 +4950,7 @@ Shape it refuses
 - Category: [anti-patterns](21-Ontology.Principles#architecture-category-anti-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [architecture_evolution](26-Ontology.Schema#force-architecture-evolution)
+- Aliases: N+1 Query
 - Layer: [Enforcement Core](26-Ontology.Schema#layer-enforcement-core)
 
 Details
@@ -4969,7 +4976,7 @@ none
 Referenced by
 [Algorithmic Efficiency](21-Ontology.Principles#architecture-algorithmic-efficiency)
 
-Violated by
+Formed by
 Fetch a collection, then issue one query or remote call per item rather than fetching required related data intentionally.
 
 Detected by
@@ -4979,7 +4986,7 @@ Measured by
 queries per request as the row count grows
 
 Refactored by
-batch_fetch, join_or_include, preload, cache_projection
+[Batch Fetch](22-Ontology.Lexicon#lexicon-batch-fetch), [Query Projection](22-Ontology.Lexicon#lexicon-query-projection)
 
 Enforced by
 query-count assertions in integration tests
@@ -5058,7 +5065,7 @@ none
 Referenced by
 [Caching](21-Ontology.Principles#architecture-caching)
 
-Violated by
+Formed by
 Cache data without key correctness, tenant isolation, authorization context, invalidation, or schema version, or key the entry by time or lifetime alone.
 
 Detected by
@@ -5068,7 +5075,7 @@ Measured by
 cache keys missing tenant, identity or version
 
 Refactored by
-define_cache_contract, include_context_in_key, key_by_input_fingerprint, add_invalidation, add_schema_version
+[Cache Contract](22-Ontology.Lexicon#lexicon-cache-contract), [Context-Keyed Cache](22-Ontology.Lexicon#lexicon-context-keyed-cache), [Cache Invalidation on Write](22-Ontology.Lexicon#lexicon-cache-invalidation-on-write), [Versioning](21-Ontology.Principles#architecture-versioning)
 
 Enforced by
 cache-key review, tests that vary tenant and version
@@ -5154,7 +5161,7 @@ none
 Referenced by
 [Circuit Breaker Pattern](21-Ontology.Principles#architecture-circuit-breaker-pattern)
 
-Violated by
+Formed by
 Allow many clients or workers to retry failed dependencies aggressively and synchronously, increasing pressure on the failing system.
 
 Detected by
@@ -5164,7 +5171,7 @@ Measured by
 retries per failed call, retry share of load during incidents
 
 Refactored by
-bounded_retry, exponential_backoff, jitter, circuit_breaker, idempotency_key
+[Bounded Retry](22-Ontology.Lexicon#lexicon-bounded-retry), [Backoff](22-Ontology.Lexicon#lexicon-backoff), [Jitter](22-Ontology.Lexicon#lexicon-jitter), [Circuit Breaker Pattern](21-Ontology.Principles#architecture-circuit-breaker-pattern), [Idempotency Key](22-Ontology.Lexicon#lexicon-idempotency-key)
 
 Enforced by
 a resilience policy that requires bounded retries with backoff and jitter
@@ -5246,7 +5253,7 @@ none
 Referenced by
 [Timeout Pattern](21-Ontology.Principles#architecture-timeout-pattern)
 
-Violated by
+Formed by
 Call external systems without explicit timeouts, cancellation, or deadline propagation.
 
 Detected by
@@ -5256,7 +5263,7 @@ Measured by
 outbound calls without a timeout
 
 Refactored by
-add_timeout, propagate_deadline, add_cancellation, fallback_or_failfast
+[Timeout Pattern](21-Ontology.Principles#architecture-timeout-pattern), [Deadline Propagation](22-Ontology.Lexicon#lexicon-deadline-propagation), [Cancellation](22-Ontology.Lexicon#lexicon-cancellation), [Fail Fast or Fall Back](22-Ontology.Lexicon#lexicon-fail-fast-or-fall-back)
 
 Enforced by
 a lint rule that requires a timeout on outbound calls
@@ -5334,7 +5341,7 @@ none
 Referenced by
 [Backpressure](21-Ontology.Principles#architecture-backpressure)
 
-Violated by
+Formed by
 Accept work faster than the system can process it without queue limits, admission control, rate limits, or shedding.
 
 Detected by
@@ -5344,7 +5351,7 @@ Measured by
 queue depth and memory growth under load
 
 Refactored by
-bounded_queue, rate_limit, load_shed, apply_backpressure_signal
+[Bounded Queue](22-Ontology.Lexicon#lexicon-bounded-queue), [Rate Limiting](21-Ontology.Principles#architecture-rate-limiting), [Load Shedding](22-Ontology.Lexicon#lexicon-load-shedding), [Backpressure](21-Ontology.Principles#architecture-backpressure)
 
 Enforced by
 load tests, checks that every queue is configured with a bound
@@ -5421,7 +5428,7 @@ none
 Referenced by
 [Fail Fast](21-Ontology.Principles#architecture-fail-fast)
 
-Violated by
+Formed by
 Accept, transform, or persist invalid data without validation, checksums, invariants, reconciliation, or audit.
 
 Detected by
@@ -5431,7 +5438,7 @@ Measured by
 invariant violations and reconciliation mismatches
 
 Refactored by
-validate_at_boundary, add_invariants, add_reconciliation, audit_data_changes
+[Validate at the Boundary](22-Ontology.Lexicon#lexicon-validate-at-the-boundary), [Invariant Check](22-Ontology.Lexicon#lexicon-invariant-check), [Reconciliation Job](22-Ontology.Lexicon#lexicon-reconciliation-job), [Data Change Audit](22-Ontology.Lexicon#lexicon-data-change-audit)
 
 Enforced by
 boundary validation, invariant checks, reconciliation jobs
@@ -5511,7 +5518,7 @@ none
 Referenced by
 [Write Barrier](21-Ontology.Principles#architecture-write-barrier), [Concurrency Control](21-Ontology.Principles#architecture-concurrency-control)
 
-Violated by
+Formed by
 Allow concurrent writers to overwrite each other without version checks, locks, compare-and-swap, or transaction isolation.
 
 Detected by
@@ -5521,7 +5528,7 @@ Measured by
 concurrent update conflicts found in tests
 
 Refactored by
-[optimistic_locking](21-Ontology.Principles#architecture-optimistic-locking), [pessimistic_locking](21-Ontology.Principles#architecture-pessimistic-locking), merge_policy, transaction_isolation
+[Optimistic Locking](21-Ontology.Principles#architecture-optimistic-locking), [Pessimistic Locking](21-Ontology.Principles#architecture-pessimistic-locking), [Merge Policy](22-Ontology.Lexicon#lexicon-merge-policy), [Transaction Isolation Level](22-Ontology.Lexicon#lexicon-transaction-isolation-level)
 
 Enforced by
 optimistic-locking checks, concurrency tests
@@ -5604,7 +5611,7 @@ none
 Referenced by
 [Outbox Pattern](21-Ontology.Principles#architecture-outbox-pattern)
 
-Violated by
+Formed by
 Write related state to two systems without atomicity, outbox, saga, reconciliation, or compensation.
 
 Detected by
@@ -5614,7 +5621,7 @@ Measured by
 writes to two systems outside one transaction or outbox
 
 Refactored by
-transactional_outbox, [saga](22-Ontology.Lexicon#lexicon-saga), [idempotent_consumer](21-Ontology.Principles#architecture-idempotent-consumer), reconciliation_job
+[Outbox Pattern](21-Ontology.Principles#architecture-outbox-pattern), [Saga Pattern](21-Ontology.Principles#architecture-saga-pattern), [Idempotent Consumer](21-Ontology.Principles#architecture-idempotent-consumer), [Reconciliation Job](22-Ontology.Lexicon#lexicon-reconciliation-job)
 
 Enforced by
 an outbox or saga, verified by integration tests
@@ -5693,7 +5700,7 @@ none
 Referenced by
 [Causal Consistency](21-Ontology.Principles#architecture-causal-consistency)
 
-Violated by
+Formed by
 Let users or processes perform a write and then read from a stale replica, cache, projection, or eventually consistent view without explicit consistency contract.
 
 Detected by
@@ -5703,7 +5710,7 @@ Measured by
 stale reads observed after writes
 
 Refactored by
-read_from_primary_after_write, invalidate_cache, show_pending_state, define_consistency_contract
+[Read From Primary After Write](22-Ontology.Lexicon#lexicon-read-from-primary-after-write), [Cache Invalidation on Write](22-Ontology.Lexicon#lexicon-cache-invalidation-on-write), [Consistency Contract](22-Ontology.Lexicon#lexicon-consistency-contract)
 
 Enforced by
 consistency-contract tests that read after a write
@@ -5782,7 +5789,7 @@ none
 Referenced by
 [Threat Modeling](21-Ontology.Principles#architecture-threat-modeling)
 
-Violated by
+Formed by
 Add visible security controls that do not reduce the actual threat model or can be bypassed by alternate paths.
 
 Detected by
@@ -5792,7 +5799,7 @@ Measured by
 controls not linked to a threat, bypass paths found
 
 Refactored by
-threat_model, server_side_enforcement, penetration_test, [policy_as_code](21-Ontology.Principles#architecture-policy-as-code)
+[Threat Modeling](21-Ontology.Principles#architecture-threat-modeling), [Server-Side Enforcement](22-Ontology.Lexicon#lexicon-server-side-enforcement), [Penetration Testing](22-Ontology.Lexicon#lexicon-penetration-testing), [Policy as Code](21-Ontology.Principles#architecture-policy-as-code)
 
 Enforced by
 threat-model review, penetration tests
@@ -5871,7 +5878,7 @@ none
 Referenced by
 [Authorization](21-Ontology.Principles#architecture-authorization)
 
-Violated by
+Formed by
 Spread authorization checks across controllers, services, repositories, UI, and ad hoc conditionals without a central policy model.
 
 Detected by
@@ -5881,7 +5888,7 @@ Measured by
 endpoints without a policy check, duplicated role checks
 
 Refactored by
-centralize_policy, [policy_as_code](21-Ontology.Principles#architecture-policy-as-code), ABAC_or_RBAC_model, authorization_tests
+[Centralize Policy](22-Ontology.Lexicon#lexicon-centralize-policy), [Policy as Code](21-Ontology.Principles#architecture-policy-as-code), [Attribute-Based Access Control (ABAC)](21-Ontology.Principles#architecture-attribute-based-access-control), [Role-Based Access Control (RBAC)](21-Ontology.Principles#architecture-role-based-access-control), [Authorization Tests](22-Ontology.Lexicon#lexicon-authorization-tests)
 
 Enforced by
 a policy engine, with authorization tests per endpoint
@@ -5960,7 +5967,7 @@ none
 Referenced by
 [Secrets Management](21-Ontology.Principles#architecture-secrets-management)
 
-Violated by
+Formed by
 Store credentials, tokens, keys, certificates, or sensitive configuration across code, config files, logs, tickets, and local environments.
 
 Detected by
@@ -5970,7 +5977,7 @@ Measured by
 secrets found in source and logs
 
 Refactored by
-secret_manager, rotate_secret, scan_repository, least_privilege_credential
+[Secrets Management](21-Ontology.Principles#architecture-secrets-management), [Secret Rotation](22-Ontology.Lexicon#lexicon-secret-rotation), [Repository Secret Scan](22-Ontology.Lexicon#lexicon-repository-secret-scan), [Least-Privilege Credential](22-Ontology.Lexicon#lexicon-least-privilege-credential)
 
 Enforced by
 secret scanning in the build, a secret store
@@ -6050,7 +6057,7 @@ none
 Referenced by
 [Privacy by Design](21-Ontology.Principles#architecture-privacy-by-design)
 
-Violated by
+Formed by
 Collect, store, log, transmit, or expose more personal data than needed for the declared purpose.
 
 Detected by
@@ -6060,7 +6067,7 @@ Measured by
 personal-data fields in logs and exports
 
 Refactored by
-[data_minimization](22-Ontology.Lexicon#lexicon-data-minimization), field_redaction, purpose_binding, retention_policy
+[Purpose Binding](22-Ontology.Lexicon#lexicon-purpose-binding), [Field Redaction](22-Ontology.Lexicon#lexicon-field-redaction), [Retention Policy](22-Ontology.Lexicon#lexicon-retention-policy)
 
 Enforced by
 privacy review, log redaction rules
@@ -6137,7 +6144,7 @@ none
 Referenced by
 [Alerting](21-Ontology.Principles#architecture-alerting)
 
-Violated by
+Formed by
 Emit excessive, low-signal logs, metrics, traces, or alerts without severity, ownership, cardinality control, or actionability.
 
 Detected by
@@ -6147,7 +6154,7 @@ Measured by
 alerts acknowledged without action, high-cardinality metrics
 
 Refactored by
-define_signal_quality, reduce_cardinality, add_runbook_owner, sample_or_aggregate
+[Define Signal Quality](22-Ontology.Lexicon#lexicon-define-signal-quality), [Cardinality Reduction](22-Ontology.Lexicon#lexicon-cardinality-reduction), [Runbook Owner](22-Ontology.Lexicon#lexicon-runbook-owner), [Sampling and Aggregation](22-Ontology.Lexicon#lexicon-sampling-and-aggregation)
 
 Enforced by
 alert-ownership rules, metric cardinality limits
@@ -6225,7 +6232,7 @@ none
 Referenced by
 [Logging](21-Ontology.Principles#architecture-logging)
 
-Violated by
+Formed by
 Log errors or warnings as if logging itself handles the failure, while the system continues without recovery, propagation, or safe fallback.
 
 Detected by
@@ -6235,7 +6242,7 @@ Measured by
 catch blocks that log and continue
 
 Refactored by
-return_typed_error, fail_fast_or_fallback, add_recovery_policy, alert_critical_failure
+[Introduce Typed Result](22-Ontology.Lexicon#lexicon-introduce-typed-result), [Fail Fast or Fall Back](22-Ontology.Lexicon#lexicon-fail-fast-or-fall-back), [Recovery Policy](22-Ontology.Lexicon#lexicon-recovery-policy), [Alert on Critical Failure](22-Ontology.Lexicon#lexicon-alert-on-critical-failure)
 
 Enforced by
 a lint rule against catch blocks that only log
@@ -6320,7 +6327,7 @@ none
 Referenced by
 [Self-Healing Architecture](21-Ontology.Principles#architecture-self-healing-architecture), [Auto-Remediation](21-Ontology.Principles#architecture-auto-remediation)
 
-Violated by
+Formed by
 Perform by hand the repeatable operational actions during incidents, deploys, migrations, or recovery.
 
 Detected by
@@ -6330,7 +6337,7 @@ Measured by
 manual steps repeated across incidents
 
 Refactored by
-automate_runbook, add_guardrails, validate_preconditions, record_execution_log
+[Automate the Runbook](22-Ontology.Lexicon#lexicon-automate-the-runbook), [Guardrails](22-Ontology.Lexicon#lexicon-guardrails), [Precondition Check](22-Ontology.Lexicon#lexicon-precondition-check), [Execution Log](22-Ontology.Lexicon#lexicon-execution-log)
 
 Enforced by
 operations review of manual steps repeated across incidents
@@ -6408,7 +6415,7 @@ none
 Referenced by
 [Canary Deployment](21-Ontology.Principles#architecture-canary-deployment)
 
-Violated by
+Formed by
 Ship a large, irreversible, all-user change without staged rollout, feature flags, canary, rollback, or blast-radius control.
 
 Detected by
@@ -6418,7 +6425,7 @@ Measured by
 release batch size, releases without a rollback path
 
 Refactored by
-feature_flag, canary_deploy, blue_green, rollback_plan, small_batch_release
+[Feature Toggle](21-Ontology.Principles#architecture-feature-toggle), [Canary Deployment](21-Ontology.Principles#architecture-canary-deployment), [Blue-Green Deployment](21-Ontology.Principles#architecture-blue-green-deployment), [Rollback Plan](22-Ontology.Lexicon#lexicon-rollback-plan), [Small-Batch Release](22-Ontology.Lexicon#lexicon-small-batch-release)
 
 Enforced by
 release gates that require a canary or a feature flag and a rollback plan
@@ -6495,7 +6502,7 @@ none
 Referenced by
 [Rollback](21-Ontology.Principles#architecture-rollback)
 
-Violated by
+Formed by
 Apply schema, data, or infrastructure changes that cannot safely run alongside old versions or be rolled back.
 
 Detected by
@@ -6505,7 +6512,7 @@ Measured by
 migrations without a down step or a compatible phase
 
 Refactored by
-expand_contract_migration, backup, dual_read_write_temporarily, rollback_test
+[Expand-Contract Migration](22-Ontology.Lexicon#lexicon-expand-contract-migration), [Backup](22-Ontology.Lexicon#lexicon-backup), [Dual Read and Write](22-Ontology.Lexicon#lexicon-dual-read-and-write), [Rollback Plan](22-Ontology.Lexicon#lexicon-rollback-plan)
 
 Enforced by
 migration review, rollback tests
@@ -6591,7 +6598,7 @@ Distinct from
 Distinct from
 [Zombie Code](21-Ontology.Principles#architecture-zombie-code): Frozen architecture is a decision made too early, while zombie code is dead code left behind.
 
-Violated by
+Formed by
 Lock in major architectural decisions before validating domain forces, quality attributes, operational realities, and change vectors.
 
 Detected by
@@ -6601,7 +6608,7 @@ Measured by
 decisions recorded without evidence
 
 Refactored by
-[minimum_viable_architecture](21-Ontology.Principles#architecture-minimum-viable-architecture), [evolutionary_architecture](21-Ontology.Principles#architecture-evolutionary-architecture), [fitness_functions](21-Ontology.Principles#architecture-fitness-functions), decision_review
+[Minimum Viable Architecture](21-Ontology.Principles#architecture-minimum-viable-architecture), [Evolutionary Architecture](21-Ontology.Principles#architecture-evolutionary-architecture), [Fitness Functions](21-Ontology.Principles#architecture-fitness-functions), [Decision Review](22-Ontology.Lexicon#lexicon-decision-review)
 
 Enforced by
 decision records that require evidence, periodic decision review
@@ -6686,7 +6693,7 @@ Distinct from
 Distinct from
 [Speculative Generality](21-Ontology.Principles#architecture-speculative-generality): An astronaut builds whole frameworks and meta-models, while speculative generality is one abstraction built for variation with no evidence of arriving.
 
-Violated by
+Formed by
 Prefer abstract frameworks, taxonomies, meta-models, and generic engines over concrete user, domain, and operational needs.
 
 Detected by
@@ -6696,7 +6703,7 @@ Measured by
 generic components with few real consumers
 
 Refactored by
-anchor_to_use_cases, prove_with_vertical_slice, delete_unused_generality, measure_delivery_cost
+[Anchor to Use Cases](22-Ontology.Lexicon#lexicon-anchor-to-use-cases), [Vertical Slice Proof](22-Ontology.Lexicon#lexicon-vertical-slice-proof), [Inline Abstraction](22-Ontology.Lexicon#lexicon-inline-abstraction), [Measure Delivery Cost](22-Ontology.Lexicon#lexicon-measure-delivery-cost)
 
 Enforced by
 design review against real use cases
@@ -6775,7 +6782,7 @@ none
 Referenced by
 [Quality Attributes](21-Ontology.Principles#architecture-quality-attributes)
 
-Violated by
+Formed by
 Optimize architecture for immediate feature delivery while ignoring quality attributes such as security, operability, scalability, maintainability, and evolvability.
 
 Detected by
@@ -6785,7 +6792,7 @@ Measured by
 quality attributes absent from decisions, services without SLOs
 
 Refactored by
-define_quality_scenarios, add_fitness_functions, [architecture_review](21-Ontology.Principles#architecture-architecture-review), risk_register
+[Quality Scenarios](22-Ontology.Lexicon#lexicon-quality-scenarios), [Fitness Functions](21-Ontology.Principles#architecture-fitness-functions), [Architecture Review](21-Ontology.Principles#architecture-architecture-review), [Risk Register](22-Ontology.Lexicon#lexicon-risk-register)
 
 Enforced by
 architecture review with quality scenarios, SLO gates
@@ -6868,7 +6875,7 @@ none
 Referenced by
 [Testability](21-Ontology.Principles#architecture-testability)
 
-Violated by
+Formed by
 Rely mainly on slow, brittle end-to-end tests while unit, contract, component, and property tests are sparse.
 
 Detected by
@@ -6878,7 +6885,7 @@ Measured by
 share of end-to-end tests, suite duration
 
 Refactored by
-add_unit_tests, contract_tests, component_tests, property_tests, reduce_E2E_scope
+[Unit Tests](22-Ontology.Lexicon#lexicon-unit-tests), [Contract Testing](22-Ontology.Lexicon#lexicon-contract-testing), [Component Tests](22-Ontology.Lexicon#lexicon-component-tests), [Property-Based Testing](21-Ontology.Principles#architecture-property-based-testing)
 
 Enforced by
 test-suite composition review, limits on CI duration
@@ -6964,7 +6971,7 @@ none
 Referenced by
 [Specification-Based Testing](21-Ontology.Principles#architecture-specification-based-testing)
 
-Violated by
+Formed by
 Overuse mocks so tests verify internal calls rather than observable behavior or contracts.
 
 Detected by
@@ -6974,7 +6981,7 @@ Measured by
 tests that break on refactors with no change in behavior
 
 Refactored by
-test_observable_behavior, contract_test, use_fake_at_boundary, reduce_internal_mocks
+[Test Observable Behavior](22-Ontology.Lexicon#lexicon-test-observable-behavior), [Contract Testing](22-Ontology.Lexicon#lexicon-contract-testing), [Fake at the Boundary](22-Ontology.Lexicon#lexicon-fake-at-the-boundary)
 
 Enforced by
 contract tests, review of mock usage
@@ -7052,7 +7059,7 @@ none
 Referenced by
 [Reproducibility](21-Ontology.Principles#architecture-reproducibility)
 
-Violated by
+Formed by
 Accept intermittent test failures as normal and rerun until green instead of fixing nondeterminism or isolation defects.
 
 Detected by
@@ -7062,7 +7069,7 @@ Measured by
 rerun rate, quarantined tests past their fix date
 
 Refactored by
-isolate_state, control_time_randomness, fix_race, remove_external_dependency
+[Isolate Test State](22-Ontology.Lexicon#lexicon-isolate-test-state), [Inject Clock and Randomness](22-Ontology.Lexicon#lexicon-inject-clock-and-randomness), [Fix the Race](22-Ontology.Lexicon#lexicon-fix-the-race), [Fake at the Boundary](22-Ontology.Lexicon#lexicon-fake-at-the-boundary)
 
 Enforced by
 a CI policy that fails on a retried test and tracks every quarantined one
@@ -7145,7 +7152,7 @@ none
 Referenced by
 [Prompt Engineering](21-Ontology.Principles#architecture-prompt-engineering)
 
-Violated by
+Formed by
 Scatter prompts, retrieval rules, model parameters, safety instructions, and output schemas across code without versioning, evaluation, or ownership.
 
 Detected by
@@ -7155,7 +7162,7 @@ Measured by
 prompt literals outside the registry
 
 Refactored by
-prompt_registry, version_prompt, add_eval_suite, centralize_model_config
+[Prompt Registry](22-Ontology.Lexicon#lexicon-prompt-registry), [Prompt Versioning](22-Ontology.Lexicon#lexicon-prompt-versioning), [Evaluation Suite](22-Ontology.Lexicon#lexicon-evaluation-suite), [Centralized Model Configuration](22-Ontology.Lexicon#lexicon-centralized-model-configuration)
 
 Enforced by
 a prompt registry, with an evaluation required on every change
@@ -7236,7 +7243,7 @@ Referenced by
 Contracts
 [Agent Creator Kernel](23-Ontology.Algorithms#algorithms-agent-creator-kernel)
 
-Violated by
+Formed by
 Generate answers, classifications, plans, or decisions without evidence retrieval, source references, confidence limits, or unsupported-claim handling.
 
 Detected by
@@ -7246,7 +7253,7 @@ Measured by
 answers without a source where one is required
 
 Refactored by
-RAG_boundary, evidence_citation, claim_validation, abstain_or_disclose_uncertainty
+[Retrieval-Augmented Generation (RAG)](21-Ontology.Principles#architecture-retrieval-augmented-generation), [Evidence Citation](22-Ontology.Lexicon#lexicon-evidence-citation), [Claim Validation](22-Ontology.Lexicon#lexicon-claim-validation), [Abstain or Disclose Uncertainty](22-Ontology.Lexicon#lexicon-abstain-or-disclose-uncertainty)
 
 Enforced by
 retrieval evaluation, claim validation against the retrieved sources
@@ -7326,7 +7333,7 @@ none
 Referenced by
 [Model Governance](21-Ontology.Principles#architecture-model-governance)
 
-Violated by
+Formed by
 Use models, embeddings, prompts, or evaluation artifacts without recording version, configuration, dataset, or inference context.
 
 Detected by
@@ -7336,7 +7343,7 @@ Measured by
 inferences logged without a model version
 
 Refactored by
-[model_registry](22-Ontology.Lexicon#lexicon-model-registry), version_prompt_dataset_index, record_inference_context, governance_log
+[Model Registry](22-Ontology.Lexicon#lexicon-model-registry), [Prompt Versioning](22-Ontology.Lexicon#lexicon-prompt-versioning), [Inference Context Record](22-Ontology.Lexicon#lexicon-inference-context-record), [Governance Log](22-Ontology.Lexicon#lexicon-governance-log)
 
 Enforced by
 a model registry, inference logging that requires a version
@@ -7396,28 +7403,28 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_domain_driven_design["Domain-Driven Design (DDD)"]
-n_domain_model["Domain Model"]
-n_bounded_context["Bounded Context"]
-n_context_mapping["Context Mapping"]
-n_anti_corruption_layer["Anti-Corruption Layer"]
-n_explicit_boundaries["Explicit Boundaries"]
-n_aggregate["Aggregate"]
-n_value_object["Value Object"]
-n_entity["Entity"]
-n_domain_service["Domain Service"]
-n_domain_driven_design --> n_bounded_context
-n_domain_driven_design --> n_domain_model
-n_bounded_context --> n_explicit_boundaries
-n_bounded_context --> n_context_mapping
-n_context_mapping --> n_bounded_context
-n_context_mapping --> n_explicit_boundaries
-n_context_mapping --> n_anti_corruption_layer
-n_aggregate --> n_explicit_boundaries
-n_entity --> n_domain_model
-n_entity -.-> n_value_object
-n_domain_service --> n_domain_model
-n_domain_service -.-> n_aggregate
+    n_domain_driven_design["Domain-Driven Design (DDD)"]
+    n_domain_model["Domain Model"]
+    n_bounded_context["Bounded Context"]
+    n_context_mapping["Context Mapping"]
+    n_anti_corruption_layer["Anti-Corruption Layer"]
+    n_explicit_boundaries["Explicit Boundaries"]
+    n_aggregate["Aggregate"]
+    n_value_object["Value Object"]
+    n_entity["Entity"]
+    n_domain_service["Domain Service"]
+    n_domain_driven_design --> n_bounded_context
+    n_domain_driven_design --> n_domain_model
+    n_bounded_context --> n_explicit_boundaries
+    n_bounded_context --> n_context_mapping
+    n_context_mapping --> n_bounded_context
+    n_context_mapping --> n_explicit_boundaries
+    n_context_mapping --> n_anti_corruption_layer
+    n_aggregate --> n_explicit_boundaries
+    n_entity --> n_domain_model
+    n_entity -.-> n_value_object
+    n_domain_service --> n_domain_model
+    n_domain_service -.-> n_aggregate
 ```
 
 ### Domain-Driven Design (DDD)
@@ -7459,7 +7466,7 @@ Distinct from
 [Event-Driven Architecture](21-Ontology.Principles#architecture-event-driven-architecture): Domain-driven design models software on the domain's language, while event-driven architecture connects services through published events.
 
 Violated by
-domain logic in infrastructure/controllers
+[Anemic Domain Model](21-Ontology.Principles#architecture-anemic-domain-model), [Fat Controller](21-Ontology.Principles#architecture-fat-controller)
 
 Detected by
 anemic models, scattered business rules
@@ -7468,7 +7475,7 @@ Measured by
 domain logic locality
 
 Refactored by
-Extract Domain Model, Add Aggregate, Split Context
+[Extract Domain Model](22-Ontology.Lexicon#lexicon-extract-domain-model), [Aggregate](21-Ontology.Principles#architecture-aggregate), [Split Bounded Context](22-Ontology.Lexicon#lexicon-split-bounded-context)
 
 Enforced by
 layer rules, domain tests
@@ -7553,7 +7560,7 @@ In tension with
 [Persistence Simplicity](22-Ontology.Lexicon#lexicon-persistence-simplicity)
 
 Conflicts with
-[Anemic Model](22-Ontology.Lexicon#lexicon-anemic-model)
+[Anemic Domain Model](21-Ontology.Principles#architecture-anemic-domain-model)
 
 Referenced by
 [Domain-Driven Design (DDD)](21-Ontology.Principles#architecture-domain-driven-design), [Entity](21-Ontology.Principles#architecture-entity), [Domain Service](21-Ontology.Principles#architecture-domain-service), [Semantic Contracts](21-Ontology.Principles#architecture-semantic-contracts), [Domain Events](21-Ontology.Principles#architecture-domain-events)
@@ -7562,7 +7569,7 @@ Tensions
 [Domain Model / Persistence Simplicity](26-Ontology.Schema#tension-domain-model-persistence-simplicity)
 
 Violated by
-business rules outside domain objects/services
+[Anemic Domain Model](21-Ontology.Principles#architecture-anemic-domain-model)
 
 Detected by
 procedural domain logic in services/controllers
@@ -7571,7 +7578,7 @@ Measured by
 rule locality, invariant coverage
 
 Refactored by
-Move Logic to Domain, Add Value Object, Add Aggregate
+[Move Logic to the Domain](22-Ontology.Lexicon#lexicon-move-logic-to-the-domain), [Value Object](21-Ontology.Principles#architecture-value-object), [Aggregate](21-Ontology.Principles#architecture-aggregate)
 
 Enforced by
 domain layer rules, [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -7624,7 +7631,7 @@ Depends on
 [Ubiquitous Language](21-Ontology.Principles#architecture-ubiquitous-language), [Invariant](21-Ontology.Principles#architecture-invariant), [Correctness](21-Ontology.Principles#architecture-correctness), [Semantic Contracts](21-Ontology.Principles#architecture-semantic-contracts), [Business Rule Encapsulation](22-Ontology.Lexicon#lexicon-business-rule-encapsulation)
 
 Shape it refuses
-[Anemic Model](22-Ontology.Lexicon#lexicon-anemic-model)
+[Anemic Domain Model](21-Ontology.Principles#architecture-anemic-domain-model)
 
 ### Bounded Context
 
@@ -7632,7 +7639,6 @@ Shape it refuses
 - Category: [Domain Architecture](21-Ontology.Principles#architecture-category-domain-architecture)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: domain, service, team
-- Aliases: Bounded Contexts
 - Layer: [Domain Modeling](26-Ontology.Schema#layer-domain-modeling)
 
 Details
@@ -7668,7 +7674,7 @@ Distinct from
 [Relationship Semantics](22-Ontology.Lexicon#lexicon-relationship-semantics): A bounded context fixes meaning inside one boundary, while relationship semantics fixes the meaning of each link between boundaries.
 
 Violated by
-cross-context model leakage
+[Shared Global Model](22-Ontology.Lexicon#lexicon-shared-global-model)
 
 Detected by
 shared domain entities across contexts
@@ -7677,7 +7683,7 @@ Measured by
 context coupling
 
 Refactored by
-Split Model, Add Anti-Corruption Layer, Define Context Map
+[Split Bounded Context](22-Ontology.Lexicon#lexicon-split-bounded-context), [Anti-Corruption Layer](21-Ontology.Principles#architecture-anti-corruption-layer), [Context Mapping](21-Ontology.Principles#architecture-context-mapping)
 
 Enforced by
 package/service boundaries
@@ -7765,7 +7771,7 @@ Tensions
 [Context Mapping / Documentation Overhead](26-Ontology.Schema#tension-context-mapping-documentation-overhead)
 
 Violated by
-undocumented service/domain relationships
+[Implicit Integration](22-Ontology.Lexicon#lexicon-implicit-integration)
 
 Detected by
 unclear ownership, ambiguous integration flows
@@ -7774,7 +7780,7 @@ Measured by
 undocumented dependency count
 
 Refactored by
-Define Context Map, Classify Upstream/Downstream
+none
 
 Enforced by
 architecture docs, dependency reviews
@@ -7864,7 +7870,7 @@ Tensions
 [Anti-Corruption Layer / Mapping Overhead](26-Ontology.Schema#tension-anti-corruption-layer-mapping-overhead)
 
 Violated by
-external model leaking into domain
+[Direct External Coupling](22-Ontology.Lexicon#lexicon-direct-external-coupling)
 
 Detected by
 external DTOs used in domain layer
@@ -7873,7 +7879,7 @@ Measured by
 leakage count, adapter coverage
 
 Refactored by
-Add Translator, Add Adapter, Introduce Boundary DTO
+[Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Introduce Boundary DTO](22-Ontology.Lexicon#lexicon-introduce-boundary-dto)
 
 Enforced by
 import rules, layer tests
@@ -7987,7 +7993,7 @@ Distinct from
 [Single Responsibility Principle (SRP)](21-Ontology.Principles#architecture-single-responsibility): Explicit boundaries declare interfaces, while single responsibility limits what sits behind one to one reason to change.
 
 Violated by
-internal imports, shared mutable internals
+[Boundary Leakage](21-Ontology.Principles#architecture-boundary-leakage), [Inappropriate Intimacy](21-Ontology.Principles#architecture-inappropriate-intimacy)
 
 Detected by
 forbidden imports, [cyclic dependencies](21-Ontology.Principles#architecture-circular-dependency)
@@ -7996,7 +8002,7 @@ Measured by
 boundary violation count
 
 Refactored by
-Move Code, Extract API, Restrict Exports
+[Move Behavior to Its Owner](22-Ontology.Lexicon#lexicon-move-behavior-to-its-owner), [Define Contract](22-Ontology.Lexicon#lexicon-define-contract), [Restrict Exports](22-Ontology.Lexicon#lexicon-restrict-exports)
 
 Enforced by
 module rules, architecture tests
@@ -8085,7 +8091,7 @@ Tensions
 [Aggregate / Aggregate Size](26-Ontology.Schema#tension-aggregate-aggregate-size)
 
 Violated by
-invariants enforced by services outside the entity cluster
+[Anemic Domain Model](21-Ontology.Principles#architecture-anemic-domain-model)
 
 Detected by
 cross-entity invariant checks scattered in services
@@ -8094,7 +8100,7 @@ Measured by
 out-of-aggregate invariant enforcement count
 
 Refactored by
-Define Aggregate Root, Enforce Invariants Within
+[Add Aggregate Invariant](22-Ontology.Lexicon#lexicon-add-aggregate-invariant)
 
 Enforced by
 domain model review
@@ -8183,7 +8189,7 @@ Tensions
 [Value Object / Object Count](26-Ontology.Schema#tension-object-count-value-object)
 
 Violated by
-domain concepts carried as bare primitives
+[Primitive Obsession](21-Ontology.Principles#architecture-primitive-obsession)
 
 Detected by
 repeated validation of the same primitive shape
@@ -8192,7 +8198,7 @@ Measured by
 primitive-typed domain concept count
 
 Refactored by
-Introduce Value Object
+none
 
 Enforced by
 domain model review
@@ -8290,7 +8296,7 @@ Distinct from
 [Value Object](21-Ontology.Principles#architecture-value-object): An entity is known by an identity that outlives its attributes, while a value object is known only by its attributes.
 
 Violated by
-identity equated by attribute comparison
+[Attribute-Compared Identity](22-Ontology.Lexicon#lexicon-attribute-compared-identity)
 
 Detected by
 equality by field value where identity is meant
@@ -8299,7 +8305,7 @@ Measured by
 attribute-equality misuse count
 
 Refactored by
-Model Identity Explicitly
+none
 
 Enforced by
 domain model review
@@ -8393,7 +8399,7 @@ Distinct from
 [Aggregate](21-Ontology.Principles#architecture-aggregate): A domain service holds a stateless rule spanning entities, while an aggregate holds entities and their invariants under one root.
 
 Violated by
-multi-entity domain rules living in controllers
+[Fat Controller](21-Ontology.Principles#architecture-fat-controller)
 
 Detected by
 domain logic in application/transport layers
@@ -8402,7 +8408,7 @@ Measured by
 misplaced domain-rule count
 
 Refactored by
-Extract Domain Service
+none
 
 Enforced by
 domain model review
@@ -8468,14 +8474,14 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_runtime_discovery["Runtime Discovery"]
-n_service_discovery["Service Discovery"]
-n_dynamic_binding["Dynamic Binding"]
-n_dynamic_dispatch["Dynamic Dispatch"]
-n_runtime_extensibility["Runtime Extensibility"]
-n_runtime_discovery --> n_runtime_extensibility
-n_runtime_discovery --> n_service_discovery
-n_dynamic_binding --> n_runtime_extensibility
+    n_runtime_discovery["Runtime Discovery"]
+    n_service_discovery["Service Discovery"]
+    n_dynamic_binding["Dynamic Binding"]
+    n_dynamic_dispatch["Dynamic Dispatch"]
+    n_runtime_extensibility["Runtime Extensibility"]
+    n_runtime_discovery --> n_runtime_extensibility
+    n_runtime_discovery --> n_service_discovery
+    n_dynamic_binding --> n_runtime_extensibility
 ```
 
 ### Runtime Discovery
@@ -8493,7 +8499,7 @@ Definition
 A mechanism that finds the available handlers, plugins or services at startup by matching a naming convention, a file pattern or metadata, and registers each one it finds in place of a hand-written list.
 
 Requires
-[Metadata](22-Ontology.Lexicon#lexicon-metadata), [Conventions](22-Ontology.Lexicon#lexicon-conventions)
+[Metadata](22-Ontology.Lexicon#lexicon-metadata), [Convention](22-Ontology.Lexicon#lexicon-convention)
 
 Reinforces
 [Runtime Extensibility](21-Ontology.Principles#architecture-runtime-extensibility)
@@ -8532,7 +8538,7 @@ Distinct from
 [Static Analysis](21-Ontology.Principles#architecture-static-analysis): Runtime discovery decides the component set as the program starts, while static analysis reasons about source that has not run.
 
 Violated by
-hardcoded dependency discovery
+[Manual Registration](22-Ontology.Lexicon#lexicon-manual-registration)
 
 Detected by
 manual class/service lists
@@ -8541,7 +8547,7 @@ Measured by
 discovery coverage
 
 Refactored by
-Add Registry, Add Scanner, Add Manifest
+[Registry Pattern](21-Ontology.Principles#architecture-registry-pattern), [Static Analysis](21-Ontology.Principles#architecture-static-analysis), [Manifest-Based Design](21-Ontology.Principles#architecture-manifest-based-design)
 
 Enforced by
 startup validation
@@ -8585,7 +8591,7 @@ Authoritative side
 The modules on disk and the configuration, which the bindings reported at startup are compared against
 
 Depends on
-[Metadata](22-Ontology.Lexicon#lexicon-metadata), [Conventions](22-Ontology.Lexicon#lexicon-conventions), [Runtime Extensibility](21-Ontology.Principles#architecture-runtime-extensibility), [Plugin Architecture](21-Ontology.Principles#architecture-plugin-architecture), [Service Discovery](21-Ontology.Principles#architecture-service-discovery), [Self-Registration](22-Ontology.Lexicon#lexicon-self-registration)
+[Metadata](22-Ontology.Lexicon#lexicon-metadata), [Convention](22-Ontology.Lexicon#lexicon-convention), [Runtime Extensibility](21-Ontology.Principles#architecture-runtime-extensibility), [Plugin Architecture](21-Ontology.Principles#architecture-plugin-architecture), [Service Discovery](21-Ontology.Principles#architecture-service-discovery), [Self-Registration](22-Ontology.Lexicon#lexicon-self-registration)
 
 Shape it refuses
 [Compile-Time Binding](22-Ontology.Lexicon#lexicon-compile-time-binding), [Manual Registration](22-Ontology.Lexicon#lexicon-manual-registration)
@@ -8634,7 +8640,7 @@ Distinct from
 [Service Registry](21-Ontology.Principles#architecture-service-registry): Service discovery is the lookup at call time, while the service registry is the table the lookup reads.
 
 Violated by
-fixed service addresses in code
+[Hardcoded Endpoints](22-Ontology.Lexicon#lexicon-hardcoded-endpoints)
 
 Detected by
 hardcoded URLs, missing registry lookup
@@ -8643,7 +8649,7 @@ Measured by
 dynamic resolution coverage
 
 Refactored by
-Introduce Discovery Client, Externalize Endpoint
+none
 
 Enforced by
 config scans, deployment policy
@@ -8736,7 +8742,7 @@ Distinct from
 [Service Registry](21-Ontology.Principles#architecture-service-registry): Dynamic binding is the choice made at runtime, while a service registry is the keyed table it can choose from.
 
 Violated by
-fixed concrete binding where runtime selection required
+[Compile-Time Binding](22-Ontology.Lexicon#lexicon-compile-time-binding)
 
 Detected by
 hardcoded implementation selection
@@ -8745,7 +8751,7 @@ Measured by
 runtime binding coverage
 
 Refactored by
-Introduce Factory, [Registry](22-Ontology.Lexicon#lexicon-registry), Strategy
+[Factory Pattern](21-Ontology.Principles#architecture-factory-pattern), [Registry](22-Ontology.Lexicon#lexicon-registry), [Strategy Pattern](21-Ontology.Principles#architecture-strategy-pattern)
 
 Enforced by
 integration tests
@@ -8820,7 +8826,7 @@ In tension with
 [Traceability](21-Ontology.Principles#architecture-traceability)
 
 Conflicts with
-[Type-Switch Dispatch](22-Ontology.Lexicon#lexicon-type-switch-dispatch)
+[Type Switching](22-Ontology.Lexicon#lexicon-type-switching)
 
 Referenced by
 [Polymorphism](21-Ontology.Principles#architecture-polymorphism)
@@ -8829,7 +8835,7 @@ Tensions
 [Dynamic Dispatch / Traceability](26-Ontology.Schema#tension-dynamic-dispatch-traceability)
 
 Violated by
-manual dispatch over concrete type
+[Type Switching](22-Ontology.Lexicon#lexicon-type-switching)
 
 Detected by
 switch/if chains on type
@@ -8838,7 +8844,7 @@ Measured by
 conditional dispatch count
 
 Refactored by
-Introduce Polymorphic Method, Strategy
+[Replace Conditional with Polymorphism](22-Ontology.Lexicon#lexicon-replace-conditional-with-polymorphism), [Strategy Pattern](21-Ontology.Principles#architecture-strategy-pattern)
 
 Enforced by
 lint rules, [review](22-Ontology.Lexicon#lexicon-review)
@@ -8893,7 +8899,7 @@ Depends on
 [Polymorphism](21-Ontology.Principles#architecture-polymorphism), [Open/Closed Principle (OCP)](21-Ontology.Principles#architecture-open-closed), [Replace Conditional with Polymorphism](22-Ontology.Lexicon#lexicon-replace-conditional-with-polymorphism)
 
 Shape it refuses
-[Type-Switch Dispatch](22-Ontology.Lexicon#lexicon-type-switch-dispatch)
+[Type Switching](22-Ontology.Lexicon#lexicon-type-switching)
 
 ### Runtime Extensibility
 
@@ -8939,7 +8945,7 @@ Distinct from
 [Extensibility](22-Ontology.Lexicon#lexicon-extensibility): Extensibility is adding behavior with little change to existing code, while runtime extensibility adds it to a system that is already running.
 
 Violated by
-modifying core for every extension
+[Closed Core](22-Ontology.Lexicon#lexicon-closed-core)
 
 Detected by
 repeated core changes for variants
@@ -8948,7 +8954,7 @@ Measured by
 extension/core-change ratio
 
 Refactored by
-Add Extension Point, Add Plugin Interface
+[Extension Points](21-Ontology.Principles#architecture-extension-points)
 
 Enforced by
 extension conformance tests
@@ -9012,32 +9018,32 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_causality["Causality"]
-n_causal_consistency["Causal Consistency"]
-n_happens_before_relationship["Happens-Before Relationship"]
-n_event_ordering["Event Ordering"]
-n_causal_dependency["Causal Dependency"]
-n_dependency_graph["Dependency Graph"]
-n_directed_acyclic_graph["Directed Acyclic Graph (DAG)"]
-n_vector_clocks["Vector Clocks"]
-n_lamport_clocks["Lamport Clocks"]
-n_hybrid_logical_clocks["Hybrid Logical Clocks"]
-n_crdts["CRDTs"]
-n_total_order_broadcast["Total-Order Broadcast"]
-n_cap_theorem["CAP Theorem"]
-n_pacelc_theorem["PACELC Theorem"]
-n_causality --> n_event_ordering
-n_event_ordering --> n_causality
-n_causal_dependency --> n_causality
-n_vector_clocks --> n_causal_consistency
-n_hybrid_logical_clocks --> n_happens_before_relationship
-n_hybrid_logical_clocks --> n_causal_consistency
-n_hybrid_logical_clocks --> n_event_ordering
-n_crdts --> n_causal_consistency
-n_total_order_broadcast --> n_event_ordering
-n_cap_theorem --> n_causal_consistency
-n_pacelc_theorem --> n_cap_theorem
-n_pacelc_theorem --> n_cap_theorem
+    n_causality["Causality"]
+    n_causal_consistency["Causal Consistency"]
+    n_happens_before_relationship["Happens-Before Relationship"]
+    n_event_ordering["Event Ordering"]
+    n_causal_dependency["Causal Dependency"]
+    n_dependency_graph["Dependency Graph"]
+    n_directed_acyclic_graph["Directed Acyclic Graph (DAG)"]
+    n_vector_clocks["Vector Clocks"]
+    n_lamport_clocks["Lamport Clocks"]
+    n_hybrid_logical_clocks["Hybrid Logical Clocks"]
+    n_crdts["CRDTs"]
+    n_total_order_broadcast["Total-Order Broadcast"]
+    n_cap_theorem["CAP Theorem"]
+    n_pacelc_theorem["PACELC Theorem"]
+    n_causality --> n_event_ordering
+    n_event_ordering --> n_causality
+    n_causal_dependency --> n_causality
+    n_vector_clocks --> n_causal_consistency
+    n_hybrid_logical_clocks --> n_happens_before_relationship
+    n_hybrid_logical_clocks --> n_causal_consistency
+    n_hybrid_logical_clocks --> n_event_ordering
+    n_crdts --> n_causal_consistency
+    n_total_order_broadcast --> n_event_ordering
+    n_cap_theorem --> n_causal_consistency
+    n_pacelc_theorem --> n_cap_theorem
+    n_pacelc_theorem --> n_cap_theorem
 ```
 
 ### Causality
@@ -9078,7 +9084,7 @@ Tensions
 [Causality / Parallelism](26-Ontology.Schema#tension-causality-parallelism)
 
 Violated by
-processing effects without known cause/order
+[Unlinked Events](22-Ontology.Lexicon#lexicon-unlinked-events)
 
 Detected by
 missing causation/correlation metadata
@@ -9087,7 +9093,7 @@ Measured by
 causal trace completeness
 
 Refactored by
-Add Causation ID, Add Ordering Rules
+[Causation ID](21-Ontology.Principles#architecture-causation-id), [Make Order Explicit](22-Ontology.Lexicon#lexicon-make-order-explicit)
 
 Enforced by
 event schema and workflow tests
@@ -9170,7 +9176,7 @@ Tensions
 [Causal Consistency / Latency/Availability](26-Ontology.Schema#tension-causal-consistency-latency-availability)
 
 Violated by
-observing effect before cause
+[Arbitrary Reordering](22-Ontology.Lexicon#lexicon-arbitrary-reordering)
 
 Detected by
 order anomaly tests
@@ -9179,7 +9185,7 @@ Measured by
 causal anomaly rate
 
 Refactored by
-Add Causal Metadata, Enforce Read-Your-Writes
+[Causation ID](21-Ontology.Principles#architecture-causation-id), [Read From Primary After Write](22-Ontology.Lexicon#lexicon-read-from-primary-after-write)
 
 Enforced by
 consistency tests
@@ -9264,7 +9270,7 @@ Tensions
 [Happens-Before Relationship / Parallel Execution](26-Ontology.Schema#tension-happens-before-relationship-parallel-execution)
 
 Violated by
-assuming unordered operations are ordered
+[Race Conditions](22-Ontology.Lexicon#lexicon-race-conditions)
 
 Detected by
 race detectors, missing synchronization
@@ -9273,7 +9279,7 @@ Measured by
 ordering violation count
 
 Refactored by
-Add Synchronization, Add Ordering Constraint
+[Apply Concurrency Control](22-Ontology.Lexicon#lexicon-apply-concurrency-control), [Make Order Explicit](22-Ontology.Lexicon#lexicon-make-order-explicit)
 
 Enforced by
 concurrency tests
@@ -9360,7 +9366,7 @@ Distinct from
 [Ordering Key or Sequence](22-Ontology.Lexicon#lexicon-ordering-key-or-sequence): Event ordering binds the consumer to process one key's events in order, while the ordering key is the field on each event that makes the order known.
 
 Violated by
-stateful consumers processing out of order
+[Unordered Parallel Consumption](22-Ontology.Lexicon#lexicon-unordered-parallel-consumption)
 
 Detected by
 missing ordering key/sequence checks
@@ -9369,7 +9375,7 @@ Measured by
 out-of-order rate
 
 Refactored by
-Add Partition Key, Sequence Number, Reorder Buffer
+[Partitioning](21-Ontology.Principles#architecture-partitioning), [Logical Counter](22-Ontology.Lexicon#lexicon-logical-counter), [Reorder Buffer](22-Ontology.Lexicon#lexicon-reorder-buffer)
 
 Enforced by
 stream config, consumer tests
@@ -9447,7 +9453,7 @@ Tensions
 [Causal Dependency / Graph Complexity](26-Ontology.Schema#tension-causal-dependency-graph-complexity)
 
 Violated by
-implicit dependency not represented in workflow/event metadata
+[Hidden Dependency](22-Ontology.Lexicon#lexicon-hidden-dependency)
 
 Detected by
 undocumented call/event dependency
@@ -9456,7 +9462,7 @@ Measured by
 hidden dependency count
 
 Refactored by
-Declare Dependency, Add Causation Link
+[Explicit Dependency](22-Ontology.Lexicon#lexicon-explicit-dependency), [Causation ID](21-Ontology.Principles#architecture-causation-id)
 
 Enforced by
 dependency graph checks
@@ -9529,7 +9535,7 @@ In tension with
 [Dynamic Loading](22-Ontology.Lexicon#lexicon-dynamic-loading)
 
 Conflicts with
-[Hidden Dependencies](22-Ontology.Lexicon#lexicon-hidden-dependencies)
+[Hidden Dependency](22-Ontology.Lexicon#lexicon-hidden-dependency)
 
 Referenced by
 [Impact Analysis](21-Ontology.Principles#architecture-impact-analysis)
@@ -9538,7 +9544,7 @@ Tensions
 [Dependency Graph / Dynamic Loading](26-Ontology.Schema#tension-dependency-graph-dynamic-loading)
 
 Violated by
-undeclared dependencies
+[Hidden Dependency](22-Ontology.Lexicon#lexicon-hidden-dependency)
 
 Detected by
 graph extraction mismatch
@@ -9547,7 +9553,7 @@ Measured by
 cycle count, graph density
 
 Refactored by
-Break Cycle, Invert Dependency
+[Invert Dependency](22-Ontology.Lexicon#lexicon-invert-dependency)
 
 Enforced by
 dependency graph CI checks
@@ -9595,7 +9601,7 @@ Depends on
 [Dependency Extraction](22-Ontology.Lexicon#lexicon-dependency-extraction), [Architecture Compliance](22-Ontology.Lexicon#lexicon-architecture-compliance), [Cycle Detection](22-Ontology.Lexicon#lexicon-cycle-detection), [Impact Analysis](21-Ontology.Principles#architecture-impact-analysis)
 
 Shape it refuses
-[Hidden Dependencies](22-Ontology.Lexicon#lexicon-hidden-dependencies)
+[Hidden Dependency](22-Ontology.Lexicon#lexicon-hidden-dependency)
 
 ### Directed Acyclic Graph (DAG)
 
@@ -9634,7 +9640,7 @@ Tensions
 [Directed Acyclic Graph (DAG) / Bidirectional Collaboration](26-Ontology.Schema#tension-bidirectional-collaboration-directed-acyclic-graph-dag)
 
 Violated by
-dependency cycle
+[Circular Dependency](21-Ontology.Principles#architecture-circular-dependency)
 
 Detected by
 [cycle detection](22-Ontology.Lexicon#lexicon-cycle-detection)
@@ -9643,7 +9649,7 @@ Measured by
 cycle count
 
 Refactored by
-Invert Dependency, Extract Interface, Split Module
+[Invert Dependency](22-Ontology.Lexicon#lexicon-invert-dependency), [Extract Interface](22-Ontology.Lexicon#lexicon-extract-interface), [Split Module](22-Ontology.Lexicon#lexicon-split-module)
 
 Enforced by
 graph checks
@@ -9724,7 +9730,7 @@ Tensions
 [Vector Clocks / Metadata Size](26-Ontology.Schema#tension-metadata-size-vector-clocks)
 
 Violated by
-unresolved concurrent writes
+[Lost Update](21-Ontology.Principles#architecture-lost-update)
 
 Detected by
 lost causality in distributed updates
@@ -9733,7 +9739,7 @@ Measured by
 conflict detection accuracy
 
 Refactored by
-Add Version Vector
+none
 
 Enforced by
 replication protocol tests
@@ -9816,7 +9822,7 @@ Distinct from
 [Logical Counter](22-Ontology.Lexicon#lexicon-logical-counter): Lamport clocks are the whole stamping scheme, advanced on every send and receive, while the logical counter is the value each process keeps.
 
 Violated by
-ordering by unsynchronized wall clocks
+[Wall-Clock Ordering Assumption](22-Ontology.Lexicon#lexicon-wall-clock-ordering-assumption)
 
 Detected by
 timestamp ordering anomalies
@@ -9825,7 +9831,7 @@ Measured by
 ordering anomaly rate
 
 Refactored by
-Add Logical Clock
+none
 
 Enforced by
 protocol tests
@@ -9905,7 +9911,7 @@ Tensions
 [Hybrid Logical Clocks / Clock Skew](26-Ontology.Schema#tension-clock-skew-hybrid-logical-clocks)
 
 Violated by
-ordering events solely by wall-clock timestamps
+[Physical-Clock-Only Ordering](22-Ontology.Lexicon#lexicon-physical-clock-only-ordering)
 
 Detected by
 last-writer-wins on physical time
@@ -9914,7 +9920,7 @@ Measured by
 out-of-causal-order event rate
 
 Refactored by
-Adopt Hybrid Logical Clocks
+none
 
 Enforced by
 distributed-systems review
@@ -9994,7 +10000,7 @@ Tensions
 [CRDTs / Metadata Overhead](26-Ontology.Schema#tension-crdts-metadata-overhead), [CRDTs / Last-Write-Wins Overwrite](26-Ontology.Schema#tension-crdts-last-write-wins-overwrite)
 
 Violated by
-concurrent replica edits silently overwriting each other
+[Lost Update](21-Ontology.Principles#architecture-lost-update)
 
 Detected by
 lost updates under concurrent replication
@@ -10003,7 +10009,7 @@ Measured by
 merge-conflict data-loss rate
 
 Refactored by
-Model State as a CRDT
+none
 
 Enforced by
 replication design review
@@ -10082,7 +10088,7 @@ Tensions
 [Total-Order Broadcast / Latency](26-Ontology.Schema#tension-latency-total-order-broadcast)
 
 Violated by
-replicas applying events in divergent orders
+[Per-Node Independent Ordering](22-Ontology.Lexicon#lexicon-per-node-independent-ordering)
 
 Detected by
 state divergence across nodes given same events
@@ -10091,7 +10097,7 @@ Measured by
 cross-node order divergence rate
 
 Refactored by
-Introduce Total-Order Broadcast
+none
 
 Enforced by
 distributed-systems review
@@ -10183,7 +10189,7 @@ Distinct from
 [PACELC Theorem](21-Ontology.Principles#architecture-pacelc-theorem): The CAP theorem covers only a partition, while PACELC adds the latency and consistency trade-off of a healthy network.
 
 Violated by
-a distributed store assumed to be both strongly consistent and fully available under partition
+[Assumed Total Consistency And Availability](22-Ontology.Lexicon#lexicon-assumed-total-consistency-and-availability)
 
 Detected by
 split-brain writes or stalls during network partitions
@@ -10192,7 +10198,7 @@ Measured by
 consistency/availability violations during partition events
 
 Refactored by
-Choose CP or AP explicitly per data class under partition
+none
 
 Enforced by
 distributed-systems review
@@ -10272,7 +10278,7 @@ Tensions
 [PACELC Theorem / Throughput](26-Ontology.Schema#tension-pacelc-theorem-throughput)
 
 Violated by
-consistency treated as free when the network is healthy, ignoring the latency it costs
+[Consistency Assumed Free When Healthy](22-Ontology.Lexicon#lexicon-consistency-assumed-free-when-healthy)
 
 Detected by
 tail latency driven by synchronous cross-region consistency during normal operation
@@ -10281,7 +10287,7 @@ Measured by
 latency-vs-staleness tradeoff per read class
 
 Refactored by
-Decide else-branch latency-vs-consistency per read class (PACELC)
+none
 
 Enforced by
 distributed-systems review
@@ -10339,56 +10345,56 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_design_by_contract["Design by Contract"]
-n_explicit_contracts["Explicit Contracts"]
-n_stable_interfaces["Stable Interfaces"]
-n_interface_based_design["Interface-Based Design"]
-n_contract_first_design["Contract-First Design"]
-n_api_contract["API Contract"]
-n_service_contract["Service Contract"]
-n_data_contract["Data Contract"]
-n_schema_contract["Schema Contract"]
-n_semantic_contracts["Semantic Contracts"]
-n_preconditions["Preconditions"]
-n_postconditions["Postconditions"]
-n_invariant["Invariant"]
-n_backward_compatibility["Backward Compatibility"]
-n_forward_compatibility["Forward Compatibility"]
-n_versioning["Versioning"]
-n_protocol_compatibility["Protocol Compatibility"]
-n_interoperability["Interoperability"]
-n_uniform_interface["Uniform Interface"]
-n_consumer_driven_contracts["Consumer-Driven Contracts"]
-n_design_by_contract --> n_preconditions
-n_design_by_contract --> n_postconditions
-n_design_by_contract --> n_invariant
-n_explicit_contracts --> n_stable_interfaces
-n_explicit_contracts --> n_interoperability
-n_explicit_contracts --> n_contract_first_design
-n_stable_interfaces --> n_versioning
-n_stable_interfaces --> n_backward_compatibility
-n_interface_based_design --> n_stable_interfaces
-n_contract_first_design --> n_explicit_contracts
-n_contract_first_design --> n_schema_contract
-n_contract_first_design --> n_interoperability
-n_contract_first_design --> n_backward_compatibility
-n_api_contract --> n_versioning
-n_api_contract --> n_stable_interfaces
-n_api_contract --> n_interoperability
-n_service_contract --> n_api_contract
-n_data_contract --> n_interoperability
-n_schema_contract --> n_data_contract
-n_preconditions --> n_design_by_contract
-n_postconditions --> n_invariant
-n_backward_compatibility --> n_versioning
-n_backward_compatibility --> n_stable_interfaces
-n_versioning --> n_stable_interfaces
-n_versioning --> n_backward_compatibility
-n_protocol_compatibility --> n_versioning
-n_protocol_compatibility --> n_interoperability
-n_consumer_driven_contracts --> n_explicit_contracts
-n_consumer_driven_contracts --> n_backward_compatibility
-n_consumer_driven_contracts --> n_contract_first_design
+    n_design_by_contract["Design by Contract"]
+    n_explicit_contracts["Explicit Contracts"]
+    n_stable_interfaces["Stable Interfaces"]
+    n_interface_based_design["Interface-Based Design"]
+    n_contract_first_design["Contract-First Design"]
+    n_api_contract["API Contract"]
+    n_service_contract["Service Contract"]
+    n_data_contract["Data Contract"]
+    n_schema_contract["Schema Contract"]
+    n_semantic_contracts["Semantic Contracts"]
+    n_preconditions["Preconditions"]
+    n_postconditions["Postconditions"]
+    n_invariant["Invariant"]
+    n_backward_compatibility["Backward Compatibility"]
+    n_forward_compatibility["Forward Compatibility"]
+    n_versioning["Versioning"]
+    n_protocol_compatibility["Protocol Compatibility"]
+    n_interoperability["Interoperability"]
+    n_uniform_interface["Uniform Interface"]
+    n_consumer_driven_contracts["Consumer-Driven Contracts"]
+    n_design_by_contract --> n_preconditions
+    n_design_by_contract --> n_postconditions
+    n_design_by_contract --> n_invariant
+    n_explicit_contracts --> n_stable_interfaces
+    n_explicit_contracts --> n_interoperability
+    n_explicit_contracts --> n_contract_first_design
+    n_stable_interfaces --> n_versioning
+    n_stable_interfaces --> n_backward_compatibility
+    n_interface_based_design --> n_stable_interfaces
+    n_contract_first_design --> n_explicit_contracts
+    n_contract_first_design --> n_schema_contract
+    n_contract_first_design --> n_interoperability
+    n_contract_first_design --> n_backward_compatibility
+    n_api_contract --> n_versioning
+    n_api_contract --> n_stable_interfaces
+    n_api_contract --> n_interoperability
+    n_service_contract --> n_api_contract
+    n_data_contract --> n_interoperability
+    n_schema_contract --> n_data_contract
+    n_preconditions --> n_design_by_contract
+    n_postconditions --> n_invariant
+    n_backward_compatibility --> n_versioning
+    n_backward_compatibility --> n_stable_interfaces
+    n_versioning --> n_stable_interfaces
+    n_versioning --> n_backward_compatibility
+    n_protocol_compatibility --> n_versioning
+    n_protocol_compatibility --> n_interoperability
+    n_consumer_driven_contracts --> n_explicit_contracts
+    n_consumer_driven_contracts --> n_backward_compatibility
+    n_consumer_driven_contracts --> n_contract_first_design
 ```
 
 ### Design by Contract
@@ -10397,6 +10403,7 @@ n_consumer_driven_contracts --> n_contract_first_design
 - Category: [Contracts / Interfaces / Compatibility](21-Ontology.Principles#architecture-category-contracts-interfaces-compatibility)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: API, function, class, service
+- Aliases: DbC
 - Layer: [Contracts Core](26-Ontology.Schema#layer-contracts-core)
 
 Details
@@ -10432,7 +10439,7 @@ Distinct from
 [Liskov Substitution Principle (LSP)](21-Ontology.Principles#architecture-liskov-substitution): Design by contract states each operation's conditions, while Liskov substitution requires a subtype to keep the conditions of its base type.
 
 Violated by
-undocumented assumptions, unchecked inputs
+[Implicit Assumptions](22-Ontology.Lexicon#lexicon-implicit-assumptions), [Trusting Invalid Inputs](22-Ontology.Lexicon#lexicon-trusting-invalid-inputs)
 
 Detected by
 missing assertions, missing validation, vague public APIs
@@ -10441,7 +10448,7 @@ Measured by
 contract coverage
 
 Refactored by
-Add Preconditions, Add Postconditions, Add Invariants
+[Precondition Check](22-Ontology.Lexicon#lexicon-precondition-check), [Postcondition Check](22-Ontology.Lexicon#lexicon-postcondition-check), [Invariant Check](22-Ontology.Lexicon#lexicon-invariant-check)
 
 Enforced by
 assertions, contract tests, [static analysis](24-Ontology.Reasoning#reasoning-technique-static-analysis)
@@ -10546,7 +10553,7 @@ Distinct from
 [Independence](21-Ontology.Principles#architecture-independence): Explicit contracts declare boundaries, while independence lets a module be tested and deployed without its neighbors.
 
 Violated by
-untyped boundaries, undocumented payloads
+[Dynamic Untyped Boundaries](22-Ontology.Lexicon#lexicon-dynamic-untyped-boundaries), [Untyped Payloads](22-Ontology.Lexicon#lexicon-untyped-payloads)
 
 Detected by
 public methods without DTO/schema, dynamic maps at boundaries
@@ -10555,7 +10562,7 @@ Measured by
 boundary contract coverage
 
 Refactored by
-Add DTO, Add Schema, Add Interface
+[Introduce Boundary DTO](22-Ontology.Lexicon#lexicon-introduce-boundary-dto), [Schema Validation](21-Ontology.Principles#architecture-schema-validation), [Extract Interface](22-Ontology.Lexicon#lexicon-extract-interface)
 
 Enforced by
 [schema validation](21-Ontology.Principles#architecture-schema-validation), API linting
@@ -10614,7 +10621,6 @@ Shape it refuses
 - Category: [Contracts / Interfaces / Compatibility](21-Ontology.Principles#architecture-category-contracts-interfaces-compatibility)
 - Severity: [mandatory](26-Ontology.Schema#vocabulary-severity-mandatory)
 - Scope: API, module, service
-- Aliases: Stable Interface
 - Layer: [Contracts Core](26-Ontology.Schema#layer-contracts-core)
 
 Details
@@ -10635,7 +10641,7 @@ In tension with
 [Evolution Speed](22-Ontology.Lexicon#lexicon-evolution-speed)
 
 Conflicts with
-[Breaking Changes](22-Ontology.Lexicon#lexicon-breaking-changes)
+[Breaking Change](22-Ontology.Lexicon#lexicon-breaking-change)
 
 Referenced by
 [Explicit Boundaries](21-Ontology.Principles#architecture-explicit-boundaries), [Runtime Extensibility](21-Ontology.Principles#architecture-runtime-extensibility), [Explicit Contracts](21-Ontology.Principles#architecture-explicit-contracts), [Interface-Based Design](21-Ontology.Principles#architecture-interface-based-design), [API Contract](21-Ontology.Principles#architecture-api-contract), [Backward Compatibility](21-Ontology.Principles#architecture-backward-compatibility), [Versioning](21-Ontology.Principles#architecture-versioning), [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Encapsulation](21-Ontology.Principles#architecture-encapsulation), [Composability](21-Ontology.Principles#architecture-composability), [Replaceability](21-Ontology.Principles#architecture-replaceability), [Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion), [Plugin Architecture](21-Ontology.Principles#architecture-plugin-architecture), [Extension Points](21-Ontology.Principles#architecture-extension-points), [Principle of Least Surprise](21-Ontology.Principles#architecture-principle-of-least-surprise)
@@ -10644,7 +10650,7 @@ Tensions
 [Stable Interfaces / Evolution Speed](26-Ontology.Schema#tension-evolution-speed-stable-interfaces)
 
 Violated by
-signature churn, [schema drift](21-Ontology.Principles#architecture-schema-drift)
+[Unversioned Breaking Change](21-Ontology.Principles#architecture-unversioned-breaking-change), [Schema Drift](21-Ontology.Principles#architecture-schema-drift)
 
 Detected by
 incompatible API diffs
@@ -10653,7 +10659,7 @@ Measured by
 breaking-change frequency
 
 Refactored by
-Add Version, Add Adapter, Deprecate Gradually
+[Versioning](21-Ontology.Principles#architecture-versioning), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Gradual Deprecation](22-Ontology.Lexicon#lexicon-gradual-deprecation)
 
 Enforced by
 API diff checks, contract tests
@@ -10706,7 +10712,7 @@ Depends on
 [Versioning](21-Ontology.Principles#architecture-versioning), [Backward Compatibility](21-Ontology.Principles#architecture-backward-compatibility), [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Replaceability](21-Ontology.Principles#architecture-replaceability), [Independent Consumers](22-Ontology.Lexicon#lexicon-independent-consumers)
 
 Shape it refuses
-[Breaking Changes](22-Ontology.Lexicon#lexicon-breaking-changes)
+[Breaking Change](22-Ontology.Lexicon#lexicon-breaking-change)
 
 ### Interface-Based Design
 
@@ -10749,7 +10755,7 @@ Distinct from
 [Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion): Interface-based design depends on interfaces supplied from outside, while dependency inversion also fixes that the policy side owns the interface.
 
 Violated by
-direct dependency on implementations
+[Concrete Coupling](21-Ontology.Principles#architecture-concrete-coupling)
 
 Detected by
 concrete constructor dependencies
@@ -10758,7 +10764,7 @@ Measured by
 interface-to-implementation boundary ratio
 
 Refactored by
-Extract Interface, Inject Dependency
+[Extract Interface](22-Ontology.Lexicon#lexicon-extract-interface), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection)
 
 Enforced by
 dependency rules
@@ -10846,7 +10852,7 @@ Tensions
 [Contract-First Design / Iteration Speed](26-Ontology.Schema#tension-contract-first-design-iteration-speed)
 
 Violated by
-generated contracts from unstable implementation
+[Implementation-First Integration](22-Ontology.Lexicon#lexicon-implementation-first-integration)
 
 Detected by
 absent contract before implementation
@@ -10855,7 +10861,7 @@ Measured by
 contract-first coverage
 
 Refactored by
-Define Contract, Generate Stubs, Add Contract Tests
+[Define Contract](22-Ontology.Lexicon#lexicon-define-contract), [Code Generation](22-Ontology.Lexicon#lexicon-code-generation), [Contract Testing](22-Ontology.Lexicon#lexicon-contract-testing)
 
 Enforced by
 CI contract gates
@@ -10945,7 +10951,7 @@ Distinct from
 [Semantic Contract](22-Ontology.Lexicon#lexicon-semantic-contract): An API contract declares the shapes of requests, responses and errors, while a semantic contract declares what the operations mean.
 
 Violated by
-undocumented endpoints, inconsistent status/error formats
+[Ad-Hoc Endpoints](22-Ontology.Lexicon#lexicon-ad-hoc-endpoints), [Inconsistent Error Model](21-Ontology.Principles#architecture-inconsistent-error-model)
 
 Detected by
 OpenAPI drift, missing endpoint schemas
@@ -10954,7 +10960,7 @@ Measured by
 contract coverage, breaking diff count
 
 Refactored by
-Add OpenAPI, Normalize Responses, Version API
+[Define Contract](22-Ontology.Lexicon#lexicon-define-contract), [Standard Error Contract](22-Ontology.Lexicon#lexicon-standard-error-contract), [Versioning](21-Ontology.Principles#architecture-versioning)
 
 Enforced by
 OpenAPI linting, contract tests
@@ -11047,7 +11053,7 @@ Distinct from
 [Semantic Contract](22-Ontology.Lexicon#lexicon-semantic-contract): A service contract covers one service's whole surface, while a semantic contract is the meaning part of any interface's contract.
 
 Violated by
-undocumented side effects, unstable service behavior
+[Hidden Service Coupling](22-Ontology.Lexicon#lexicon-hidden-service-coupling), [Silent Breaking Changes](22-Ontology.Lexicon#lexicon-silent-breaking-changes)
 
 Detected by
 consumer failures after service changes
@@ -11056,7 +11062,7 @@ Measured by
 consumer contract pass rate
 
 Refactored by
-Add Consumer Contract, Define SLA, Version Service
+[Consumer-Driven Contract Tests](22-Ontology.Lexicon#lexicon-consumer-driven-contract-tests), [Service Level Objectives](22-Ontology.Lexicon#lexicon-service-level-objectives), [Versioning](21-Ontology.Principles#architecture-versioning)
 
 Enforced by
 contract tests, deployment gates
@@ -11148,7 +11154,7 @@ Tensions
 [Data Contract / Flexible Ingestion](26-Ontology.Schema#tension-data-contract-flexible-ingestion)
 
 Violated by
-untyped maps, implicit fields, undocumented nullability
+[Untyped Payloads](22-Ontology.Lexicon#lexicon-untyped-payloads), [Null Semantics Drift](21-Ontology.Principles#architecture-null-semantics-drift)
 
 Detected by
 data validation failures, schema mismatch
@@ -11157,10 +11163,10 @@ Measured by
 schema conformance rate
 
 Refactored by
-Add DTO, Add Schema, Normalize Field Semantics
+[Introduce Boundary DTO](22-Ontology.Lexicon#lexicon-introduce-boundary-dto), [Schema Validation](21-Ontology.Principles#architecture-schema-validation), [Canonical Data Model](21-Ontology.Principles#architecture-canonical-data-model)
 
 Enforced by
-schema registry, validation gates
+[schema registry](22-Ontology.Lexicon#lexicon-schema-registry), validation gates
 
 Before
 
@@ -11248,7 +11254,7 @@ Distinct from
 [Data Contract](21-Ontology.Principles#architecture-data-contract): A data contract declares the fields, types and meaning of exchanged data, while a schema contract validates each payload against a schema at the boundary.
 
 Violated by
-unvalidated payloads, undocumented field changes
+[Ad-Hoc Payloads](22-Ontology.Lexicon#lexicon-ad-hoc-payloads), [Schema Drift](21-Ontology.Principles#architecture-schema-drift)
 
 Detected by
 schema diff failures
@@ -11257,10 +11263,10 @@ Measured by
 schema validation coverage
 
 Refactored by
-Add JSON Schema, Protobuf, Avro, OpenAPI
+[Schema Validation](21-Ontology.Principles#architecture-schema-validation), [Binary Schema Encoding](22-Ontology.Lexicon#lexicon-binary-schema-encoding), [Define Contract](22-Ontology.Lexicon#lexicon-define-contract)
 
 Enforced by
-schema registry, CI schema checks
+[schema registry](22-Ontology.Lexicon#lexicon-schema-registry), CI schema checks
 
 Before
 
@@ -11339,7 +11345,7 @@ Tensions
 [Semantic Contracts / Cross-Domain Translation](26-Ontology.Schema#tension-cross-domain-translation-semantic-contracts)
 
 Violated by
-same term with different meanings
+[Ambiguous Naming](22-Ontology.Lexicon#lexicon-ambiguous-naming)
 
 Detected by
 conflicting field meanings, overloaded names
@@ -11348,7 +11354,7 @@ Measured by
 semantic conflict count
 
 Refactored by
-Rename, Introduce Bounded Context, Add Anti-Corruption Layer
+[Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept), [Split Bounded Context](22-Ontology.Lexicon#lexicon-split-bounded-context), [Anti-Corruption Layer](21-Ontology.Principles#architecture-anti-corruption-layer)
 
 Enforced by
 domain glossary, contract review
@@ -11440,7 +11446,7 @@ Distinct from
 [Postconditions](21-Ontology.Principles#architecture-postconditions): A precondition is checked before an operation runs, while a postcondition is guaranteed when it returns.
 
 Violated by
-accepting invalid state/input
+[Trusting Invalid Inputs](22-Ontology.Lexicon#lexicon-trusting-invalid-inputs)
 
 Detected by
 missing validation before state transition
@@ -11449,7 +11455,7 @@ Measured by
 invalid-input handling coverage
 
 Refactored by
-Add Guard Clause, Add Validator
+[Precondition Check](22-Ontology.Lexicon#lexicon-precondition-check), [Schema Validation](21-Ontology.Principles#architecture-schema-validation)
 
 Enforced by
 [validation rules](22-Ontology.Lexicon#lexicon-validation-rules), [static analysis](24-Ontology.Reasoning#reasoning-technique-static-analysis)
@@ -11539,7 +11545,7 @@ Distinct from
 [Invariant](21-Ontology.Principles#architecture-invariant): A postcondition holds when one operation returns, while an invariant holds in every state an entity can reach.
 
 Violated by
-returning invalid output state
+[Undefined Results](22-Ontology.Lexicon#lexicon-undefined-results)
 
 Detected by
 missing assertions on results
@@ -11548,7 +11554,7 @@ Measured by
 property test coverage
 
 Refactored by
-Add Assertions, Add Result Type, Add Contract Tests
+[Invariant Check](22-Ontology.Lexicon#lexicon-invariant-check), [Introduce Typed Result](22-Ontology.Lexicon#lexicon-introduce-typed-result), [Contract Testing](22-Ontology.Lexicon#lexicon-contract-testing)
 
 Enforced by
 property tests, invariant checks
@@ -11636,7 +11642,7 @@ Tensions
 [Invariant / Flexibility](26-Ontology.Schema#tension-flexibility-invariant)
 
 Violated by
-invalid domain states, broken aggregate rules
+[Reachable Invalid State](22-Ontology.Lexicon#lexicon-reachable-invalid-state)
 
 Detected by
 mutable public state, missing invariant checks
@@ -11645,7 +11651,7 @@ Measured by
 invariant test coverage
 
 Refactored by
-Encapsulate State, Add Factory, Add Validation
+[Encapsulate State](22-Ontology.Lexicon#lexicon-encapsulate-state), [Factory Pattern](21-Ontology.Principles#architecture-factory-pattern), [Validate at the Boundary](22-Ontology.Lexicon#lexicon-validate-at-the-boundary)
 
 Enforced by
 domain tests, constructors, type system
@@ -11741,7 +11747,7 @@ Distinct from
 [Consumer-Driven Contracts](21-Ontology.Principles#architecture-consumer-driven-contracts): Backward compatibility is the property a new version keeps, while consumer-driven contracts are how a provider verifies it against recorded expectations.
 
 Violated by
-removing fields, changing semantics, narrowing types
+[Breaking Change](22-Ontology.Lexicon#lexicon-breaking-change)
 
 Detected by
 API/schema diff
@@ -11750,7 +11756,7 @@ Measured by
 breaking-change count
 
 Refactored by
-Add Version, Deprecate, Add Adapter
+[Versioning](21-Ontology.Principles#architecture-versioning), [Gradual Deprecation](22-Ontology.Lexicon#lexicon-gradual-deprecation), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter)
 
 Enforced by
 compatibility tests, API diff gates
@@ -11833,7 +11839,7 @@ Distinct from
 [Extensible Schema](22-Ontology.Lexicon#lexicon-extensible-schema): Forward compatibility is the reader tolerating unknown fields, while an extensible schema is the writer's shape that lets fields be added.
 
 Violated by
-rejecting unknown safe fields
+[Strict Fragile Parsers](22-Ontology.Lexicon#lexicon-strict-fragile-parsers)
 
 Detected by
 parser failures on additive changes
@@ -11842,7 +11848,7 @@ Measured by
 forward-compatibility test pass rate
 
 Refactored by
-Add Extension Points, Ignore Unknown Fields Safely
+[Extension Points](21-Ontology.Principles#architecture-extension-points), [Tolerant Reader](22-Ontology.Lexicon#lexicon-tolerant-reader)
 
 Enforced by
 compatibility test matrix
@@ -11935,7 +11941,7 @@ Tensions
 [Versioning / Version Sprawl](26-Ontology.Schema#tension-version-sprawl-versioning)
 
 Violated by
-unversioned breaking changes
+[Unversioned Breaking Change](21-Ontology.Principles#architecture-unversioned-breaking-change)
 
 Detected by
 incompatible diff without version bump
@@ -11944,7 +11950,7 @@ Measured by
 version compliance, deprecation window
 
 Refactored by
-Add Semantic Versioning, Add API Version
+none
 
 Enforced by
 release gates, API checks
@@ -12029,7 +12035,7 @@ Distinct from
 [Protocol Contract](22-Ontology.Lexicon#lexicon-protocol-contract): Protocol compatibility is both ends agreeing on a supported version, while the protocol contract is the set of messages and sequences that version defines.
 
 Violated by
-unsupported protocol changes
+[Proprietary Drift](22-Ontology.Lexicon#lexicon-proprietary-drift)
 
 Detected by
 protocol conformance failure
@@ -12038,7 +12044,7 @@ Measured by
 conformance test pass rate
 
 Refactored by
-Add Adapter, Normalize Protocol
+[Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Standardize the Interface](22-Ontology.Lexicon#lexicon-standardize-the-interface)
 
 Enforced by
 conformance tests
@@ -12143,7 +12149,7 @@ Distinct from
 [Discoverability](22-Ontology.Lexicon#lexicon-discoverability): Interoperability is exchanging data correctly, while discoverability is how easily a component's capabilities are found.
 
 Violated by
-incompatible formats, hidden assumptions
+[Proprietary Coupling](22-Ontology.Lexicon#lexicon-proprietary-coupling), [Implicit Assumptions](22-Ontology.Lexicon#lexicon-implicit-assumptions)
 
 Detected by
 integration test failures
@@ -12152,7 +12158,7 @@ Measured by
 interoperability test coverage
 
 Refactored by
-Standardize Format, Add Adapter, Add Schema
+[Standardize the Interface](22-Ontology.Lexicon#lexicon-standardize-the-interface), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Schema Validation](21-Ontology.Principles#architecture-schema-validation)
 
 Enforced by
 contract tests, standards checks
@@ -12240,7 +12246,7 @@ Distinct from
 [Stable Contracts](22-Ontology.Lexicon#lexicon-stable-contracts): A uniform interface is sameness across resources, while stable contracts are sameness over time.
 
 Violated by
-inconsistent verbs, response shapes, error formats
+[Ambiguous API](22-Ontology.Lexicon#lexicon-ambiguous-api), [Inconsistent Error Model](21-Ontology.Principles#architecture-inconsistent-error-model)
 
 Detected by
 API lint violations
@@ -12249,7 +12255,7 @@ Measured by
 endpoint consistency score
 
 Refactored by
-Normalize API, Standardize Error Model
+[Standardize the Interface](22-Ontology.Lexicon#lexicon-standardize-the-interface), [Standard Error Contract](22-Ontology.Lexicon#lexicon-standard-error-contract)
 
 Enforced by
 API style guide, OpenAPI linting
@@ -12331,7 +12337,7 @@ Tensions
 [Consumer-Driven Contracts / Provider Autonomy](26-Ontology.Schema#tension-consumer-driven-contracts-provider-autonomy)
 
 Violated by
-providers changing responses with no consumer expectation check
+[Silent Breaking Changes](22-Ontology.Lexicon#lexicon-silent-breaking-changes)
 
 Detected by
 integration breaks discovered only in production
@@ -12340,7 +12346,7 @@ Measured by
 consumer-break incident rate
 
 Refactored by
-Introduce Consumer-Driven Contract tests
+[Consumer-Driven Contract Tests](22-Ontology.Lexicon#lexicon-consumer-driven-contract-tests)
 
 Enforced by
 contract test gate
@@ -12399,20 +12405,20 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_control_plane["Control Plane"]
-n_orchestration["Orchestration"]
-n_centralized_configuration["Centralized Configuration"]
-n_centralized_authentication["Centralized Authentication"]
-n_centralized_logging["Centralized Logging"]
-n_decentralization["Decentralization"]
-n_leader_election["Leader Election"]
-n_consensus["Consensus"]
-n_choreography["Choreography"]
-n_control_plane --> n_orchestration
-n_orchestration --> n_control_plane
-n_leader_election --> n_consensus
-n_leader_election --> n_control_plane
-n_choreography --> n_decentralization
+    n_control_plane["Control Plane"]
+    n_orchestration["Orchestration"]
+    n_centralized_configuration["Centralized Configuration"]
+    n_centralized_authentication["Centralized Authentication"]
+    n_centralized_logging["Centralized Logging"]
+    n_decentralization["Decentralization"]
+    n_leader_election["Leader Election"]
+    n_consensus["Consensus"]
+    n_choreography["Choreography"]
+    n_control_plane --> n_orchestration
+    n_orchestration --> n_control_plane
+    n_leader_election --> n_consensus
+    n_leader_election --> n_control_plane
+    n_choreography --> n_decentralization
 ```
 
 ### Control Plane
@@ -12453,7 +12459,7 @@ Tensions
 [Control Plane / Availability](26-Ontology.Schema#tension-availability-control-plane)
 
 Violated by
-unmanaged distributed configuration/control
+[Scattered Configuration](22-Ontology.Lexicon#lexicon-scattered-configuration)
 
 Detected by
 manual node/service control
@@ -12462,7 +12468,7 @@ Measured by
 control coverage, control-plane availability
 
 Refactored by
-Add Control Plane, Externalize Policy
+[Management API](22-Ontology.Lexicon#lexicon-management-api), [Policy as Code](21-Ontology.Principles#architecture-policy-as-code)
 
 Enforced by
 platform architecture
@@ -12531,7 +12537,7 @@ Requires
 [Coordinator](22-Ontology.Lexicon#lexicon-coordinator)
 
 Reinforces
-[Control Plane](21-Ontology.Principles#architecture-control-plane), [Saga](22-Ontology.Lexicon#lexicon-saga)
+[Control Plane](21-Ontology.Principles#architecture-control-plane), [Saga Pattern](21-Ontology.Principles#architecture-saga-pattern)
 
 Enables
 [Ordered Multi-Step Execution](22-Ontology.Lexicon#lexicon-ordered-multi-step-execution)
@@ -12555,7 +12561,7 @@ Distinct from
 [Coordinator](22-Ontology.Lexicon#lexicon-coordinator): Orchestration is the mechanism of driving a workflow from one place, while the coordinator is the component that plays that role.
 
 Violated by
-implicit fragile workflow spread across services
+[Pure Choreography](22-Ontology.Lexicon#lexicon-pure-choreography)
 
 Detected by
 unclear workflow ownership
@@ -12564,7 +12570,7 @@ Measured by
 workflow observability/completion
 
 Refactored by
-Add Orchestrator, Define Workflow
+none
 
 Enforced by
 workflow tests
@@ -12613,7 +12619,7 @@ Authoritative side
 The control plane's recorded state, which each participant's reported state is compared against
 
 Depends on
-[Coordinator](22-Ontology.Lexicon#lexicon-coordinator), [Control Plane](21-Ontology.Principles#architecture-control-plane), [Saga](22-Ontology.Lexicon#lexicon-saga), [Ordered Multi-Step Execution](22-Ontology.Lexicon#lexicon-ordered-multi-step-execution)
+[Coordinator](22-Ontology.Lexicon#lexicon-coordinator), [Control Plane](21-Ontology.Principles#architecture-control-plane), [Saga Pattern](21-Ontology.Principles#architecture-saga-pattern), [Ordered Multi-Step Execution](22-Ontology.Lexicon#lexicon-ordered-multi-step-execution)
 
 Shape it refuses
 [Pure Choreography](22-Ontology.Lexicon#lexicon-pure-choreography)
@@ -12650,7 +12656,7 @@ Tensions
 [Centralized Configuration / Central Dependency Risk](26-Ontology.Schema#tension-central-dependency-risk-centralized-configuration)
 
 Violated by
-duplicated divergent configs
+[Scattered Configuration](22-Ontology.Lexicon#lexicon-scattered-configuration)
 
 Detected by
 config drift
@@ -12659,7 +12665,7 @@ Measured by
 config drift count
 
 Refactored by
-Move to Central Config, Add Schema
+[Schema Validation](21-Ontology.Principles#architecture-schema-validation)
 
 Enforced by
 config policy
@@ -12742,7 +12748,7 @@ Tensions
 [Centralized Authentication / Identity Provider Availability](26-Ontology.Schema#tension-centralized-authentication-identity-provider-availability)
 
 Violated by
-custom auth per service without federation
+[Scattered Auth Implementations](22-Ontology.Lexicon#lexicon-scattered-auth-implementations)
 
 Detected by
 duplicated credential stores
@@ -12751,7 +12757,7 @@ Measured by
 auth centralization coverage
 
 Refactored by
-Introduce IdP, Federate Auth
+[Identity Provider](22-Ontology.Lexicon#lexicon-identity-provider)
 
 Enforced by
 [security policy](23-Ontology.Algorithms#algorithms-security-policy)
@@ -12834,7 +12840,7 @@ Tensions
 [Centralized Logging / Cost/Personal Data Exposure](26-Ontology.Schema#tension-centralized-logging-cost-personal-data-exposure)
 
 Violated by
-logs only available per instance
+[Local-Only Logs](22-Ontology.Lexicon#lexicon-local-only-logs)
 
 Detected by
 missing log shipping
@@ -12843,7 +12849,7 @@ Measured by
 log ingestion coverage
 
 Refactored by
-Add Log Forwarder, Standardize Fields
+[Log Aggregation](22-Ontology.Lexicon#lexicon-log-aggregation), [Canonical Data Model](21-Ontology.Principles#architecture-canonical-data-model)
 
 Enforced by
 observability policy
@@ -12929,7 +12935,7 @@ Tensions
 [Decentralization / Governance](26-Ontology.Schema#tension-decentralization-governance), [Decentralization / Consistency](26-Ontology.Schema#tension-consistency-decentralization)
 
 Violated by
-central bottleneck for independent decisions/runtime
+[Centralized Control](22-Ontology.Lexicon#lexicon-centralized-control)
 
 Detected by
 centralized team/service dependency
@@ -12938,7 +12944,7 @@ Measured by
 decision/deployment dependency count
 
 Refactored by
-Delegate Ownership, Split Service/Control
+[Assign Owner](22-Ontology.Lexicon#lexicon-assign-owner), [Management API](22-Ontology.Lexicon#lexicon-management-api)
 
 Enforced by
 ownership model
@@ -13020,7 +13026,7 @@ Tensions
 [Leader Election / Availability](26-Ontology.Schema#tension-availability-leader-election)
 
 Violated by
-multiple nodes assuming the coordinator role at once
+[Split-Brain Coordination](22-Ontology.Lexicon#lexicon-split-brain-coordination)
 
 Detected by
 concurrent leader actions / split-brain
@@ -13029,7 +13035,7 @@ Measured by
 split-brain incident rate
 
 Refactored by
-Introduce Leader Election
+none
 
 Enforced by
 distributed-systems review
@@ -13121,7 +13127,7 @@ Distinct from
 [Total-Order Broadcast](21-Ontology.Principles#architecture-total-order-broadcast): Consensus agrees on one value, while total-order broadcast agrees on the order of every message.
 
 Violated by
-nodes committing values without quorum agreement
+[Independent Node Decisions](22-Ontology.Lexicon#lexicon-independent-node-decisions)
 
 Detected by
 divergent committed state across replicas
@@ -13130,7 +13136,7 @@ Measured by
 agreement-violation rate
 
 Refactored by
-Adopt a Consensus Protocol
+none
 
 Enforced by
 distributed-systems review
@@ -13211,7 +13217,7 @@ Tensions
 [Choreography / Traceability](26-Ontology.Schema#tension-choreography-traceability)
 
 Violated by
-one orchestrator commanding every step of a cross-service flow
+[Central Orchestrator Bottleneck](22-Ontology.Lexicon#lexicon-central-orchestrator-bottleneck)
 
 Detected by
 a central coordinator coupled to all participants
@@ -13220,7 +13226,7 @@ Measured by
 orchestrator fan-out coupling
 
 Refactored by
-Coordinate via Choreographed Events
+none
 
 Enforced by
 [architecture review](21-Ontology.Principles#architecture-architecture-review)
@@ -13281,42 +13287,42 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_determinism["Determinism"]
-n_predictability["Predictability"]
-n_referential_transparency["Referential Transparency"]
-n_pure_functions["Pure Functions"]
-n_immutability["Immutability"]
-n_reproducibility["Reproducibility"]
-n_repeatability["Repeatability"]
-n_correctness["Correctness"]
-n_formal_verification["Formal Verification"]
-n_specification_based_testing["Specification-Based Testing"]
-n_property_based_testing["Property-Based Testing"]
-n_static_analysis["Static Analysis"]
-n_testability["Testability"]
-n_validation["Validation"]
-n_verification["Verification"]
-n_determinism --> n_predictability
-n_determinism --> n_reproducibility
-n_predictability --> n_determinism
-n_referential_transparency --> n_pure_functions
-n_referential_transparency --> n_immutability
-n_referential_transparency --> n_determinism
-n_referential_transparency --> n_testability
-n_pure_functions --> n_testability
-n_pure_functions --> n_determinism
-n_pure_functions --> n_referential_transparency
-n_immutability --> n_predictability
-n_reproducibility --> n_determinism
-n_repeatability --> n_verification
-n_repeatability --> n_predictability
-n_correctness --> n_validation
-n_formal_verification --> n_correctness
-n_specification_based_testing --> n_correctness
-n_property_based_testing --> n_correctness
-n_testability --> n_pure_functions
-n_validation --> n_correctness
-n_verification --> n_correctness
+    n_determinism["Determinism"]
+    n_predictability["Predictability"]
+    n_referential_transparency["Referential Transparency"]
+    n_pure_functions["Pure Functions"]
+    n_immutability["Immutability"]
+    n_reproducibility["Reproducibility"]
+    n_repeatability["Repeatability"]
+    n_correctness["Correctness"]
+    n_formal_verification["Formal Verification"]
+    n_specification_based_testing["Specification-Based Testing"]
+    n_property_based_testing["Property-Based Testing"]
+    n_static_analysis["Static Analysis"]
+    n_testability["Testability"]
+    n_validation["Validation"]
+    n_verification["Verification"]
+    n_determinism --> n_predictability
+    n_determinism --> n_reproducibility
+    n_predictability --> n_determinism
+    n_referential_transparency --> n_pure_functions
+    n_referential_transparency --> n_immutability
+    n_referential_transparency --> n_determinism
+    n_referential_transparency --> n_testability
+    n_pure_functions --> n_testability
+    n_pure_functions --> n_determinism
+    n_pure_functions --> n_referential_transparency
+    n_immutability --> n_predictability
+    n_reproducibility --> n_determinism
+    n_repeatability --> n_verification
+    n_repeatability --> n_predictability
+    n_correctness --> n_validation
+    n_formal_verification --> n_correctness
+    n_specification_based_testing --> n_correctness
+    n_property_based_testing --> n_correctness
+    n_testability --> n_pure_functions
+    n_validation --> n_correctness
+    n_verification --> n_correctness
 ```
 
 ### Determinism
@@ -13360,7 +13366,7 @@ Distinct from
 [Referential Transparency](21-Ontology.Principles#architecture-referential-transparency): Determinism is the same inputs giving the same result, while referential transparency is being able to replace an expression by its value.
 
 Violated by
-nondeterministic behavior without explicit source
+[Hidden Time/Randomness/Global State](22-Ontology.Lexicon#lexicon-hidden-time-randomness-global-state)
 
 Detected by
 flaky tests, hidden random/time calls
@@ -13369,7 +13375,7 @@ Measured by
 flake rate, reproducibility score
 
 Refactored by
-Inject Clock/RNG, Control State
+[Inject Clock and Randomness](22-Ontology.Lexicon#lexicon-inject-clock-and-randomness), [Encapsulate State](22-Ontology.Lexicon#lexicon-encapsulate-state)
 
 Enforced by
 deterministic test rules
@@ -13496,7 +13502,7 @@ Distinct from
 [Thread Safety](22-Ontology.Lexicon#lexicon-thread-safety): Predictability is foreseeing behavior from a contract, while thread safety is data surviving concurrent access uncorrupted.
 
 Violated by
-surprising side effects, implicit ordering
+[Hidden Side Effect](21-Ontology.Principles#architecture-hidden-side-effect), [Temporal Coupling](21-Ontology.Principles#architecture-temporal-coupling)
 
 Detected by
 nondeterministic tests, ambiguous APIs
@@ -13505,7 +13511,7 @@ Measured by
 flake/misuse rate
 
 Refactored by
-Make Behavior Explicit, Add Contracts
+[Declare Capability](22-Ontology.Lexicon#lexicon-declare-capability), [Define Contract](22-Ontology.Lexicon#lexicon-define-contract)
 
 Enforced by
 [tests](22-Ontology.Lexicon#lexicon-tests), [contracts](22-Ontology.Lexicon#lexicon-contracts), linting
@@ -13594,7 +13600,7 @@ Distinct from
 [Immutability](21-Ontology.Principles#architecture-immutability): Referential transparency lets an expression be replaced by its value, while immutability forbids a value from changing after creation.
 
 Violated by
-same input producing different output
+[Hidden Time/Randomness/Global State](22-Ontology.Lexicon#lexicon-hidden-time-randomness-global-state)
 
 Detected by
 hidden dependency on time/random/global state
@@ -13603,7 +13609,7 @@ Measured by
 pure function coverage
 
 Refactored by
-Extract Pure Function, Inject Dependency
+[Pure Functions](21-Ontology.Principles#architecture-pure-functions), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection)
 
 Enforced by
 [code review](21-Ontology.Principles#architecture-code-review), functional boundaries
@@ -13689,7 +13695,7 @@ Tensions
 [Pure Functions / Stateful Operations](26-Ontology.Schema#tension-pure-functions-stateful-operations)
 
 Violated by
-mutation, IO, global reads/writes
+[Side Effects](22-Ontology.Lexicon#lexicon-side-effects), [Hidden IO](22-Ontology.Lexicon#lexicon-hidden-io)
 
 Detected by
 side-effect calls inside pure layer
@@ -13698,7 +13704,7 @@ Measured by
 pure core ratio
 
 Refactored by
-Extract Pure Logic, Move IO Outward
+[Pure Core / Imperative Shell](22-Ontology.Lexicon#lexicon-pure-core-imperative-shell)
 
 Enforced by
 layer rules, [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -13785,7 +13791,7 @@ Tensions
 [Immutability / Allocation Cost](26-Ontology.Schema#tension-allocation-cost-immutability)
 
 Violated by
-mutating value objects, exposed mutable collections
+[Shared Mutable State](21-Ontology.Principles#architecture-shared-mutable-state), [Exposed Internals](22-Ontology.Lexicon#lexicon-exposed-internals)
 
 Detected by
 setters on value objects, mutable public fields
@@ -13794,7 +13800,7 @@ Measured by
 mutable state count
 
 Refactored by
-Make Immutable, Copy-on-Write
+[Make Immutable](22-Ontology.Lexicon#lexicon-make-immutable)
 
 Enforced by
 type system, lint rules
@@ -13888,7 +13894,7 @@ Distinct from
 [Continuous Updates](22-Ontology.Lexicon#lexicon-continuous-updates): Reproducibility pins every input, while continuous updates are the dependency changes that pinning holds back.
 
 Violated by
-unpinned dependencies, nondeterministic builds
+[Floating Dependencies](22-Ontology.Lexicon#lexicon-floating-dependencies)
 
 Detected by
 build output drift
@@ -13897,7 +13903,7 @@ Measured by
 reproducible build/test pass rate
 
 Refactored by
-Pin Versions, Lock Inputs, Capture Environment
+[Pin Versions](22-Ontology.Lexicon#lexicon-pin-versions)
 
 Enforced by
 lockfiles, build verification
@@ -13983,7 +13989,7 @@ Distinct from
 [Real-World Variability](22-Ontology.Lexicon#lexicon-real-world-variability): Repeatability is the same result from a controlled rerun, while real-world variability is how far those controlled conditions differ from production.
 
 Violated by
-tests depending on ordering/time/external state
+[Environment-Sensitive Behavior](22-Ontology.Lexicon#lexicon-environment-sensitive-behavior)
 
 Detected by
 flaky test results
@@ -13992,7 +13998,7 @@ Measured by
 rerun consistency
 
 Refactored by
-Isolate Environment, Mock External Inputs
+[Containerization](21-Ontology.Principles#architecture-containerization), [Fake at the Boundary](22-Ontology.Lexicon#lexicon-fake-at-the-boundary)
 
 Enforced by
 CI rerun policy
@@ -14103,7 +14109,7 @@ Distinct from
 [Security](22-Ontology.Lexicon#lexicon-security): Correctness is matching the specification, while security is protecting data and behavior from misuse.
 
 Violated by
-behavior diverging from specification
+[Undefined Behavior](22-Ontology.Lexicon#lexicon-undefined-behavior)
 
 Detected by
 failing tests, invariant violations
@@ -14112,7 +14118,7 @@ Measured by
 defect rate, spec coverage
 
 Refactored by
-Add Tests, Fix Logic, Add Contracts
+[Unit Tests](22-Ontology.Lexicon#lexicon-unit-tests), [Define Contract](22-Ontology.Lexicon#lexicon-define-contract)
 
 Enforced by
 CI, formal/static checks
@@ -14196,7 +14202,7 @@ Tensions
 [Formal Verification / Cost/Complexity](26-Ontology.Schema#tension-cost-complexity-formal-verification)
 
 Violated by
-critical logic without proof where required
+[Informal Validation Only](22-Ontology.Lexicon#lexicon-informal-validation-only)
 
 Detected by
 missing formal model for critical invariant
@@ -14205,7 +14211,7 @@ Measured by
 proven property coverage
 
 Refactored by
-Specify Model, Prove Invariant
+[Formal Model](22-Ontology.Lexicon#lexicon-formal-model)
 
 Enforced by
 proof tooling
@@ -14294,7 +14300,7 @@ Tensions
 [Specification-Based Testing / Spec Maintenance](26-Ontology.Schema#tension-spec-maintenance-specification-based-testing)
 
 Violated by
-tests coupled to implementation details
+[Implementation-Only Testing](22-Ontology.Lexicon#lexicon-implementation-only-testing)
 
 Detected by
 lack of spec-derived tests
@@ -14303,7 +14309,7 @@ Measured by
 spec coverage
 
 Refactored by
-Add Spec Tests
+none
 
 Enforced by
 test gates
@@ -14386,7 +14392,7 @@ Tensions
 [Property-Based Testing / Shrinking/Debug Complexity](26-Ontology.Schema#tension-property-based-testing-shrinking-debug-complexity)
 
 Violated by
-invariant-heavy code with only example tests
+[Example-Only Testing](22-Ontology.Lexicon#lexicon-example-only-testing)
 
 Detected by
 missing generative tests for critical properties
@@ -14395,7 +14401,7 @@ Measured by
 property coverage, counterexample count
 
 Refactored by
-Define Property, Add Generator
+[Code Generation](22-Ontology.Lexicon#lexicon-code-generation)
 
 Enforced by
 property test suite
@@ -14487,7 +14493,7 @@ Distinct from
 [Automated Enforcement](22-Ontology.Lexicon#lexicon-automated-enforcement): Static analysis is one way to check source without running it, while automated enforcement is any machine check that rules hold.
 
 Violated by
-ignored analyzer findings
+[Ignored Analyzer Findings](22-Ontology.Lexicon#lexicon-ignored-analyzer-findings)
 
 Detected by
 static analysis rule failures
@@ -14496,7 +14502,7 @@ Measured by
 issue count, false-positive rate
 
 Refactored by
-Fix Violations, Tune Rules
+[Automated Enforcement](22-Ontology.Lexicon#lexicon-automated-enforcement), [Track Rule Metrics](22-Ontology.Lexicon#lexicon-track-rule-metrics)
 
 Enforced by
 CI quality gates
@@ -14571,10 +14577,10 @@ In tension with
 [Encapsulation Extremes](22-Ontology.Lexicon#lexicon-encapsulation-extremes)
 
 Conflicts with
-[Hidden Dependencies](22-Ontology.Lexicon#lexicon-hidden-dependencies), [Test Pyramid Inversion](21-Ontology.Principles#architecture-test-pyramid-inversion)
+[Hidden Dependency](22-Ontology.Lexicon#lexicon-hidden-dependency), [Test Pyramid Inversion](21-Ontology.Principles#architecture-test-pyramid-inversion)
 
 Referenced by
-[Interface-Based Design](21-Ontology.Principles#architecture-interface-based-design), [Postconditions](21-Ontology.Principles#architecture-postconditions), [Referential Transparency](21-Ontology.Principles#architecture-referential-transparency), [Pure Functions](21-Ontology.Principles#architecture-pure-functions), [Single Responsibility Principle (SRP)](21-Ontology.Principles#architecture-single-responsibility), [High Cohesion](21-Ontology.Principles#architecture-high-cohesion), [Singleton Pattern](21-Ontology.Principles#architecture-singleton-pattern), [Stateless Processing](21-Ontology.Principles#architecture-stateless-processing), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), [Service Locator Pattern](21-Ontology.Principles#architecture-service-locator-pattern), [Ports and Adapters Architecture](21-Ontology.Principles#architecture-ports-and-adapters-architecture), [Hexagonal Architecture](21-Ontology.Principles#architecture-hexagonal-architecture), [Clean Architecture](21-Ontology.Principles#architecture-clean-architecture), [State Isolation](21-Ontology.Principles#architecture-state-isolation), [Controlled Side Effects](21-Ontology.Principles#architecture-controlled-side-effects)
+[Interface-Based Design](21-Ontology.Principles#architecture-interface-based-design), [Postconditions](21-Ontology.Principles#architecture-postconditions), [Referential Transparency](21-Ontology.Principles#architecture-referential-transparency), [Pure Functions](21-Ontology.Principles#architecture-pure-functions), [Single Responsibility Principle (SRP)](21-Ontology.Principles#architecture-single-responsibility), [High Cohesion](21-Ontology.Principles#architecture-high-cohesion), [Singleton Pattern](21-Ontology.Principles#architecture-singleton-pattern), [Stateless Processing](21-Ontology.Principles#architecture-stateless-processing), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), [Service Locator Pattern](21-Ontology.Principles#architecture-service-locator-pattern), [Ports and Adapters Architecture](21-Ontology.Principles#architecture-ports-and-adapters-architecture), [Clean Architecture](21-Ontology.Principles#architecture-clean-architecture), [State Isolation](21-Ontology.Principles#architecture-state-isolation), [Controlled Side Effects](21-Ontology.Principles#architecture-controlled-side-effects)
 
 Tensions
 [Testability / Encapsulation Extremes](26-Ontology.Schema#tension-encapsulation-extremes-testability)
@@ -14589,7 +14595,7 @@ Distinct from
 [Explicit Dependencies](22-Ontology.Lexicon#lexicon-explicit-dependencies): Testability is supplying a unit's dependencies in a test, while explicit dependencies are those dependencies being visible in its signature.
 
 Violated by
-hardcoded dependencies, [global state](22-Ontology.Lexicon#lexicon-global-state), nondeterminism
+[Hidden Time/Randomness/Global State](22-Ontology.Lexicon#lexicon-hidden-time-randomness-global-state), [Hidden Dependency](22-Ontology.Lexicon#lexicon-hidden-dependency)
 
 Detected by
 difficult setup, excessive mocking, flaky tests
@@ -14598,7 +14604,7 @@ Measured by
 test setup complexity, coverage, flake rate
 
 Refactored by
-Inject Dependencies, Isolate Side Effects
+[Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), [Make Effects Explicit](22-Ontology.Lexicon#lexicon-make-effects-explicit)
 
 Enforced by
 test gates, [architecture review](21-Ontology.Principles#architecture-architecture-review)
@@ -14646,7 +14652,7 @@ Depends on
 [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Deterministic Behavior](22-Ontology.Lexicon#lexicon-deterministic-behavior), [Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion), [Pure Functions](21-Ontology.Principles#architecture-pure-functions), [Regression Safety](22-Ontology.Lexicon#lexicon-regression-safety)
 
 Shape it refuses
-[Hidden Dependencies](22-Ontology.Lexicon#lexicon-hidden-dependencies), [Test Pyramid Inversion](21-Ontology.Principles#architecture-test-pyramid-inversion)
+[Hidden Dependency](22-Ontology.Lexicon#lexicon-hidden-dependency), [Test Pyramid Inversion](21-Ontology.Principles#architecture-test-pyramid-inversion)
 
 ### Validation
 
@@ -14683,7 +14689,7 @@ Tensions
 [Validation / Iteration Speed](26-Ontology.Schema#tension-iteration-speed-validation)
 
 Violated by
-unvalidated user/system assumptions
+[Assumption-Driven Delivery](22-Ontology.Lexicon#lexicon-assumption-driven-delivery)
 
 Detected by
 missing acceptance tests
@@ -14692,7 +14698,7 @@ Measured by
 acceptance coverage
 
 Refactored by
-Add Validation Rules, Add Acceptance Tests
+[Validate at the Boundary](22-Ontology.Lexicon#lexicon-validate-at-the-boundary), [Component Tests](22-Ontology.Lexicon#lexicon-component-tests)
 
 Enforced by
 CI gates, QA policy
@@ -14781,7 +14787,7 @@ Tensions
 [Verification / Cost](26-Ontology.Schema#tension-cost-verification)
 
 Violated by
-code lacking spec conformance checks
+[Untested Implementation](22-Ontology.Lexicon#lexicon-untested-implementation)
 
 Detected by
 missing tests/static checks
@@ -14790,7 +14796,7 @@ Measured by
 verification coverage
 
 Refactored by
-Add Tests, Add Static Checks
+[Unit Tests](22-Ontology.Lexicon#lexicon-unit-tests), [Static Analysis](21-Ontology.Principles#architecture-static-analysis)
 
 Enforced by
 CI gates
@@ -14851,25 +14857,25 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_portability["Portability"]
-n_platform_independence["Platform Independence"]
-n_environment_parity["Environment Parity"]
-n_containerization["Containerization"]
-n_infrastructure_as_code["Infrastructure as Code"]
-n_standards_compliance["Standards Compliance"]
-n_protocol_independence["Protocol Independence"]
-n_configuration_externalization["Configuration Externalization"]
-n_immutable_infrastructure["Immutable Infrastructure"]
-n_platform_independence --> n_portability
-n_environment_parity --> n_configuration_externalization
-n_environment_parity --> n_infrastructure_as_code
-n_containerization --> n_portability
-n_containerization --> n_environment_parity
-n_protocol_independence --> n_portability
-n_configuration_externalization --> n_portability
-n_configuration_externalization --> n_environment_parity
-n_immutable_infrastructure --> n_infrastructure_as_code
-n_immutable_infrastructure --> n_environment_parity
+    n_portability["Portability"]
+    n_platform_independence["Platform Independence"]
+    n_environment_parity["Environment Parity"]
+    n_containerization["Containerization"]
+    n_infrastructure_as_code["Infrastructure as Code"]
+    n_standards_compliance["Standards Compliance"]
+    n_protocol_independence["Protocol Independence"]
+    n_configuration_externalization["Configuration Externalization"]
+    n_immutable_infrastructure["Immutable Infrastructure"]
+    n_platform_independence --> n_portability
+    n_environment_parity --> n_configuration_externalization
+    n_environment_parity --> n_infrastructure_as_code
+    n_containerization --> n_portability
+    n_containerization --> n_environment_parity
+    n_protocol_independence --> n_portability
+    n_configuration_externalization --> n_portability
+    n_configuration_externalization --> n_environment_parity
+    n_immutable_infrastructure --> n_infrastructure_as_code
+    n_immutable_infrastructure --> n_environment_parity
 ```
 
 ### Portability
@@ -14913,7 +14919,7 @@ Distinct from
 [Platform Optimization](22-Ontology.Lexicon#lexicon-platform-optimization): Portability is running anywhere unchanged, while platform optimization is the tuning for one platform that it gives up.
 
 Violated by
-direct dependency on non-abstracted platform APIs
+[Platform-Specific Coupling](22-Ontology.Lexicon#lexicon-platform-specific-coupling)
 
 Detected by
 platform-specific imports in core
@@ -14922,7 +14928,7 @@ Measured by
 portability violation count
 
 Refactored by
-Add Adapter, Externalize Platform Dependency
+[Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port)
 
 Enforced by
 dependency rules
@@ -15002,7 +15008,7 @@ Tensions
 [Platform Independence / Native Optimization](26-Ontology.Schema#tension-native-optimization-platform-independence)
 
 Violated by
-hardcoded platform assumptions
+[OS/Vendor Lock-In](22-Ontology.Lexicon#lexicon-os-vendor-lock-in)
 
 Detected by
 OS-specific paths/APIs in portable layers
@@ -15011,7 +15017,7 @@ Measured by
 cross-platform test pass rate
 
 Refactored by
-Abstract Platform API, Normalize Paths
+[Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port), [Canonicalization](21-Ontology.Principles#architecture-canonicalization)
 
 Enforced by
 cross-platform CI
@@ -15102,7 +15108,7 @@ Distinct from
 [Configuration Externalization](21-Ontology.Principles#architecture-configuration-externalization): Environment parity runs the same build everywhere, while configuration externalization is how the differences are kept outside that build.
 
 Violated by
-environment-specific behavior not config-driven
+[Snowflake Environments](22-Ontology.Lexicon#lexicon-snowflake-environments)
 
 Detected by
 works-in-dev-only defects
@@ -15111,7 +15117,7 @@ Measured by
 [environment drift](22-Ontology.Lexicon#lexicon-environment-drift)
 
 Refactored by
-Containerize, Externalize Config, Use IaC
+[Containerization](21-Ontology.Principles#architecture-containerization), [Externalize Configuration](22-Ontology.Lexicon#lexicon-externalize-configuration), [Infrastructure as Code](21-Ontology.Principles#architecture-infrastructure-as-code)
 
 Enforced by
 environment drift checks
@@ -15192,7 +15198,7 @@ Tensions
 [Containerization / Image Complexity](26-Ontology.Schema#tension-containerization-image-complexity)
 
 Violated by
-undeclared host dependency
+[Host-Coupled Deployment](22-Ontology.Lexicon#lexicon-host-coupled-deployment)
 
 Detected by
 manual host setup requirements
@@ -15201,7 +15207,7 @@ Measured by
 image reproducibility
 
 Refactored by
-Add Containerfile, Externalize Runtime Dependencies
+[Externalize Configuration](22-Ontology.Lexicon#lexicon-externalize-configuration)
 
 Enforced by
 image scans, build pipeline
@@ -15289,7 +15295,7 @@ Tensions
 [Infrastructure as Code / Tooling Complexity](26-Ontology.Schema#tension-infrastructure-as-code-tooling-complexity)
 
 Violated by
-untracked manual infra mutation
+[Manual Infrastructure Changes](22-Ontology.Lexicon#lexicon-manual-infrastructure-changes)
 
 Detected by
 drift between code and live infra
@@ -15298,7 +15304,7 @@ Measured by
 drift count, IaC coverage
 
 Refactored by
-Codify Resource, Import State
+none
 
 Enforced by
 [policy-as-code](21-Ontology.Principles#architecture-policy-as-code), drift detection
@@ -15388,7 +15394,7 @@ Distinct from
 [Applicable Standard](22-Ontology.Lexicon#lexicon-applicable-standard): Standards compliance is conforming, while the applicable standard is the one standard identified to conform to.
 
 Violated by
-nonconforming implementation
+[Proprietary Deviation](22-Ontology.Lexicon#lexicon-proprietary-deviation)
 
 Detected by
 conformance test failure
@@ -15397,7 +15403,7 @@ Measured by
 standard compliance score
 
 Refactored by
-Align Implementation, Add Conformance Tests
+[Contract Testing](22-Ontology.Lexicon#lexicon-contract-testing)
 
 Enforced by
 standards checks
@@ -15478,7 +15484,7 @@ Tensions
 [Protocol Independence / Protocol-Specific Features](26-Ontology.Schema#tension-protocol-independence-protocol-specific-features)
 
 Violated by
-HTTP/gRPC/etc. types in domain core
+[Protocol-Coupled Domain Logic](22-Ontology.Lexicon#lexicon-protocol-coupled-domain-logic)
 
 Detected by
 protocol imports in core layer
@@ -15487,7 +15493,7 @@ Measured by
 protocol leakage count
 
 Refactored by
-Add Port, Add Protocol Adapter
+[Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter)
 
 Enforced by
 import rules
@@ -15550,6 +15556,7 @@ Shape it refuses
 - Category: [Portability / Infrastructure / Deployment](21-Ontology.Principles#architecture-category-portability-infrastructure-deployment)
 - Severity: [mandatory](26-Ontology.Schema#vocabulary-severity-mandatory)
 - Scope: application, deployment, runtime
+- Aliases: Externalized Configuration
 - Layer: [Resource Core](26-Ontology.Schema#layer-resource-core)
 
 Details
@@ -15579,7 +15586,7 @@ Tensions
 [Configuration Externalization / Config Sprawl](26-Ontology.Schema#tension-config-sprawl-configuration-externalization)
 
 Violated by
-environment values hardcoded in code
+[Hardcoded Configuration](21-Ontology.Principles#architecture-hardcoded-configuration)
 
 Detected by
 hardcoded URLs/secrets/paths
@@ -15588,7 +15595,7 @@ Measured by
 externalized config coverage
 
 Refactored by
-Move to Config, Add Validation
+[Externalize Configuration](22-Ontology.Lexicon#lexicon-externalize-configuration), [Validate at the Boundary](22-Ontology.Lexicon#lexicon-validate-at-the-boundary)
 
 Enforced by
 secret/config scans
@@ -15674,7 +15681,7 @@ Tensions
 [Immutable Infrastructure / Deploy Time](26-Ontology.Schema#tension-deploy-time-immutable-infrastructure)
 
 Violated by
-patching running servers in place
+[In-Place Server Mutation](22-Ontology.Lexicon#lexicon-in-place-server-mutation)
 
 Detected by
 SSH mutation of live instances
@@ -15683,7 +15690,7 @@ Measured by
 config drift across instances
 
 Refactored by
-Replace Instances from Immutable Images
+none
 
 Enforced by
 deployment review
@@ -15740,66 +15747,66 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_single_responsibility["Single Responsibility Principle (SRP)"]
-n_separation_of_concerns["Separation of Concerns"]
-n_duplicate_code["Do Not Repeat Yourself (DRY)"]
-n_high_cohesion["High Cohesion"]
-n_low_coupling["Low Coupling"]
-n_encapsulation["Encapsulation"]
-n_information_hiding["Information Hiding"]
-n_abstraction["Abstraction"]
-n_modularity["Modularity"]
-n_composability["Composability"]
-n_composition_over_inheritance["Composition Over Inheritance"]
-n_reusability["Reusability"]
-n_replaceability["Replaceability"]
-n_interchangeability["Interchangeability"]
-n_independence["Independence"]
-n_autonomy["Autonomy"]
-n_single_responsibility --> n_high_cohesion
-n_single_responsibility --> n_separation_of_concerns
-n_single_responsibility --> n_modularity
-n_single_responsibility --> n_replaceability
-n_single_responsibility --> n_reusability
-n_separation_of_concerns --> n_abstraction
-n_separation_of_concerns --> n_single_responsibility
-n_separation_of_concerns --> n_modularity
-n_separation_of_concerns --> n_replaceability
-n_duplicate_code --> n_abstraction
-n_duplicate_code --> n_reusability
-n_high_cohesion --> n_single_responsibility
-n_high_cohesion --> n_modularity
-n_high_cohesion --> n_encapsulation
-n_high_cohesion --> n_replaceability
-n_low_coupling --> n_abstraction
-n_low_coupling --> n_modularity
-n_low_coupling --> n_replaceability
-n_encapsulation --> n_information_hiding
-n_encapsulation --> n_abstraction
-n_encapsulation --> n_low_coupling
-n_information_hiding --> n_encapsulation
-n_information_hiding --> n_low_coupling
-n_information_hiding --> n_replaceability
-n_abstraction --> n_low_coupling
-n_abstraction --> n_replaceability
-n_modularity --> n_high_cohesion
-n_modularity --> n_low_coupling
-n_modularity --> n_separation_of_concerns
-n_modularity --> n_composability
-n_modularity --> n_replaceability
-n_composability --> n_low_coupling
-n_composability --> n_modularity
-n_composability --> n_reusability
-n_composition_over_inheritance --> n_low_coupling
-n_composition_over_inheritance --> n_replaceability
-n_reusability --> n_abstraction
-n_reusability --> n_duplicate_code
-n_reusability --> n_composability
-n_replaceability --> n_low_coupling
-n_interchangeability --> n_replaceability
-n_independence --> n_low_coupling
-n_independence --> n_autonomy
-n_autonomy --> n_independence
+    n_single_responsibility["Single Responsibility Principle (SRP)"]
+    n_separation_of_concerns["Separation of Concerns"]
+    n_duplicate_code["Do Not Repeat Yourself (DRY)"]
+    n_high_cohesion["High Cohesion"]
+    n_low_coupling["Low Coupling"]
+    n_encapsulation["Encapsulation"]
+    n_information_hiding["Information Hiding"]
+    n_abstraction["Abstraction"]
+    n_modularity["Modularity"]
+    n_composability["Composability"]
+    n_composition_over_inheritance["Composition Over Inheritance"]
+    n_reusability["Reusability"]
+    n_replaceability["Replaceability"]
+    n_interchangeability["Interchangeability"]
+    n_independence["Independence"]
+    n_autonomy["Autonomy"]
+    n_single_responsibility --> n_high_cohesion
+    n_single_responsibility --> n_separation_of_concerns
+    n_single_responsibility --> n_modularity
+    n_single_responsibility --> n_replaceability
+    n_single_responsibility --> n_reusability
+    n_separation_of_concerns --> n_abstraction
+    n_separation_of_concerns --> n_single_responsibility
+    n_separation_of_concerns --> n_modularity
+    n_separation_of_concerns --> n_replaceability
+    n_duplicate_code --> n_abstraction
+    n_duplicate_code --> n_reusability
+    n_high_cohesion --> n_single_responsibility
+    n_high_cohesion --> n_modularity
+    n_high_cohesion --> n_encapsulation
+    n_high_cohesion --> n_replaceability
+    n_low_coupling --> n_abstraction
+    n_low_coupling --> n_modularity
+    n_low_coupling --> n_replaceability
+    n_encapsulation --> n_information_hiding
+    n_encapsulation --> n_abstraction
+    n_encapsulation --> n_low_coupling
+    n_information_hiding --> n_encapsulation
+    n_information_hiding --> n_low_coupling
+    n_information_hiding --> n_replaceability
+    n_abstraction --> n_low_coupling
+    n_abstraction --> n_replaceability
+    n_modularity --> n_high_cohesion
+    n_modularity --> n_low_coupling
+    n_modularity --> n_separation_of_concerns
+    n_modularity --> n_composability
+    n_modularity --> n_replaceability
+    n_composability --> n_low_coupling
+    n_composability --> n_modularity
+    n_composability --> n_reusability
+    n_composition_over_inheritance --> n_low_coupling
+    n_composition_over_inheritance --> n_replaceability
+    n_reusability --> n_abstraction
+    n_reusability --> n_duplicate_code
+    n_reusability --> n_composability
+    n_replaceability --> n_low_coupling
+    n_interchangeability --> n_replaceability
+    n_independence --> n_low_coupling
+    n_independence --> n_autonomy
+    n_autonomy --> n_independence
 ```
 
 ### Single Responsibility Principle (SRP)
@@ -15808,7 +15815,7 @@ n_autonomy --> n_independence
 - Category: [Core Modular Design](21-Ontology.Principles#architecture-category-core-modular-design)
 - Severity: [mandatory](26-Ontology.Schema#vocabulary-severity-mandatory)
 - Scope: class, module, service
-- Aliases: SRP, Single Responsibility Principle (SRP)
+- Aliases: SRP, Single Responsibility Principle
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
@@ -15850,7 +15857,7 @@ Distinct from
 [Separation of Concerns](21-Ontology.Principles#architecture-separation-of-concerns): Single responsibility is one reason to change per class or module, while separation of concerns separates the named concerns of a system.
 
 Violated by
-Mixed Responsibilities, Multi-Reason Change
+[God Object](21-Ontology.Principles#architecture-god-object), [Divergent Change](21-Ontology.Principles#architecture-divergent-change)
 
 Detected by
 high fan-in/fan-out, unrelated methods, unrelated dependencies
@@ -15859,7 +15866,7 @@ Measured by
 cohesion score, responsibility count, change-coupling
 
 Refactored by
-Extract Class, Extract Module, Split Service, Move Method
+[Extract Class](22-Ontology.Lexicon#lexicon-extract-class), [Extract Module](22-Ontology.Lexicon#lexicon-extract-module), [Split Bounded Context](22-Ontology.Lexicon#lexicon-split-bounded-context), [Move Behavior to Its Owner](22-Ontology.Lexicon#lexicon-move-behavior-to-its-owner)
 
 Enforced by
 architecture tests, package boundaries, [static analysis](24-Ontology.Reasoning#reasoning-technique-static-analysis)
@@ -15935,6 +15942,7 @@ Shape it refuses
 - Category: [Core Modular Design](21-Ontology.Principles#architecture-category-core-modular-design)
 - Severity: [mandatory](26-Ontology.Schema#vocabulary-severity-mandatory)
 - Scope: module, package, component, system
+- Aliases: SoC
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
@@ -15973,7 +15981,7 @@ Distinct from
 [Composability](21-Ontology.Principles#architecture-composability): Separation of concerns keeps concerns apart, while composability lets parts combine.
 
 Violated by
-business logic in controllers, persistence logic in domain
+[Mixed Layers](22-Ontology.Lexicon#lexicon-mixed-layers)
 
 Detected by
 layer imports, mixed naming roles, cross-boundary logic
@@ -15982,7 +15990,7 @@ Measured by
 dependency direction, layer purity, concern overlap
 
 Refactored by
-Extract Layer, Move Logic, Introduce Boundary
+[Extract Module](22-Ontology.Lexicon#lexicon-extract-module), [Move Behavior to Its Owner](22-Ontology.Lexicon#lexicon-move-behavior-to-its-owner), [Define Module Boundaries](22-Ontology.Lexicon#lexicon-define-module-boundaries)
 
 Enforced by
 import rules, dependency graph checks
@@ -16049,7 +16057,7 @@ Shape it refuses
 - Category: [Core Modular Design](21-Ontology.Principles#architecture-category-core-modular-design)
 - Severity: [mandatory](26-Ontology.Schema#vocabulary-severity-mandatory)
 - Scope: function, module, domain
-- Aliases: DRY
+- Aliases: DRY, Do Not Repeat Yourself, Don't Repeat Yourself
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
@@ -16079,7 +16087,7 @@ Tensions
 [Do Not Repeat Yourself (DRY) / Locality of Behavior](26-Ontology.Schema#tension-do-not-repeat-yourself-dry-locality-of-behavior), [Do Not Repeat Yourself (DRY) / Simplicity](26-Ontology.Schema#tension-do-not-repeat-yourself-dry-simplicity)
 
 Violated by
-duplicated logic, duplicated constants, duplicated schemas
+[Copy-Paste Programming](22-Ontology.Lexicon#lexicon-copy-paste-programming)
 
 Detected by
 clone detection, duplicated branches, repeated literals
@@ -16088,7 +16096,7 @@ Measured by
 duplication percentage, clone count
 
 Refactored by
-Extract Function, Extract Module, Parameterize, Centralize Rule
+[Extract Function](22-Ontology.Lexicon#lexicon-extract-function), [Extract Module](22-Ontology.Lexicon#lexicon-extract-module), [Introduce Parameter Object](22-Ontology.Lexicon#lexicon-introduce-parameter-object), [Centralize the Rule](22-Ontology.Lexicon#lexicon-centralize-the-rule)
 
 Enforced by
 clone analyzers, lint rules, review gates
@@ -16188,7 +16196,7 @@ Distinct from
 [Over-Specialization](22-Ontology.Lexicon#lexicon-over-specialization): High cohesion is members sharing one purpose, while over-specialization is the reuse lost by narrowing that purpose too far.
 
 Violated by
-unrelated methods, unrelated fields, unstable responsibility grouping
+[Divergent Change](21-Ontology.Principles#architecture-divergent-change)
 
 Detected by
 low LCOM, scattered dependencies, unrelated public API
@@ -16197,7 +16205,7 @@ Measured by
 cohesion metrics, change locality
 
 Refactored by
-Extract Class, Split Module, Move Method
+[Extract Class](22-Ontology.Lexicon#lexicon-extract-class), [Split Module](22-Ontology.Lexicon#lexicon-split-module), [Move Behavior to Its Owner](22-Ontology.Lexicon#lexicon-move-behavior-to-its-owner)
 
 Enforced by
 module ownership, [architecture review](21-Ontology.Principles#architecture-architecture-review)
@@ -16327,7 +16335,7 @@ Distinct from
 [Domain Purity](22-Ontology.Lexicon#lexicon-domain-purity): Low coupling applies between any modules, while domain purity keeps the domain model free of infrastructure concerns.
 
 Violated by
-concrete imports, [global state](22-Ontology.Lexicon#lexicon-global-state), bidirectional dependencies
+[Tight Coupling](22-Ontology.Lexicon#lexicon-tight-coupling), [Circular Dependency](21-Ontology.Principles#architecture-circular-dependency)
 
 Detected by
 dependency cycles, high afferent/efferent coupling
@@ -16336,7 +16344,7 @@ Measured by
 coupling metrics, dependency graph density
 
 Refactored by
-Introduce Interface, [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), Adapter Extraction
+[Extract Interface](22-Ontology.Lexicon#lexicon-extract-interface), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter)
 
 Enforced by
 dependency rules, architecture fitness tests
@@ -16446,7 +16454,7 @@ Distinct from
 [State Isolation](21-Ontology.Principles#architecture-state-isolation): Encapsulation limits writes to an object's own operations, while state isolation limits writes to one unit of concurrent execution.
 
 Violated by
-public mutable fields, leaky getters, direct state mutation
+[Exposed Internals](22-Ontology.Lexicon#lexicon-exposed-internals), [Shared Mutable State](21-Ontology.Principles#architecture-shared-mutable-state)
 
 Detected by
 public state, excessive setters, external invariant manipulation
@@ -16455,7 +16463,7 @@ Measured by
 public surface area, mutation exposure
 
 Refactored by
-Hide Field, Introduce Method, Restrict Visibility
+[Encapsulate State](22-Ontology.Lexicon#lexicon-encapsulate-state), [Extract Function](22-Ontology.Lexicon#lexicon-extract-function), [Restrict Exports](22-Ontology.Lexicon#lexicon-restrict-exports)
 
 Enforced by
 visibility rules, linting, API review
@@ -16551,7 +16559,7 @@ Tensions
 [Information Hiding / Observability](26-Ontology.Schema#tension-information-hiding-observability)
 
 Violated by
-exposing implementation details, shared internals
+[Leaky Abstraction](22-Ontology.Lexicon#lexicon-leaky-abstraction), [Exposed Internals](22-Ontology.Lexicon#lexicon-exposed-internals)
 
 Detected by
 internal packages imported externally, exposed persistence models
@@ -16560,7 +16568,7 @@ Measured by
 internal API exposure, dependency leakage
 
 Refactored by
-Introduce Facade, Hide Module, Restrict Exports
+[Facade Pattern](21-Ontology.Principles#architecture-facade-pattern), [Restrict Exports](22-Ontology.Lexicon#lexicon-restrict-exports)
 
 Enforced by
 package visibility, module export rules
@@ -16674,7 +16682,7 @@ Distinct from
 [Separation of Concerns](21-Ontology.Principles#architecture-separation-of-concerns): Abstraction separates what from how, while separation of concerns separates parsing, logic, persistence and presentation.
 
 Violated by
-hardcoded implementation dependency, implementation leakage
+[Leaky Abstraction](22-Ontology.Lexicon#lexicon-leaky-abstraction), [Concrete Coupling](21-Ontology.Principles#architecture-concrete-coupling)
 
 Detected by
 concrete type usage across boundaries
@@ -16683,7 +16691,7 @@ Measured by
 abstraction ratio, interface stability
 
 Refactored by
-Extract Interface, Introduce Port, Generalize Dependency
+[Extract Interface](22-Ontology.Lexicon#lexicon-extract-interface), [Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port), [Invert Dependency](22-Ontology.Lexicon#lexicon-invert-dependency)
 
 Enforced by
 architecture tests, dependency inversion rules
@@ -16808,7 +16816,7 @@ Distinct from
 [Single Responsibility Principle (SRP)](21-Ontology.Principles#architecture-single-responsibility): Modularity is the division of a system, while single responsibility limits one class or module to one reason to change.
 
 Violated by
-[cyclic dependencies](21-Ontology.Principles#architecture-circular-dependency), [shared mutable state](21-Ontology.Principles#architecture-shared-mutable-state), [boundary leakage](21-Ontology.Principles#architecture-boundary-leakage)
+[Circular Dependency](21-Ontology.Principles#architecture-circular-dependency), [Shared Mutable State](21-Ontology.Principles#architecture-shared-mutable-state), [Boundary Leakage](21-Ontology.Principles#architecture-boundary-leakage)
 
 Detected by
 dependency cycles, unstable module graph
@@ -16817,7 +16825,7 @@ Measured by
 modularity score, graph density, instability
 
 Refactored by
-Split Module, Introduce Boundary, Invert Dependency
+[Split Module](22-Ontology.Lexicon#lexicon-split-module), [Define Module Boundaries](22-Ontology.Lexicon#lexicon-define-module-boundaries), [Invert Dependency](22-Ontology.Lexicon#lexicon-invert-dependency)
 
 Enforced by
 module rules, package ownership, [fitness functions](21-Ontology.Principles#architecture-fitness-functions)
@@ -16913,7 +16921,7 @@ Distinct from
 [Do Not Repeat Yourself (DRY)](21-Ontology.Principles#architecture-duplicate-code): Composability lets parts combine through compatible interfaces, while DRY keeps one source for each piece of logic.
 
 Violated by
-[hidden side effects](21-Ontology.Principles#architecture-hidden-side-effect), [incompatible interfaces](22-Ontology.Lexicon#lexicon-incompatible-interfaces)
+[Hidden Side Effect](21-Ontology.Principles#architecture-hidden-side-effect), [Implementation-Specific Contracts](22-Ontology.Lexicon#lexicon-implementation-specific-contracts)
 
 Detected by
 non-chainable APIs, incompatible contracts
@@ -16922,7 +16930,7 @@ Measured by
 composition count, interface compatibility
 
 Refactored by
-Normalize Interface, Extract Component, Introduce Adapter
+[Standardize the Interface](22-Ontology.Lexicon#lexicon-standardize-the-interface), [Extract Module](22-Ontology.Lexicon#lexicon-extract-module), [Adapter Pattern](21-Ontology.Principles#architecture-adapter-pattern)
 
 Enforced by
 contract tests, type checks
@@ -16981,6 +16989,7 @@ Shape it refuses
 - Category: [Core Modular Design](21-Ontology.Principles#architecture-category-core-modular-design)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: class, component
+- Aliases: Composite Reuse Principle
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
@@ -17010,7 +17019,7 @@ Tensions
 [Composition Over Inheritance / Simplicity for Trivial Reuse](26-Ontology.Schema#tension-composition-over-inheritance-simplicity-for-trivial-reuse)
 
 Violated by
-fragile base class, inherited behavior misuse
+[Deep Inheritance Hierarchy](22-Ontology.Lexicon#lexicon-deep-inheritance-hierarchy), [Broken Inheritance](22-Ontology.Lexicon#lexicon-broken-inheritance)
 
 Detected by
 inheritance depth, overridden behavior conflicts
@@ -17019,7 +17028,7 @@ Measured by
 inheritance depth, composition ratio
 
 Refactored by
-Replace Inheritance with Delegation, Extract Strategy
+[Replace Inheritance with Delegation](22-Ontology.Lexicon#lexicon-replace-inheritance-with-delegation), [Strategy Pattern](21-Ontology.Principles#architecture-strategy-pattern)
 
 Enforced by
 inheritance depth limits, review rules
@@ -17127,7 +17136,7 @@ Distinct from
 [Over-Generalization](22-Ontology.Lexicon#lexicon-over-generalization): Reusability serves new callers unchanged, while over-generalization is the clarity lost by making code serve every case.
 
 Violated by
-hardcoded context, hidden assumptions
+[Context-Specific Coupling](22-Ontology.Lexicon#lexicon-context-specific-coupling)
 
 Detected by
 environment-specific logic in reusable code
@@ -17136,7 +17145,7 @@ Measured by
 reuse count, dependency portability
 
 Refactored by
-Parameterize, Extract Library, Remove Context Coupling
+[Introduce Parameter Object](22-Ontology.Lexicon#lexicon-introduce-parameter-object), [Extract Module](22-Ontology.Lexicon#lexicon-extract-module), [Pass Context Explicitly](22-Ontology.Lexicon#lexicon-pass-context-explicitly)
 
 Enforced by
 API review, dependency rules
@@ -17208,7 +17217,7 @@ Requires
 [Stable Interfaces](21-Ontology.Principles#architecture-stable-interfaces), [Low Coupling](21-Ontology.Principles#architecture-low-coupling)
 
 Reinforces
-[Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion), [Ports and Adapters](22-Ontology.Lexicon#lexicon-ports-and-adapters)
+[Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion), [Ports and Adapters Architecture](21-Ontology.Principles#architecture-ports-and-adapters-architecture)
 
 Enables
 [Vendor Swap](22-Ontology.Lexicon#lexicon-vendor-swap), [Plugin Architecture](21-Ontology.Principles#architecture-plugin-architecture)
@@ -17247,7 +17256,7 @@ Distinct from
 [Maintainability](22-Ontology.Lexicon#lexicon-maintainability): Replaceability makes one kind of change cheap, while maintainability is the ease of every kind of correction and extension.
 
 Violated by
-direct vendor SDK usage in domain/application
+[Vendor Lock-In Leakage](21-Ontology.Principles#architecture-vendor-lock-in-leakage)
 
 Detected by
 infrastructure imports in core layers
@@ -17256,7 +17265,7 @@ Measured by
 adapter coverage, boundary purity
 
 Refactored by
-Introduce Port, Extract Adapter, Invert Dependency
+[Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Invert Dependency](22-Ontology.Lexicon#lexicon-invert-dependency)
 
 Enforced by
 import restrictions, adapter tests
@@ -17312,7 +17321,7 @@ Authoritative side
 The declared module boundary, which every import and export conforms to
 
 Depends on
-[Stable Interfaces](21-Ontology.Principles#architecture-stable-interfaces), [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion), [Ports and Adapters](22-Ontology.Lexicon#lexicon-ports-and-adapters), [Vendor Swap](22-Ontology.Lexicon#lexicon-vendor-swap), [Plugin Architecture](21-Ontology.Principles#architecture-plugin-architecture)
+[Stable Interfaces](21-Ontology.Principles#architecture-stable-interfaces), [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion), [Ports and Adapters Architecture](21-Ontology.Principles#architecture-ports-and-adapters-architecture), [Vendor Swap](22-Ontology.Lexicon#lexicon-vendor-swap), [Plugin Architecture](21-Ontology.Principles#architecture-plugin-architecture)
 
 Shape it refuses
 [Concrete Coupling](21-Ontology.Principles#architecture-concrete-coupling)
@@ -17355,7 +17364,7 @@ Distinct from
 [Specialized Optimization](22-Ontology.Lexicon#lexicon-specialized-optimization): Interchangeability lets implementations be swapped, while specialized optimization is the tuning for one implementation that it gives up.
 
 Violated by
-non-conforming substitutes
+[Implementation-Specific Contracts](22-Ontology.Lexicon#lexicon-implementation-specific-contracts)
 
 Detected by
 contract test failure, incompatible schema
@@ -17364,7 +17373,7 @@ Measured by
 conformance score, compatibility tests
 
 Refactored by
-Normalize Interface, Add Adapter, Align Contract
+[Standardize the Interface](22-Ontology.Lexicon#lexicon-standardize-the-interface), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Contract Testing](22-Ontology.Lexicon#lexicon-contract-testing)
 
 Enforced by
 contract tests, [schema validation](21-Ontology.Principles#architecture-schema-validation)
@@ -17453,7 +17462,7 @@ Tensions
 [Independence / Coordination Cost](26-Ontology.Schema#tension-coordination-cost-independence)
 
 Violated by
-shared database coupling, synchronous dependency chains
+[Shared Database](22-Ontology.Lexicon#lexicon-shared-database), [Synchronous Chain Trap](21-Ontology.Principles#architecture-synchronous-chain-trap)
 
 Detected by
 shared mutable resources, deployment coupling
@@ -17462,7 +17471,7 @@ Measured by
 independent deployability, dependency count
 
 Refactored by
-Split Boundary, Introduce Events, Decouple Persistence
+[Split Bounded Context](22-Ontology.Lexicon#lexicon-split-bounded-context), [Domain Events](21-Ontology.Principles#architecture-domain-events), [Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port)
 
 Enforced by
 deployment rules, service ownership
@@ -17574,7 +17583,7 @@ Distinct from
 [Independence](21-Ontology.Principles#architecture-independence): Autonomy is ownership, while independence is being tested and deployed without the neighboring modules.
 
 Violated by
-cross-service database writes, shared business logic ownership
+[Shared Database](22-Ontology.Lexicon#lexicon-shared-database), [Distributed Monolith](21-Ontology.Principles#architecture-distributed-monolith)
 
 Detected by
 external writes to owned data, cross-team coupling
@@ -17583,7 +17592,7 @@ Measured by
 ownership clarity, deployment independence
 
 Refactored by
-[Own Data](22-Ontology.Lexicon#lexicon-own-data), Split Context, Introduce Events
+[Own Data per Service](22-Ontology.Lexicon#lexicon-own-data-per-service), [Split Bounded Context](22-Ontology.Lexicon#lexicon-split-bounded-context), [Domain Events](21-Ontology.Principles#architecture-domain-events)
 
 Enforced by
 ownership boundaries, API policies
@@ -17646,13 +17655,13 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_interface_segregation["Interface Segregation Principle (ISP)"]
-n_dependency_inversion["Dependency Inversion Principle (DIP)"]
-n_open_closed["Open/Closed Principle (OCP)"]
-n_liskov_substitution["Liskov Substitution Principle (LSP)"]
-n_polymorphism["Polymorphism"]
-n_liskov_substitution --> n_polymorphism
-n_polymorphism --> n_open_closed
+    n_interface_segregation["Interface Segregation Principle (ISP)"]
+    n_dependency_inversion["Dependency Inversion Principle (DIP)"]
+    n_open_closed["Open/Closed Principle (OCP)"]
+    n_liskov_substitution["Liskov Substitution Principle (LSP)"]
+    n_polymorphism["Polymorphism"]
+    n_liskov_substitution --> n_polymorphism
+    n_polymorphism --> n_open_closed
 ```
 
 ### Interface Segregation Principle (ISP)
@@ -17661,6 +17670,7 @@ n_polymorphism --> n_open_closed
 - Category: [SOLID / Object-Oriented Design](21-Ontology.Principles#architecture-category-solid-object-oriented-design)
 - Severity: [mandatory](26-Ontology.Schema#vocabulary-severity-mandatory)
 - Scope: interface, service, module
+- Aliases: ISP, Interface Segregation Principle
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
@@ -17687,7 +17697,7 @@ Tensions
 [Interface Segregation Principle (ISP) / Interface Proliferation](26-Ontology.Schema#tension-interface-proliferation-interface-segregation-principle-isp)
 
 Violated by
-clients depending on unused methods
+[Fat Interface](22-Ontology.Lexicon#lexicon-fat-interface)
 
 Detected by
 unused interface method implementations
@@ -17696,7 +17706,7 @@ Measured by
 interface method usage ratio
 
 Refactored by
-Split Interface, Extract Role Interface
+[Split Interface](22-Ontology.Lexicon#lexicon-split-interface), [Extract Role Interface](22-Ontology.Lexicon#lexicon-extract-role-interface)
 
 Enforced by
 interface usage analysis, lint rules
@@ -17767,7 +17777,7 @@ Shape it refuses
 - Category: [SOLID / Object-Oriented Design](21-Ontology.Principles#architecture-category-solid-object-oriented-design)
 - Severity: [mandatory](26-Ontology.Schema#vocabulary-severity-mandatory)
 - Scope: module, component, layer
-- Aliases: DIP
+- Aliases: DIP, Dependency Inversion Principle
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
@@ -17782,13 +17792,13 @@ Reinforces
 [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Clean Architecture](21-Ontology.Principles#architecture-clean-architecture)
 
 Enables
-[Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), [Ports and Adapters](22-Ontology.Lexicon#lexicon-ports-and-adapters)
+[Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), [Ports and Adapters Architecture](21-Ontology.Principles#architecture-ports-and-adapters-architecture)
 
 In tension with
 [Runtime Indirection](22-Ontology.Lexicon#lexicon-runtime-indirection)
 
 Conflicts with
-[Concrete Dependency](22-Ontology.Lexicon#lexicon-concrete-dependency)
+[Concrete Coupling](21-Ontology.Principles#architecture-concrete-coupling)
 
 Referenced by
 [Interface-Based Design](21-Ontology.Principles#architecture-interface-based-design), [Testability](21-Ontology.Principles#architecture-testability), [Abstraction](21-Ontology.Principles#architecture-abstraction), [Replaceability](21-Ontology.Principles#architecture-replaceability), [Inversion of Control (IoC)](21-Ontology.Principles#architecture-inversion-of-control), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), [Service Locator Pattern](21-Ontology.Principles#architecture-service-locator-pattern), [Ports and Adapters Architecture](21-Ontology.Principles#architecture-ports-and-adapters-architecture), [Clean Architecture](21-Ontology.Principles#architecture-clean-architecture)
@@ -17800,7 +17810,7 @@ Distinct from
 [Inversion of Control (IoC)](21-Ontology.Principles#architecture-inversion-of-control): Dependency inversion fixes which side owns the abstraction, while inversion of control moves object creation and control flow to a framework or composition root.
 
 Violated by
-domain importing infrastructure
+[Concrete Coupling](21-Ontology.Principles#architecture-concrete-coupling)
 
 Detected by
 dependency direction violations
@@ -17809,7 +17819,7 @@ Measured by
 inward dependency ratio
 
 Refactored by
-Extract Interface, Introduce Port, Inject Dependency
+[Extract Interface](22-Ontology.Lexicon#lexicon-extract-interface), [Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection)
 
 Enforced by
 dependency graph rules, architecture tests
@@ -17863,10 +17873,10 @@ Authoritative side
 The interface contract, which every implementation and override conforms to
 
 Depends on
-[Abstraction](21-Ontology.Principles#architecture-abstraction), [Stable Interfaces](21-Ontology.Principles#architecture-stable-interfaces), [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Clean Architecture](21-Ontology.Principles#architecture-clean-architecture), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), [Ports and Adapters](22-Ontology.Lexicon#lexicon-ports-and-adapters)
+[Abstraction](21-Ontology.Principles#architecture-abstraction), [Stable Interfaces](21-Ontology.Principles#architecture-stable-interfaces), [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Clean Architecture](21-Ontology.Principles#architecture-clean-architecture), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), [Ports and Adapters Architecture](21-Ontology.Principles#architecture-ports-and-adapters-architecture)
 
 Shape it refuses
-[Concrete Dependency](22-Ontology.Lexicon#lexicon-concrete-dependency)
+[Concrete Coupling](21-Ontology.Principles#architecture-concrete-coupling)
 
 ### Open/Closed Principle (OCP)
 
@@ -17874,7 +17884,7 @@ Shape it refuses
 - Category: [SOLID / Object-Oriented Design](21-Ontology.Principles#architecture-category-solid-object-oriented-design)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: class, module, component
-- Aliases: OCP
+- Aliases: OCP, Open-Closed Principle
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
@@ -17910,7 +17920,7 @@ Distinct from
 [Composability](21-Ontology.Principles#architecture-composability): The open/closed principle adds behavior without editing existing code, while composability combines parts through compatible interfaces.
 
 Violated by
-repeated modification of stable core for variants
+[Switch-Based Extension](22-Ontology.Lexicon#lexicon-switch-based-extension)
 
 Detected by
 growing conditionals, repeated edits to central classes
@@ -17919,7 +17929,7 @@ Measured by
 modification frequency of core modules
 
 Refactored by
-Extract Strategy, Add Extension Point, Introduce Plugin
+[Strategy Pattern](21-Ontology.Principles#architecture-strategy-pattern), [Extension Points](21-Ontology.Principles#architecture-extension-points), [Plugin Architecture](21-Ontology.Principles#architecture-plugin-architecture)
 
 Enforced by
 extension policies, change analysis
@@ -17990,7 +18000,7 @@ Shape it refuses
 - Category: [SOLID / Object-Oriented Design](21-Ontology.Principles#architecture-category-solid-object-oriented-design)
 - Severity: [mandatory](26-Ontology.Schema#vocabulary-severity-mandatory)
 - Scope: class, interface, type hierarchy
-- Aliases: LSP
+- Aliases: LSP, Liskov Substitution Principle, Behavioral Subtyping
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
@@ -18020,7 +18030,7 @@ Tensions
 [Liskov Substitution Principle (LSP) / Narrow Specialized Behavior](26-Ontology.Schema#tension-liskov-substitution-principle-lsp-narrow-specialized-behavior)
 
 Violated by
-subclass weakening postconditions or strengthening preconditions
+[Broken Inheritance](22-Ontology.Lexicon#lexicon-broken-inheritance)
 
 Detected by
 overridden method contract divergence
@@ -18029,7 +18039,7 @@ Measured by
 contract test pass rate across subtypes
 
 Refactored by
-Replace Inheritance, Extract Interface, Split Hierarchy
+[Replace Inheritance with Delegation](22-Ontology.Lexicon#lexicon-replace-inheritance-with-delegation), [Extract Interface](22-Ontology.Lexicon#lexicon-extract-interface), [Split Hierarchy](22-Ontology.Lexicon#lexicon-split-hierarchy)
 
 Enforced by
 contract tests, type tests
@@ -18136,7 +18146,7 @@ Distinct from
 [Type Safety](21-Ontology.Principles#architecture-type-safety): Polymorphism varies the implementation behind a type, while type safety rejects operations on the wrong type.
 
 Violated by
-instanceof/switch dispatch over types
+[Type Switching](22-Ontology.Lexicon#lexicon-type-switching)
 
 Detected by
 conditional type checks, duplicated branching
@@ -18220,41 +18230,46 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_event_driven_architecture["Event-Driven Architecture"]
-n_publish_subscribe_pattern["Publish/Subscribe Pattern"]
-n_message_queue["Message Queue"]
-n_message_broker["Message Broker"]
-n_event_bus["Event Bus"]
-n_event_stream["Event Stream"]
-n_event_sourcing["Event Sourcing"]
-n_command_query_responsibility_segregation["CQRS"]
-n_domain_events["Domain Events"]
-n_integration_events["Integration Events"]
-n_asynchronous_communication["Asynchronous Communication"]
-n_eventual_consistency["Eventual Consistency"]
-n_saga_pattern["Saga Pattern"]
-n_outbox_pattern["Outbox Pattern"]
-n_compensating_transaction["Compensating Transaction"]
-n_append_only_log["Append-Only Log"]
-n_dead_letter_queue["Dead-Letter Queue"]
-n_idempotent_consumer["Idempotent Consumer"]
-n_competing_consumers["Competing Consumers"]
-n_event_driven_architecture --> n_asynchronous_communication
-n_event_driven_architecture --> n_event_sourcing
-n_event_driven_architecture --> n_command_query_responsibility_segregation
-n_event_bus --> n_event_driven_architecture
-n_event_sourcing --> n_append_only_log
-n_event_sourcing --> n_domain_events
-n_command_query_responsibility_segregation --> n_event_sourcing
-n_command_query_responsibility_segregation -.-> n_eventual_consistency
-n_domain_events --> n_event_driven_architecture
-n_asynchronous_communication --> n_event_driven_architecture
-n_saga_pattern --> n_eventual_consistency
-n_compensating_transaction --> n_saga_pattern
-n_append_only_log --> n_event_sourcing
-n_dead_letter_queue --> n_message_queue
-n_idempotent_consumer --> n_eventual_consistency
-n_competing_consumers --> n_message_queue
+    n_event_driven_architecture["Event-Driven Architecture"]
+    n_publish_subscribe_pattern["Publish/Subscribe Pattern"]
+    n_message_queue["Message Queue"]
+    n_message_broker["Message Broker"]
+    n_event_bus["Event Bus"]
+    n_event_stream["Event Stream"]
+    n_event_sourcing["Event Sourcing"]
+    n_command_query_responsibility_segregation["Command Query Responsibility Segregation (CQRS)"]
+    n_domain_events["Domain Events"]
+    n_integration_events["Integration Events"]
+    n_asynchronous_communication["Asynchronous Communication"]
+    n_eventual_consistency["Eventual Consistency"]
+    n_saga_pattern["Saga Pattern"]
+    n_outbox_pattern["Outbox Pattern"]
+    n_compensating_transaction["Compensating Transaction"]
+    n_append_only_log["Append-Only Log"]
+    n_dead_letter_queue["Dead-Letter Queue"]
+    n_idempotent_consumer["Idempotent Consumer"]
+    n_competing_consumers["Competing Consumers"]
+    n_event_driven_architecture --> n_asynchronous_communication
+    n_event_driven_architecture --> n_event_sourcing
+    n_event_driven_architecture --> n_command_query_responsibility_segregation
+    n_event_driven_architecture --> n_saga_pattern
+    n_message_broker --> n_message_queue
+    n_message_broker --> n_publish_subscribe_pattern
+    n_event_bus --> n_publish_subscribe_pattern
+    n_event_bus --> n_event_driven_architecture
+    n_event_sourcing --> n_append_only_log
+    n_event_sourcing --> n_domain_events
+    n_command_query_responsibility_segregation --> n_event_sourcing
+    n_command_query_responsibility_segregation -.-> n_eventual_consistency
+    n_domain_events --> n_event_driven_architecture
+    n_asynchronous_communication --> n_event_driven_architecture
+    n_saga_pattern --> n_compensating_transaction
+    n_saga_pattern --> n_eventual_consistency
+    n_compensating_transaction --> n_saga_pattern
+    n_append_only_log --> n_event_sourcing
+    n_dead_letter_queue --> n_message_queue
+    n_idempotent_consumer --> n_eventual_consistency
+    n_competing_consumers --> n_message_queue
 ```
 
 ### Event-Driven Architecture
@@ -18263,6 +18278,7 @@ n_competing_consumers --> n_message_queue
 - Category: [Event / Messaging / Asynchronous Architecture](21-Ontology.Principles#architecture-category-event-messaging-asynchronous-architecture)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: service, integration, system
+- Aliases: EDA
 - Layer: [Execution Core](26-Ontology.Schema#layer-execution-core)
 
 Details
@@ -18277,7 +18293,7 @@ Reinforces
 [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Asynchronous Communication](21-Ontology.Principles#architecture-asynchronous-communication)
 
 Enables
-[Event Sourcing](21-Ontology.Principles#architecture-event-sourcing), [CQRS](21-Ontology.Principles#architecture-command-query-responsibility-segregation), [Saga](22-Ontology.Lexicon#lexicon-saga)
+[Event Sourcing](21-Ontology.Principles#architecture-event-sourcing), [Command Query Responsibility Segregation (CQRS)](21-Ontology.Principles#architecture-command-query-responsibility-segregation), [Saga Pattern](21-Ontology.Principles#architecture-saga-pattern)
 
 In tension with
 [Debuggability](22-Ontology.Lexicon#lexicon-debuggability), [Strong Consistency](22-Ontology.Lexicon#lexicon-strong-consistency)
@@ -18292,7 +18308,7 @@ Tensions
 [Event-Driven Architecture / Debuggability](26-Ontology.Schema#tension-debuggability-event-driven-architecture), [Event-Driven Architecture / Strong Consistency](26-Ontology.Schema#tension-event-driven-architecture-strong-consistency)
 
 Violated by
-non-idempotent consumers, undocumented event schemas
+[Non-Idempotent Operation](22-Ontology.Lexicon#lexicon-non-idempotent-operation), [Ad-Hoc Payloads](22-Ontology.Lexicon#lexicon-ad-hoc-payloads)
 
 Detected by
 missing correlation IDs, direct synchronous chains
@@ -18301,10 +18317,10 @@ Measured by
 event contract coverage, [retry safety](22-Ontology.Lexicon#lexicon-retry-safety)
 
 Refactored by
-Publish Event, Add Outbox, Add Consumer Contract
+[Domain Events](21-Ontology.Principles#architecture-domain-events), [Outbox Pattern](21-Ontology.Principles#architecture-outbox-pattern), [Consumer-Driven Contract Tests](22-Ontology.Lexicon#lexicon-consumer-driven-contract-tests)
 
 Enforced by
-schema registry, idempotency tests
+[schema registry](22-Ontology.Lexicon#lexicon-schema-registry), idempotency tests
 
 Before
 
@@ -18351,7 +18367,7 @@ Authoritative side
 The published schema and the delivery guarantee, which every producer and consumer conforms to
 
 Depends on
-[Events](22-Ontology.Lexicon#lexicon-events), [Message Contract](22-Ontology.Lexicon#lexicon-message-contract), [Idempotency](21-Ontology.Principles#architecture-idempotency), [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Asynchronous Communication](21-Ontology.Principles#architecture-asynchronous-communication), [Event Sourcing](21-Ontology.Principles#architecture-event-sourcing), [CQRS](21-Ontology.Principles#architecture-command-query-responsibility-segregation), [Saga](22-Ontology.Lexicon#lexicon-saga)
+[Events](22-Ontology.Lexicon#lexicon-events), [Message Contract](22-Ontology.Lexicon#lexicon-message-contract), [Idempotency](21-Ontology.Principles#architecture-idempotency), [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Asynchronous Communication](21-Ontology.Principles#architecture-asynchronous-communication), [Event Sourcing](21-Ontology.Principles#architecture-event-sourcing), [Command Query Responsibility Segregation (CQRS)](21-Ontology.Principles#architecture-command-query-responsibility-segregation), [Saga Pattern](21-Ontology.Principles#architecture-saga-pattern)
 
 Shape it refuses
 [Hidden Temporal Coupling](22-Ontology.Lexicon#lexicon-hidden-temporal-coupling)
@@ -18362,6 +18378,7 @@ Shape it refuses
 - Category: [Event / Messaging / Asynchronous Architecture](21-Ontology.Principles#architecture-category-event-messaging-asynchronous-architecture)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: integration, eventing
+- Aliases: Pub/Sub
 - Layer: [Execution Core](26-Ontology.Schema#layer-execution-core)
 
 Details
@@ -18384,11 +18401,14 @@ In tension with
 Conflicts with
 [Direct Point-to-Point Calls](22-Ontology.Lexicon#lexicon-direct-point-to-point-calls)
 
+Referenced by
+[Message Broker](21-Ontology.Principles#architecture-message-broker), [Event Bus](21-Ontology.Principles#architecture-event-bus)
+
 Tensions
 [Publish/Subscribe Pattern / Delivery Ordering](26-Ontology.Schema#tension-delivery-ordering-publish-subscribe-pattern)
 
 Violated by
-publisher knowing all subscribers
+[Point-to-Point Coupling](22-Ontology.Lexicon#lexicon-point-to-point-coupling)
 
 Detected by
 direct calls to subscriber list
@@ -18397,7 +18417,7 @@ Measured by
 publisher-subscriber coupling
 
 Refactored by
-Introduce Topic/Event Bus
+[Event Bus](21-Ontology.Principles#architecture-event-bus)
 
 Enforced by
 messaging contracts
@@ -18478,7 +18498,7 @@ Conflicts with
 [In-Memory Direct Invocation](22-Ontology.Lexicon#lexicon-in-memory-direct-invocation)
 
 Referenced by
-[Dead-Letter Queue](21-Ontology.Principles#architecture-dead-letter-queue), [Competing Consumers](21-Ontology.Principles#architecture-competing-consumers)
+[Message Broker](21-Ontology.Principles#architecture-message-broker), [Dead-Letter Queue](21-Ontology.Principles#architecture-dead-letter-queue), [Competing Consumers](21-Ontology.Principles#architecture-competing-consumers)
 
 Tensions
 [Message Queue / Latency](26-Ontology.Schema#tension-latency-message-queue)
@@ -18487,7 +18507,7 @@ Distinct from
 [Consumer](22-Ontology.Lexicon#lexicon-consumer): A message queue holds messages until they are acknowledged, while the consumer is the component that takes and processes them.
 
 Violated by
-unbounded in-memory work queues
+[Missing Backpressure](21-Ontology.Principles#architecture-missing-backpressure)
 
 Detected by
 synchronous blocking chains for async work
@@ -18496,7 +18516,7 @@ Measured by
 queue depth, retry/dead-letter rates
 
 Refactored by
-Introduce Queue, Add Worker
+[Competing Consumers](21-Ontology.Principles#architecture-competing-consumers)
 
 Enforced by
 infrastructure policy, load tests
@@ -18557,13 +18577,13 @@ Definition
 Descriptive data about topics, queues and routing rules, held by an intermediary service that delivers messages between producers and consumers.
 
 Requires
-[Message Queue/Topics](22-Ontology.Lexicon#lexicon-message-queue-topics), [Routing](22-Ontology.Lexicon#lexicon-routing)
+[Message Queue](21-Ontology.Principles#architecture-message-queue), [Routing](22-Ontology.Lexicon#lexicon-routing)
 
 Reinforces
 [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Scalability](21-Ontology.Principles#architecture-scalability)
 
 Enables
-[Pub/Sub](22-Ontology.Lexicon#lexicon-pub-sub), [Work Distribution](22-Ontology.Lexicon#lexicon-work-distribution)
+[Publish/Subscribe Pattern](21-Ontology.Principles#architecture-publish-subscribe-pattern), [Work Distribution](22-Ontology.Lexicon#lexicon-work-distribution)
 
 In tension with
 [Operational Dependency](22-Ontology.Lexicon#lexicon-operational-dependency)
@@ -18575,7 +18595,7 @@ Tensions
 [Message Broker / Operational Dependency](26-Ontology.Schema#tension-message-broker-operational-dependency)
 
 Violated by
-broker bypass for async integration
+[Direct Point-to-Point Calls](22-Ontology.Lexicon#lexicon-direct-point-to-point-calls)
 
 Detected by
 direct service calls in async workflows
@@ -18584,7 +18604,7 @@ Measured by
 broker usage coverage
 
 Refactored by
-Add Broker, Route Messages
+[Message Queue](21-Ontology.Principles#architecture-message-queue)
 
 Enforced by
 architecture policy
@@ -18636,7 +18656,7 @@ Authoritative side
 The published schema and the delivery guarantee, which every producer and consumer conforms to
 
 Depends on
-[Message Queue/Topics](22-Ontology.Lexicon#lexicon-message-queue-topics), [Routing](22-Ontology.Lexicon#lexicon-routing), [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Scalability](21-Ontology.Principles#architecture-scalability), [Pub/Sub](22-Ontology.Lexicon#lexicon-pub-sub), [Work Distribution](22-Ontology.Lexicon#lexicon-work-distribution)
+[Message Queue](21-Ontology.Principles#architecture-message-queue), [Routing](22-Ontology.Lexicon#lexicon-routing), [Low Coupling](21-Ontology.Principles#architecture-low-coupling), [Scalability](21-Ontology.Principles#architecture-scalability), [Publish/Subscribe Pattern](21-Ontology.Principles#architecture-publish-subscribe-pattern), [Work Distribution](22-Ontology.Lexicon#lexicon-work-distribution)
 
 Shape it refuses
 [Point-to-Point Coupling](22-Ontology.Lexicon#lexicon-point-to-point-coupling)
@@ -18658,7 +18678,7 @@ Requires
 [Event Contract](22-Ontology.Lexicon#lexicon-event-contract), [Subscriber Model](22-Ontology.Lexicon#lexicon-subscriber-model)
 
 Reinforces
-[Pub/Sub](22-Ontology.Lexicon#lexicon-pub-sub), [Event-Driven Architecture](21-Ontology.Principles#architecture-event-driven-architecture)
+[Publish/Subscribe Pattern](21-Ontology.Principles#architecture-publish-subscribe-pattern), [Event-Driven Architecture](21-Ontology.Principles#architecture-event-driven-architecture)
 
 Enables
 [Decoupled Event Distribution](22-Ontology.Lexicon#lexicon-decoupled-event-distribution)
@@ -18673,7 +18693,7 @@ Tensions
 [Event Bus / Event Storm / Traceability](26-Ontology.Schema#tension-event-bus-event-storm-traceability)
 
 Violated by
-hidden implicit event dependencies
+[Hidden Dependency](22-Ontology.Lexicon#lexicon-hidden-dependency)
 
 Detected by
 undocumented subscribers
@@ -18682,7 +18702,7 @@ Measured by
 event dependency visibility
 
 Refactored by
-Introduce Event Bus, Register Handlers
+[Registry Pattern](21-Ontology.Principles#architecture-registry-pattern)
 
 Enforced by
 handler registry validation
@@ -18726,7 +18746,7 @@ Authoritative side
 The published schema and the delivery guarantee, which every producer and consumer conforms to
 
 Depends on
-[Event Contract](22-Ontology.Lexicon#lexicon-event-contract), [Subscriber Model](22-Ontology.Lexicon#lexicon-subscriber-model), [Pub/Sub](22-Ontology.Lexicon#lexicon-pub-sub), [Event-Driven Architecture](21-Ontology.Principles#architecture-event-driven-architecture), [Decoupled Event Distribution](22-Ontology.Lexicon#lexicon-decoupled-event-distribution)
+[Event Contract](22-Ontology.Lexicon#lexicon-event-contract), [Subscriber Model](22-Ontology.Lexicon#lexicon-subscriber-model), [Publish/Subscribe Pattern](21-Ontology.Principles#architecture-publish-subscribe-pattern), [Event-Driven Architecture](21-Ontology.Principles#architecture-event-driven-architecture), [Decoupled Event Distribution](22-Ontology.Lexicon#lexicon-decoupled-event-distribution)
 
 Shape it refuses
 [Direct Event Handler Calls](22-Ontology.Lexicon#lexicon-direct-event-handler-calls)
@@ -18766,7 +18786,7 @@ Tensions
 [Event Stream / Storage Volume](26-Ontology.Schema#tension-event-stream-storage-volume)
 
 Violated by
-non-replayable event processing
+[Non-Replayable Processing](22-Ontology.Lexicon#lexicon-non-replayable-processing)
 
 Detected by
 missing offsets, missing event schema
@@ -18775,7 +18795,7 @@ Measured by
 replay success, lag
 
 Refactored by
-Add Stream, Add Offset Tracking
+[Offset Tracking](22-Ontology.Lexicon#lexicon-offset-tracking)
 
 Enforced by
 stream contract tests
@@ -18851,13 +18871,13 @@ Conflicts with
 [CRUD-Only State Persistence](22-Ontology.Lexicon#lexicon-crud-only-state-persistence)
 
 Referenced by
-[Event-Driven Architecture](21-Ontology.Principles#architecture-event-driven-architecture), [CQRS](21-Ontology.Principles#architecture-command-query-responsibility-segregation), [Append-Only Log](21-Ontology.Principles#architecture-append-only-log)
+[Event-Driven Architecture](21-Ontology.Principles#architecture-event-driven-architecture), [Command Query Responsibility Segregation (CQRS)](21-Ontology.Principles#architecture-command-query-responsibility-segregation), [Append-Only Log](21-Ontology.Principles#architecture-append-only-log)
 
 Tensions
 [Event Sourcing / Query Complexity](26-Ontology.Schema#tension-event-sourcing-query-complexity)
 
 Distinct from
-[CQRS](21-Ontology.Principles#architecture-command-query-responsibility-segregation): Event sourcing stores state as its events, while CQRS separates the command model from the query model whatever the storage.
+[Command Query Responsibility Segregation (CQRS)](21-Ontology.Principles#architecture-command-query-responsibility-segregation): Event sourcing stores state as its events, while CQRS separates the command model from the query model whatever the storage.
 
 Distinct from
 [Append-Only Log](21-Ontology.Principles#architecture-append-only-log): Event sourcing rebuilds state by replay, while an append-only log is the storage it replays from.
@@ -18866,10 +18886,10 @@ Distinct from
 [Domain Events](21-Ontology.Principles#architecture-domain-events): Event sourcing makes events the source of state, while domain events can be published with state stored some other way.
 
 Distinct from
-[Saga](22-Ontology.Lexicon#lexicon-saga): Event sourcing is how state is stored, while a saga is how a distributed transaction is coordinated.
+[Saga Pattern](21-Ontology.Principles#architecture-saga-pattern): Event sourcing is how state is stored, while a saga is how a distributed transaction is coordinated.
 
 Violated by
-mutating state without event record
+[CRUD-Only State Persistence](22-Ontology.Lexicon#lexicon-crud-only-state-persistence)
 
 Detected by
 state changes lacking events
@@ -18878,7 +18898,7 @@ Measured by
 event/state consistency
 
 Refactored by
-Persist Events, Build Projections
+[Query Projection](22-Ontology.Lexicon#lexicon-query-projection)
 
 Enforced by
 event append rules
@@ -18927,7 +18947,7 @@ Depends on
 Shape it refuses
 [CRUD-Only State Persistence](22-Ontology.Lexicon#lexicon-crud-only-state-persistence)
 
-### CQRS
+### Command Query Responsibility Segregation (CQRS)
 
 - Kind: [pattern](26-Ontology.Schema#kind-pattern)
 - Category: [Event / Messaging / Asynchronous Architecture](21-Ontology.Principles#architecture-category-event-messaging-asynchronous-architecture)
@@ -18960,13 +18980,13 @@ Referenced by
 [Event-Driven Architecture](21-Ontology.Principles#architecture-event-driven-architecture)
 
 Tensions
-[CQRS / Eventual Consistency](26-Ontology.Schema#tension-cqrs-eventual-consistency)
+[Command Query Responsibility Segregation (CQRS) / Eventual Consistency](26-Ontology.Schema#tension-command-query-responsibility-segregation-cqrs-eventual-consistency)
 
 Distinct from
-[Saga](22-Ontology.Lexicon#lexicon-saga): CQRS splits the write model from the read model, while a saga sequences local transactions with compensations.
+[Saga Pattern](21-Ontology.Principles#architecture-saga-pattern): CQRS splits the write model from the read model, while a saga sequences local transactions with compensations.
 
 Violated by
-queries mutating state, commands returning complex read models
+[Unified CRUD Model](22-Ontology.Lexicon#lexicon-unified-crud-model)
 
 Detected by
 command/query side-effect violations
@@ -18975,7 +18995,7 @@ Measured by
 read/write separation compliance
 
 Refactored by
-Split Command and Query Models
+none
 
 Enforced by
 handler conventions, [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -19072,7 +19092,7 @@ Tensions
 [Domain Events / Event Granularity](26-Ontology.Schema#tension-domain-events-event-granularity)
 
 Violated by
-events named after technical operations only
+[Infrastructure Events in Domain](22-Ontology.Lexicon#lexicon-infrastructure-events-in-domain)
 
 Detected by
 CRUD-named domain events
@@ -19081,7 +19101,7 @@ Measured by
 semantic event quality
 
 Refactored by
-Rename Event, Emit from Aggregate
+[Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept)
 
 Enforced by
 domain review
@@ -19169,7 +19189,7 @@ Tensions
 [Integration Events / Duplication with Domain Events](26-Ontology.Schema#tension-duplication-with-domain-events-integration-events)
 
 Violated by
-exposing internal domain events directly to external consumers
+[Internal Domain Event Leakage](22-Ontology.Lexicon#lexicon-internal-domain-event-leakage)
 
 Detected by
 internal event schema published externally
@@ -19178,7 +19198,7 @@ Measured by
 boundary event contract coverage
 
 Refactored by
-Map Domain Event to Integration Event
+none
 
 Enforced by
 event schema review
@@ -19264,7 +19284,7 @@ Tensions
 [Asynchronous Communication / Immediate Consistency](26-Ontology.Schema#tension-asynchronous-communication-immediate-consistency)
 
 Violated by
-synchronous call chain for non-immediate work
+[Synchronous Chain Trap](21-Ontology.Principles#architecture-synchronous-chain-trap)
 
 Detected by
 long blocking chains
@@ -19273,7 +19293,7 @@ Measured by
 sync dependency depth
 
 Refactored by
-Introduce Queue/Event, Add Callback/Projection
+[Message Queue](21-Ontology.Principles#architecture-message-queue), [Query Projection](22-Ontology.Lexicon#lexicon-query-projection)
 
 Enforced by
 [architecture review](21-Ontology.Principles#architecture-architecture-review)
@@ -19335,7 +19355,7 @@ Definition
 A conceptual representation of a consistency guarantee in which replicas and projections converge once updates stop arriving.
 
 Requires
-[Idempotency](21-Ontology.Principles#architecture-idempotency), [Retry](22-Ontology.Lexicon#lexicon-retry), [Reconciliation](22-Ontology.Lexicon#lexicon-reconciliation)
+[Idempotency](21-Ontology.Principles#architecture-idempotency), [Retry Pattern](21-Ontology.Principles#architecture-retry-pattern), [Reconciliation](22-Ontology.Lexicon#lexicon-reconciliation)
 
 Reinforces
 [Availability](22-Ontology.Lexicon#lexicon-availability), [Scalability](21-Ontology.Principles#architecture-scalability)
@@ -19350,7 +19370,7 @@ Conflicts with
 none
 
 Referenced by
-[CRDTs](21-Ontology.Principles#architecture-crdts), [CAP Theorem](21-Ontology.Principles#architecture-cap-theorem), [CQRS](21-Ontology.Principles#architecture-command-query-responsibility-segregation), [Saga Pattern](21-Ontology.Principles#architecture-saga-pattern), [Idempotent Consumer](21-Ontology.Principles#architecture-idempotent-consumer)
+[CRDTs](21-Ontology.Principles#architecture-crdts), [CAP Theorem](21-Ontology.Principles#architecture-cap-theorem), [Command Query Responsibility Segregation (CQRS)](21-Ontology.Principles#architecture-command-query-responsibility-segregation), [Saga Pattern](21-Ontology.Principles#architecture-saga-pattern), [Idempotent Consumer](21-Ontology.Principles#architecture-idempotent-consumer)
 
 Tensions
 [Eventual Consistency / User Expectations](26-Ontology.Schema#tension-eventual-consistency-user-expectations), [Eventual Consistency / Strong Immediate Consistency](26-Ontology.Schema#tension-eventual-consistency-strong-immediate-consistency)
@@ -19359,7 +19379,7 @@ Distinct from
 [Causal Consistency](21-Ontology.Principles#architecture-causal-consistency): Eventual consistency promises only that replicas converge, while causal consistency also promises that no effect is read before its cause.
 
 Violated by
-assuming immediate cross-service consistency
+[Global ACID Transaction](22-Ontology.Lexicon#lexicon-global-acid-transaction)
 
 Detected by
 synchronous compensation hacks
@@ -19368,7 +19388,7 @@ Measured by
 convergence time, inconsistency window
 
 Refactored by
-Add Projection, Add Reconciliation, Add Saga
+[Query Projection](22-Ontology.Lexicon#lexicon-query-projection), [Reconciliation Job](22-Ontology.Lexicon#lexicon-reconciliation-job), [Saga Pattern](21-Ontology.Principles#architecture-saga-pattern)
 
 Enforced by
 consistency tests
@@ -19415,7 +19435,7 @@ Authoritative side
 The published schema and the delivery guarantee, which every producer and consumer conforms to
 
 Depends on
-[Idempotency](21-Ontology.Principles#architecture-idempotency), [Retry](22-Ontology.Lexicon#lexicon-retry), [Reconciliation](22-Ontology.Lexicon#lexicon-reconciliation), [Availability](22-Ontology.Lexicon#lexicon-availability), [Scalability](21-Ontology.Principles#architecture-scalability), [Distributed Autonomy](22-Ontology.Lexicon#lexicon-distributed-autonomy)
+[Idempotency](21-Ontology.Principles#architecture-idempotency), [Retry Pattern](21-Ontology.Principles#architecture-retry-pattern), [Reconciliation](22-Ontology.Lexicon#lexicon-reconciliation), [Availability](22-Ontology.Lexicon#lexicon-availability), [Scalability](21-Ontology.Principles#architecture-scalability), [Distributed Autonomy](22-Ontology.Lexicon#lexicon-distributed-autonomy)
 
 Shape it refuses
 Not answered
@@ -19426,6 +19446,7 @@ Not answered
 - Category: [Event / Messaging / Asynchronous Architecture](21-Ontology.Principles#architecture-category-event-messaging-asynchronous-architecture)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: service workflow, distributed system
+- Aliases: Saga
 - Layer: [Execution Core](26-Ontology.Schema#layer-execution-core)
 
 Details
@@ -19434,7 +19455,7 @@ Definition
 A design pattern that runs a cross-service transaction as a sequence of local steps, each paired with a compensating step.
 
 Requires
-[Compensating Transactions](22-Ontology.Lexicon#lexicon-compensating-transactions), [Idempotency](21-Ontology.Principles#architecture-idempotency)
+[Compensating Transaction](21-Ontology.Principles#architecture-compensating-transaction), [Idempotency](21-Ontology.Principles#architecture-idempotency)
 
 Reinforces
 [Eventual Consistency](21-Ontology.Principles#architecture-eventual-consistency)
@@ -19449,13 +19470,13 @@ Conflicts with
 [Global ACID Transaction](22-Ontology.Lexicon#lexicon-global-acid-transaction)
 
 Referenced by
-[Compensating Transaction](21-Ontology.Principles#architecture-compensating-transaction)
+[Orchestration](21-Ontology.Principles#architecture-orchestration), [Event-Driven Architecture](21-Ontology.Principles#architecture-event-driven-architecture), [Compensating Transaction](21-Ontology.Principles#architecture-compensating-transaction)
 
 Tensions
 [Saga Pattern / Workflow Complexity](26-Ontology.Schema#tension-saga-pattern-workflow-complexity)
 
 Violated by
-cross-service transaction requiring atomic database commit
+[Global ACID Transaction](22-Ontology.Lexicon#lexicon-global-acid-transaction), [Hidden Distributed Transaction](22-Ontology.Lexicon#lexicon-hidden-distributed-transaction)
 
 Detected by
 distributed transaction attempts
@@ -19464,7 +19485,7 @@ Measured by
 compensation coverage
 
 Refactored by
-Introduce Saga, Add Compensation
+[Compensating Transaction](21-Ontology.Principles#architecture-compensating-transaction)
 
 Enforced by
 workflow tests
@@ -19522,7 +19543,7 @@ Authoritative side
 The published schema and the delivery guarantee, which every producer and consumer conforms to
 
 Depends on
-[Compensating Transactions](22-Ontology.Lexicon#lexicon-compensating-transactions), [Idempotency](21-Ontology.Principles#architecture-idempotency), [Eventual Consistency](21-Ontology.Principles#architecture-eventual-consistency), [Long-Running Transactions](22-Ontology.Lexicon#lexicon-long-running-transactions)
+[Compensating Transaction](21-Ontology.Principles#architecture-compensating-transaction), [Idempotency](21-Ontology.Principles#architecture-idempotency), [Eventual Consistency](21-Ontology.Principles#architecture-eventual-consistency), [Long-Running Transactions](22-Ontology.Lexicon#lexicon-long-running-transactions)
 
 Shape it refuses
 [Global ACID Transaction](22-Ontology.Lexicon#lexicon-global-acid-transaction)
@@ -19533,6 +19554,7 @@ Shape it refuses
 - Category: [Event / Messaging / Asynchronous Architecture](21-Ontology.Principles#architecture-category-event-messaging-asynchronous-architecture)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: persistence, messaging
+- Aliases: Transactional Outbox
 - Layer: [Execution Core](26-Ontology.Schema#layer-execution-core)
 
 Details
@@ -19559,7 +19581,7 @@ Tensions
 [Outbox Pattern / Relay Complexity](26-Ontology.Schema#tension-outbox-pattern-relay-complexity)
 
 Violated by
-database write followed by direct publish without atomicity
+[Dual Write](21-Ontology.Principles#architecture-dual-write)
 
 Detected by
 dual-write patterns
@@ -19568,7 +19590,7 @@ Measured by
 lost-message rate, outbox coverage
 
 Refactored by
-Add Outbox Table, Add Relay Worker
+[Message Relay](22-Ontology.Lexicon#lexicon-message-relay)
 
 Enforced by
 persistence rules, integration tests
@@ -19625,6 +19647,7 @@ Shape it refuses
 - Category: [Event / Messaging / Asynchronous Architecture](21-Ontology.Principles#architecture-category-event-messaging-asynchronous-architecture)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: workflow, distributed transaction
+- Aliases: Compensating Action
 - Layer: [Execution Core](26-Ontology.Schema#layer-execution-core)
 
 Details
@@ -19647,11 +19670,14 @@ In tension with
 Conflicts with
 [Irreversible Side Effects](22-Ontology.Lexicon#lexicon-irreversible-side-effects)
 
+Referenced by
+[Saga Pattern](21-Ontology.Principles#architecture-saga-pattern)
+
 Tensions
 [Compensating Transaction / Business Complexity](26-Ontology.Schema#tension-business-complexity-compensating-transaction)
 
 Violated by
-unrecoverable partial workflow failure
+[Irreversible Side Effects](22-Ontology.Lexicon#lexicon-irreversible-side-effects)
 
 Detected by
 saga steps without compensation
@@ -19660,7 +19686,7 @@ Measured by
 compensation coverage
 
 Refactored by
-Add Compensation Action
+none
 
 Enforced by
 workflow tests
@@ -19751,7 +19777,7 @@ Distinct from
 [Domain Events](21-Ontology.Principles#architecture-domain-events): An append-only log is the storage shape that never rewrites an entry, while domain events are what gets recorded, named in the domain's language.
 
 Violated by
-updating historical records destructively
+[In-Place Mutation](22-Ontology.Lexicon#lexicon-in-place-mutation)
 
 Detected by
 mutable event rows
@@ -19760,7 +19786,7 @@ Measured by
 append-only compliance
 
 Refactored by
-Append Events, Add Snapshot/Compaction
+[Snapshot Compaction](22-Ontology.Lexicon#lexicon-snapshot-compaction)
 
 Enforced by
 database constraints
@@ -19816,6 +19842,7 @@ Shape it refuses
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Mandatory for: production systems
 - Scope: service, messaging, resilience
+- Aliases: DLQ
 - Layer: [Execution Core](26-Ontology.Schema#layer-execution-core)
 
 Details
@@ -19842,7 +19869,7 @@ Tensions
 [Dead-Letter Queue / Operational Overhead](26-Ontology.Schema#tension-dead-letter-queue-operational-overhead)
 
 Violated by
-unprocessable messages redelivered forever
+[Infinite Redelivery Loop](22-Ontology.Lexicon#lexicon-infinite-redelivery-loop)
 
 Detected by
 retry storms on a single poison message
@@ -19851,7 +19878,7 @@ Measured by
 redelivery count per failed message
 
 Refactored by
-Route Failures to a Dead-Letter Queue
+none
 
 Enforced by
 messaging design review
@@ -19939,7 +19966,7 @@ Tensions
 [Idempotent Consumer / State Overhead](26-Ontology.Schema#tension-idempotent-consumer-state-overhead)
 
 Violated by
-a redelivered message applied twice
+[Duplicate Side Effects](22-Ontology.Lexicon#lexicon-duplicate-side-effects)
 
 Detected by
 duplicate effects under at-least-once delivery
@@ -19948,7 +19975,7 @@ Measured by
 duplicate-processing incident rate
 
 Refactored by
-Make the Consumer Idempotent
+none
 
 Enforced by
 messaging design review
@@ -20030,7 +20057,7 @@ Tensions
 [Competing Consumers / Ordering](26-Ontology.Schema#tension-competing-consumers-ordering)
 
 Violated by
-one consumer serially draining a growing backlog
+[Single Serial Consumer](22-Ontology.Lexicon#lexicon-single-serial-consumer)
 
 Detected by
 queue depth rising with a single processor
@@ -20039,7 +20066,7 @@ Measured by
 consumer utilization vs backlog growth
 
 Refactored by
-Scale Out Competing Consumers
+none
 
 Enforced by
 messaging design review
@@ -20097,37 +20124,37 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_defensive_programming["Defensive Programming"]
-n_fail_fast["Fail Fast"]
-n_fail_safe["Fail Safe"]
-n_fail_secure["Fail Secure"]
-n_graceful_degradation["Graceful Degradation"]
-n_fault_tolerance["Fault Tolerance"]
-n_resilience["Resilience"]
-n_robustness_principle["Robustness Principle"]
-n_error_handling["Error Handling"]
-n_error_boundaries["Error Boundaries"]
-n_fallback_pattern["Fallback Pattern"]
-n_retry_pattern["Retry Pattern"]
-n_timeout_pattern["Timeout Pattern"]
-n_circuit_breaker_pattern["Circuit Breaker Pattern"]
-n_bulkhead_pattern["Bulkhead Pattern"]
-n_backpressure["Backpressure"]
-n_defensive_programming --> n_error_handling
-n_defensive_programming --> n_fail_fast
-n_fail_fast -.-> n_graceful_degradation
-n_fail_safe --> n_resilience
-n_graceful_degradation --> n_fault_tolerance
-n_fault_tolerance --> n_error_handling
-n_fault_tolerance --> n_resilience
-n_resilience --> n_fault_tolerance
-n_error_handling --> n_resilience
-n_error_boundaries --> n_resilience
-n_fallback_pattern --> n_graceful_degradation
-n_retry_pattern --> n_fault_tolerance
-n_circuit_breaker_pattern --> n_fault_tolerance
-n_circuit_breaker_pattern --> n_backpressure
-n_backpressure --> n_resilience
+    n_defensive_programming["Defensive Programming"]
+    n_fail_fast["Fail Fast"]
+    n_fail_safe["Fail Safe"]
+    n_fail_secure["Fail Secure"]
+    n_graceful_degradation["Graceful Degradation"]
+    n_fault_tolerance["Fault Tolerance"]
+    n_resilience["Resilience"]
+    n_robustness_principle["Robustness Principle"]
+    n_error_handling["Error Handling"]
+    n_error_boundaries["Error Boundaries"]
+    n_fallback_pattern["Fallback Pattern"]
+    n_retry_pattern["Retry Pattern"]
+    n_timeout_pattern["Timeout Pattern"]
+    n_circuit_breaker_pattern["Circuit Breaker Pattern"]
+    n_bulkhead_pattern["Bulkhead Pattern"]
+    n_backpressure["Backpressure"]
+    n_defensive_programming --> n_error_handling
+    n_defensive_programming --> n_fail_fast
+    n_fail_fast -.-> n_graceful_degradation
+    n_fail_safe --> n_resilience
+    n_graceful_degradation --> n_fault_tolerance
+    n_fault_tolerance --> n_error_handling
+    n_fault_tolerance --> n_resilience
+    n_resilience --> n_fault_tolerance
+    n_error_handling --> n_resilience
+    n_error_boundaries --> n_resilience
+    n_fallback_pattern --> n_graceful_degradation
+    n_retry_pattern --> n_fault_tolerance
+    n_circuit_breaker_pattern --> n_fault_tolerance
+    n_circuit_breaker_pattern --> n_backpressure
+    n_backpressure --> n_resilience
 ```
 
 ### Defensive Programming
@@ -20165,7 +20192,7 @@ Distinct from
 [Error Handling](21-Ontology.Principles#architecture-error-handling): Defensive programming checks inputs and assumptions before acting, while error handling decides what happens to an error once raised.
 
 Violated by
-unchecked assumptions
+[Trusting Invalid Inputs](22-Ontology.Lexicon#lexicon-trusting-invalid-inputs)
 
 Detected by
 null/empty/range unsafe access
@@ -20174,7 +20201,7 @@ Measured by
 guard coverage, runtime exception rate
 
 Refactored by
-Add Guards, Validate Inputs
+[Precondition Check](22-Ontology.Lexicon#lexicon-precondition-check), [Input Validation](21-Ontology.Principles#architecture-input-validation)
 
 Enforced by
 linting, [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -20274,7 +20301,7 @@ Distinct from
 [Graceful Degradation](21-Ontology.Principles#architecture-graceful-degradation): Fail fast stops on invalid state, while graceful degradation keeps the rest running when an optional dependency fails.
 
 Violated by
-swallowing invalid state
+[Exception Swallowing](22-Ontology.Lexicon#lexicon-exception-swallowing)
 
 Detected by
 ignored exceptions, default fallbacks masking errors
@@ -20283,7 +20310,7 @@ Measured by
 late failure rate
 
 Refactored by
-Add Guard Clause, Throw Explicit Error
+[Precondition Check](22-Ontology.Lexicon#lexicon-precondition-check), [Fail Fast or Fall Back](22-Ontology.Lexicon#lexicon-fail-fast-or-fall-back)
 
 Enforced by
 validation tests
@@ -20367,7 +20394,7 @@ Tensions
 [Fail Safe / Availability](26-Ontology.Schema#tension-availability-fail-safe)
 
 Violated by
-continuing in unsafe state
+[Unsafe Default Continuation](22-Ontology.Lexicon#lexicon-unsafe-default-continuation)
 
 Detected by
 fallback to unsafe behavior
@@ -20376,7 +20403,7 @@ Measured by
 unsafe failure modes
 
 Refactored by
-Add Safe Fallback, Stop Unsafe Operation
+[Fallback Pattern](21-Ontology.Principles#architecture-fallback-pattern), [Fail Fast or Fall Back](22-Ontology.Lexicon#lexicon-fail-fast-or-fall-back)
 
 Enforced by
 failure-mode tests
@@ -20466,7 +20493,7 @@ Tensions
 [Fail Secure / Availability](26-Ontology.Schema#tension-availability-fail-secure)
 
 Violated by
-allowing access after auth/policy failure
+[Fail Open](22-Ontology.Lexicon#lexicon-fail-open)
 
 Detected by
 fail-open branches
@@ -20475,7 +20502,7 @@ Measured by
 fail-open count
 
 Refactored by
-Default Deny, Add Explicit Allow
+[Default Deny](22-Ontology.Lexicon#lexicon-default-deny)
 
 Enforced by
 security tests, policy checks
@@ -20564,7 +20591,7 @@ Tensions
 [Graceful Degradation / Consistency / Feature Completeness](26-Ontology.Schema#tension-consistency-feature-completeness-graceful-degradation)
 
 Violated by
-total outage from noncritical dependency failure
+[All-Or-Nothing Failure](22-Ontology.Lexicon#lexicon-all-or-nothing-failure)
 
 Detected by
 critical path dependency on optional service
@@ -20573,7 +20600,7 @@ Measured by
 partial availability under failure
 
 Refactored by
-Add Fallback, Isolate Optional Dependency
+[Fallback Pattern](21-Ontology.Principles#architecture-fallback-pattern)
 
 Enforced by
 chaos tests
@@ -20662,7 +20689,7 @@ Tensions
 [Fault Tolerance / Cost](26-Ontology.Schema#tension-cost-fault-tolerance)
 
 Violated by
-unrecoverable dependency failure
+[Single Point of Failure](22-Ontology.Lexicon#lexicon-single-point-of-failure)
 
 Detected by
 no retry/failover/fallback for critical path
@@ -20671,7 +20698,7 @@ Measured by
 failure recovery rate, [availability](22-Ontology.Lexicon#lexicon-availability)
 
 Refactored by
-Add Retry, [Failover](21-Ontology.Principles#architecture-failover), [Redundancy](21-Ontology.Principles#architecture-redundancy)
+[Bounded Retry](22-Ontology.Lexicon#lexicon-bounded-retry), [Failover](21-Ontology.Principles#architecture-failover), [Redundancy](21-Ontology.Principles#architecture-redundancy)
 
 Enforced by
 resilience tests
@@ -20775,7 +20802,7 @@ Distinct from
 [Stability](22-Ontology.Lexicon#lexicon-stability): Resilience includes recovery after failure, while stability is steady operation under load without collapse.
 
 Violated by
-cascading failures
+[Failure Propagation](22-Ontology.Lexicon#lexicon-failure-propagation)
 
 Detected by
 [failure propagation](22-Ontology.Lexicon#lexicon-failure-propagation), lack of isolation
@@ -20784,7 +20811,7 @@ Measured by
 MTTR, error budget, [availability](22-Ontology.Lexicon#lexicon-availability)
 
 Refactored by
-Add Circuit Breaker, Bulkhead, [Retry](22-Ontology.Lexicon#lexicon-retry), [Timeout](22-Ontology.Lexicon#lexicon-timeout)
+[Circuit Breaker Pattern](21-Ontology.Principles#architecture-circuit-breaker-pattern), [Bulkhead Pattern](21-Ontology.Principles#architecture-bulkhead-pattern), [Retry Pattern](21-Ontology.Principles#architecture-retry-pattern), [Timeout Pattern](21-Ontology.Principles#architecture-timeout-pattern)
 
 Enforced by
 [chaos testing](24-Ontology.Reasoning#reasoning-technique-chaos-testing), SLO gates
@@ -20842,6 +20869,7 @@ Shape it refuses
 - Category: [Error Handling / Resilience](21-Ontology.Principles#architecture-category-error-handling-resilience)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: protocol, API, input processing
+- Aliases: Postel's Law
 - Layer: [Correctness Core](26-Ontology.Schema#layer-correctness-core)
 
 Details
@@ -20868,7 +20896,7 @@ Tensions
 [Robustness Principle / Strict Validation](26-Ontology.Schema#tension-robustness-principle-strict-validation)
 
 Violated by
-rejecting harmless compatible input variations
+[Fragile Parsing](22-Ontology.Lexicon#lexicon-fragile-parsing)
 
 Detected by
 parser brittleness
@@ -20877,7 +20905,7 @@ Measured by
 compatibility failure rate
 
 Refactored by
-Normalize Input, Validate Semantics
+[Canonicalization](21-Ontology.Principles#architecture-canonicalization), [Invariant Check](22-Ontology.Lexicon#lexicon-invariant-check)
 
 Enforced by
 compatibility test suite
@@ -20969,7 +20997,7 @@ Tensions
 [Error Handling / Simplicity](26-Ontology.Schema#tension-error-handling-simplicity)
 
 Violated by
-ignored errors, generic catches, lost context
+[Exception Swallowing](22-Ontology.Lexicon#lexicon-exception-swallowing), [Silent Failure](22-Ontology.Lexicon#lexicon-silent-failure)
 
 Detected by
 empty catch blocks, unchecked result errors
@@ -20978,7 +21006,7 @@ Measured by
 unhandled error count
 
 Refactored by
-Add Error Type, Propagate Context, Handle Explicitly
+[Introduce Typed Result](22-Ontology.Lexicon#lexicon-introduce-typed-result), [Distributed Tracing](21-Ontology.Principles#architecture-distributed-tracing)
 
 Enforced by
 linting, [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -21070,7 +21098,7 @@ Tensions
 [Error Boundaries / Hidden Errors](26-Ontology.Schema#tension-error-boundaries-hidden-errors)
 
 Violated by
-uncontained failures crashing whole system
+[Failure Propagation](22-Ontology.Lexicon#lexicon-failure-propagation)
 
 Detected by
 uncaught exceptions crossing boundary
@@ -21079,7 +21107,7 @@ Measured by
 blast radius
 
 Refactored by
-Add Boundary Handler, Isolate Component
+[Bulkhead Pattern](21-Ontology.Principles#architecture-bulkhead-pattern)
 
 Enforced by
 failure tests
@@ -21166,7 +21194,7 @@ Tensions
 [Fallback Pattern / Stale/Reduced Results](26-Ontology.Schema#tension-fallback-pattern-stale-reduced-results)
 
 Violated by
-no alternate path for noncritical dependency
+[Single Behavior Path](22-Ontology.Lexicon#lexicon-single-behavior-path)
 
 Detected by
 hard dependency in optional path
@@ -21175,7 +21203,7 @@ Measured by
 fallback coverage
 
 Refactored by
-Add Fallback Response/Provider
+none
 
 Enforced by
 failure injection tests
@@ -21230,6 +21258,7 @@ Shape it refuses
 - Category: [Error Handling / Resilience](21-Ontology.Principles#architecture-category-error-handling-resilience)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: network, IO, message handling
+- Aliases: Retry
 - Layer: [Correctness Core](26-Ontology.Schema#layer-correctness-core)
 
 Details
@@ -21252,11 +21281,14 @@ In tension with
 Conflicts with
 [Non-Idempotent Operation](22-Ontology.Lexicon#lexicon-non-idempotent-operation)
 
+Referenced by
+[Eventual Consistency](21-Ontology.Principles#architecture-eventual-consistency)
+
 Tensions
 [Retry Pattern / Load Amplification](26-Ontology.Schema#tension-load-amplification-retry-pattern)
 
 Violated by
-blind retry without backoff/idempotency
+[Unbounded Retry](22-Ontology.Lexicon#lexicon-unbounded-retry), [Retry Storm](21-Ontology.Principles#architecture-retry-storm)
 
 Detected by
 retry loops without timeout/backoff
@@ -21265,7 +21297,7 @@ Measured by
 retry success rate, retry storm rate
 
 Refactored by
-Add Exponential Backoff, Idempotency Key
+[Backoff](22-Ontology.Lexicon#lexicon-backoff), [Idempotency Key](22-Ontology.Lexicon#lexicon-idempotency-key)
 
 Enforced by
 resilience libraries, policy checks
@@ -21347,7 +21379,7 @@ Tensions
 [Timeout Pattern / Slow Operation Tolerance](26-Ontology.Schema#tension-slow-operation-tolerance-timeout-pattern)
 
 Violated by
-external calls without timeout
+[Timeout Omission](21-Ontology.Principles#architecture-timeout-omission)
 
 Detected by
 missing timeout config
@@ -21356,7 +21388,7 @@ Measured by
 timeout coverage, latency tail
 
 Refactored by
-Add Timeout, Propagate Deadline
+[Deadline Propagation](22-Ontology.Lexicon#lexicon-deadline-propagation)
 
 Enforced by
 lint/config checks
@@ -21412,6 +21444,7 @@ Shape it refuses
 - Category: [Error Handling / Resilience](21-Ontology.Principles#architecture-category-error-handling-resilience)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: dependency call, service
+- Aliases: Circuit Breaker
 - Layer: [Correctness Core](26-Ontology.Schema#layer-correctness-core)
 
 Details
@@ -21438,7 +21471,7 @@ Tensions
 [Circuit Breaker Pattern / Availability of Degraded Dependency](26-Ontology.Schema#tension-availability-of-degraded-dependency-circuit-breaker-pattern)
 
 Violated by
-continuing calls to failing dependency
+[Failure Propagation](22-Ontology.Lexicon#lexicon-failure-propagation)
 
 Detected by
 high failure dependency calls without breaker
@@ -21447,7 +21480,7 @@ Measured by
 breaker trip rate, downstream error rate
 
 Refactored by
-Add Circuit Breaker
+none
 
 Enforced by
 [resilience policy](23-Ontology.Algorithms#algorithms-resilience-policy)
@@ -21533,7 +21566,7 @@ Tensions
 [Bulkhead Pattern / Resource Utilization](26-Ontology.Schema#tension-bulkhead-pattern-resource-utilization)
 
 Violated by
-one dependency consuming all threads/connections
+[Shared Resource Pool](22-Ontology.Lexicon#lexicon-shared-resource-pool)
 
 Detected by
 shared pools across critical/noncritical workloads
@@ -21542,7 +21575,7 @@ Measured by
 resource saturation isolation
 
 Refactored by
-Split Resource Pools, Add Isolation
+none
 
 Enforced by
 resource policy
@@ -21638,7 +21671,7 @@ Distinct from
 [Rate Limiting](21-Ontology.Principles#architecture-rate-limiting): Backpressure slows a producer by the consumer's live capacity, while rate limiting caps a caller at a fixed rate and rejects the excess.
 
 Violated by
-unbounded queues, uncontrolled producers
+[Missing Backpressure](21-Ontology.Principles#architecture-missing-backpressure)
 
 Detected by
 queue growth without throttling
@@ -21647,7 +21680,7 @@ Measured by
 queue depth, rejection/throttle rate
 
 Refactored by
-Add Rate Limit, Bounded Queue, Demand Signal
+[Rate Limiting](21-Ontology.Principles#architecture-rate-limiting), [Bounded Queue](22-Ontology.Lexicon#lexicon-bounded-queue), [Autoscaling Policy](22-Ontology.Lexicon#lexicon-autoscaling-policy)
 
 Enforced by
 load tests, runtime policies
@@ -21706,32 +21739,32 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_assessment["Assessment"]
-n_architecture_review["Architecture Review"]
-n_design_review["Design Review"]
-n_code_review["Code Review"]
-n_impact_analysis["Impact Analysis"]
-n_gap_analysis["Gap Analysis"]
-n_fitness_functions["Fitness Functions"]
-n_quality_attributes["Quality Attributes"]
-n_architecture_decision_records["Architecture Decision Records (ADR)"]
-n_evolutionary_architecture["Evolutionary Architecture"]
-n_minimum_viable_architecture["Minimum Viable Architecture"]
-n_greenfield_development["Greenfield Development"]
-n_first_principles_design["First-Principles Design"]
-n_reference_architecture["Reference Architecture"]
-n_pattern_consistency["Pattern Consistency"]
-n_architectural_consistency["Architectural Consistency"]
-n_standardization["Standardization"]
-n_assessment --> n_quality_attributes
-n_architecture_review --> n_architecture_decision_records
-n_architecture_review --> n_architectural_consistency
-n_fitness_functions --> n_evolutionary_architecture
-n_quality_attributes --> n_architecture_review
-n_evolutionary_architecture --> n_fitness_functions
-n_greenfield_development --> n_first_principles_design
-n_reference_architecture --> n_standardization
-n_architectural_consistency --> n_pattern_consistency
+    n_assessment["Assessment"]
+    n_architecture_review["Architecture Review"]
+    n_design_review["Design Review"]
+    n_code_review["Code Review"]
+    n_impact_analysis["Impact Analysis"]
+    n_gap_analysis["Gap Analysis"]
+    n_fitness_functions["Fitness Functions"]
+    n_quality_attributes["Quality Attributes"]
+    n_architecture_decision_records["Architecture Decision Records (ADR)"]
+    n_evolutionary_architecture["Evolutionary Architecture"]
+    n_minimum_viable_architecture["Minimum Viable Architecture"]
+    n_greenfield_development["Greenfield Development"]
+    n_first_principles_design["First-Principles Design"]
+    n_reference_architecture["Reference Architecture"]
+    n_pattern_consistency["Pattern Consistency"]
+    n_architectural_consistency["Architectural Consistency"]
+    n_standardization["Standardization"]
+    n_assessment --> n_quality_attributes
+    n_architecture_review --> n_architecture_decision_records
+    n_architecture_review --> n_architectural_consistency
+    n_fitness_functions --> n_evolutionary_architecture
+    n_quality_attributes --> n_architecture_review
+    n_evolutionary_architecture --> n_fitness_functions
+    n_greenfield_development --> n_first_principles_design
+    n_reference_architecture --> n_standardization
+    n_architectural_consistency --> n_pattern_consistency
 ```
 
 ### Assessment
@@ -21766,7 +21799,7 @@ Tensions
 [Assessment / Time Cost](26-Ontology.Schema#tension-assessment-time-cost)
 
 Violated by
-decisions without assessment criteria
+[Assumption-Based Judgment](22-Ontology.Lexicon#lexicon-assumption-based-judgment)
 
 Detected by
 missing evaluation artifacts
@@ -21775,7 +21808,7 @@ Measured by
 assessment coverage
 
 Refactored by
-Add Assessment Checklist/Report
+none
 
 Enforced by
 review process
@@ -21860,7 +21893,7 @@ Tensions
 [Architecture Review / Delivery Speed](26-Ontology.Schema#tension-architecture-review-delivery-speed)
 
 Violated by
-major architecture change without review
+[Unreviewed Structural Change](22-Ontology.Lexicon#lexicon-unreviewed-structural-change)
 
 Detected by
 unapproved dependency/style changes
@@ -21869,7 +21902,7 @@ Measured by
 review coverage
 
 Refactored by
-Add Review, Resolve Findings
+[Code Review](21-Ontology.Principles#architecture-code-review), [Automated Enforcement](22-Ontology.Lexicon#lexicon-automated-enforcement)
 
 Enforced by
 pull request gates
@@ -21953,7 +21986,7 @@ Tensions
 [Design Review / Iteration Speed](26-Ontology.Schema#tension-design-review-iteration-speed)
 
 Violated by
-complex feature without design check
+[Ad-Hoc Design](22-Ontology.Lexicon#lexicon-ad-hoc-design)
 
 Detected by
 missing design record
@@ -21962,7 +21995,7 @@ Measured by
 design review finding rate
 
 Refactored by
-Revise Design, Add Boundary/Contract
+[Define Contract](22-Ontology.Lexicon#lexicon-define-contract)
 
 Enforced by
 review checklist
@@ -22045,7 +22078,7 @@ Tensions
 [Code Review / Throughput](26-Ontology.Schema#tension-code-review-throughput)
 
 Violated by
-unreviewed production code changes
+[Direct-to-main Unreviewed Change](22-Ontology.Lexicon#lexicon-direct-to-main-unreviewed-change)
 
 Detected by
 missing approval/review
@@ -22054,7 +22087,7 @@ Measured by
 review coverage, defect escape rate
 
 Refactored by
-Apply Review Feedback
+none
 
 Enforced by
 branch protection
@@ -22140,7 +22173,7 @@ Tensions
 [Impact Analysis / Analysis Overhead](26-Ontology.Schema#tension-analysis-overhead-impact-analysis)
 
 Violated by
-breaking dependent behavior without awareness
+[Blind Change](22-Ontology.Lexicon#lexicon-blind-change)
 
 Detected by
 change touching dependencies without impact note
@@ -22149,7 +22182,7 @@ Measured by
 affected component count
 
 Refactored by
-Add Dependency Map, Add Regression Tests
+[Unit Tests](22-Ontology.Lexicon#lexicon-unit-tests)
 
 Enforced by
 PR template, dependency tooling
@@ -22232,7 +22265,7 @@ Tensions
 [Gap Analysis / Time Cost](26-Ontology.Schema#tension-gap-analysis-time-cost)
 
 Violated by
-missing comparison against required controls/principles
+[Undefined Target](22-Ontology.Lexicon#lexicon-undefined-target)
 
 Detected by
 unknown compliance/architecture status
@@ -22241,7 +22274,7 @@ Measured by
 gap count/severity
 
 Refactored by
-Add Remediation Plan
+[Mitigation Plan](22-Ontology.Lexicon#lexicon-mitigation-plan)
 
 Enforced by
 governance process
@@ -22328,7 +22361,7 @@ Tensions
 [Fitness Functions / Rule Maintenance](26-Ontology.Schema#tension-fitness-functions-rule-maintenance)
 
 Violated by
-architecture rule not continuously checked
+[Manual-Only Governance](21-Ontology.Principles#architecture-manual-only-governance)
 
 Detected by
 missing executable architecture checks
@@ -22337,7 +22370,7 @@ Measured by
 fitness pass/fail trend
 
 Refactored by
-Add Fitness Test, Codify Rule
+none
 
 Enforced by
 CI architecture tests
@@ -22422,7 +22455,7 @@ Tensions
 [Quality Attributes / Competing Attributes](26-Ontology.Schema#tension-competing-attributes-quality-attributes)
 
 Violated by
-no explicit nonfunctional requirements
+[Feature-Only Design](21-Ontology.Principles#architecture-feature-only-design)
 
 Detected by
 missing quality scenarios/SLOs
@@ -22431,7 +22464,7 @@ Measured by
 quality attribute scenario pass rate
 
 Refactored by
-Define Scenarios, Add Fitness Functions
+[Quality Scenarios](22-Ontology.Lexicon#lexicon-quality-scenarios), [Fitness Functions](21-Ontology.Principles#architecture-fitness-functions)
 
 Enforced by
 [architecture review](21-Ontology.Principles#architecture-architecture-review)
@@ -22525,7 +22558,7 @@ Distinct from
 [Decision](22-Ontology.Lexicon#lexicon-decision): A decision record is the whole record, while the decision is the one part that states the choice made.
 
 Violated by
-major decision not recorded
+[Tribal Knowledge](22-Ontology.Lexicon#lexicon-tribal-knowledge)
 
 Detected by
 architecture change without ADR
@@ -22534,7 +22567,7 @@ Measured by
 ADR coverage
 
 Refactored by
-Add ADR, Link to Change
+[Decision Record with Alternatives](22-Ontology.Lexicon#lexicon-decision-record-with-alternatives), [Data Change Audit](22-Ontology.Lexicon#lexicon-data-change-audit)
 
 Enforced by
 PR template, review policy
@@ -22625,7 +22658,7 @@ Tensions
 [Evolutionary Architecture / Governance Discipline](26-Ontology.Schema#tension-evolutionary-architecture-governance-discipline)
 
 Violated by
-architecture decay without feedback loops
+[Architecture Drift](22-Ontology.Lexicon#lexicon-architecture-drift)
 
 Detected by
 accumulating unmeasured drift
@@ -22634,7 +22667,7 @@ Measured by
 fitness trend, architecture debt
 
 Refactored by
-Add Fitness Functions, Refactor Incrementally
+[Fitness Functions](21-Ontology.Principles#architecture-fitness-functions), [Small-Batch Release](22-Ontology.Lexicon#lexicon-small-batch-release)
 
 Enforced by
 CI/CD architecture checks
@@ -22717,7 +22750,7 @@ Tensions
 [Minimum Viable Architecture / Future Scalability](26-Ontology.Schema#tension-future-scalability-minimum-viable-architecture)
 
 Violated by
-adding complex patterns before need
+[Speculative Generality](21-Ontology.Principles#architecture-speculative-generality)
 
 Detected by
 unused abstractions/infrastructure
@@ -22726,7 +22759,7 @@ Measured by
 architecture complexity vs need
 
 Refactored by
-Simplify, Defer Optional Mechanisms
+[Cleanup / Simplification](22-Ontology.Lexicon#lexicon-cleanup-simplification), [Defer Generalization](22-Ontology.Lexicon#lexicon-defer-generalization)
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -22811,7 +22844,7 @@ Tensions
 [Greenfield Development / Unknown Requirements](26-Ontology.Schema#tension-greenfield-development-unknown-requirements), [Greenfield Development / Legacy Constraints](26-Ontology.Schema#tension-greenfield-development-legacy-constraints)
 
 Violated by
-premature irreversible architecture choices
+[Big-Upfront Frozen Architecture](21-Ontology.Principles#architecture-big-upfront-frozen-architecture)
 
 Detected by
 heavy structure without validated need
@@ -22820,7 +22853,7 @@ Measured by
 [initial complexity](22-Ontology.Lexicon#lexicon-initial-complexity), adaptability
 
 Refactored by
-Start Modular, Add ADRs, Define Boundaries
+[Define Module Boundaries](22-Ontology.Lexicon#lexicon-define-module-boundaries), [Decision Record with Alternatives](22-Ontology.Lexicon#lexicon-decision-record-with-alternatives)
 
 Enforced by
 [architecture review](21-Ontology.Principles#architecture-architecture-review)
@@ -22910,7 +22943,7 @@ Tensions
 [First-Principles Design / Reuse of Established Patterns](26-Ontology.Schema#tension-first-principles-design-reuse-of-established-patterns)
 
 Violated by
-applying patterns without problem fit
+[Golden Hammer](21-Ontology.Principles#architecture-golden-hammer)
 
 Detected by
 unjustified pattern selection
@@ -22919,7 +22952,7 @@ Measured by
 decision rationale quality
 
 Refactored by
-Re-evaluate Constraints, Remove Misfit Pattern
+[Decision Review](22-Ontology.Lexicon#lexicon-decision-review), [Remove Pattern Shell](22-Ontology.Lexicon#lexicon-remove-pattern-shell)
 
 Enforced by
 ADR review
@@ -23002,7 +23035,7 @@ Distinct from
 [Reusable Architecture Guidance](22-Ontology.Lexicon#lexicon-reusable-architecture-guidance): A reference architecture defines the modules and dependencies a family of systems instantiates, while reusable guidance is the wider body of advice it packages.
 
 Violated by
-inconsistent implementations without rationale
+[Uncoordinated Divergence](22-Ontology.Lexicon#lexicon-uncoordinated-divergence)
 
 Detected by
 deviation without ADR
@@ -23011,7 +23044,7 @@ Measured by
 conformance/deviation rate
 
 Refactored by
-Align to Reference or Document Exception
+[Gap Analysis](21-Ontology.Principles#architecture-gap-analysis)
 
 Enforced by
 [architecture review](21-Ontology.Principles#architecture-architecture-review)
@@ -23104,7 +23137,7 @@ Distinct from
 [Local Optimization](22-Ontology.Lexicon#lexicon-local-optimization): Pattern consistency is the degree shared patterns are used, while local optimization is the one-off gain that using them gives up.
 
 Violated by
-same problem solved with incompatible patterns
+[Ad-Hoc Pattern Mixing](22-Ontology.Lexicon#lexicon-ad-hoc-pattern-mixing)
 
 Detected by
 inconsistent implementations of same concern
@@ -23113,7 +23146,7 @@ Measured by
 pattern variance count
 
 Refactored by
-Normalize Pattern, Extract Shared Convention
+[Standardize the Interface](22-Ontology.Lexicon#lexicon-standardize-the-interface)
 
 Enforced by
 linting, [review](22-Ontology.Lexicon#lexicon-review), scaffolding
@@ -23205,7 +23238,7 @@ Distinct from
 [Local Autonomy](22-Ontology.Lexicon#lexicon-local-autonomy): Architectural consistency is the degree the code follows declared rules, while local autonomy is the team freedom that enforcing them costs.
 
 Violated by
-unapproved boundary/layer/dependency deviations
+[Architecture Drift](22-Ontology.Lexicon#lexicon-architecture-drift)
 
 Detected by
 architecture fitness failures
@@ -23214,7 +23247,7 @@ Measured by
 violation trend
 
 Refactored by
-Align Dependency/Layer/Boundary
+[Architecture Test](22-Ontology.Lexicon#lexicon-architecture-test)
 
 Enforced by
 architecture tests
@@ -23299,7 +23332,7 @@ Tensions
 [Standardization / Innovation/Autonomy](26-Ontology.Schema#tension-innovation-autonomy-standardization)
 
 Violated by
-inconsistent tooling/formats/patterns
+[Inconsistent Conventions](22-Ontology.Lexicon#lexicon-inconsistent-conventions)
 
 Detected by
 standards deviation
@@ -23308,7 +23341,7 @@ Measured by
 conformance rate
 
 Refactored by
-Normalize Tooling/Format/Pattern
+[Standardize the Interface](22-Ontology.Lexicon#lexicon-standardize-the-interface)
 
 Enforced by
 CI policies, templates
@@ -23371,18 +23404,18 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_self_describing_architecture["Self-Describing Architecture"]
-n_self_describing_api["Self-Describing API"]
-n_self_describing_structures["Self-Describing Structures"]
-n_metadata_driven_design["Metadata-Driven Design"]
-n_declarative_configuration["Declarative Configuration"]
-n_convention_over_configuration["Convention over Configuration"]
-n_capability_declaration["Capability Declaration"]
-n_manifest_based_design["Manifest-Based Design"]
-n_self_describing_architecture --> n_capability_declaration
-n_metadata_driven_design --> n_declarative_configuration
-n_manifest_based_design --> n_self_describing_architecture
-n_manifest_based_design --> n_capability_declaration
+    n_self_describing_architecture["Self-Describing Architecture"]
+    n_self_describing_api["Self-Describing API"]
+    n_self_describing_structures["Self-Describing Structures"]
+    n_metadata_driven_design["Metadata-Driven Design"]
+    n_declarative_configuration["Declarative Configuration"]
+    n_convention_over_configuration["Convention over Configuration"]
+    n_capability_declaration["Capability Declaration"]
+    n_manifest_based_design["Manifest-Based Design"]
+    n_self_describing_architecture --> n_capability_declaration
+    n_metadata_driven_design --> n_declarative_configuration
+    n_manifest_based_design --> n_self_describing_architecture
+    n_manifest_based_design --> n_capability_declaration
 ```
 
 ### Self-Describing Architecture
@@ -23420,7 +23453,7 @@ Tensions
 [Self-Describing Architecture / Metadata Drift](26-Ontology.Schema#tension-metadata-drift-self-describing-architecture)
 
 Violated by
-behavior not represented in metadata/contracts
+[Hidden Runtime Behavior](22-Ontology.Lexicon#lexicon-hidden-runtime-behavior)
 
 Detected by
 undocumented runtime capability
@@ -23429,7 +23462,7 @@ Measured by
 metadata coverage
 
 Refactored by
-Add Manifest, Add Metadata, Add Schema
+[Manifest-Based Design](21-Ontology.Principles#architecture-manifest-based-design), [Declare Capability](22-Ontology.Lexicon#lexicon-declare-capability), [Schema Validation](21-Ontology.Principles#architecture-schema-validation)
 
 Enforced by
 manifest validation, metadata tests
@@ -23518,7 +23551,7 @@ Tensions
 [Self-Describing API / Payload Verbosity](26-Ontology.Schema#tension-payload-verbosity-self-describing-api)
 
 Violated by
-undocumented endpoints, opaque error responses
+[Opaque API](22-Ontology.Lexicon#lexicon-opaque-api)
 
 Detected by
 missing OpenAPI/metadata
@@ -23527,7 +23560,7 @@ Measured by
 API documentation/contract coverage
 
 Refactored by
-Add OpenAPI, Add Metadata, Normalize Responses
+[Define Contract](22-Ontology.Lexicon#lexicon-define-contract), [Declare Capability](22-Ontology.Lexicon#lexicon-declare-capability), [Standard Error Contract](22-Ontology.Lexicon#lexicon-standard-error-contract)
 
 Enforced by
 API linting, docs gates
@@ -23614,7 +23647,7 @@ Tensions
 [Self-Describing Structures / Size Overhead](26-Ontology.Schema#tension-self-describing-structures-size-overhead)
 
 Violated by
-data requiring external hidden assumptions
+[Opaque Binary/Untyped Structures](22-Ontology.Lexicon#lexicon-opaque-binary-untyped-structures)
 
 Detected by
 missing type/schema markers
@@ -23623,7 +23656,7 @@ Measured by
 metadata completeness
 
 Refactored by
-Add Type Tags, Add Schema, Add Manifest
+[Introduce Discriminated Union](22-Ontology.Lexicon#lexicon-introduce-discriminated-union), [Schema Validation](21-Ontology.Principles#architecture-schema-validation), [Manifest-Based Design](21-Ontology.Principles#architecture-manifest-based-design)
 
 Enforced by
 [schema validation](21-Ontology.Principles#architecture-schema-validation)
@@ -23704,7 +23737,7 @@ Tensions
 [Metadata-Driven Design / Debuggability](26-Ontology.Schema#tension-debuggability-metadata-driven-design)
 
 Violated by
-unvalidated metadata, hidden magic
+[Unvalidated Metadata](22-Ontology.Lexicon#lexicon-unvalidated-metadata), [Hidden Runtime Behavior](22-Ontology.Lexicon#lexicon-hidden-runtime-behavior)
 
 Detected by
 metadata/config drift
@@ -23713,7 +23746,7 @@ Measured by
 metadata coverage, config error rate
 
 Refactored by
-Extract Metadata, Add Schema, Validate Config
+[Declare Capability](22-Ontology.Lexicon#lexicon-declare-capability), [Schema Validation](21-Ontology.Principles#architecture-schema-validation), [Configuration Schema](22-Ontology.Lexicon#lexicon-configuration-schema)
 
 Enforced by
 metadata schema tests
@@ -23802,7 +23835,7 @@ Tensions
 [Declarative Configuration / Dynamic Complexity](26-Ontology.Schema#tension-declarative-configuration-dynamic-complexity)
 
 Violated by
-behavior hidden in code constants
+[Hardcoded Behavior](22-Ontology.Lexicon#lexicon-hardcoded-behavior)
 
 Detected by
 hardcoded environment values
@@ -23811,7 +23844,7 @@ Measured by
 configuration externalization coverage
 
 Refactored by
-Extract Config, Add Config Schema
+[Externalize Configuration](22-Ontology.Lexicon#lexicon-externalize-configuration), [Configuration Schema](22-Ontology.Lexicon#lexicon-configuration-schema)
 
 Enforced by
 config linting, [validation](21-Ontology.Principles#architecture-validation)
@@ -23871,6 +23904,7 @@ Shape it refuses
 - Category: [Metadata / Self-Description / Declarative Systems](21-Ontology.Principles#architecture-category-metadata-self-description-declarative-systems)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: framework, application structure
+- Aliases: Coding by Convention
 - Layer: [Declarative Core](26-Ontology.Schema#layer-declarative-core)
 
 Details
@@ -23906,7 +23940,7 @@ Distinct from
 [Self-Describing Structures](21-Ontology.Principles#architecture-self-describing-structures): Convention over configuration infers settings from naming and placement, while self-describing structures carry their own type tags and field names.
 
 Violated by
-inconsistent project conventions
+[Inconsistent Conventions](22-Ontology.Lexicon#lexicon-inconsistent-conventions)
 
 Detected by
 convention deviations
@@ -23915,7 +23949,7 @@ Measured by
 convention compliance score
 
 Refactored by
-Normalize Structure, Remove Redundant Config
+[Standardize the Interface](22-Ontology.Lexicon#lexicon-standardize-the-interface), [Centralize the Rule](22-Ontology.Lexicon#lexicon-centralize-the-rule)
 
 Enforced by
 scaffolding, lint rules
@@ -23997,7 +24031,7 @@ Tensions
 [Capability Declaration / Declaration Drift](26-Ontology.Schema#tension-capability-declaration-declaration-drift)
 
 Violated by
-capability exists but is undocumented/unregistered
+[Implicit Capability](22-Ontology.Lexicon#lexicon-implicit-capability)
 
 Detected by
 manifest-code mismatch
@@ -24006,7 +24040,7 @@ Measured by
 declared/actual capability match rate
 
 Refactored by
-Add Manifest Entry, Add Capability Interface
+[Manifest-Based Design](21-Ontology.Principles#architecture-manifest-based-design), [Extract Role Interface](22-Ontology.Lexicon#lexicon-extract-role-interface)
 
 Enforced by
 manifest validation, conformance tests
@@ -24092,7 +24126,7 @@ Tensions
 [Manifest-Based Design / Manifest Drift](26-Ontology.Schema#tension-manifest-based-design-manifest-drift)
 
 Violated by
-undeclared dependencies/capabilities
+[Implicit Capability](22-Ontology.Lexicon#lexicon-implicit-capability), [Hidden Dependency](22-Ontology.Lexicon#lexicon-hidden-dependency)
 
 Detected by
 manifest mismatch, load failure
@@ -24101,7 +24135,7 @@ Measured by
 manifest validation pass rate
 
 Refactored by
-Add Manifest, Validate Manifest, Generate Manifest
+[Discovery Validation](22-Ontology.Lexicon#lexicon-discovery-validation)
 
 Enforced by
 CI validation
@@ -24165,19 +24199,19 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_homoiconicity["Homoiconicity"]
-n_code_as_data["Code as Data"]
-n_metaprogramming["Metaprogramming"]
-n_reflection["Reflection"]
-n_introspection["Introspection"]
-n_compile_time_evaluation["Compile-Time Evaluation"]
-n_runtime_code_generation["Runtime Code Generation"]
-n_domain_specific_language["Domain-Specific Language (DSL)"]
-n_language_oriented_programming["Language-Oriented Programming"]
-n_model_driven_architecture["Model-Driven Architecture"]
-n_homoiconicity --> n_metaprogramming
-n_code_as_data --> n_homoiconicity
-n_reflection --> n_introspection
+    n_homoiconicity["Homoiconicity"]
+    n_code_as_data["Code as Data"]
+    n_metaprogramming["Metaprogramming"]
+    n_reflection["Reflection"]
+    n_introspection["Introspection"]
+    n_compile_time_evaluation["Compile-Time Evaluation"]
+    n_runtime_code_generation["Runtime Code Generation"]
+    n_domain_specific_language["Domain-Specific Language (DSL)"]
+    n_language_oriented_programming["Language-Oriented Programming"]
+    n_model_driven_architecture["Model-Driven Architecture"]
+    n_homoiconicity --> n_metaprogramming
+    n_code_as_data --> n_homoiconicity
+    n_reflection --> n_introspection
 ```
 
 ### Homoiconicity
@@ -24218,7 +24252,7 @@ Distinct from
 [Readability](22-Ontology.Lexicon#lexicon-readability): Homoiconicity is programs held as data, while readability is how easily the developer reads the source that results.
 
 Violated by
-code transformed as strings where the language offers a code-as-data form
+[String-Based Code Generation](22-Ontology.Lexicon#lexicon-string-based-code-generation)
 
 Detected by
 language capability check
@@ -24227,7 +24261,7 @@ Measured by
 macro/code-as-data usage
 
 Refactored by
-Use AST/DSL/Macro Representation
+[Syntax Tree Generation](22-Ontology.Lexicon#lexicon-syntax-tree-generation)
 
 Enforced by
 language/tooling constraints
@@ -24320,7 +24354,7 @@ Tensions
 [Code as Data / Safety/Debuggability](26-Ontology.Schema#tension-code-as-data-safety-debuggability)
 
 Violated by
-unsafe string eval/generation
+[Unchecked Dynamic Code](22-Ontology.Lexicon#lexicon-unchecked-dynamic-code)
 
 Detected by
 dynamic eval/string code construction
@@ -24329,7 +24363,7 @@ Measured by
 unsafe eval count
 
 Refactored by
-Use AST Builder, Typed DSL
+[Syntax Tree Generation](22-Ontology.Lexicon#lexicon-syntax-tree-generation), [Domain-Specific Language (DSL)](21-Ontology.Principles#architecture-domain-specific-language)
 
 Enforced by
 banned API rules
@@ -24422,7 +24456,7 @@ Distinct from
 [DSLs](22-Ontology.Lexicon#lexicon-dsls): Metaprogramming is code that writes or transforms code, while a domain-specific language is a notation for one domain, which metaprogramming can build.
 
 Violated by
-unsafe/opaque generated behavior
+[Unchecked Dynamic Code](22-Ontology.Lexicon#lexicon-unchecked-dynamic-code)
 
 Detected by
 dynamic generation without tests/schema
@@ -24431,7 +24465,7 @@ Measured by
 generated code coverage, [complexity](24-Ontology.Reasoning#reasoning-lens-complexity)
 
 Refactored by
-Add Generator Tests, Make Metadata Explicit
+[Unit Tests](22-Ontology.Lexicon#lexicon-unit-tests), [Declare Capability](22-Ontology.Lexicon#lexicon-declare-capability)
 
 Enforced by
 generator validation
@@ -24527,7 +24561,7 @@ Distinct from
 [Static Analysis](21-Ontology.Principles#architecture-static-analysis): Reflection inspects structure while the program runs, while static analysis inspects source without running it.
 
 Violated by
-reflection used to bypass contracts/visibility
+[Reflective Contract Bypass](22-Ontology.Lexicon#lexicon-reflective-contract-bypass)
 
 Detected by
 reflective access to internals
@@ -24536,7 +24570,7 @@ Measured by
 unsafe reflection count
 
 Refactored by
-Replace with Explicit Interface/Metadata
+[Declare Capability](22-Ontology.Lexicon#lexicon-declare-capability)
 
 Enforced by
 lint/security rules
@@ -24620,7 +24654,7 @@ Tensions
 [Introspection / Encapsulation](26-Ontology.Schema#tension-encapsulation-introspection)
 
 Violated by
-relying on undocumented internal structure
+[Exposed Internals](22-Ontology.Lexicon#lexicon-exposed-internals)
 
 Detected by
 introspection of private internals
@@ -24629,7 +24663,7 @@ Measured by
 introspection usage risk
 
 Refactored by
-Add Public Metadata API
+[Declare Capability](22-Ontology.Lexicon#lexicon-declare-capability)
 
 Enforced by
 API boundaries
@@ -24716,7 +24750,7 @@ Tensions
 [Compile-Time Evaluation / Build Complexity](26-Ontology.Schema#tension-build-complexity-compile-time-evaluation), [Compile-Time Evaluation / Runtime Dynamic Evaluation](26-Ontology.Schema#tension-compile-time-evaluation-runtime-dynamic-evaluation)
 
 Violated by
-runtime work that could be validated/generated at compile time
+[Deferred Static Check](22-Ontology.Lexicon#lexicon-deferred-static-check)
 
 Detected by
 repeated runtime reflection/validation
@@ -24725,7 +24759,7 @@ Measured by
 compile-time coverage
 
 Refactored by
-Move Check/Generation to Compile Time
+none
 
 Enforced by
 compiler plugins/build checks
@@ -24804,7 +24838,7 @@ Tensions
 [Runtime Code Generation / Security/Debugging](26-Ontology.Schema#tension-runtime-code-generation-security-debugging), [Runtime Code Generation / Static Safety](26-Ontology.Schema#tension-runtime-code-generation-static-safety)
 
 Violated by
-unsafe eval, untrusted code generation
+[Unchecked Dynamic Code](22-Ontology.Lexicon#lexicon-unchecked-dynamic-code)
 
 Detected by
 dynamic eval with external input
@@ -24813,7 +24847,7 @@ Measured by
 unsafe generation paths
 
 Refactored by
-Use Safe Generator, Sandbox, Precompile
+[Syntax Tree Generation](22-Ontology.Lexicon#lexicon-syntax-tree-generation), [Sandboxing](22-Ontology.Lexicon#lexicon-sandboxing), [Compile-Time Evaluation](21-Ontology.Principles#architecture-compile-time-evaluation)
 
 Enforced by
 [security policy](23-Ontology.Algorithms#algorithms-security-policy)
@@ -24897,7 +24931,7 @@ Tensions
 [Domain-Specific Language (DSL) / Tooling/Maintenance](26-Ontology.Schema#tension-domain-specific-language-dsl-tooling-maintenance)
 
 Violated by
-ambiguous ad-hoc mini-language
+[Ad-Hoc Mini-Language](22-Ontology.Lexicon#lexicon-ad-hoc-mini-language)
 
 Detected by
 stringly-typed rules without parser/schema
@@ -24906,7 +24940,7 @@ Measured by
 DSL validation coverage
 
 Refactored by
-Define Grammar, Add Parser/Validator
+[Validate at the Boundary](22-Ontology.Lexicon#lexicon-validate-at-the-boundary)
 
 Enforced by
 DSL tests, schema/grammar checks
@@ -24993,7 +25027,7 @@ Distinct from
 [One-Size General-Purpose Code](22-Ontology.Lexicon#lexicon-one-size-general-purpose-code): Language-oriented programming gives each domain its own language, while general-purpose code writes every domain in one language.
 
 Violated by
-proliferation of informal unvalidated DSLs
+[Ad-Hoc Mini-Language](22-Ontology.Lexicon#lexicon-ad-hoc-mini-language)
 
 Detected by
 multiple inconsistent rule/config syntaxes
@@ -25002,7 +25036,7 @@ Measured by
 language consistency/tooling
 
 Refactored by
-Consolidate DSL, Add Tooling
+[Domain-Specific Language (DSL)](21-Ontology.Principles#architecture-domain-specific-language), [Automated Enforcement](22-Ontology.Lexicon#lexicon-automated-enforcement)
 
 Enforced by
 grammar/schema validation
@@ -25061,6 +25095,7 @@ Not answered
 - Category: [Metaprogramming / Language-Oriented Architecture](21-Ontology.Principles#architecture-category-metaprogramming-language-oriented-architecture)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: system, code generation, domain model
+- Aliases: MDA
 - Layer: [Declarative Core](26-Ontology.Schema#layer-declarative-core)
 
 Details
@@ -25087,7 +25122,7 @@ Distinct from
 [Metadata-Driven Design](21-Ontology.Principles#architecture-metadata-driven-design): Model-driven architecture generates the implementation from a formal model by transformation rules, while metadata-driven design drives forms, routes or plugins from validated metadata.
 
 Violated by
-generated code manually edited/diverged
+[Handwritten Divergence](22-Ontology.Lexicon#lexicon-handwritten-divergence)
 
 Detected by
 model-code drift
@@ -25096,7 +25131,7 @@ Measured by
 generation conformance
 
 Refactored by
-Regenerate, Lock Generated Files, Update Model
+[Code Generation](22-Ontology.Lexicon#lexicon-code-generation), [Model Evaluation](21-Ontology.Principles#architecture-model-evaluation)
 
 Enforced by
 generation CI
@@ -25160,38 +25195,38 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_artificial_intelligence_architecture["Artificial Intelligence Architecture"]
-n_machine_learning_architecture["Machine Learning Architecture"]
-n_model_governance["Model Governance"]
-n_model_evaluation["Model Evaluation"]
-n_model_inference["Model Inference"]
-n_retrieval_augmented_generation["Retrieval-Augmented Generation (RAG)"]
-n_vector_search["Vector Search"]
-n_knowledge_graphs["Knowledge Graphs"]
-n_explainability["Explainability"]
-n_model_safety["Model Safety"]
-n_prompt_engineering["Prompt Engineering"]
-n_model_drift_monitoring["Model Drift Monitoring"]
-n_agentic_architecture["Agentic Architecture"]
-n_artificial_intelligence_architecture --> n_model_governance
-n_artificial_intelligence_architecture --> n_model_evaluation
-n_artificial_intelligence_architecture --> n_model_safety
-n_artificial_intelligence_architecture -.-> n_explainability
-n_machine_learning_architecture --> n_model_governance
-n_model_governance --> n_model_safety
-n_model_evaluation --> n_model_safety
-n_model_inference --> n_artificial_intelligence_architecture
-n_retrieval_augmented_generation --> n_explainability
-n_vector_search --> n_retrieval_augmented_generation
-n_knowledge_graphs --> n_explainability
-n_model_safety --> n_model_governance
-n_prompt_engineering --> n_model_inference
-n_prompt_engineering --> n_model_evaluation
-n_model_drift_monitoring --> n_model_evaluation
-n_model_drift_monitoring --> n_model_governance
-n_agentic_architecture --> n_model_inference
-n_agentic_architecture --> n_explainability
-n_agentic_architecture --> n_model_safety
+    n_artificial_intelligence_architecture["Artificial Intelligence Architecture"]
+    n_machine_learning_architecture["Machine Learning Architecture"]
+    n_model_governance["Model Governance"]
+    n_model_evaluation["Model Evaluation"]
+    n_model_inference["Model Inference"]
+    n_retrieval_augmented_generation["Retrieval-Augmented Generation (RAG)"]
+    n_vector_search["Vector Search"]
+    n_knowledge_graphs["Knowledge Graphs"]
+    n_explainability["Explainability"]
+    n_model_safety["Model Safety"]
+    n_prompt_engineering["Prompt Engineering"]
+    n_model_drift_monitoring["Model Drift Monitoring"]
+    n_agentic_architecture["Agentic Architecture"]
+    n_artificial_intelligence_architecture --> n_model_governance
+    n_artificial_intelligence_architecture --> n_model_evaluation
+    n_artificial_intelligence_architecture --> n_model_safety
+    n_artificial_intelligence_architecture -.-> n_explainability
+    n_machine_learning_architecture --> n_model_governance
+    n_model_governance --> n_model_safety
+    n_model_evaluation --> n_model_safety
+    n_model_inference --> n_artificial_intelligence_architecture
+    n_retrieval_augmented_generation --> n_explainability
+    n_vector_search --> n_retrieval_augmented_generation
+    n_knowledge_graphs --> n_explainability
+    n_model_safety --> n_model_governance
+    n_prompt_engineering --> n_model_inference
+    n_prompt_engineering --> n_model_evaluation
+    n_model_drift_monitoring --> n_model_evaluation
+    n_model_drift_monitoring --> n_model_governance
+    n_agentic_architecture --> n_model_inference
+    n_agentic_architecture --> n_explainability
+    n_agentic_architecture --> n_model_safety
 ```
 
 ### Artificial Intelligence Architecture
@@ -25230,7 +25265,7 @@ Tensions
 [Artificial Intelligence Architecture / Determinism](26-Ontology.Schema#tension-artificial-intelligence-architecture-determinism), [Artificial Intelligence Architecture / Explainability](26-Ontology.Schema#tension-artificial-intelligence-architecture-explainability)
 
 Violated by
-model behavior integrated without evaluation/governance
+[Opaque Ungoverned Model Use](22-Ontology.Lexicon#lexicon-opaque-ungoverned-model-use)
 
 Detected by
 model calls without tests, [logging](21-Ontology.Principles#architecture-logging), [fallback](22-Ontology.Lexicon#lexicon-fallback), [policy](22-Ontology.Lexicon#lexicon-policy)
@@ -25239,7 +25274,7 @@ Measured by
 model quality/safety/evaluation coverage
 
 Refactored by
-Add Evaluation Harness, Add Model Boundary, Add Guardrails
+[Evaluation Suite](22-Ontology.Lexicon#lexicon-evaluation-suite), [Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port), [Guardrails](22-Ontology.Lexicon#lexicon-guardrails)
 
 Enforced by
 model governance gates
@@ -25324,7 +25359,7 @@ Tensions
 [Machine Learning Architecture / Experimentation Speed](26-Ontology.Schema#tension-experimentation-speed-machine-learning-architecture)
 
 Violated by
-unversioned data/model/config
+[Model Version Ambiguity](21-Ontology.Principles#architecture-model-version-ambiguity)
 
 Detected by
 missing lineage, untracked training inputs
@@ -25333,7 +25368,7 @@ Measured by
 [reproducibility](21-Ontology.Principles#architecture-reproducibility), drift, evaluation metrics
 
 Refactored by
-Add ML Pipeline, Version Data/Model/Config
+[Data Pipeline](22-Ontology.Lexicon#lexicon-data-pipeline), [Prompt Versioning](22-Ontology.Lexicon#lexicon-prompt-versioning)
 
 Enforced by
 MLOps gates
@@ -25422,7 +25457,7 @@ Distinct from
 [Evaluation](22-Ontology.Lexicon#lexicon-evaluation): Model governance registers and approves versions, while evaluation is the assessment it relies on.
 
 Violated by
-deploying unapproved/untracked models
+[Unapproved Model Deployment](22-Ontology.Lexicon#lexicon-unapproved-model-deployment)
 
 Detected by
 model without lineage/approval/eval
@@ -25431,7 +25466,7 @@ Measured by
 governance coverage
 
 Refactored by
-Add Registry, Add Approval Workflow, Add Eval Gates
+[Registry Pattern](21-Ontology.Principles#architecture-registry-pattern), [Evaluation Suite](22-Ontology.Lexicon#lexicon-evaluation-suite)
 
 Enforced by
 CI/CD model gates
@@ -25515,7 +25550,7 @@ Tensions
 [Model Evaluation / Metric Completeness](26-Ontology.Schema#tension-metric-completeness-model-evaluation)
 
 Violated by
-model change without evaluation
+[Untested Model Deployment](22-Ontology.Lexicon#lexicon-untested-model-deployment)
 
 Detected by
 missing eval report/gate
@@ -25524,7 +25559,7 @@ Measured by
 task metrics, safety metrics, regression rate
 
 Refactored by
-Add Eval Suite, Add Regression Dataset
+[Evaluation Suite](22-Ontology.Lexicon#lexicon-evaluation-suite)
 
 Enforced by
 model CI gates
@@ -25611,7 +25646,7 @@ Tensions
 [Model Inference / Latency/Cost](26-Ontology.Schema#tension-latency-cost-model-inference)
 
 Violated by
-inference without validation/observability/fallback
+[Opaque Ungoverned Model Use](22-Ontology.Lexicon#lexicon-opaque-ungoverned-model-use)
 
 Detected by
 raw model calls in business logic
@@ -25620,7 +25655,7 @@ Measured by
 [latency](21-Ontology.Principles#architecture-latency), error rate, output quality
 
 Refactored by
-Add Inference Service, Add Adapter/Contract
+[Extract Module](22-Ontology.Lexicon#lexicon-extract-module), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter)
 
 Enforced by
 serving standards
@@ -25707,7 +25742,7 @@ Tensions
 [Retrieval-Augmented Generation (RAG) / Retrieval Quality/Latency](26-Ontology.Schema#tension-retrieval-augmented-generation-rag-retrieval-quality-latency)
 
 Violated by
-answers generated without relevant retrieved context where required
+[Ungrounded Generation](22-Ontology.Lexicon#lexicon-ungrounded-generation)
 
 Detected by
 missing citations/context in grounded tasks
@@ -25716,7 +25751,7 @@ Measured by
 retrieval precision/recall, groundedness
 
 Refactored by
-Add Retriever, Add Reranker, Add Citation Grounding
+[Retriever](22-Ontology.Lexicon#lexicon-retriever), [Evidence Citation](22-Ontology.Lexicon#lexicon-evidence-citation)
 
 Enforced by
 RAG evals
@@ -25798,7 +25833,7 @@ Tensions
 [Vector Search / Explainability/Recall](26-Ontology.Schema#tension-explainability-recall-vector-search)
 
 Violated by
-semantic retrieval requirement implemented with only brittle keyword matching
+[Exact Keyword Search Only](22-Ontology.Lexicon#lexicon-exact-keyword-search-only)
 
 Detected by
 poor semantic recall
@@ -25807,7 +25842,7 @@ Measured by
 retrieval metrics, [latency](21-Ontology.Principles#architecture-latency)
 
 Refactored by
-Add Embeddings, Add Vector Index, Tune Retrieval
+[Evaluation Suite](22-Ontology.Lexicon#lexicon-evaluation-suite)
 
 Enforced by
 retrieval evaluation
@@ -25889,7 +25924,7 @@ Tensions
 [Knowledge Graphs / Curation Cost](26-Ontology.Schema#tension-curation-cost-knowledge-graphs)
 
 Violated by
-relation-heavy domain modeled only as unstructured text
+[Flat Document-Only Knowledge](22-Ontology.Lexicon#lexicon-flat-document-only-knowledge)
 
 Detected by
 repeated need for entity relationship traversal
@@ -25898,7 +25933,7 @@ Measured by
 graph coverage, query accuracy
 
 Refactored by
-Extract Entities/Relations, Build Graph
+none
 
 Enforced by
 schema/ontology validation
@@ -26003,7 +26038,7 @@ Distinct from
 [Semantic Consistency](21-Ontology.Principles#architecture-semantic-consistency): Explainability concerns a model's decisions, while semantic consistency concerns names keeping one meaning.
 
 Violated by
-consequential model decisions without explanation/evidence
+[Opaque Black-Box Decisions](22-Ontology.Lexicon#lexicon-opaque-black-box-decisions)
 
 Detected by
 missing rationale/feature attribution/citations
@@ -26012,7 +26047,7 @@ Measured by
 explanation coverage/quality
 
 Refactored by
-Add Explanation Layer, Add Evidence Trace
+[Evidence Citation](22-Ontology.Lexicon#lexicon-evidence-citation)
 
 Enforced by
 model governance gates
@@ -26103,7 +26138,7 @@ Distinct from
 [Capability/Utility](22-Ontology.Lexicon#lexicon-capability-utility): Model safety is harm being prevented, while capability is the usefulness that strict limits can constrain.
 
 Violated by
-unsafe outputs/actions without guardrails
+[Unguarded Model Autonomy](22-Ontology.Lexicon#lexicon-unguarded-model-autonomy)
 
 Detected by
 safety eval failures, missing policy filters
@@ -26112,7 +26147,7 @@ Measured by
 safety incident rate, eval pass rate
 
 Refactored by
-Add Guardrails, Add Human Review, Add Safety Evals
+[Guardrails](22-Ontology.Lexicon#lexicon-guardrails), [Code Review](21-Ontology.Principles#architecture-code-review), [Evaluation Suite](22-Ontology.Lexicon#lexicon-evaluation-suite)
 
 Enforced by
 safety gates, runtime monitors
@@ -26197,7 +26232,7 @@ Tensions
 [Prompt Engineering / Robustness](26-Ontology.Schema#tension-prompt-engineering-robustness)
 
 Violated by
-prompts inlined and duplicated across call sites
+[Prompt Sprawl](21-Ontology.Principles#architecture-prompt-sprawl)
 
 Detected by
 scattered prompt string literals
@@ -26206,7 +26241,7 @@ Measured by
 duplicated prompt count
 
 Refactored by
-Centralize and Version Prompts
+[Prompt Registry](22-Ontology.Lexicon#lexicon-prompt-registry)
 
 Enforced by
 model design review
@@ -26297,7 +26332,7 @@ Distinct from
 [Model Governance](21-Ontology.Principles#architecture-model-governance): Drift monitoring runs after deployment, while governance approves each version before it is deployed.
 
 Violated by
-model quality assumed stable after deployment
+[Deploy-and-Forget Models](22-Ontology.Lexicon#lexicon-deploy-and-forget-models)
 
 Detected by
 no ongoing evaluation of live model outputs
@@ -26306,7 +26341,7 @@ Measured by
 drift in accuracy/quality metrics over time
 
 Refactored by
-Instrument Drift Monitoring
+none
 
 Enforced by
 model governance review
@@ -26388,7 +26423,7 @@ Tensions
 [Agentic Architecture / Determinism](26-Ontology.Schema#tension-agentic-architecture-determinism)
 
 Violated by
-an unbounded model loop acting with no guardrails
+[Unbounded Autonomy](22-Ontology.Lexicon#lexicon-unbounded-autonomy)
 
 Detected by
 agent actions without tool scoping or step limits
@@ -26397,7 +26432,7 @@ Measured by
 unguarded agent action rate
 
 Refactored by
-Bound the Agent with Tools, Limits, and Review
+[Guardrails](22-Ontology.Lexicon#lexicon-guardrails), [Rate Limiting](21-Ontology.Principles#architecture-rate-limiting), [Code Review](21-Ontology.Principles#architecture-code-review)
 
 Enforced by
 model safety review
@@ -26457,34 +26492,34 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_observability["Observability"]
-n_logging["Logging"]
-n_monitoring["Monitoring"]
-n_alerting["Alerting"]
-n_auditability["Auditability"]
-n_audit_logging["Audit Logging"]
-n_traceability["Traceability"]
-n_correlation_id["Correlation ID"]
-n_causation_id["Causation ID"]
-n_distributed_tracing["Distributed Tracing"]
-n_slo_sli["SLO/SLI"]
-n_dashboards["Dashboards"]
-n_logging --> n_traceability
-n_alerting --> n_monitoring
-n_auditability --> n_audit_logging
-n_auditability --> n_traceability
-n_audit_logging --> n_auditability
-n_audit_logging --> n_traceability
-n_traceability --> n_correlation_id
-n_traceability --> n_auditability
-n_correlation_id --> n_distributed_tracing
-n_distributed_tracing --> n_observability
-n_slo_sli --> n_monitoring
-n_slo_sli --> n_observability
-n_slo_sli --> n_alerting
-n_dashboards --> n_monitoring
-n_dashboards --> n_observability
-n_dashboards --> n_traceability
+    n_observability["Observability"]
+    n_logging["Logging"]
+    n_monitoring["Monitoring"]
+    n_alerting["Alerting"]
+    n_auditability["Auditability"]
+    n_audit_logging["Audit Logging"]
+    n_traceability["Traceability"]
+    n_correlation_id["Correlation ID"]
+    n_causation_id["Causation ID"]
+    n_distributed_tracing["Distributed Tracing"]
+    n_slo_sli["SLO/SLI"]
+    n_dashboards["Dashboards"]
+    n_logging --> n_traceability
+    n_alerting --> n_monitoring
+    n_auditability --> n_audit_logging
+    n_auditability --> n_traceability
+    n_audit_logging --> n_auditability
+    n_audit_logging --> n_traceability
+    n_traceability --> n_correlation_id
+    n_traceability --> n_auditability
+    n_correlation_id --> n_distributed_tracing
+    n_distributed_tracing --> n_observability
+    n_slo_sli --> n_monitoring
+    n_slo_sli --> n_observability
+    n_slo_sli --> n_alerting
+    n_dashboards --> n_monitoring
+    n_dashboards --> n_observability
+    n_dashboards --> n_traceability
 ```
 
 ### Observability
@@ -26544,7 +26579,7 @@ Distinct from
 [Fault Isolation](22-Ontology.Lexicon#lexicon-fault-isolation): Observability is seeing a failure, while fault isolation is keeping it from spreading.
 
 Violated by
-production behavior cannot be inferred
+[Blind Operation](22-Ontology.Lexicon#lexicon-blind-operation)
 
 Detected by
 missing telemetry around critical paths
@@ -26553,7 +26588,7 @@ Measured by
 telemetry coverage, MTTR
 
 Refactored by
-Add Logs/Metrics/Traces
+[Structured Log](22-Ontology.Lexicon#lexicon-structured-log), [Metrics](22-Ontology.Lexicon#lexicon-metrics), [Distributed Tracing](21-Ontology.Principles#architecture-distributed-tracing)
 
 Enforced by
 observability standards
@@ -26639,7 +26674,7 @@ Tensions
 [Logging / Noise/Personal Data Leakage](26-Ontology.Schema#tension-logging-noise-personal-data-leakage)
 
 Violated by
-missing or unstructured critical logs
+[Unobservable Failure](21-Ontology.Principles#architecture-unobservable-failure)
 
 Detected by
 absence of logs on error/business events
@@ -26648,7 +26683,7 @@ Measured by
 log coverage, signal/noise ratio
 
 Refactored by
-Add Structured Logs, Add Context
+[Structured Log](22-Ontology.Lexicon#lexicon-structured-log), [Pass Context Explicitly](22-Ontology.Lexicon#lexicon-pass-context-explicitly)
 
 Enforced by
 logging policy, linting
@@ -26738,7 +26773,7 @@ Distinct from
 [Guardrails](22-Ontology.Lexicon#lexicon-guardrails): Monitoring observes behavior after the fact, while guardrails bound what a model may output or do as it runs.
 
 Violated by
-no metrics for critical resources/SLIs
+[Blind Operation](22-Ontology.Lexicon#lexicon-blind-operation)
 
 Detected by
 missing dashboards/SLI metrics
@@ -26747,7 +26782,7 @@ Measured by
 metric coverage, detection latency
 
 Refactored by
-Add Metrics, Define SLIs
+[Metrics](22-Ontology.Lexicon#lexicon-metrics), [Service Level Objectives](22-Ontology.Lexicon#lexicon-service-level-objectives)
 
 Enforced by
 production readiness checklist
@@ -26829,7 +26864,7 @@ Tensions
 [Alerting / Alert Fatigue](26-Ontology.Schema#tension-alert-fatigue-alerting)
 
 Violated by
-critical failures without alert
+[Unobservable Failure](21-Ontology.Principles#architecture-unobservable-failure)
 
 Detected by
 incident reported by customers before monitoring caught it
@@ -26838,7 +26873,7 @@ Measured by
 MTTD, alert precision
 
 Refactored by
-Add Alert, Tune Thresholds
+[Alert on Critical Failure](22-Ontology.Lexicon#lexicon-alert-on-critical-failure), [Track Rule Metrics](22-Ontology.Lexicon#lexicon-track-rule-metrics)
 
 Enforced by
 on-call policy
@@ -26936,7 +26971,7 @@ Distinct from
 [Reproducibility](21-Ontology.Principles#architecture-reproducibility): Auditability records what happened, while reproducibility reruns it and gets the same output.
 
 Violated by
-critical action without audit record
+[Untracked Mutation](22-Ontology.Lexicon#lexicon-untracked-mutation)
 
 Detected by
 missing audit event for sensitive operation
@@ -26945,7 +26980,7 @@ Measured by
 audit event coverage
 
 Refactored by
-Add Audit Log, Add Actor/Reason Metadata
+[Audit Logging](21-Ontology.Principles#architecture-audit-logging), [Data Change Audit](22-Ontology.Lexicon#lexicon-data-change-audit)
 
 Enforced by
 compliance gates
@@ -27039,7 +27074,7 @@ Tensions
 [Audit Logging / Privacy](26-Ontology.Schema#tension-audit-logging-privacy)
 
 Violated by
-sensitive operation without immutable record
+[Opaque Mutation](22-Ontology.Lexicon#lexicon-opaque-mutation)
 
 Detected by
 missing audit instrumentation
@@ -27048,7 +27083,7 @@ Measured by
 audit coverage
 
 Refactored by
-Add Audit Event, Protect Audit Store
+[Append-Only Log](21-Ontology.Principles#architecture-append-only-log)
 
 Enforced by
 [policy-as-code](21-Ontology.Principles#architecture-policy-as-code), [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -27138,7 +27173,7 @@ Distinct from
 [Metadata Propagation Overhead](22-Ontology.Lexicon#lexicon-metadata-propagation-overhead): Traceability is following a request end to end, while propagation overhead is the size and processing that carrying its metadata costs.
 
 Violated by
-uncorrelated logs/events
+[Uncorrelated Events](22-Ontology.Lexicon#lexicon-uncorrelated-events)
 
 Detected by
 missing correlation propagation
@@ -27147,7 +27182,7 @@ Measured by
 trace completeness
 
 Refactored by
-Add Correlation ID, Propagate Context
+[Correlation ID](21-Ontology.Principles#architecture-correlation-id), [Distributed Tracing](21-Ontology.Principles#architecture-distributed-tracing)
 
 Enforced by
 middleware, tracing policy
@@ -27234,7 +27269,7 @@ Distinct from
 [Distributed Tracing](21-Ontology.Principles#architecture-distributed-tracing): A correlation id is one identifier carried through a request, while distributed tracing records each call as a timed span of one trace.
 
 Violated by
-logs/events without correlation identifier
+[Uncorrelated Events](22-Ontology.Lexicon#lexicon-uncorrelated-events)
 
 Detected by
 missing correlation field
@@ -27243,7 +27278,7 @@ Measured by
 correlation coverage
 
 Refactored by
-Add Middleware, Propagate Header
+[Chain of Responsibility Pattern](21-Ontology.Principles#architecture-chain-of-responsibility-pattern)
 
 Enforced by
 logging/tracing standards
@@ -27327,7 +27362,7 @@ Tensions
 [Causation ID / Metadata Verbosity](26-Ontology.Schema#tension-causation-id-metadata-verbosity)
 
 Violated by
-event chains without parent cause
+[Unlinked Events](22-Ontology.Lexicon#lexicon-unlinked-events)
 
 Detected by
 missing causation field in event metadata
@@ -27336,7 +27371,7 @@ Measured by
 causation coverage
 
 Refactored by
-Add Causation Metadata
+none
 
 Enforced by
 event schema rules
@@ -27424,7 +27459,7 @@ Tensions
 [Distributed Tracing / Overhead/Sampling](26-Ontology.Schema#tension-distributed-tracing-overhead-sampling)
 
 Violated by
-service calls without trace propagation
+[Opaque Distributed Calls](22-Ontology.Lexicon#lexicon-opaque-distributed-calls)
 
 Detected by
 broken traces, missing spans
@@ -27433,7 +27468,7 @@ Measured by
 trace completeness, span coverage
 
 Refactored by
-Add Tracing Middleware, Propagate Context
+none
 
 Enforced by
 observability policy
@@ -27517,7 +27552,7 @@ Tensions
 [SLO/SLI / Feature Velocity](26-Ontology.Schema#tension-feature-velocity-slo-sli)
 
 Violated by
-reliability judged by subjective feel
+[Vague Reliability Goals](22-Ontology.Lexicon#lexicon-vague-reliability-goals)
 
 Detected by
 no measured indicator behind reliability claims
@@ -27526,7 +27561,7 @@ Measured by
 SLO attainment vs error budget
 
 Refactored by
-Define SLIs and SLOs
+[Service Level Objectives](22-Ontology.Lexicon#lexicon-service-level-objectives)
 
 Enforced by
 reliability review
@@ -27610,7 +27645,7 @@ Tensions
 [Dashboards / Dashboard Sprawl](26-Ontology.Schema#tension-dashboard-sprawl-dashboards)
 
 Violated by
-the developer grepping raw logs to judge health
+[Log-Grep-Only Diagnosis](22-Ontology.Lexicon#lexicon-log-grep-only-diagnosis)
 
 Detected by
 no curated view of key signals
@@ -27619,7 +27654,7 @@ Measured by
 time-to-diagnose during incidents
 
 Refactored by
-Build Signal Dashboards
+[Monitoring](21-Ontology.Principles#architecture-monitoring)
 
 Enforced by
 operations review
@@ -27681,22 +27716,22 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_strategy_pattern["Strategy Pattern"]
-n_template_method_pattern["Template Method Pattern"]
-n_observer_pattern["Observer Pattern"]
-n_mediator_pattern["Mediator Pattern"]
-n_command_pattern["Command Pattern"]
-n_state_pattern["State Pattern"]
-n_chain_of_responsibility_pattern["Chain of Responsibility Pattern"]
-n_iterator_pattern["Iterator Pattern"]
-n_visitor_pattern["Visitor Pattern"]
-n_memento_pattern["Memento Pattern"]
-n_null_object_pattern["Null Object Pattern"]
-n_finite_state_machine["Finite State Machine"]
-n_statecharts["Statecharts"]
-n_finite_state_machine --> n_state_pattern
-n_statecharts --> n_finite_state_machine
-n_statecharts --> n_finite_state_machine
+    n_strategy_pattern["Strategy Pattern"]
+    n_template_method_pattern["Template Method Pattern"]
+    n_observer_pattern["Observer Pattern"]
+    n_mediator_pattern["Mediator Pattern"]
+    n_command_pattern["Command Pattern"]
+    n_state_pattern["State Pattern"]
+    n_chain_of_responsibility_pattern["Chain of Responsibility Pattern"]
+    n_iterator_pattern["Iterator Pattern"]
+    n_visitor_pattern["Visitor Pattern"]
+    n_memento_pattern["Memento Pattern"]
+    n_null_object_pattern["Null Object Pattern"]
+    n_finite_state_machine["Finite State Machine"]
+    n_statecharts["Statecharts"]
+    n_finite_state_machine --> n_state_pattern
+    n_statecharts --> n_finite_state_machine
+    n_statecharts --> n_finite_state_machine
 ```
 
 ### Strategy Pattern
@@ -27705,6 +27740,7 @@ n_statecharts --> n_finite_state_machine
 - Category: [Behavioral Patterns](21-Ontology.Principles#architecture-category-behavioral-patterns)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: algorithm, policy, behavior
+- Aliases: Policy Pattern
 - Layer: [Design Patterns Core](26-Ontology.Schema#layer-design-patterns-core)
 
 Details
@@ -27737,7 +27773,7 @@ Distinct from
 [Decorator Pattern](21-Ontology.Principles#architecture-decorator-pattern): A strategy replaces behavior behind one interface, while a decorator adds behavior by wrapping an object in the same interface.
 
 Violated by
-switch over behavior modes
+[Large Conditional Logic](22-Ontology.Lexicon#lexicon-large-conditional-logic)
 
 Detected by
 conditional strategy selection with duplicated behavior
@@ -27746,7 +27782,7 @@ Measured by
 conditional complexity
 
 Refactored by
-Extract Strategy
+none
 
 Enforced by
 complexity thresholds, [review](22-Ontology.Lexicon#lexicon-review)
@@ -27835,7 +27871,7 @@ Tensions
 [Template Method Pattern / Inheritance Coupling](26-Ontology.Schema#tension-inheritance-coupling-template-method-pattern)
 
 Violated by
-copied workflows with small variations
+[Duplicated Workflow](22-Ontology.Lexicon#lexicon-duplicated-workflow)
 
 Detected by
 duplicated method sequences
@@ -27844,7 +27880,7 @@ Measured by
 workflow duplication
 
 Refactored by
-Introduce Template Method
+none
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -27936,7 +27972,7 @@ Tensions
 [Observer Pattern / Ordering](26-Ontology.Schema#tension-observer-pattern-ordering), [Observer Pattern / Debuggability](26-Ontology.Schema#tension-debuggability-observer-pattern)
 
 Violated by
-hardcoded notification targets
+[Direct Callback Coupling](22-Ontology.Lexicon#lexicon-direct-callback-coupling)
 
 Detected by
 direct calls to multiple listeners
@@ -27945,7 +27981,7 @@ Measured by
 subscriber coupling count
 
 Refactored by
-Introduce Observer/Event Publisher
+none
 
 Enforced by
 event contract tests
@@ -28046,7 +28082,7 @@ Tensions
 [Mediator Pattern / Mediator God Object](26-Ontology.Schema#tension-mediator-god-object-mediator-pattern)
 
 Violated by
-many-to-many object dependencies
+[Mesh Dependencies](22-Ontology.Lexicon#lexicon-mesh-dependencies)
 
 Detected by
 dense object dependency graph
@@ -28055,7 +28091,7 @@ Measured by
 interaction graph density
 
 Refactored by
-Introduce Mediator
+none
 
 Enforced by
 dependency graph checks
@@ -28117,6 +28153,7 @@ Shape it refuses
 - Category: [Behavioral Patterns](21-Ontology.Principles#architecture-category-behavioral-patterns)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: behavior, invocation, workflow
+- Aliases: Action Pattern
 - Layer: [Design Patterns Core](26-Ontology.Schema#layer-design-patterns-core)
 
 Details
@@ -28143,7 +28180,7 @@ Tensions
 [Command Pattern / Simplicity](26-Ontology.Schema#tension-command-pattern-simplicity)
 
 Violated by
-inline conditional dispatch on an action name
+[Direct Method Invocation](22-Ontology.Lexicon#lexicon-direct-method-invocation)
 
 Detected by
 switch/if chains selecting an operation to run
@@ -28152,7 +28189,7 @@ Measured by
 dispatch-branch count per action site
 
 Refactored by
-Encapsulate Invocation as a Command object
+none
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -28249,7 +28286,7 @@ Tensions
 [State Pattern / Class Proliferation](26-Ontology.Schema#tension-class-proliferation-state-pattern)
 
 Violated by
-behavior branched on scattered status flags
+[Boolean Flag Soup](22-Ontology.Lexicon#lexicon-boolean-flag-soup)
 
 Detected by
 repeated conditionals on a status field
@@ -28258,7 +28295,7 @@ Measured by
 status-conditional density
 
 Refactored by
-Replace State-Conditional with State objects
+none
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -28357,7 +28394,7 @@ Tensions
 [Chain of Responsibility Pattern / Traceability](26-Ontology.Schema#tension-chain-of-responsibility-pattern-traceability)
 
 Violated by
-one handler with nested conditionals for every case
+[Monolithic Handler](22-Ontology.Lexicon#lexicon-monolithic-handler)
 
 Detected by
 long if/else ladders handling heterogeneous requests
@@ -28366,7 +28403,7 @@ Measured by
 handler cyclomatic complexity
 
 Refactored by
-Extract Handler Chain
+none
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -28432,6 +28469,7 @@ Shape it refuses
 - Category: [Behavioral Patterns](21-Ontology.Principles#architecture-category-behavioral-patterns)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: behavior, traversal, collection
+- Aliases: Cursor
 - Layer: [Design Patterns Core](26-Ontology.Schema#layer-design-patterns-core)
 
 Details
@@ -28458,7 +28496,7 @@ Tensions
 [Iterator Pattern / Simplicity](26-Ontology.Schema#tension-iterator-pattern-simplicity)
 
 Violated by
-callers walking a structure's internal fields directly
+[Exposed Internal Representation](22-Ontology.Lexicon#lexicon-exposed-internal-representation)
 
 Detected by
 index/pointer traversal of another type's internals
@@ -28467,7 +28505,7 @@ Measured by
 internal-structure access count
 
 Refactored by
-Introduce Iterator
+none
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -28545,13 +28583,13 @@ In tension with
 [Element Stability](22-Ontology.Lexicon#lexicon-element-stability)
 
 Conflicts with
-[Type-Switch Dispatch](22-Ontology.Lexicon#lexicon-type-switch-dispatch)
+[Type Switching](22-Ontology.Lexicon#lexicon-type-switching)
 
 Tensions
 [Visitor Pattern / Element Stability](26-Ontology.Schema#tension-element-stability-visitor-pattern)
 
 Violated by
-operations added by editing every element type
+[Type Switching](22-Ontology.Lexicon#lexicon-type-switching)
 
 Detected by
 type-tag switches repeated per operation
@@ -28560,7 +28598,7 @@ Measured by
 type-switch duplication across operations
 
 Refactored by
-Introduce Visitor
+none
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -28618,7 +28656,7 @@ Depends on
 [Stable Element Hierarchy](22-Ontology.Lexicon#lexicon-stable-element-hierarchy), [Open/Closed Principle (OCP)](21-Ontology.Principles#architecture-open-closed), [Separation of Concerns](21-Ontology.Principles#architecture-separation-of-concerns), [Operation Extension Without Element Change](22-Ontology.Lexicon#lexicon-operation-extension-without-element-change)
 
 Shape it refuses
-[Type-Switch Dispatch](22-Ontology.Lexicon#lexicon-type-switch-dispatch)
+[Type Switching](22-Ontology.Lexicon#lexicon-type-switching)
 
 ### Memento Pattern
 
@@ -28652,7 +28690,7 @@ Tensions
 [Memento Pattern / Memory Footprint](26-Ontology.Schema#tension-memento-pattern-memory-footprint)
 
 Violated by
-callers copying an object's private fields to save state
+[External State Reach-In](22-Ontology.Lexicon#lexicon-external-state-reach-in)
 
 Detected by
 external code reconstructing internal state
@@ -28661,7 +28699,7 @@ Measured by
 private-field external access count
 
 Refactored by
-Capture State as a Memento
+none
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -28724,6 +28762,7 @@ Shape it refuses
 - Category: [Behavioral Patterns](21-Ontology.Principles#architecture-category-behavioral-patterns)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: behavior, absence, default
+- Aliases: Null Object
 - Layer: [Design Patterns Core](26-Ontology.Schema#layer-design-patterns-core)
 
 Details
@@ -28750,7 +28789,7 @@ Tensions
 [Null Object Pattern / Silent No-Op Risk](26-Ontology.Schema#tension-null-object-pattern-silent-no-op-risk)
 
 Violated by
-null-guards scattered across every call site
+[Scattered Null Guards](22-Ontology.Lexicon#lexicon-scattered-null-guards)
 
 Detected by
 repeated null checks before the same operation
@@ -28759,7 +28798,7 @@ Measured by
 null-guard density
 
 Refactored by
-Introduce Null Object
+none
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -28817,6 +28856,7 @@ Shape it refuses
 - Category: [Behavioral Patterns](21-Ontology.Principles#architecture-category-behavioral-patterns)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: behavior, state modeling, control flow
+- Aliases: FSM, State Machine
 - Layer: [Design Patterns Core](26-Ontology.Schema#layer-design-patterns-core)
 
 Details
@@ -28849,7 +28889,7 @@ Tensions
 [Finite State Machine / State Explosion](26-Ontology.Schema#tension-finite-state-machine-state-explosion)
 
 Violated by
-behavior driven by ad-hoc combinations of scattered status booleans
+[Boolean Flag Soup](22-Ontology.Lexicon#lexicon-boolean-flag-soup)
 
 Detected by
 impossible or contradictory state combinations reachable at runtime
@@ -28858,7 +28898,7 @@ Measured by
 count of representable-but-illegal states
 
 Refactored by
-Model states and transitions as an explicit FSM
+none
 
 Enforced by
 state model review
@@ -28957,7 +28997,7 @@ Distinct from
 [Finite State Machine](21-Ontology.Principles#architecture-finite-state-machine): A finite state machine is flat states and events, while statecharts add nested states and parallel regions to it.
 
 Violated by
-a flat FSM duplicating shared transitions across many near-identical states
+[Flat State Explosion](22-Ontology.Lexicon#lexicon-flat-state-explosion)
 
 Detected by
 combinatorial state growth from independent concerns modeled in one flat machine
@@ -28966,7 +29006,7 @@ Measured by
 transition duplication across sibling states
 
 Refactored by
-Introduce nested and parallel statechart regions
+none
 
 Enforced by
 state model review
@@ -29026,12 +29066,12 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_factory_pattern["Factory Pattern"]
-n_factory_method_pattern["Factory Method Pattern"]
-n_abstract_factory_pattern["Abstract Factory Pattern"]
-n_builder_pattern["Builder Pattern"]
-n_prototype_pattern["Prototype Pattern"]
-n_singleton_pattern["Singleton Pattern"]
+    n_factory_pattern["Factory Pattern"]
+    n_factory_method_pattern["Factory Method Pattern"]
+    n_abstract_factory_pattern["Abstract Factory Pattern"]
+    n_builder_pattern["Builder Pattern"]
+    n_prototype_pattern["Prototype Pattern"]
+    n_singleton_pattern["Singleton Pattern"]
 ```
 
 ### Factory Pattern
@@ -29069,7 +29109,7 @@ Tensions
 [Factory Pattern / Simplicity](26-Ontology.Schema#tension-factory-pattern-simplicity)
 
 Violated by
-duplicated conditional construction
+[Scattered Construction Logic](22-Ontology.Lexicon#lexicon-scattered-construction-logic)
 
 Detected by
 repeated constructors/switches
@@ -29078,7 +29118,7 @@ Measured by
 construction duplication count
 
 Refactored by
-Extract Factory
+none
 
 Enforced by
 creation policy review
@@ -29132,6 +29172,7 @@ Shape it refuses
 - Category: [Creational Patterns](21-Ontology.Principles#architecture-category-creational-patterns)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: class hierarchy, framework
+- Aliases: Virtual Constructor
 - Layer: [Design Patterns Core](26-Ontology.Schema#layer-design-patterns-core)
 
 Details
@@ -29158,7 +29199,7 @@ Tensions
 [Factory Method Pattern / Inheritance Complexity](26-Ontology.Schema#tension-factory-method-pattern-inheritance-complexity)
 
 Violated by
-fixed construction in base workflow
+[Concrete Constructor Coupling](22-Ontology.Lexicon#lexicon-concrete-constructor-coupling)
 
 Detected by
 base class directly instantiates variant
@@ -29167,7 +29208,7 @@ Measured by
 variant construction duplication
 
 Refactored by
-Introduce Factory Method
+none
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -29259,7 +29300,7 @@ Tensions
 [Abstract Factory Pattern / Boilerplate](26-Ontology.Schema#tension-abstract-factory-pattern-boilerplate)
 
 Violated by
-incompatible product combinations
+[Mixed Product Families](22-Ontology.Lexicon#lexicon-mixed-product-families)
 
 Detected by
 manual selection of related product classes
@@ -29268,7 +29309,7 @@ Measured by
 family mismatch defects
 
 Refactored by
-Introduce Abstract Factory
+none
 
 Enforced by
 factory conformance tests
@@ -29358,7 +29399,7 @@ Tensions
 [Builder Pattern / Boilerplate](26-Ontology.Schema#tension-boilerplate-builder-pattern)
 
 Violated by
-constructors with many optional params
+[Telescoping Constructor](22-Ontology.Lexicon#lexicon-telescoping-constructor)
 
 Detected by
 high-arity constructors
@@ -29367,7 +29408,7 @@ Measured by
 constructor parameter count
 
 Refactored by
-Introduce Builder
+none
 
 Enforced by
 API review
@@ -29449,7 +29490,7 @@ Tensions
 [Prototype Pattern / Copy Semantics](26-Ontology.Schema#tension-copy-semantics-prototype-pattern)
 
 Violated by
-expensive repeated setup
+[Repeated Expensive Setup](22-Ontology.Lexicon#lexicon-repeated-expensive-setup)
 
 Detected by
 duplicate initialization flows
@@ -29458,7 +29499,7 @@ Measured by
 initialization duplication/cost
 
 Refactored by
-Introduce Prototype, Add Clone Semantics
+none
 
 Enforced by
 clone tests
@@ -29525,6 +29566,7 @@ Shape it refuses
 - Category: [Creational Patterns](21-Ontology.Principles#architecture-category-creational-patterns)
 - Severity: [discouraged](26-Ontology.Schema#vocabulary-severity-discouraged)
 - Scope: [object_creation](26-Ontology.Schema#force-object-creation), lifetime, composition root
+- Aliases: Singleton
 - Layer: [Design Patterns Core](26-Ontology.Schema#layer-design-patterns-core)
 
 Details
@@ -29551,7 +29593,7 @@ Tensions
 [Singleton Pattern / Testability](26-Ontology.Schema#tension-singleton-pattern-testability), [Singleton Pattern / Dependency Injection](26-Ontology.Schema#tension-dependency-injection-singleton-pattern)
 
 Violated by
-a global mutable instance reached from anywhere
+[Global Mutable State](22-Ontology.Lexicon#lexicon-global-mutable-state)
 
 Detected by
 static global access to a shared service
@@ -29560,7 +29602,7 @@ Measured by
 global-instance reach-in count
 
 Refactored by
-Compose Single Instance at the Root, Inject It
+[Composition Root](22-Ontology.Lexicon#lexicon-composition-root), [Dependency Injection](21-Ontology.Principles#architecture-dependency-injection)
 
 Enforced by
 composition-root review
@@ -29623,13 +29665,13 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_adapter_pattern["Adapter Pattern"]
-n_facade_pattern["Facade Pattern"]
-n_proxy_pattern["Proxy Pattern"]
-n_bridge_pattern["Bridge Pattern"]
-n_decorator_pattern["Decorator Pattern"]
-n_composite_pattern["Composite Pattern"]
-n_flyweight_pattern["Flyweight Pattern"]
+    n_adapter_pattern["Adapter Pattern"]
+    n_facade_pattern["Facade Pattern"]
+    n_proxy_pattern["Proxy Pattern"]
+    n_bridge_pattern["Bridge Pattern"]
+    n_decorator_pattern["Decorator Pattern"]
+    n_composite_pattern["Composite Pattern"]
+    n_flyweight_pattern["Flyweight Pattern"]
 ```
 
 ### Adapter Pattern
@@ -29670,7 +29712,7 @@ Distinct from
 [Anti-Corruption Layer](21-Ontology.Principles#architecture-anti-corruption-layer): An adapter fits one incompatible interface to the one expected, while an anti-corruption layer translates a whole external model into the local domain's terms.
 
 Violated by
-foreign model leaking into core
+[Direct External Coupling](22-Ontology.Lexicon#lexicon-direct-external-coupling)
 
 Detected by
 external SDK types in domain/application
@@ -29679,7 +29721,7 @@ Measured by
 external leakage count
 
 Refactored by
-Add Adapter, Add Translator
+[Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Anti-Corruption Layer](21-Ontology.Principles#architecture-anti-corruption-layer)
 
 Enforced by
 boundary import rules
@@ -29764,7 +29806,7 @@ Tensions
 [Facade Pattern / Over-Centralization](26-Ontology.Schema#tension-facade-pattern-over-centralization)
 
 Violated by
-consumers depending on many subsystem internals
+[Leaky Subsystem API](22-Ontology.Lexicon#lexicon-leaky-subsystem-api)
 
 Detected by
 broad dependency surface to subsystem
@@ -29773,7 +29815,7 @@ Measured by
 consumer dependency count
 
 Refactored by
-Introduce Facade
+none
 
 Enforced by
 API boundary rules
@@ -29833,6 +29875,7 @@ Shape it refuses
 - Category: [Structural Patterns](21-Ontology.Principles#architecture-category-structural-patterns)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: access control, remote access, lazy loading
+- Aliases: Surrogate
 - Layer: [Design Patterns Core](26-Ontology.Schema#layer-design-patterns-core)
 
 Details
@@ -29859,7 +29902,7 @@ Tensions
 [Proxy Pattern / Transparency / Debugging](26-Ontology.Schema#tension-proxy-pattern-transparency-debugging)
 
 Violated by
-uncontrolled direct resource access
+[Direct Access](22-Ontology.Lexicon#lexicon-direct-access)
 
 Detected by
 bypassed access wrapper
@@ -29868,7 +29911,7 @@ Measured by
 proxy bypass count
 
 Refactored by
-Introduce Proxy
+none
 
 Enforced by
 access rules
@@ -29931,6 +29974,7 @@ Shape it refuses
 - Category: [Structural Patterns](21-Ontology.Principles#architecture-category-structural-patterns)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: abstraction, implementation variation
+- Aliases: Handle-Body
 - Layer: [Design Patterns Core](26-Ontology.Schema#layer-design-patterns-core)
 
 Details
@@ -29957,7 +30001,7 @@ Tensions
 [Bridge Pattern / Indirection](26-Ontology.Schema#tension-bridge-pattern-indirection)
 
 Violated by
-subclass explosion for combinations
+[Cartesian Inheritance Explosion](22-Ontology.Lexicon#lexicon-cartesian-inheritance-explosion)
 
 Detected by
 parallel hierarchies / deep variant classes
@@ -29966,7 +30010,7 @@ Measured by
 variant class count
 
 Refactored by
-Introduce Bridge
+none
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -30064,7 +30108,7 @@ Tensions
 [Decorator Pattern / Stack Debugging](26-Ontology.Schema#tension-decorator-pattern-stack-debugging)
 
 Violated by
-many subclasses for optional features
+[Subclass Explosion](22-Ontology.Lexicon#lexicon-subclass-explosion)
 
 Detected by
 repeated wrapper-like subclasses
@@ -30073,7 +30117,7 @@ Measured by
 variant explosion count
 
 Refactored by
-Introduce Decorator
+none
 
 Enforced by
 interface conformance tests
@@ -30165,7 +30209,7 @@ Tensions
 [Composite Pattern / Type Safety](26-Ontology.Schema#tension-composite-pattern-type-safety)
 
 Violated by
-callers branching on leaf-vs-container at every node
+[Leaf-vs-Container Special-Casing](22-Ontology.Lexicon#lexicon-leaf-vs-container-special-casing)
 
 Detected by
 isContainer/isLeaf conditionals during traversal
@@ -30174,7 +30218,7 @@ Measured by
 node-kind conditional count
 
 Refactored by
-Unify Leaf and Composite behind one interface
+none
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -30270,7 +30314,7 @@ Tensions
 [Flyweight Pattern / Complexity](26-Ontology.Schema#tension-complexity-flyweight-pattern)
 
 Violated by
-identical heavy state duplicated across many instances
+[Per-Instance Duplicate State](22-Ontology.Lexicon#lexicon-per-instance-duplicate-state)
 
 Detected by
 repeated equal intrinsic state across objects
@@ -30279,7 +30323,7 @@ Measured by
 duplicate-state memory footprint
 
 Refactored by
-Extract Flyweight, Share Intrinsic State
+none
 
 Enforced by
 profiling review
@@ -30348,71 +30392,71 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_scalability["Scalability"]
-n_horizontal_scaling["Horizontal Scaling"]
-n_vertical_scaling["Vertical Scaling"]
-n_elasticity["Elasticity"]
-n_load_balancing["Load Balancing"]
-n_sharding["Sharding"]
-n_partitioning["Partitioning"]
-n_caching["Caching"]
-n_statelessness["Statelessness"]
-n_concurrency["Concurrency"]
-n_parallelism["Parallelism"]
-n_throughput["Throughput"]
-n_latency["Latency"]
-n_performance_engineering["Performance Engineering"]
-n_algorithmic_efficiency["Algorithmic Efficiency"]
-n_time_complexity["Time Complexity"]
-n_space_complexity["Space Complexity"]
-n_big_o_notation["Big O Notation"]
-n_optimization["Optimization"]
-n_profiling["Profiling"]
-n_benchmarking["Benchmarking"]
-n_bottleneck_analysis["Bottleneck Analysis"]
-n_resource_utilization["Resource Utilization"]
-n_rate_limiting["Rate Limiting"]
-n_memory_efficiency["Memory Efficiency"]
-n_cdn_edge_caching["CDN / Edge Caching"]
-n_read_replica["Read Replica"]
-n_queuing_theory["Queuing Theory"]
-n_scalability --> n_performance_engineering
-n_horizontal_scaling --> n_elasticity
-n_elasticity --> n_scalability
-n_load_balancing --> n_scalability
-n_sharding --> n_horizontal_scaling
-n_partitioning --> n_scalability
-n_partitioning --> n_parallelism
-n_caching --> n_scalability
-n_statelessness --> n_horizontal_scaling
-n_statelessness --> n_load_balancing
-n_concurrency --> n_throughput
-n_parallelism --> n_throughput
-n_throughput --> n_scalability
-n_throughput -.-> n_latency
-n_latency --> n_performance_engineering
-n_performance_engineering --> n_profiling
-n_performance_engineering --> n_benchmarking
-n_performance_engineering --> n_scalability
-n_algorithmic_efficiency --> n_scalability
-n_time_complexity --> n_algorithmic_efficiency
-n_time_complexity -.-> n_space_complexity
-n_space_complexity --> n_resource_utilization
-n_space_complexity -.-> n_time_complexity
-n_big_o_notation --> n_algorithmic_efficiency
-n_optimization --> n_profiling
-n_optimization --> n_performance_engineering
-n_profiling --> n_performance_engineering
-n_benchmarking --> n_performance_engineering
-n_bottleneck_analysis --> n_profiling
-n_bottleneck_analysis --> n_optimization
-n_resource_utilization --> n_performance_engineering
-n_memory_efficiency --> n_scalability
-n_cdn_edge_caching --> n_caching
-n_cdn_edge_caching --> n_latency
-n_read_replica --> n_horizontal_scaling
-n_read_replica --> n_load_balancing
-n_queuing_theory --> n_latency
+    n_scalability["Scalability"]
+    n_horizontal_scaling["Horizontal Scaling"]
+    n_vertical_scaling["Vertical Scaling"]
+    n_elasticity["Elasticity"]
+    n_load_balancing["Load Balancing"]
+    n_sharding["Sharding"]
+    n_partitioning["Partitioning"]
+    n_caching["Caching"]
+    n_statelessness["Statelessness"]
+    n_concurrency["Concurrency"]
+    n_parallelism["Parallelism"]
+    n_throughput["Throughput"]
+    n_latency["Latency"]
+    n_performance_engineering["Performance Engineering"]
+    n_algorithmic_efficiency["Algorithmic Efficiency"]
+    n_time_complexity["Time Complexity"]
+    n_space_complexity["Space Complexity"]
+    n_big_o_notation["Big O Notation"]
+    n_optimization["Optimization"]
+    n_profiling["Profiling"]
+    n_benchmarking["Benchmarking"]
+    n_bottleneck_analysis["Bottleneck Analysis"]
+    n_resource_utilization["Resource Utilization"]
+    n_rate_limiting["Rate Limiting"]
+    n_memory_efficiency["Memory Efficiency"]
+    n_cdn_edge_caching["CDN / Edge Caching"]
+    n_read_replica["Read Replica"]
+    n_queuing_theory["Queuing Theory"]
+    n_scalability --> n_performance_engineering
+    n_horizontal_scaling --> n_elasticity
+    n_elasticity --> n_scalability
+    n_load_balancing --> n_scalability
+    n_sharding --> n_horizontal_scaling
+    n_partitioning --> n_scalability
+    n_partitioning --> n_parallelism
+    n_caching --> n_scalability
+    n_statelessness --> n_horizontal_scaling
+    n_statelessness --> n_load_balancing
+    n_concurrency --> n_throughput
+    n_parallelism --> n_throughput
+    n_throughput --> n_scalability
+    n_throughput -.-> n_latency
+    n_latency --> n_performance_engineering
+    n_performance_engineering --> n_profiling
+    n_performance_engineering --> n_benchmarking
+    n_performance_engineering --> n_scalability
+    n_algorithmic_efficiency --> n_scalability
+    n_time_complexity --> n_algorithmic_efficiency
+    n_time_complexity -.-> n_space_complexity
+    n_space_complexity --> n_resource_utilization
+    n_space_complexity -.-> n_time_complexity
+    n_big_o_notation --> n_algorithmic_efficiency
+    n_optimization --> n_profiling
+    n_optimization --> n_performance_engineering
+    n_profiling --> n_performance_engineering
+    n_benchmarking --> n_performance_engineering
+    n_bottleneck_analysis --> n_profiling
+    n_bottleneck_analysis --> n_optimization
+    n_resource_utilization --> n_performance_engineering
+    n_memory_efficiency --> n_scalability
+    n_cdn_edge_caching --> n_caching
+    n_cdn_edge_caching --> n_latency
+    n_read_replica --> n_horizontal_scaling
+    n_read_replica --> n_load_balancing
+    n_queuing_theory --> n_latency
 ```
 
 ### Scalability
@@ -30444,7 +30488,7 @@ Conflicts with
 [Fixed-Capacity Design](22-Ontology.Lexicon#lexicon-fixed-capacity-design)
 
 Referenced by
-[Service Discovery](21-Ontology.Principles#architecture-service-discovery), [Message Broker](21-Ontology.Principles#architecture-message-broker), [CQRS](21-Ontology.Principles#architecture-command-query-responsibility-segregation), [Eventual Consistency](21-Ontology.Principles#architecture-eventual-consistency), [Elasticity](21-Ontology.Principles#architecture-elasticity), [Load Balancing](21-Ontology.Principles#architecture-load-balancing), [Partitioning](21-Ontology.Principles#architecture-partitioning), [Caching](21-Ontology.Principles#architecture-caching), [Throughput](21-Ontology.Principles#architecture-throughput), [Performance Engineering](21-Ontology.Principles#architecture-performance-engineering), [Algorithmic Efficiency](21-Ontology.Principles#architecture-algorithmic-efficiency), [Memory Efficiency](21-Ontology.Principles#architecture-memory-efficiency), [Stateless Processing](21-Ontology.Principles#architecture-stateless-processing), [Replication](21-Ontology.Principles#architecture-replication), [Microservices](21-Ontology.Principles#architecture-microservices)
+[Service Discovery](21-Ontology.Principles#architecture-service-discovery), [Message Broker](21-Ontology.Principles#architecture-message-broker), [Command Query Responsibility Segregation (CQRS)](21-Ontology.Principles#architecture-command-query-responsibility-segregation), [Eventual Consistency](21-Ontology.Principles#architecture-eventual-consistency), [Elasticity](21-Ontology.Principles#architecture-elasticity), [Load Balancing](21-Ontology.Principles#architecture-load-balancing), [Partitioning](21-Ontology.Principles#architecture-partitioning), [Caching](21-Ontology.Principles#architecture-caching), [Throughput](21-Ontology.Principles#architecture-throughput), [Performance Engineering](21-Ontology.Principles#architecture-performance-engineering), [Algorithmic Efficiency](21-Ontology.Principles#architecture-algorithmic-efficiency), [Memory Efficiency](21-Ontology.Principles#architecture-memory-efficiency), [Stateless Processing](21-Ontology.Principles#architecture-stateless-processing), [Replication](21-Ontology.Principles#architecture-replication), [Microservices](21-Ontology.Principles#architecture-microservices)
 
 Tensions
 [Scalability / Simplicity](26-Ontology.Schema#tension-scalability-simplicity), [Scalability / Consistency](26-Ontology.Schema#tension-consistency-scalability)
@@ -30477,7 +30521,7 @@ Distinct from
 [Availability](22-Ontology.Lexicon#lexicon-availability): Scalability is performance under growing load, while availability is the share of time the system serves at all.
 
 Violated by
-single bottleneck preventing growth
+[Bottlenecks](22-Ontology.Lexicon#lexicon-bottlenecks)
 
 Detected by
 saturation under load test
@@ -30486,7 +30530,7 @@ Measured by
 throughput under increasing load
 
 Refactored by
-Add Caching, [Partitioning](21-Ontology.Principles#architecture-partitioning), Async Processing, Scaling
+[Caching](21-Ontology.Principles#architecture-caching), [Partitioning](21-Ontology.Principles#architecture-partitioning), [Introduce Async Event](22-Ontology.Lexicon#lexicon-introduce-async-event), [Horizontal Scaling](21-Ontology.Principles#architecture-horizontal-scaling)
 
 Enforced by
 load tests, SLO gates
@@ -30577,7 +30621,7 @@ Tensions
 [Horizontal Scaling / Distributed Coordination](26-Ontology.Schema#tension-distributed-coordination-horizontal-scaling)
 
 Violated by
-sticky instance state required for correctness
+[Instance Affinity](22-Ontology.Lexicon#lexicon-instance-affinity)
 
 Detected by
 local session/state coupling
@@ -30586,7 +30630,7 @@ Measured by
 scale-out efficiency
 
 Refactored by
-Externalize State, Add Load Balancer
+[Externalize Session State](22-Ontology.Lexicon#lexicon-externalize-session-state), [Load Balancing](21-Ontology.Principles#architecture-load-balancing)
 
 Enforced by
 deployment tests
@@ -30664,7 +30708,7 @@ Tensions
 [Vertical Scaling / Cost/Limit](26-Ontology.Schema#tension-cost-limit-vertical-scaling)
 
 Violated by
-relying only on vertical scale past ceiling
+[Hard Resource Ceiling](22-Ontology.Lexicon#lexicon-hard-resource-ceiling)
 
 Detected by
 resource saturation trends
@@ -30673,7 +30717,7 @@ Measured by
 utilization/headroom
 
 Refactored by
-Optimize Resources, Prepare Horizontal Scale
+[Profiling](21-Ontology.Principles#architecture-profiling), [Horizontal Scaling](21-Ontology.Principles#architecture-horizontal-scaling)
 
 Enforced by
 [capacity planning](22-Ontology.Lexicon#lexicon-capacity-planning)
@@ -30765,7 +30809,7 @@ Distinct from
 [Warm-Up Latency](22-Ontology.Lexicon#lexicon-warm-up-latency): Elasticity adds capacity when demand rises, while warm-up latency is the delay before that capacity can serve.
 
 Violated by
-capacity not adapting to demand
+[Fixed Provisioning](22-Ontology.Lexicon#lexicon-fixed-provisioning)
 
 Detected by
 under/over-provisioning patterns
@@ -30774,7 +30818,7 @@ Measured by
 scale response time, utilization
 
 Refactored by
-Add Scaling Policy, Remove Stateful Constraint
+[Autoscaling Policy](22-Ontology.Lexicon#lexicon-autoscaling-policy), [Externalize Session State](22-Ontology.Lexicon#lexicon-externalize-session-state)
 
 Enforced by
 infrastructure policy
@@ -30859,7 +30903,7 @@ Tensions
 [Load Balancing / Session Affinity](26-Ontology.Schema#tension-load-balancing-session-affinity)
 
 Violated by
-uneven traffic causing hotspots
+[Single Target Routing](22-Ontology.Lexicon#lexicon-single-target-routing)
 
 Detected by
 skewed instance utilization
@@ -30868,7 +30912,7 @@ Measured by
 request distribution, [latency](21-Ontology.Principles#architecture-latency)
 
 Refactored by
-Add Load Balancer, Externalize Session State
+[Externalize Session State](22-Ontology.Lexicon#lexicon-externalize-session-state)
 
 Enforced by
 infrastructure config checks
@@ -30948,7 +30992,7 @@ Tensions
 [Sharding / Cross-Shard Queries](26-Ontology.Schema#tension-cross-shard-queries-sharding)
 
 Violated by
-unbounded single partition growth
+[Single Monolithic Store](22-Ontology.Lexicon#lexicon-single-monolithic-store)
 
 Detected by
 hotspot partitions, storage bottleneck
@@ -30957,7 +31001,7 @@ Measured by
 shard balance, query fan-out
 
 Refactored by
-Introduce Shard Key, Split Data
+[Partitioning](21-Ontology.Principles#architecture-partitioning)
 
 Enforced by
 data architecture review
@@ -31039,7 +31083,7 @@ Distinct from
 [Parallelism](21-Ontology.Principles#architecture-parallelism): Partitioning divides data or work by a key, while parallelism runs the independent parts at the same time.
 
 Violated by
-no partitioning for unbounded workload
+[Single Monolithic Store](22-Ontology.Lexicon#lexicon-single-monolithic-store)
 
 Detected by
 hotspot resource usage
@@ -31048,7 +31092,7 @@ Measured by
 partition balance
 
 Refactored by
-Add Partition Key, Split Workload
+none
 
 Enforced by
 [architecture review](21-Ontology.Principles#architecture-architecture-review)
@@ -31130,7 +31174,7 @@ Tensions
 [Caching / Consistency](26-Ontology.Schema#tension-caching-consistency), [Caching / Always-Fresh Reads](26-Ontology.Schema#tension-always-fresh-reads-caching)
 
 Violated by
-repeated expensive computation/query with stable result
+[Repeated Stable Computation](22-Ontology.Lexicon#lexicon-repeated-stable-computation)
 
 Detected by
 hot repeated reads, high latency calls
@@ -31139,7 +31183,7 @@ Measured by
 hit ratio, stale read rate
 
 Refactored by
-Add Cache, Key by Input Fingerprint, Define Invalidation
+[Context-Keyed Cache](22-Ontology.Lexicon#lexicon-context-keyed-cache), [Cache Invalidation on Write](22-Ontology.Lexicon#lexicon-cache-invalidation-on-write)
 
 Enforced by
 performance tests
@@ -31226,7 +31270,7 @@ Tensions
 [Statelessness / State Access Latency](26-Ontology.Schema#tension-state-access-latency-statelessness)
 
 Violated by
-correctness depends on in-memory instance state
+[Instance-Local State](22-Ontology.Lexicon#lexicon-instance-local-state)
 
 Detected by
 mutable static/session-local state
@@ -31235,7 +31279,7 @@ Measured by
 state externalization coverage
 
 Refactored by
-Move State to Store, Use Token/Session Store
+[Externalize Session State](22-Ontology.Lexicon#lexicon-externalize-session-state), [Session Management](21-Ontology.Principles#architecture-session-management)
 
 Enforced by
 architecture tests
@@ -31323,7 +31367,7 @@ Tensions
 [Concurrency / Complexity](26-Ontology.Schema#tension-complexity-concurrency)
 
 Violated by
-unsafe shared mutation
+[Race Conditions](22-Ontology.Lexicon#lexicon-race-conditions)
 
 Detected by
 data races, flaky concurrent tests
@@ -31332,7 +31376,7 @@ Measured by
 [throughput](21-Ontology.Principles#architecture-throughput), race count
 
 Refactored by
-Add Synchronization, Use Immutable State
+[Apply Concurrency Control](22-Ontology.Lexicon#lexicon-apply-concurrency-control), [Make Immutable](22-Ontology.Lexicon#lexicon-make-immutable)
 
 Enforced by
 race detectors, [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -31416,7 +31460,7 @@ Tensions
 [Parallelism / Coordination Overhead](26-Ontology.Schema#tension-coordination-overhead-parallelism)
 
 Violated by
-serial processing of independent heavy tasks
+[Sequential Bottleneck](22-Ontology.Lexicon#lexicon-sequential-bottleneck)
 
 Detected by
 CPU bottlenecks with independent work
@@ -31425,7 +31469,7 @@ Measured by
 speedup, utilization
 
 Refactored by
-Split Work, Add Parallel Execution
+none
 
 Enforced by
 performance benchmarks
@@ -31509,7 +31553,7 @@ Distinct from
 [Latency](21-Ontology.Principles#architecture-latency): Throughput counts completions per unit of time, while latency measures the time of one request.
 
 Violated by
-processing rate below SLO
+[Bottlenecks](22-Ontology.Lexicon#lexicon-bottlenecks)
 
 Detected by
 load test failures
@@ -31518,7 +31562,7 @@ Measured by
 requests/messages/items per second
 
 Refactored by
-Optimize Bottleneck, Add Parallelism, Add Scaling
+[Bottleneck Analysis](21-Ontology.Principles#architecture-bottleneck-analysis), [Parallelism](21-Ontology.Principles#architecture-parallelism), [Horizontal Scaling](21-Ontology.Principles#architecture-horizontal-scaling)
 
 Enforced by
 performance gates
@@ -31599,7 +31643,7 @@ Tensions
 [Latency / Throughput/Batching](26-Ontology.Schema#tension-latency-throughput-batching)
 
 Violated by
-response time above SLO
+[Long Blocking Work](22-Ontology.Lexicon#lexicon-long-blocking-work)
 
 Detected by
 trace span delays
@@ -31608,7 +31652,7 @@ Measured by
 p50/p95/p99 latency
 
 Refactored by
-Cache, Async Offload, Optimize Query
+[Caching](21-Ontology.Principles#architecture-caching), [Introduce Async Event](22-Ontology.Lexicon#lexicon-introduce-async-event), [Add Index](22-Ontology.Lexicon#lexicon-add-index)
 
 Enforced by
 SLO gates
@@ -31708,7 +31752,7 @@ Distinct from
 [Benchmarking](21-Ontology.Principles#architecture-benchmarking): Performance engineering is the practice that sets budgets and acts on measurements, while benchmarking is the controlled timing it measures with.
 
 Violated by
-optimization without measurement
+[Guess-Based Optimization](22-Ontology.Lexicon#lexicon-guess-based-optimization)
 
 Detected by
 performance changes lacking benchmark
@@ -31717,7 +31761,7 @@ Measured by
 benchmark trend, SLO compliance
 
 Refactored by
-Profile, Optimize Bottleneck, Add Benchmark
+[Profiling](21-Ontology.Principles#architecture-profiling), [Bottleneck Analysis](21-Ontology.Principles#architecture-bottleneck-analysis), [Benchmarking](21-Ontology.Principles#architecture-benchmarking)
 
 Enforced by
 performance CI
@@ -31801,7 +31845,7 @@ Tensions
 [Algorithmic Efficiency / Implementation Simplicity](26-Ontology.Schema#tension-algorithmic-efficiency-implementation-simplicity)
 
 Violated by
-avoidable quadratic/exponential behavior
+[Inefficient Algorithm Choice](22-Ontology.Lexicon#lexicon-inefficient-algorithm-choice)
 
 Detected by
 complexity analysis, benchmark slope
@@ -31810,7 +31854,7 @@ Measured by
 time/space complexity
 
 Refactored by
-Replace Algorithm, Add Index, Change Data Structure
+[Replace Algorithm](22-Ontology.Lexicon#lexicon-replace-algorithm), [Add Index](22-Ontology.Lexicon#lexicon-add-index)
 
 Enforced by
 [review](22-Ontology.Lexicon#lexicon-review), benchmarks
@@ -31896,7 +31940,7 @@ Tensions
 [Time Complexity / Space Complexity](26-Ontology.Schema#tension-space-complexity-time-complexity)
 
 Violated by
-unacceptable asymptotic runtime
+[Inefficient Algorithm Choice](22-Ontology.Lexicon#lexicon-inefficient-algorithm-choice)
 
 Detected by
 nested loops over large inputs, benchmark slope
@@ -31905,7 +31949,7 @@ Measured by
 Big O, runtime scaling
 
 Refactored by
-Improve Algorithm, Add Index/Cache
+[Replace Algorithm](22-Ontology.Lexicon#lexicon-replace-algorithm), [Add Index](22-Ontology.Lexicon#lexicon-add-index), [Caching](21-Ontology.Principles#architecture-caching)
 
 Enforced by
 benchmark thresholds
@@ -31999,7 +32043,7 @@ Distinct from
 [Time Complexity](21-Ontology.Principles#architecture-time-complexity): Space complexity measures memory growth, while time complexity measures running-time growth.
 
 Violated by
-loading unbounded data into memory
+[Unbounded Memory Growth](22-Ontology.Lexicon#lexicon-unbounded-memory-growth)
 
 Detected by
 memory profiling, [full materialization](22-Ontology.Lexicon#lexicon-full-materialization)
@@ -32008,7 +32052,7 @@ Measured by
 Big O space, peak memory
 
 Refactored by
-Stream Data, Use Iterator, Chunk Processing
+[Sequential Access](21-Ontology.Principles#architecture-sequential-access), [Iterator Pattern](21-Ontology.Principles#architecture-iterator-pattern), [Chunked Processing](22-Ontology.Lexicon#lexicon-chunked-processing)
 
 Enforced by
 memory benchmarks
@@ -32090,7 +32134,7 @@ Tensions
 [Big O Notation / Constant-Factor Practicality](26-Ontology.Schema#tension-big-o-notation-constant-factor-practicality)
 
 Violated by
-ignoring growth behavior for large inputs
+[Inefficient Algorithm Choice](22-Ontology.Lexicon#lexicon-inefficient-algorithm-choice)
 
 Detected by
 missing complexity note for critical algorithm
@@ -32099,7 +32143,7 @@ Measured by
 asymptotic classification
 
 Refactored by
-Analyze Complexity, Replace Algorithm
+[Replace Algorithm](22-Ontology.Lexicon#lexicon-replace-algorithm)
 
 Enforced by
 review checklist
@@ -32195,7 +32239,7 @@ Distinct from
 [Performance Engineering](21-Ontology.Principles#architecture-performance-engineering): Optimization is one change at a located bottleneck, while performance engineering is the whole practice of budgets, measurement and change.
 
 Violated by
-optimizing without measured bottleneck
+[Premature Optimization](22-Ontology.Lexicon#lexicon-premature-optimization)
 
 Detected by
 complex code without performance evidence
@@ -32204,7 +32248,7 @@ Measured by
 benchmark delta, SLO improvement
 
 Refactored by
-Optimize Bottleneck, Simplify After Optimization
+[Bottleneck Analysis](21-Ontology.Principles#architecture-bottleneck-analysis), [Cleanup / Simplification](22-Ontology.Lexicon#lexicon-cleanup-simplification)
 
 Enforced by
 benchmark review
@@ -32291,7 +32335,7 @@ Tensions
 [Profiling / Measurement Overhead](26-Ontology.Schema#tension-measurement-overhead-profiling)
 
 Violated by
-performance decisions without profiling
+[Guesswork](22-Ontology.Lexicon#lexicon-guesswork)
 
 Detected by
 missing profile evidence
@@ -32300,7 +32344,7 @@ Measured by
 hotspot attribution
 
 Refactored by
-Profile Path, Target Hotspot
+none
 
 Enforced by
 performance review
@@ -32383,7 +32427,7 @@ Tensions
 [Benchmarking / Environment Drift](26-Ontology.Schema#tension-benchmarking-environment-drift)
 
 Violated by
-performance claim without benchmark
+[Anecdotal Performance Claims](22-Ontology.Lexicon#lexicon-anecdotal-performance-claims)
 
 Detected by
 missing benchmark for perf-sensitive changes
@@ -32392,7 +32436,7 @@ Measured by
 benchmark score/trend
 
 Refactored by
-Add Benchmark, Stabilize Environment
+[Immutable Infrastructure](21-Ontology.Principles#architecture-immutable-infrastructure)
 
 Enforced by
 benchmark CI
@@ -32476,7 +32520,7 @@ Tensions
 [Bottleneck Analysis / Distributed Complexity](26-Ontology.Schema#tension-bottleneck-analysis-distributed-complexity)
 
 Violated by
-optimizing non-bottleneck code
+[Local Micro-Optimization](22-Ontology.Lexicon#lexicon-local-micro-optimization)
 
 Detected by
 performance work without hotspot evidence
@@ -32485,7 +32529,7 @@ Measured by
 bottleneck contribution percentage
 
 Refactored by
-Remove Bottleneck, Parallelize, Cache
+[Parallelism](21-Ontology.Principles#architecture-parallelism), [Caching](21-Ontology.Principles#architecture-caching)
 
 Enforced by
 performance review
@@ -32568,7 +32612,7 @@ Tensions
 [Resource Utilization / Over-Provisioning](26-Ontology.Schema#tension-over-provisioning-resource-utilization)
 
 Violated by
-persistent saturation or idle waste
+[Resource Waste/Saturation](22-Ontology.Lexicon#lexicon-resource-waste-saturation)
 
 Detected by
 monitoring metrics
@@ -32577,7 +32621,7 @@ Measured by
 CPU/memory/IO/network utilization
 
 Refactored by
-Optimize Resource Use, [Scale](24-Ontology.Reasoning#reasoning-dimension-scale), Tune Config
+[Profiling](21-Ontology.Principles#architecture-profiling), [Horizontal Scaling](21-Ontology.Principles#architecture-horizontal-scaling), [Externalize Configuration](22-Ontology.Lexicon#lexicon-externalize-configuration)
 
 Enforced by
 SLO/capacity policy
@@ -32661,7 +32705,7 @@ Tensions
 [Rate Limiting / User Experience](26-Ontology.Schema#tension-rate-limiting-user-experience)
 
 Violated by
-unlimited calls to constrained resource
+[Unbounded Access](22-Ontology.Lexicon#lexicon-unbounded-access)
 
 Detected by
 missing rate limiter on public/expensive endpoints
@@ -32670,7 +32714,7 @@ Measured by
 limit hit rate, overload incidents
 
 Refactored by
-Add Rate Limiter, Define Quotas
+none
 
 Enforced by
 API gateway/policy
@@ -32762,7 +32806,7 @@ Distinct from
 [CPU Cost](22-Ontology.Lexicon#lexicon-cpu-cost): Memory efficiency bounds the memory a process uses, while CPU cost is the processor time that streaming or chunking may add.
 
 Violated by
-loading unbounded data into memory
+[Unbounded Memory Growth](22-Ontology.Lexicon#lexicon-unbounded-memory-growth)
 
 Detected by
 memory profile spikes
@@ -32771,7 +32815,7 @@ Measured by
 peak memory, allocation rate
 
 Refactored by
-Stream, Chunk, Use Iterator
+[Event Stream](21-Ontology.Principles#architecture-event-stream), [Chunked Processing](22-Ontology.Lexicon#lexicon-chunked-processing), [Iterator Pattern](21-Ontology.Principles#architecture-iterator-pattern)
 
 Enforced by
 memory benchmarks
@@ -32852,7 +32896,7 @@ Tensions
 [CDN / Edge Caching / Cache Invalidation](26-Ontology.Schema#tension-cache-invalidation-cdn-edge-caching)
 
 Violated by
-every request hitting the origin regardless of locality
+[Origin-Only Serving](22-Ontology.Lexicon#lexicon-origin-only-serving)
 
 Detected by
 static assets served from origin per request
@@ -32861,7 +32905,7 @@ Measured by
 origin request rate / cache hit ratio
 
 Refactored by
-Serve via CDN / Edge Cache
+none
 
 Enforced by
 performance review
@@ -32949,7 +32993,7 @@ Distinct from
 [Horizontal Scaling](21-Ontology.Principles#architecture-horizontal-scaling): A read replica scales database reads by copying data, while horizontal scaling adds stateless service instances behind a load balancer.
 
 Violated by
-all reads and writes hitting one primary
+[Single-Primary Read Contention](22-Ontology.Lexicon#lexicon-single-primary-read-contention)
 
 Detected by
 read load saturating the write primary
@@ -32958,7 +33002,7 @@ Measured by
 primary read/write contention ratio
 
 Refactored by
-Route Reads to Replicas
+none
 
 Enforced by
 database design review
@@ -33041,7 +33085,7 @@ Tensions
 [Queuing Theory / Model Assumptions](26-Ontology.Schema#tension-model-assumptions-queuing-theory)
 
 Violated by
-worker pool sized by guesswork with no arrival/service-rate model
+[Guess-Based Capacity](22-Ontology.Lexicon#lexicon-guess-based-capacity)
 
 Detected by
 latency collapsing as utilization approaches saturation
@@ -33050,7 +33094,7 @@ Measured by
 predicted vs actual queue depth and wait time
 
 Refactored by
-Size the system from an M/M/1 (or M/M/c) queuing model
+none
 
 Enforced by
 capacity review
@@ -33108,21 +33152,21 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_streaming_architecture["Streaming Architecture"]
-n_single_pass_processing["Single-Pass Processing"]
-n_pipeline_architecture["Pipeline Architecture"]
-n_lazy_evaluation["Lazy Evaluation"]
-n_sequential_access["Sequential Access"]
-n_forward_only_processing["Forward-Only Processing"]
-n_dataflow_architecture["Dataflow Architecture"]
-n_stateless_processing["Stateless Processing"]
-n_windowing["Windowing"]
-n_fan_out_fan_in["Fan-out/Fan-in"]
-n_batch_vs_stream["Batch-vs-Stream"]
-n_streaming_architecture --> n_single_pass_processing
-n_forward_only_processing --> n_single_pass_processing
-n_dataflow_architecture --> n_pipeline_architecture
-n_windowing --> n_streaming_architecture
+    n_streaming_architecture["Streaming Architecture"]
+    n_single_pass_processing["Single-Pass Processing"]
+    n_pipeline_architecture["Pipeline Architecture"]
+    n_lazy_evaluation["Lazy Evaluation"]
+    n_sequential_access["Sequential Access"]
+    n_forward_only_processing["Forward-Only Processing"]
+    n_dataflow_architecture["Dataflow Architecture"]
+    n_stateless_processing["Stateless Processing"]
+    n_windowing["Windowing"]
+    n_fan_out_fan_in["Fan-out/Fan-in"]
+    n_batch_vs_stream["Batch-vs-Stream"]
+    n_streaming_architecture --> n_single_pass_processing
+    n_forward_only_processing --> n_single_pass_processing
+    n_dataflow_architecture --> n_pipeline_architecture
+    n_windowing --> n_streaming_architecture
 ```
 
 ### Streaming Architecture
@@ -33160,7 +33204,7 @@ Tensions
 [Streaming Architecture / Ordering/State](26-Ontology.Schema#tension-ordering-state-streaming-architecture), [Streaming Architecture / Batch-Only Processing](26-Ontology.Schema#tension-batch-only-processing-streaming-architecture)
 
 Violated by
-materializing unbounded streams
+[Full Materialization](22-Ontology.Lexicon#lexicon-full-materialization)
 
 Detected by
 unbounded collection over stream source
@@ -33169,7 +33213,7 @@ Measured by
 lag, [throughput](21-Ontology.Principles#architecture-throughput), memory usage
 
 Refactored by
-Use Stream Processor, Add Backpressure
+[Backpressure](21-Ontology.Principles#architecture-backpressure)
 
 Enforced by
 load/memory tests
@@ -33254,7 +33298,7 @@ Tensions
 [Single-Pass Processing / Global Optimization](26-Ontology.Schema#tension-global-optimization-single-pass-processing), [Single-Pass Processing / Multi-Pass Full Materialization](26-Ontology.Schema#tension-multi-pass-full-materialization-single-pass-processing)
 
 Violated by
-repeated scans over large data where avoidable
+[Repeated Full Scan](22-Ontology.Lexicon#lexicon-repeated-full-scan)
 
 Detected by
 multiple loops/materializations over same large input
@@ -33263,7 +33307,7 @@ Measured by
 pass count, memory use
 
 Refactored by
-Fuse Passes, Use Iterator/Accumulator
+[Fuse Passes](22-Ontology.Lexicon#lexicon-fuse-passes), [Iterator Pattern](21-Ontology.Principles#architecture-iterator-pattern)
 
 Enforced by
 performance review
@@ -33353,7 +33397,7 @@ Tensions
 [Pipeline Architecture / Error Propagation/Debugging](26-Ontology.Schema#tension-error-propagation-debugging-pipeline-architecture)
 
 Violated by
-one large processor handling all stages
+[Monolithic Processing Function](22-Ontology.Lexicon#lexicon-monolithic-processing-function)
 
 Detected by
 long procedural transformation chain
@@ -33362,7 +33406,7 @@ Measured by
 stage cohesion, stage contract coverage
 
 Refactored by
-Split into Stages, Define Stage Contracts
+[Define Contract](22-Ontology.Lexicon#lexicon-define-contract)
 
 Enforced by
 pipeline tests
@@ -33451,7 +33495,7 @@ Tensions
 [Lazy Evaluation / Debuggability/Resource Lifetime](26-Ontology.Schema#tension-debuggability-resource-lifetime-lazy-evaluation), [Lazy Evaluation / Eager Full Materialization](26-Ontology.Schema#tension-eager-full-materialization-lazy-evaluation)
 
 Violated by
-computing/materializing unused results
+[Full Materialization](22-Ontology.Lexicon#lexicon-full-materialization)
 
 Detected by
 eager loading of large unused data
@@ -33460,7 +33504,7 @@ Measured by
 avoided work, memory reduction
 
 Refactored by
-Use Iterator/Generator, Defer Computation
+[Iterator Pattern](21-Ontology.Principles#architecture-iterator-pattern)
 
 Enforced by
 performance tests
@@ -33544,7 +33588,7 @@ Tensions
 [Sequential Access / Lookup Performance](26-Ontology.Schema#tension-lookup-performance-sequential-access), [Sequential Access / Random Access Requirement](26-Ontology.Schema#tension-random-access-requirement-sequential-access)
 
 Violated by
-random access over stream-only source
+[Random Access over a Stream](22-Ontology.Lexicon#lexicon-random-access-over-a-stream)
 
 Detected by
 seek/index assumptions on sequential source
@@ -33553,7 +33597,7 @@ Measured by
 access pattern cost
 
 Refactored by
-Use Buffer/Index or Stream Sequentially
+none
 
 Enforced by
 performance tests
@@ -33634,7 +33678,7 @@ Tensions
 [Forward-Only Processing / Complex Grammar/Global State](26-Ontology.Schema#tension-complex-grammar-global-state-forward-only-processing), [Forward-Only Processing / Backtracking Algorithm](26-Ontology.Schema#tension-backtracking-algorithm-forward-only-processing)
 
 Violated by
-requiring prior/future full data in stream path
+[Look-Back Buffering](22-Ontology.Lexicon#lexicon-look-back-buffering)
 
 Detected by
 buffering full stream to look back
@@ -33643,7 +33687,7 @@ Measured by
 buffer size, pass count
 
 Refactored by
-Add Rolling State, Redesign Parser
+[Windowing](21-Ontology.Principles#architecture-windowing), [Tolerant Reader](22-Ontology.Lexicon#lexicon-tolerant-reader)
 
 Enforced by
 memory tests
@@ -33726,7 +33770,7 @@ Tensions
 [Dataflow Architecture / State Coordination](26-Ontology.Schema#tension-dataflow-architecture-state-coordination)
 
 Violated by
-hidden data dependencies between stages
+[Hidden Dependency](22-Ontology.Lexicon#lexicon-hidden-dependency)
 
 Detected by
 implicit shared state in pipeline
@@ -33735,7 +33779,7 @@ Measured by
 data dependency clarity
 
 Refactored by
-Make Data Edges Explicit, Split Stages
+[Pipeline Architecture](21-Ontology.Principles#architecture-pipeline-architecture)
 
 Enforced by
 pipeline contracts
@@ -33820,7 +33864,7 @@ Tensions
 [Stateless Processing / Stateful Business Rules](26-Ontology.Schema#tension-stateful-business-rules-stateless-processing)
 
 Violated by
-hidden mutable state in processor
+[Stateful Hidden Accumulation](22-Ontology.Lexicon#lexicon-stateful-hidden-accumulation)
 
 Detected by
 mutable state across records/requests
@@ -33829,7 +33873,7 @@ Measured by
 stateful operator count
 
 Refactored by
-Externalize State, Pass State Explicitly
+[Externalize Session State](22-Ontology.Lexicon#lexicon-externalize-session-state), [Pass Context Explicitly](22-Ontology.Lexicon#lexicon-pass-context-explicitly)
 
 Enforced by
 [code review](21-Ontology.Principles#architecture-code-review), [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -33916,7 +33960,7 @@ Tensions
 [Windowing / Late-Data Handling](26-Ontology.Schema#tension-late-data-handling-windowing)
 
 Violated by
-aggregating an unbounded stream into ever-growing state
+[Unbounded Accumulation](22-Ontology.Lexicon#lexicon-unbounded-accumulation)
 
 Detected by
 unbounded accumulator over a stream
@@ -33925,7 +33969,7 @@ Measured by
 aggregation state growth rate
 
 Refactored by
-Aggregate over Windows
+none
 
 Enforced by
 streaming design review
@@ -34009,7 +34053,7 @@ Tensions
 [Fan-out/Fan-in / Coordination Overhead](26-Ontology.Schema#tension-coordination-overhead-fan-out-fan-in), [Fan-out/Fan-in / Serial Item Processing](26-Ontology.Schema#tension-fan-out-fan-in-serial-item-processing)
 
 Violated by
-independent items processed strictly one at a time
+[Sequential Bottleneck](22-Ontology.Lexicon#lexicon-sequential-bottleneck)
 
 Detected by
 serial loop over parallelizable work
@@ -34018,7 +34062,7 @@ Measured by
 parallelism utilization
 
 Refactored by
-Fan Out Work, Fan In Results
+none
 
 Enforced by
 pipeline design review
@@ -34097,7 +34141,7 @@ Tensions
 [Batch-vs-Stream / Operational Duplication](26-Ontology.Schema#tension-batch-vs-stream-operational-duplication)
 
 Violated by
-low-latency needs served by periodic batch jobs
+[One-Size-Fits-All Processing](22-Ontology.Lexicon#lexicon-one-size-fits-all-processing)
 
 Detected by
 batch cadence mismatched to freshness requirements
@@ -34106,7 +34150,7 @@ Measured by
 data-freshness lag vs requirement
 
 Refactored by
-Choose Batch or Stream by Latency Need
+none
 
 Enforced by
 data architecture review
@@ -34162,17 +34206,17 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_plugin_architecture["Plugin Architecture"]
-n_extension_points["Extension Points"]
-n_inversion_of_control["Inversion of Control (IoC)"]
-n_dependency_injection["Dependency Injection"]
-n_service_registry["Service Registry"]
-n_registry_pattern["Registry Pattern"]
-n_service_locator_pattern["Service Locator Pattern"]
-n_feature_toggle["Feature Toggle"]
-n_plugin_architecture --> n_extension_points
-n_extension_points --> n_plugin_architecture
-n_inversion_of_control --> n_dependency_injection
+    n_plugin_architecture["Plugin Architecture"]
+    n_extension_points["Extension Points"]
+    n_inversion_of_control["Inversion of Control (IoC)"]
+    n_dependency_injection["Dependency Injection"]
+    n_service_registry["Service Registry"]
+    n_registry_pattern["Registry Pattern"]
+    n_service_locator_pattern["Service Locator Pattern"]
+    n_feature_toggle["Feature Toggle"]
+    n_plugin_architecture --> n_extension_points
+    n_extension_points --> n_plugin_architecture
+    n_inversion_of_control --> n_dependency_injection
 ```
 
 ### Plugin Architecture
@@ -34210,7 +34254,7 @@ Tensions
 [Plugin Architecture / Static Analysis](26-Ontology.Schema#tension-plugin-architecture-static-analysis), [Plugin Architecture / Security](26-Ontology.Schema#tension-plugin-architecture-security)
 
 Violated by
-core importing plugin implementations
+[Hardcoded Extensions](22-Ontology.Lexicon#lexicon-hardcoded-extensions)
 
 Detected by
 direct plugin imports, central switch for plugins
@@ -34219,7 +34263,7 @@ Measured by
 plugin isolation score
 
 Refactored by
-Introduce SPI, Add Registry, Extract Extension Point
+[Extension Points](21-Ontology.Principles#architecture-extension-points), [Registry Pattern](21-Ontology.Principles#architecture-registry-pattern)
 
 Enforced by
 plugin contract tests, dependency rules
@@ -34314,7 +34358,7 @@ Tensions
 [Extension Points / API Surface Growth](26-Ontology.Schema#tension-api-surface-growth-extension-points)
 
 Violated by
-modifying internals to add behavior
+[Closed Core](22-Ontology.Lexicon#lexicon-closed-core)
 
 Detected by
 repeated core edits for variants
@@ -34323,7 +34367,7 @@ Measured by
 extension coverage
 
 Refactored by
-Add Hook, Add SPI, Extract Interface
+[Extract Interface](22-Ontology.Lexicon#lexicon-extract-interface)
 
 Enforced by
 extension tests, API review
@@ -34413,7 +34457,7 @@ Tensions
 [Inversion of Control (IoC) / Traceability](26-Ontology.Schema#tension-inversion-of-control-ioc-traceability)
 
 Violated by
-application manually controlling framework-owned lifecycle
+[Direct Control Ownership](22-Ontology.Lexicon#lexicon-direct-control-ownership)
 
 Detected by
 scattered object lifecycle construction
@@ -34422,7 +34466,7 @@ Measured by
 composition centralization
 
 Refactored by
-Introduce Container, Extract Composition Root
+[Dependency Injection](21-Ontology.Principles#architecture-dependency-injection), [Composition Root](22-Ontology.Lexicon#lexicon-composition-root)
 
 Enforced by
 lifecycle rules
@@ -34488,6 +34532,7 @@ Shape it refuses
 - Category: [Plugin / Extensibility / IoC](21-Ontology.Principles#architecture-category-plugin-extensibility-ioc)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: class, module, component
+- Aliases: DI
 - Layer: [Extensibility Core](26-Ontology.Schema#layer-extensibility-core)
 
 Details
@@ -34523,13 +34568,13 @@ Distinct from
 [Composition Root](22-Ontology.Lexicon#lexicon-composition-root): Dependency injection is passing dependencies in, while the composition root is the one place where they are wired.
 
 Distinct from
-[Ports and Adapters](22-Ontology.Lexicon#lexicon-ports-and-adapters): Dependency injection is how one object receives its dependencies, while ports and adapters is how a whole core is isolated from its technologies.
+[Ports and Adapters Architecture](21-Ontology.Principles#architecture-ports-and-adapters-architecture): Dependency injection is how one object receives its dependencies, while ports and adapters is how a whole core is isolated from its technologies.
 
 Distinct from
 [Singleton Pattern](21-Ontology.Principles#architecture-singleton-pattern): Dependency injection passes a dependency in, while a singleton is reached through a global access point.
 
 Violated by
-newing dependencies inside business logic
+[Hardcoded Instantiation](22-Ontology.Lexicon#lexicon-hardcoded-instantiation)
 
 Detected by
 direct construction of external dependencies
@@ -34538,7 +34583,7 @@ Measured by
 injected dependency ratio
 
 Refactored by
-Inject Constructor Parameter, Add Factory
+[Factory Pattern](21-Ontology.Principles#architecture-factory-pattern)
 
 Enforced by
 lint rules, dependency review
@@ -34630,7 +34675,7 @@ Distinct from
 [Health Checks](21-Ontology.Principles#architecture-health-checks): A service registry resolves a key to a registered service, while health checks report whether an instance is ready to serve.
 
 Violated by
-manual endpoint/plugin lookup
+[Hardcoded Lookup](22-Ontology.Lexicon#lexicon-hardcoded-lookup)
 
 Detected by
 static lookup tables
@@ -34639,7 +34684,7 @@ Measured by
 registry coverage
 
 Refactored by
-Register Service, Add Discovery Client
+[Service Discovery](21-Ontology.Principles#architecture-service-discovery)
 
 Enforced by
 startup checks, [health checks](21-Ontology.Principles#architecture-health-checks)
@@ -34723,7 +34768,7 @@ Distinct from
 [Factory Pattern](21-Ontology.Principles#architecture-factory-pattern): A registry replaces a conditional over kinds with a keyed table, while a factory owns how one object and its defaults are built.
 
 Violated by
-ungoverned global registry
+[Ungoverned Global Registry](22-Ontology.Lexicon#lexicon-ungoverned-global-registry)
 
 Detected by
 mutable global maps without lifecycle
@@ -34732,7 +34777,7 @@ Measured by
 registry consistency
 
 Refactored by
-Encapsulate Registry, Add Typed Keys
+[Narrow Type](22-Ontology.Lexicon#lexicon-narrow-type)
 
 Enforced by
 registry validation
@@ -34819,7 +34864,7 @@ Tensions
 [Service Locator Pattern / Testability](26-Ontology.Schema#tension-service-locator-pattern-testability), [Service Locator Pattern / Dependency Inversion Principle (DIP)](26-Ontology.Schema#tension-dependency-inversion-principle-dip-service-locator-pattern), [Service Locator Pattern / Explicit Dependencies](26-Ontology.Schema#tension-explicit-dependencies-service-locator-pattern)
 
 Violated by
-hidden dependencies through global locator
+[Hidden Dependency](22-Ontology.Lexicon#lexicon-hidden-dependency)
 
 Detected by
 service locator calls inside domain logic
@@ -34828,7 +34873,7 @@ Measured by
 hidden dependency count
 
 Refactored by
-Replace with Dependency Injection
+[Dependency Injection](21-Ontology.Principles#architecture-dependency-injection)
 
 Enforced by
 banned API rules
@@ -34890,6 +34935,7 @@ Not answered
 - Category: [Plugin / Extensibility / IoC](21-Ontology.Principles#architecture-category-plugin-extensibility-ioc)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: application, release, runtime
+- Aliases: Feature Flag
 - Layer: [Extensibility Core](26-Ontology.Schema#layer-extensibility-core)
 
 Details
@@ -34916,7 +34962,7 @@ Tensions
 [Feature Toggle / Flag Debt](26-Ontology.Schema#tension-feature-toggle-flag-debt)
 
 Violated by
-release paths gated by a hardcoded boolean constant
+[Hardcoded Branch Constant](22-Ontology.Lexicon#lexicon-hardcoded-branch-constant)
 
 Detected by
 compile-time flags requiring redeploy to flip
@@ -34925,7 +34971,7 @@ Measured by
 redeploys per behavior change
 
 Refactored by
-Introduce Runtime Feature Flags
+none
 
 Enforced by
 release review
@@ -34984,29 +35030,29 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_self_healing_architecture["Self-Healing Architecture"]
-n_health_checks["Health Checks"]
-n_failover["Failover"]
-n_redundancy["Redundancy"]
-n_replication["Replication"]
-n_auto_scaling["Auto-Scaling"]
-n_auto_remediation["Auto-Remediation"]
-n_rollback["Rollback"]
-n_blue_green_deployment["Blue-Green Deployment"]
-n_canary_deployment["Canary Deployment"]
-n_chaos_engineering["Chaos Engineering"]
-n_graceful_shutdown["Graceful Shutdown"]
-n_raid_redundancy["RAID Redundancy"]
-n_self_healing_architecture --> n_health_checks
-n_self_healing_architecture --> n_auto_remediation
-n_health_checks --> n_self_healing_architecture
-n_failover --> n_redundancy
-n_redundancy --> n_failover
-n_replication --> n_failover
-n_auto_remediation --> n_self_healing_architecture
-n_blue_green_deployment --> n_rollback
-n_chaos_engineering --> n_self_healing_architecture
-n_raid_redundancy --> n_redundancy
+    n_self_healing_architecture["Self-Healing Architecture"]
+    n_health_checks["Health Checks"]
+    n_failover["Failover"]
+    n_redundancy["Redundancy"]
+    n_replication["Replication"]
+    n_auto_scaling["Auto-Scaling"]
+    n_auto_remediation["Auto-Remediation"]
+    n_rollback["Rollback"]
+    n_blue_green_deployment["Blue-Green Deployment"]
+    n_canary_deployment["Canary Deployment"]
+    n_chaos_engineering["Chaos Engineering"]
+    n_graceful_shutdown["Graceful Shutdown"]
+    n_raid_redundancy["RAID Redundancy"]
+    n_self_healing_architecture --> n_health_checks
+    n_self_healing_architecture --> n_auto_remediation
+    n_health_checks --> n_self_healing_architecture
+    n_failover --> n_redundancy
+    n_redundancy --> n_failover
+    n_replication --> n_failover
+    n_auto_remediation --> n_self_healing_architecture
+    n_blue_green_deployment --> n_rollback
+    n_chaos_engineering --> n_self_healing_architecture
+    n_raid_redundancy --> n_redundancy
 ```
 
 ### Self-Healing Architecture
@@ -35054,7 +35100,7 @@ Distinct from
 [Recovery](22-Ontology.Lexicon#lexicon-recovery): Self-healing is recovery that the system starts itself, while recovery is returning to correct operation by any means.
 
 Violated by
-detectable failure without automated remediation
+[Manual Runbook Dependency](21-Ontology.Principles#architecture-manual-runbook-dependency)
 
 Detected by
 recurring manual recovery steps
@@ -35063,7 +35109,7 @@ Measured by
 MTTR, auto-recovery success
 
 Refactored by
-Add Health Checks, Add Restart/Remediation Policy
+[Health Checks](21-Ontology.Principles#architecture-health-checks), [Recovery Policy](22-Ontology.Lexicon#lexicon-recovery-policy)
 
 Enforced by
 orchestration policy, runbooks
@@ -35152,7 +35198,7 @@ Distinct from
 [Load Balancing](21-Ontology.Principles#architecture-load-balancing): Health checks report whether an instance can serve, while load balancing spreads requests across the instances that can.
 
 Violated by
-traffic routed to unhealthy instance
+[Blind Routing](22-Ontology.Lexicon#lexicon-blind-routing)
 
 Detected by
 missing or shallow health endpoint
@@ -35161,7 +35207,7 @@ Measured by
 health-check accuracy
 
 Refactored by
-Add Liveness/Readiness/Dependency Checks
+none
 
 Enforced by
 deployment policy
@@ -35255,7 +35301,7 @@ Distinct from
 [Replication](21-Ontology.Principles#architecture-replication): Failover switches traffic to another instance, while replication keeps that instance's data current.
 
 Violated by
-no alternate instance/path for critical dependency
+[Single Instance Dependency](22-Ontology.Lexicon#lexicon-single-instance-dependency)
 
 Detected by
 single active dependency with no failover
@@ -35264,7 +35310,7 @@ Measured by
 failover time, [availability](22-Ontology.Lexicon#lexicon-availability)
 
 Refactored by
-Add Replica, Add Failover Routing
+[Read Replica](21-Ontology.Principles#architecture-read-replica)
 
 Enforced by
 disaster recovery tests
@@ -35347,7 +35393,7 @@ Tensions
 [Redundancy / Cost](26-Ontology.Schema#tension-cost-redundancy)
 
 Violated by
-critical singleton dependency
+[Single Point of Failure](22-Ontology.Lexicon#lexicon-single-point-of-failure)
 
 Detected by
 SPOF analysis
@@ -35356,7 +35402,7 @@ Measured by
 redundancy factor
 
 Refactored by
-Add Replica, Add Backup Path
+[Read Replica](21-Ontology.Principles#architecture-read-replica), [Failover](21-Ontology.Principles#architecture-failover)
 
 Enforced by
 [architecture review](21-Ontology.Principles#architecture-architecture-review)
@@ -35440,7 +35486,7 @@ Tensions
 [Replication / Consistency Lag](26-Ontology.Schema#tension-consistency-lag-replication)
 
 Violated by
-unreplicated critical state
+[Single Copy State](22-Ontology.Lexicon#lexicon-single-copy-state)
 
 Detected by
 SPOF data stores
@@ -35449,7 +35495,7 @@ Measured by
 replication lag, replica count
 
 Refactored by
-Add Replica, Define Consistency Model
+[Read Replica](21-Ontology.Principles#architecture-read-replica), [Consistency Contract](22-Ontology.Lexicon#lexicon-consistency-contract)
 
 Enforced by
 infrastructure policy
@@ -35531,7 +35577,7 @@ Tensions
 [Auto-Scaling / Cost/Cold Start](26-Ontology.Schema#tension-auto-scaling-cost-cold-start), [Auto-Scaling / Fixed Capacity](26-Ontology.Schema#tension-auto-scaling-fixed-capacity)
 
 Violated by
-manual-only scaling for variable load
+[Fixed-Capacity Design](22-Ontology.Lexicon#lexicon-fixed-capacity-design)
 
 Detected by
 saturation under load without scale policy
@@ -35540,7 +35586,7 @@ Measured by
 scaling latency, saturation rate
 
 Refactored by
-Add Scaling Policy, Make Service Stateless
+[Autoscaling Policy](22-Ontology.Lexicon#lexicon-autoscaling-policy), [Externalize Session State](22-Ontology.Lexicon#lexicon-externalize-session-state)
 
 Enforced by
 infrastructure-as-code policy
@@ -35633,7 +35679,7 @@ Distinct from
 [Reduced Mean Time to Recovery](22-Ontology.Lexicon#lexicon-reduced-mean-time-to-recovery): Auto-remediation is running the known fix, while reduced mean time to recovery is the shorter outage that results.
 
 Violated by
-repeatable failure with no automated response
+[Manual Runbook Dependency](21-Ontology.Principles#architecture-manual-runbook-dependency)
 
 Detected by
 repeated manual runbook actions
@@ -35642,7 +35688,7 @@ Measured by
 remediation success, false action rate
 
 Refactored by
-Automate Runbook, Add Guardrails
+[Automate the Runbook](22-Ontology.Lexicon#lexicon-automate-the-runbook), [Guardrails](22-Ontology.Lexicon#lexicon-guardrails)
 
 Enforced by
 operations policy
@@ -35726,7 +35772,7 @@ Tensions
 [Rollback / Data Migration Compatibility](26-Ontology.Schema#tension-data-migration-compatibility-rollback)
 
 Violated by
-deployment cannot be reverted
+[Irreversible Deployment](22-Ontology.Lexicon#lexicon-irreversible-deployment)
 
 Detected by
 no rollback path
@@ -35735,7 +35781,7 @@ Measured by
 rollback success time
 
 Refactored by
-Add Rollback Plan, Make Migration Backward-Compatible
+[Rollback Plan](22-Ontology.Lexicon#lexicon-rollback-plan), [Expand-Contract Migration](22-Ontology.Lexicon#lexicon-expand-contract-migration)
 
 Enforced by
 release gates
@@ -35788,6 +35834,7 @@ Shape it refuses
 - Category: [Self-Healing / Recovery / Deployment Safety](21-Ontology.Principles#architecture-category-self-healing-recovery-deployment-safety)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: deployment, release
+- Aliases: Red-Black Deployment
 - Layer: [Correctness Core](26-Ontology.Schema#layer-correctness-core)
 
 Details
@@ -35814,7 +35861,7 @@ Tensions
 [Blue-Green Deployment / Infrastructure Cost](26-Ontology.Schema#tension-blue-green-deployment-infrastructure-cost)
 
 Violated by
-high-risk in-place production deploys
+[In-Place Mutation Only](22-Ontology.Lexicon#lexicon-in-place-mutation-only)
 
 Detected by
 no parallel release environment
@@ -35823,7 +35870,7 @@ Measured by
 cutover failure rate
 
 Refactored by
-Add Blue/Green Environments
+none
 
 Enforced by
 deployment pipeline
@@ -35877,6 +35924,7 @@ Shape it refuses
 - Category: [Self-Healing / Recovery / Deployment Safety](21-Ontology.Principles#architecture-category-self-healing-recovery-deployment-safety)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: deployment, release
+- Aliases: Canary Release
 - Layer: [Correctness Core](26-Ontology.Schema#layer-correctness-core)
 
 Details
@@ -35903,7 +35951,7 @@ Tensions
 [Canary Deployment / Rollout Complexity](26-Ontology.Schema#tension-canary-deployment-rollout-complexity)
 
 Violated by
-full rollout without health/error guard
+[Big-Bang Release](21-Ontology.Principles#architecture-big-bang-release)
 
 Detected by
 no staged traffic policy
@@ -35912,7 +35960,7 @@ Measured by
 canary error budget, rollback trigger rate
 
 Refactored by
-Add Canary Stage, Add Automated Guardrails
+[Guardrails](22-Ontology.Lexicon#lexicon-guardrails)
 
 Enforced by
 deployment pipeline
@@ -35992,7 +36040,7 @@ Tensions
 [Chaos Engineering / Production Risk](26-Ontology.Schema#tension-chaos-engineering-production-risk)
 
 Violated by
-resilience assumed but never exercised
+[Untested Failure Assumptions](22-Ontology.Lexicon#lexicon-untested-failure-assumptions)
 
 Detected by
 no fault-injection testing of recovery paths
@@ -36001,7 +36049,7 @@ Measured by
 unverified failure-mode count
 
 Refactored by
-Introduce Controlled Fault Injection
+none
 
 Enforced by
 resilience review
@@ -36083,7 +36131,7 @@ Tensions
 [Graceful Shutdown / Shutdown Latency](26-Ontology.Schema#tension-graceful-shutdown-shutdown-latency)
 
 Violated by
-processes terminated mid-request with no drain
+[Hard Process Kill](22-Ontology.Lexicon#lexicon-hard-process-kill)
 
 Detected by
 dropped in-flight work on deploy/restart
@@ -36092,7 +36140,7 @@ Measured by
 requests lost per restart
 
 Refactored by
-Implement Graceful Drain on Shutdown
+none
 
 Enforced by
 operations review
@@ -36177,7 +36225,7 @@ Tensions
 [RAID Redundancy / Write Amplification](26-Ontology.Schema#tension-raid-redundancy-write-amplification)
 
 Violated by
-durable data written to a single disk with no physical redundancy
+[Single-Disk Point of Failure](22-Ontology.Lexicon#lexicon-single-disk-point-of-failure)
 
 Detected by
 total data loss when one drive fails
@@ -36186,7 +36234,7 @@ Measured by
 tolerated simultaneous disk failures
 
 Refactored by
-Place data on a mirrored or parity RAID array (RAID 1/5/10)
+none
 
 Enforced by
 storage architecture review
@@ -36247,31 +36295,31 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_schema_validation["Schema Validation"]
-n_type_safety["Type Safety"]
-n_canonical_model["Canonical Model"]
-n_canonical_data_model["Canonical Data Model"]
-n_canonical_schema["Canonical Schema"]
-n_canonicalization["Canonicalization"]
-n_single_source_of_truth["Single Source of Truth"]
-n_normalization["Normalization"]
-n_semantic_consistency["Semantic Consistency"]
-n_ubiquitous_language["Ubiquitous Language"]
-n_intent_revealing_interface["Intent-Revealing Interface"]
-n_principle_of_least_surprise["Principle of Least Surprise"]
-n_database_normalization["Database Normalization"]
-n_canonical_model --> n_semantic_consistency
-n_canonical_model --> n_ubiquitous_language
-n_canonical_model --> n_single_source_of_truth
-n_canonical_data_model --> n_canonical_model
-n_canonical_data_model --> n_normalization
-n_canonical_schema --> n_canonical_data_model
-n_canonical_schema --> n_schema_validation
-n_semantic_consistency --> n_ubiquitous_language
-n_ubiquitous_language --> n_intent_revealing_interface
-n_intent_revealing_interface --> n_principle_of_least_surprise
-n_principle_of_least_surprise --> n_intent_revealing_interface
-n_database_normalization --> n_single_source_of_truth
+    n_schema_validation["Schema Validation"]
+    n_type_safety["Type Safety"]
+    n_canonical_model["Canonical Model"]
+    n_canonical_data_model["Canonical Data Model"]
+    n_canonical_schema["Canonical Schema"]
+    n_canonicalization["Canonicalization"]
+    n_single_source_of_truth["Single Source of Truth"]
+    n_normalization["Normalization"]
+    n_semantic_consistency["Semantic Consistency"]
+    n_ubiquitous_language["Ubiquitous Language"]
+    n_intent_revealing_interface["Intent-Revealing Interface"]
+    n_principle_of_least_surprise["Principle of Least Surprise"]
+    n_database_normalization["Database Normalization"]
+    n_canonical_model --> n_semantic_consistency
+    n_canonical_model --> n_ubiquitous_language
+    n_canonical_model --> n_single_source_of_truth
+    n_canonical_data_model --> n_canonical_model
+    n_canonical_data_model --> n_normalization
+    n_canonical_schema --> n_canonical_data_model
+    n_canonical_schema --> n_schema_validation
+    n_semantic_consistency --> n_ubiquitous_language
+    n_ubiquitous_language --> n_intent_revealing_interface
+    n_intent_revealing_interface --> n_principle_of_least_surprise
+    n_principle_of_least_surprise --> n_intent_revealing_interface
+    n_database_normalization --> n_single_source_of_truth
 ```
 
 ### Schema Validation
@@ -36309,7 +36357,7 @@ Tensions
 [Schema Validation / Flexible Input](26-Ontology.Schema#tension-flexible-input-schema-validation)
 
 Violated by
-accepting unvalidated payloads
+[Trusting External Input](22-Ontology.Lexicon#lexicon-trusting-external-input)
 
 Detected by
 missing validator at boundary
@@ -36318,7 +36366,7 @@ Measured by
 validation coverage
 
 Refactored by
-Add Schema Validator, Add DTO
+[Introduce Boundary DTO](22-Ontology.Lexicon#lexicon-introduce-boundary-dto)
 
 Enforced by
 [runtime validation](24-Ontology.Reasoning#reasoning-technique-runtime-validation), CI schema checks
@@ -36407,7 +36455,7 @@ Distinct from
 [Compile-Time Evaluation](21-Ontology.Principles#architecture-compile-time-evaluation): Type safety rejects wrongly typed operations at compile time, while compile-time evaluation runs computations and checks during the build.
 
 Violated by
-any/unknown maps crossing boundaries
+[Dynamic Untyped Boundaries](22-Ontology.Lexicon#lexicon-dynamic-untyped-boundaries)
 
 Detected by
 weak type usage, unsafe casts
@@ -36416,7 +36464,7 @@ Measured by
 type coverage, unsafe cast count
 
 Refactored by
-Add Types, Replace Map with DTO, Narrow Types
+[Narrow Type](22-Ontology.Lexicon#lexicon-narrow-type), [Introduce Boundary DTO](22-Ontology.Lexicon#lexicon-introduce-boundary-dto)
 
 Enforced by
 compiler flags, type checker
@@ -36507,7 +36555,7 @@ Tensions
 [Canonical Model / Bounded Context Autonomy](26-Ontology.Schema#tension-bounded-context-autonomy-canonical-model)
 
 Violated by
-duplicate conflicting representations
+[Multiple Competing Models](22-Ontology.Lexicon#lexicon-multiple-competing-models)
 
 Detected by
 same concept modeled inconsistently
@@ -36516,7 +36564,7 @@ Measured by
 model duplication count
 
 Refactored by
-Introduce Canonical Model, Add Translator
+[Canonical Data Model](21-Ontology.Principles#architecture-canonical-data-model), [Anti-Corruption Layer](21-Ontology.Principles#architecture-anti-corruption-layer)
 
 Enforced by
 schema governance, domain review
@@ -36604,7 +36652,7 @@ Tensions
 [Canonical Data Model / Bounded Context Purity](26-Ontology.Schema#tension-bounded-context-purity-canonical-data-model), [Canonical Data Model / Local Model Autonomy](26-Ontology.Schema#tension-canonical-data-model-local-model-autonomy)
 
 Violated by
-point-to-point inconsistent mappings
+[Multiple Competing Models](22-Ontology.Lexicon#lexicon-multiple-competing-models)
 
 Detected by
 duplicated transformation logic
@@ -36613,7 +36661,7 @@ Measured by
 transformation duplication
 
 Refactored by
-Centralize Data Mapping, Add Anti-Corruption Layer
+[Anti-Corruption Layer](21-Ontology.Principles#architecture-anti-corruption-layer)
 
 Enforced by
 data contract review
@@ -36697,7 +36745,7 @@ Tensions
 [Canonical Schema / Service-Specific Schemas](26-Ontology.Schema#tension-canonical-schema-service-specific-schemas)
 
 Violated by
-divergent schemas for same concept
+[Schema Drift](21-Ontology.Principles#architecture-schema-drift)
 
 Detected by
 schema diff conflict
@@ -36706,10 +36754,10 @@ Measured by
 schema reuse/conformance rate
 
 Refactored by
-Align Schema, Add Versioned Schema
+[Canonical Data Model](21-Ontology.Principles#architecture-canonical-data-model), [Versioning](21-Ontology.Principles#architecture-versioning)
 
 Enforced by
-schema registry
+[schema registry](22-Ontology.Lexicon#lexicon-schema-registry)
 
 Before
 
@@ -36790,7 +36838,7 @@ Tensions
 [Canonicalization / Lossless Preservation](26-Ontology.Schema#tension-canonicalization-lossless-preservation)
 
 Violated by
-comparing non-normalized forms
+[Ambiguous Encoding](22-Ontology.Lexicon#lexicon-ambiguous-encoding)
 
 Detected by
 duplicate semantically equivalent values
@@ -36799,7 +36847,7 @@ Measured by
 normalization defect count
 
 Refactored by
-Normalize Input, Canonicalize Before Compare
+none
 
 Enforced by
 validation pipeline
@@ -36857,6 +36905,7 @@ Shape it refuses
 - Category: [Schema / Canonical Data / Semantics](21-Ontology.Principles#architecture-category-schema-canonical-data-semantics)
 - Severity: [mandatory](26-Ontology.Schema#vocabulary-severity-mandatory)
 - Scope: configuration, data, rule, schema
+- Aliases: SSOT
 - Layer: [Contracts Core](26-Ontology.Schema#layer-contracts-core)
 
 Details
@@ -36904,7 +36953,7 @@ Distinct from
 [Do Not Repeat Yourself (DRY)](21-Ontology.Principles#architecture-duplicate-code): A single source of truth owns facts, rules and configuration values, while DRY keeps one source for logic and constants in code.
 
 Distinct from
-[Decentralization](21-Ontology.Principles#architecture-decentralization): A single source of truth centralises ownership of a fact, while decentralization spreads decisions and control to the owning teams.
+[Decentralization](21-Ontology.Principles#architecture-decentralization): A single source of truth centralizes ownership of a fact, while decentralization spreads decisions and control to the owning teams.
 
 Distinct from
 [Determinism](21-Ontology.Principles#architecture-determinism): A single source of truth fixes where a fact lives, while determinism fixes that the same inputs give the same result.
@@ -36913,7 +36962,7 @@ Distinct from
 [Governance](21-Ontology.Principles#architecture-governance): A single source of truth owns facts, while governance holds decisions to policy.
 
 Violated by
-duplicate configs/rules/schemas
+[Duplicated Authority](22-Ontology.Lexicon#lexicon-duplicated-authority)
 
 Detected by
 conflicting definitions
@@ -36922,10 +36971,10 @@ Measured by
 duplicate authority count
 
 Refactored by
-Centralize Definition, Reference Shared Source
+[Centralize the Rule](22-Ontology.Lexicon#lexicon-centralize-the-rule)
 
 Enforced by
-config governance, schema registry
+config governance, [schema registry](22-Ontology.Lexicon#lexicon-schema-registry)
 
 Before
 
@@ -37014,7 +37063,7 @@ Tensions
 [Normalization / Query Performance](26-Ontology.Schema#tension-normalization-query-performance), [Normalization / Denormalized Read Models](26-Ontology.Schema#tension-denormalized-read-models-normalization)
 
 Violated by
-uncontrolled duplicated data
+[Duplicated Denormalized Columns](22-Ontology.Lexicon#lexicon-duplicated-denormalized-columns)
 
 Detected by
 update anomalies, duplicated facts
@@ -37023,7 +37072,7 @@ Measured by
 redundancy/anomaly count
 
 Refactored by
-Extract Entity, Normalize Table, Add Reference
+[Entity](21-Ontology.Principles#architecture-entity), [Database Normalization](21-Ontology.Principles#architecture-database-normalization), [Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept)
 
 Enforced by
 schema review, database constraints
@@ -37111,7 +37160,7 @@ Distinct from
 [Polysemy Across Contexts](22-Ontology.Lexicon#lexicon-polysemy-across-contexts): Semantic consistency is one name keeping one meaning, while polysemy across contexts is a term legitimately meaning different things in different bounded contexts.
 
 Violated by
-same name with different meanings
+[Ambiguous Naming](22-Ontology.Lexicon#lexicon-ambiguous-naming)
 
 Detected by
 conflicting glossary/schema definitions
@@ -37120,7 +37169,7 @@ Measured by
 semantic conflict count
 
 Refactored by
-Rename, Split Context, Add Translator
+[Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept), [Split Bounded Context](22-Ontology.Lexicon#lexicon-split-bounded-context), [Anti-Corruption Layer](21-Ontology.Principles#architecture-anti-corruption-layer)
 
 Enforced by
 glossary review, schema review
@@ -37206,7 +37255,7 @@ Tensions
 [Ubiquitous Language / Cross-Context Terminology](26-Ontology.Schema#tension-cross-context-terminology-ubiquitous-language)
 
 Violated by
-inconsistent domain terms
+[Technical/Domain Mismatch](22-Ontology.Lexicon#lexicon-technical-domain-mismatch)
 
 Detected by
 synonym drift, ambiguous names
@@ -37215,7 +37264,7 @@ Measured by
 naming consistency score
 
 Refactored by
-Rename Class/Method/Field, Update Glossary
+[Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept)
 
 Enforced by
 naming rules, domain review
@@ -37272,7 +37321,7 @@ Shape it refuses
 - Category: [Schema / Canonical Data / Semantics](21-Ontology.Principles#architecture-category-schema-canonical-data-semantics)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: API, method, class, module
-- Aliases: Intent-Revealing Interfaces, Intent-Revealing API
+- Aliases: Intent-Revealing API
 - Layer: [Contracts Core](26-Ontology.Schema#layer-contracts-core)
 
 Details
@@ -37305,7 +37354,7 @@ Distinct from
 [Principle of Least Surprise](21-Ontology.Principles#architecture-principle-of-least-surprise): An intent-revealing interface states what an operation does in its name and parameters, while least surprise requires the behavior to match what they lead a caller to expect.
 
 Violated by
-vague method names, boolean traps
+[Ambiguous API](22-Ontology.Lexicon#lexicon-ambiguous-api), [Boolean Trap](21-Ontology.Principles#architecture-boolean-trap)
 
 Detected by
 generic names, unclear parameters
@@ -37314,7 +37363,7 @@ Measured by
 API clarity review findings
 
 Refactored by
-Rename Method, Replace Boolean with Enum, Add Value Object
+[Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept), [Replace Boolean with Enum](22-Ontology.Lexicon#lexicon-replace-boolean-with-enum), [Value Object](21-Ontology.Principles#architecture-value-object)
 
 Enforced by
 naming lint, API review
@@ -37368,6 +37417,7 @@ Shape it refuses
 - Category: [Schema / Canonical Data / Semantics](21-Ontology.Principles#architecture-category-schema-canonical-data-semantics)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: API, UX, module behavior
+- Aliases: Principle of Least Astonishment, POLA
 - Layer: [Contracts Core](26-Ontology.Schema#layer-contracts-core)
 
 Details
@@ -37400,7 +37450,7 @@ Tensions
 [Principle of Least Surprise / Clever Abstractions](26-Ontology.Schema#tension-clever-abstractions-principle-of-least-surprise)
 
 Violated by
-unexpected mutation, nonstandard behavior
+[Hidden Side Effect](21-Ontology.Principles#architecture-hidden-side-effect)
 
 Detected by
 misleading names, [hidden behavior](22-Ontology.Lexicon#lexicon-hidden-behavior)
@@ -37409,7 +37459,7 @@ Measured by
 surprise defects, misuse reports
 
 Refactored by
-Rename, Make Side Effects Explicit, Normalize Behavior
+[Name the Concept](22-Ontology.Lexicon#lexicon-name-the-concept), [Make Effects Explicit](22-Ontology.Lexicon#lexicon-make-effects-explicit), [Standardize the Interface](22-Ontology.Lexicon#lexicon-standardize-the-interface)
 
 Enforced by
 API review, [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -37495,7 +37545,7 @@ Tensions
 [Database Normalization / Read Performance](26-Ontology.Schema#tension-database-normalization-read-performance)
 
 Violated by
-repeating groups and transitively-dependent columns duplicated across rows
+[Duplicated Denormalized Columns](22-Ontology.Lexicon#lexicon-duplicated-denormalized-columns)
 
 Detected by
 the same fact stored in multiple places drifting out of sync
@@ -37504,7 +37554,7 @@ Measured by
 update-anomaly incidents and redundant-column count
 
 Refactored by
-Normalize to 3NF, extracting dependent attributes into their own relations
+none
 
 Enforced by
 schema review
@@ -37567,64 +37617,65 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_security_by_design["Security by Design"]
-n_defense_in_depth["Defense in Depth"]
-n_least_privilege["Least Privilege"]
-n_zero_trust_architecture["Zero Trust Architecture"]
-n_secure_by_default["Secure by Default"]
-n_attack_surface_reduction["Attack Surface Reduction"]
-n_threat_modeling["Threat Modeling"]
-n_authentication["Authentication"]
-n_authorization["Authorization"]
-n_access_control["Access Control"]
-n_role_based_access_control["RBAC"]
-n_attribute_based_access_control["ABAC"]
-n_input_validation["Input Validation"]
-n_output_encoding["Output Encoding"]
-n_encryption_at_rest["Encryption at Rest"]
-n_encryption_in_transit["Encryption in Transit"]
-n_secrets_management["Secrets Management"]
-n_privacy_by_design["Privacy by Design"]
-n_compliance["Compliance"]
-n_governance["Governance"]
-n_policy_enforcement["Policy Enforcement"]
-n_policy_as_code["Policy as Code"]
-n_risk_management["Risk Management"]
-n_continuous_compliance["Continuous Compliance"]
-n_csrf_protection["CSRF Protection"]
-n_parameterized_queries["Parameterized Queries"]
-n_session_management["Session Management"]
-n_security_by_design --> n_threat_modeling
-n_security_by_design --> n_secure_by_default
-n_security_by_design --> n_defense_in_depth
-n_security_by_design --> n_compliance
-n_defense_in_depth --> n_security_by_design
-n_least_privilege --> n_access_control
-n_zero_trust_architecture --> n_least_privilege
-n_attack_surface_reduction --> n_security_by_design
-n_threat_modeling --> n_security_by_design
-n_threat_modeling --> n_risk_management
-n_authentication --> n_access_control
-n_authorization --> n_least_privilege
-n_access_control --> n_least_privilege
-n_role_based_access_control --> n_access_control
-n_privacy_by_design --> n_compliance
-n_compliance --> n_governance
-n_compliance --> n_risk_management
-n_governance --> n_compliance
-n_policy_enforcement --> n_compliance
-n_policy_as_code --> n_continuous_compliance
-n_risk_management --> n_compliance
-n_risk_management --> n_security_by_design
-n_continuous_compliance --> n_policy_as_code
-n_continuous_compliance --> n_compliance
-n_csrf_protection --> n_authentication
-n_csrf_protection --> n_defense_in_depth
-n_parameterized_queries --> n_input_validation
-n_parameterized_queries --> n_secure_by_default
-n_session_management --> n_authentication
-n_session_management --> n_access_control
-n_session_management --> n_least_privilege
+    n_security_by_design["Security by Design"]
+    n_defense_in_depth["Defense in Depth"]
+    n_least_privilege["Least Privilege"]
+    n_zero_trust_architecture["Zero Trust Architecture"]
+    n_secure_by_default["Secure by Default"]
+    n_attack_surface_reduction["Attack Surface Reduction"]
+    n_threat_modeling["Threat Modeling"]
+    n_authentication["Authentication"]
+    n_authorization["Authorization"]
+    n_access_control["Access Control"]
+    n_role_based_access_control["Role-Based Access Control (RBAC)"]
+    n_attribute_based_access_control["Attribute-Based Access Control (ABAC)"]
+    n_input_validation["Input Validation"]
+    n_output_encoding["Output Encoding"]
+    n_encryption_at_rest["Encryption at Rest"]
+    n_encryption_in_transit["Encryption in Transit"]
+    n_secrets_management["Secrets Management"]
+    n_privacy_by_design["Privacy by Design"]
+    n_compliance["Compliance"]
+    n_governance["Governance"]
+    n_policy_enforcement["Policy Enforcement"]
+    n_policy_as_code["Policy as Code"]
+    n_risk_management["Risk Management"]
+    n_continuous_compliance["Continuous Compliance"]
+    n_csrf_protection["CSRF Protection"]
+    n_parameterized_queries["Parameterized Queries"]
+    n_session_management["Session Management"]
+    n_security_by_design --> n_threat_modeling
+    n_security_by_design --> n_secure_by_default
+    n_security_by_design --> n_defense_in_depth
+    n_security_by_design --> n_compliance
+    n_defense_in_depth --> n_security_by_design
+    n_least_privilege --> n_access_control
+    n_least_privilege --> n_zero_trust_architecture
+    n_zero_trust_architecture --> n_least_privilege
+    n_attack_surface_reduction --> n_security_by_design
+    n_threat_modeling --> n_security_by_design
+    n_threat_modeling --> n_risk_management
+    n_authentication --> n_access_control
+    n_authorization --> n_least_privilege
+    n_access_control --> n_least_privilege
+    n_role_based_access_control --> n_access_control
+    n_privacy_by_design --> n_compliance
+    n_compliance --> n_governance
+    n_compliance --> n_risk_management
+    n_governance --> n_compliance
+    n_policy_enforcement --> n_compliance
+    n_policy_as_code --> n_continuous_compliance
+    n_risk_management --> n_compliance
+    n_risk_management --> n_security_by_design
+    n_continuous_compliance --> n_policy_as_code
+    n_continuous_compliance --> n_compliance
+    n_csrf_protection --> n_authentication
+    n_csrf_protection --> n_defense_in_depth
+    n_parameterized_queries --> n_input_validation
+    n_parameterized_queries --> n_secure_by_default
+    n_session_management --> n_authentication
+    n_session_management --> n_access_control
+    n_session_management --> n_least_privilege
 ```
 
 ### Security by Design
@@ -37677,7 +37728,7 @@ Distinct from
 [Secure by Default](21-Ontology.Principles#architecture-secure-by-default): Security by design shapes the whole design, while secure by default fixes the state its settings ship in.
 
 Violated by
-security controls added only at perimeter
+[Security as Afterthought](22-Ontology.Lexicon#lexicon-security-as-afterthought)
 
 Detected by
 missing authz/input validation/threat model
@@ -37686,7 +37737,7 @@ Measured by
 security control coverage
 
 Refactored by
-Add Security Boundary, Validate Input, Enforce Access
+[Trust Boundaries](22-Ontology.Lexicon#lexicon-trust-boundaries), [Input Validation](21-Ontology.Principles#architecture-input-validation), [Access Control](21-Ontology.Principles#architecture-access-control)
 
 Enforced by
 security gates, [policy-as-code](21-Ontology.Principles#architecture-policy-as-code)
@@ -37773,7 +37824,7 @@ Tensions
 [Defense in Depth / Complexity](26-Ontology.Schema#tension-complexity-defense-in-depth)
 
 Violated by
-relying on only one security layer
+[Single Control Reliance](22-Ontology.Lexicon#lexicon-single-control-reliance)
 
 Detected by
 missing secondary control
@@ -37782,7 +37833,7 @@ Measured by
 control depth
 
 Refactored by
-Add Layered Controls
+[Controls](22-Ontology.Lexicon#lexicon-controls)
 
 Enforced by
 threat model review
@@ -37842,6 +37893,7 @@ Shape it refuses
 - Category: [Security / Privacy / Compliance / Governance](21-Ontology.Principles#architecture-category-security-privacy-compliance-governance)
 - Severity: [mandatory](26-Ontology.Schema#vocabulary-severity-mandatory)
 - Scope: user, service, process, data
+- Aliases: Principle of Least Privilege, PoLP
 - Layer: [Security Core](26-Ontology.Schema#layer-security-core)
 
 Details
@@ -37853,7 +37905,7 @@ Requires
 [Access Control](21-Ontology.Principles#architecture-access-control), [Minimal Permissions](22-Ontology.Lexicon#lexicon-minimal-permissions)
 
 Reinforces
-[Zero Trust](22-Ontology.Lexicon#lexicon-zero-trust), [Damage Limitation](22-Ontology.Lexicon#lexicon-damage-limitation)
+[Zero Trust Architecture](21-Ontology.Principles#architecture-zero-trust-architecture), [Damage Limitation](22-Ontology.Lexicon#lexicon-damage-limitation)
 
 Enables
 [Reduced Blast Radius](22-Ontology.Lexicon#lexicon-reduced-blast-radius)
@@ -37874,7 +37926,7 @@ Tensions
 [Least Privilege / Operational Convenience](26-Ontology.Schema#tension-least-privilege-operational-convenience)
 
 Violated by
-excessive permissions
+[Broad Admin Access](22-Ontology.Lexicon#lexicon-broad-admin-access)
 
 Detected by
 overbroad roles/scopes
@@ -37883,7 +37935,7 @@ Measured by
 privilege excess count
 
 Refactored by
-Narrow Role, Split Permission
+[Least-Privilege Credential](22-Ontology.Lexicon#lexicon-least-privilege-credential)
 
 Enforced by
 IAM policy checks
@@ -37937,7 +37989,7 @@ Authoritative side
 The policy and the threat model, which code, configuration and requests conform to
 
 Depends on
-[Access Control](21-Ontology.Principles#architecture-access-control), [Minimal Permissions](22-Ontology.Lexicon#lexicon-minimal-permissions), [Zero Trust](22-Ontology.Lexicon#lexicon-zero-trust), [Damage Limitation](22-Ontology.Lexicon#lexicon-damage-limitation), [Reduced Blast Radius](22-Ontology.Lexicon#lexicon-reduced-blast-radius)
+[Access Control](21-Ontology.Principles#architecture-access-control), [Minimal Permissions](22-Ontology.Lexicon#lexicon-minimal-permissions), [Zero Trust Architecture](21-Ontology.Principles#architecture-zero-trust-architecture), [Damage Limitation](22-Ontology.Lexicon#lexicon-damage-limitation), [Reduced Blast Radius](22-Ontology.Lexicon#lexicon-reduced-blast-radius)
 
 Shape it refuses
 [Broad Admin Access](22-Ontology.Lexicon#lexicon-broad-admin-access)
@@ -37948,6 +38000,7 @@ Shape it refuses
 - Category: [Security / Privacy / Compliance / Governance](21-Ontology.Principles#architecture-category-security-privacy-compliance-governance)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: system, network, identity
+- Aliases: Zero Trust
 - Layer: [Security Core](26-Ontology.Schema#layer-security-core)
 
 Details
@@ -37970,11 +38023,17 @@ In tension with
 Conflicts with
 [Trusted Internal Network Assumption](22-Ontology.Lexicon#lexicon-trusted-internal-network-assumption)
 
+Referenced by
+[Least Privilege](21-Ontology.Principles#architecture-least-privilege)
+
+Term
+[Zero Trust](22-Ontology.Lexicon#lexicon-zero-trust)
+
 Tensions
 [Zero Trust Architecture / Latency/Complexity](26-Ontology.Schema#tension-latency-complexity-zero-trust-architecture)
 
 Violated by
-implicit trust based on network location
+[Trusted Internal Network Assumption](22-Ontology.Lexicon#lexicon-trusted-internal-network-assumption)
 
 Detected by
 internal endpoints without authz/authn
@@ -37983,7 +38042,7 @@ Measured by
 trustless control coverage
 
 Refactored by
-Add AuthN/AuthZ, Segment Network
+[Authentication](21-Ontology.Principles#architecture-authentication), [Authorization](21-Ontology.Principles#architecture-authorization), [Network Segmentation](22-Ontology.Lexicon#lexicon-network-segmentation)
 
 Enforced by
 [policy-as-code](21-Ontology.Principles#architecture-policy-as-code), gateway rules
@@ -38074,7 +38133,7 @@ Distinct from
 [Safe Defaults](22-Ontology.Lexicon#lexicon-safe-defaults): Secure by default restricts access in the shipped settings, while safe defaults avoid harm in the shipped behavior.
 
 Violated by
-default open access, default weak settings
+[Insecure Defaults](22-Ontology.Lexicon#lexicon-insecure-defaults)
 
 Detected by
 insecure default config
@@ -38083,7 +38142,7 @@ Measured by
 insecure default count
 
 Refactored by
-Change Default to Secure, Require Explicit Opt-In
+[Default Deny](22-Ontology.Lexicon#lexicon-default-deny)
 
 Enforced by
 config policy
@@ -38166,7 +38225,7 @@ Tensions
 [Attack Surface Reduction / Feature Exposure](26-Ontology.Schema#tension-attack-surface-reduction-feature-exposure)
 
 Violated by
-unused open ports/endpoints/permissions
+[Unnecessary Public Surface](22-Ontology.Lexicon#lexicon-unnecessary-public-surface)
 
 Detected by
 exposed unused routes/services
@@ -38175,7 +38234,7 @@ Measured by
 exposed surface count
 
 Refactored by
-Remove Endpoint, Restrict Access, Disable Feature
+[Restrict Exports](22-Ontology.Lexicon#lexicon-restrict-exports), [Access Control](21-Ontology.Principles#architecture-access-control), [Feature Toggle](21-Ontology.Principles#architecture-feature-toggle)
 
 Enforced by
 attack surface scanning
@@ -38265,7 +38324,7 @@ Distinct from
 [Control Selection](22-Ontology.Lexicon#lexicon-control-selection): Threat modeling lists the assets, boundaries and threats, while control selection chooses the controls that answer them.
 
 Violated by
-security-sensitive change without threat review
+[Assumption-Driven Security](22-Ontology.Lexicon#lexicon-assumption-driven-security)
 
 Detected by
 missing threat model for sensitive flow
@@ -38274,7 +38333,7 @@ Measured by
 threat model coverage
 
 Refactored by
-Add Threat Model, Add Mitigation
+[Mitigation Plan](22-Ontology.Lexicon#lexicon-mitigation-plan)
 
 Enforced by
 security review gates
@@ -38374,7 +38433,7 @@ Distinct from
 [Session Management](21-Ontology.Principles#architecture-session-management): Authentication verifies a credential once, while session management keeps the result across requests.
 
 Violated by
-sensitive action without identity verification
+[Anonymous Sensitive Access](22-Ontology.Lexicon#lexicon-anonymous-sensitive-access)
 
 Detected by
 unauthenticated protected endpoints
@@ -38383,7 +38442,7 @@ Measured by
 auth coverage
 
 Refactored by
-Add AuthN Middleware/Provider
+none
 
 Enforced by
 route policies, [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -38471,7 +38530,7 @@ Distinct from
 [Remote Stub](22-Ontology.Lexicon#lexicon-remote-stub): Authorization decides whether a principal may act, while a remote stub forwards calls to an object in another process.
 
 Violated by
-missing permission check
+[Unrestricted Access](22-Ontology.Lexicon#lexicon-unrestricted-access)
 
 Detected by
 protected operation without authz guard
@@ -38480,7 +38539,7 @@ Measured by
 authorization coverage
 
 Refactored by
-Add Policy Check, Centralize Authorization
+[Policy Enforcement](21-Ontology.Principles#architecture-policy-enforcement), [Centralize Policy](22-Ontology.Lexicon#lexicon-centralize-policy)
 
 Enforced by
 security tests, [policy-as-code](21-Ontology.Principles#architecture-policy-as-code)
@@ -38558,7 +38617,7 @@ Conflicts with
 [Unrestricted Access](22-Ontology.Lexicon#lexicon-unrestricted-access)
 
 Referenced by
-[Centralized Configuration](21-Ontology.Principles#architecture-centralized-configuration), [Least Privilege](21-Ontology.Principles#architecture-least-privilege), [Authentication](21-Ontology.Principles#architecture-authentication), [RBAC](21-Ontology.Principles#architecture-role-based-access-control), [Session Management](21-Ontology.Principles#architecture-session-management)
+[Centralized Configuration](21-Ontology.Principles#architecture-centralized-configuration), [Least Privilege](21-Ontology.Principles#architecture-least-privilege), [Authentication](21-Ontology.Principles#architecture-authentication), [Role-Based Access Control (RBAC)](21-Ontology.Principles#architecture-role-based-access-control), [Session Management](21-Ontology.Principles#architecture-session-management)
 
 Tensions
 [Access Control / Usability](26-Ontology.Schema#tension-access-control-usability)
@@ -38570,7 +38629,7 @@ Distinct from
 [Config Store](22-Ontology.Lexicon#lexicon-config-store): Access control decides who may reach a resource, while a config store is one such resource, holding configuration for many services.
 
 Violated by
-broad or missing access controls
+[Unrestricted Access](22-Ontology.Lexicon#lexicon-unrestricted-access)
 
 Detected by
 resource endpoint lacking policy
@@ -38579,7 +38638,7 @@ Measured by
 access control coverage
 
 Refactored by
-Add ACL/RBAC/ABAC Policy
+none
 
 Enforced by
 policy tests
@@ -38634,13 +38693,13 @@ Depends on
 Shape it refuses
 [Unrestricted Access](22-Ontology.Lexicon#lexicon-unrestricted-access)
 
-### RBAC
+### Role-Based Access Control (RBAC)
 
 - Kind: [model](26-Ontology.Schema#kind-model)
 - Category: [Security / Privacy / Compliance / Governance](21-Ontology.Principles#architecture-category-security-privacy-compliance-governance)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: user, role, resource
-- Aliases: Role-Based Access Control
+- Aliases: RBAC
 - Layer: [Security Core](26-Ontology.Schema#layer-security-core)
 
 Details
@@ -38664,10 +38723,10 @@ Conflicts with
 [Ad-Hoc Permission Checks](22-Ontology.Lexicon#lexicon-ad-hoc-permission-checks)
 
 Tensions
-[RBAC / Role Explosion](26-Ontology.Schema#tension-rbac-role-explosion)
+[Role-Based Access Control (RBAC) / Role Explosion](26-Ontology.Schema#tension-role-based-access-control-rbac-role-explosion)
 
 Violated by
-hardcoded user-specific access logic
+[Hardcoded Rules](22-Ontology.Lexicon#lexicon-hardcoded-rules)
 
 Detected by
 scattered role checks
@@ -38676,10 +38735,10 @@ Measured by
 role-policy consistency
 
 Refactored by
-Centralize Role Policy
+[Centralize Policy](22-Ontology.Lexicon#lexicon-centralize-policy)
 
 Enforced by
-authorization tests
+[authorization tests](22-Ontology.Lexicon#lexicon-authorization-tests)
 
 Before
 
@@ -38727,13 +38786,13 @@ Depends on
 Shape it refuses
 [Ad-Hoc Permission Checks](22-Ontology.Lexicon#lexicon-ad-hoc-permission-checks)
 
-### ABAC
+### Attribute-Based Access Control (ABAC)
 
 - Kind: [model](26-Ontology.Schema#kind-model)
 - Category: [Security / Privacy / Compliance / Governance](21-Ontology.Principles#architecture-category-security-privacy-compliance-governance)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: user, resource, context
-- Aliases: Attribute-Based Access Control
+- Aliases: ABAC
 - Layer: [Security Core](26-Ontology.Schema#layer-security-core)
 
 Details
@@ -38757,10 +38816,10 @@ Conflicts with
 [Hardcoded Rules](22-Ontology.Lexicon#lexicon-hardcoded-rules)
 
 Tensions
-[ABAC / Policy Complexity](26-Ontology.Schema#tension-abac-policy-complexity)
+[Attribute-Based Access Control (ABAC) / Policy Complexity](26-Ontology.Schema#tension-attribute-based-access-control-abac-policy-complexity)
 
 Violated by
-complex access logic embedded in code
+[Hardcoded Rules](22-Ontology.Lexicon#lexicon-hardcoded-rules)
 
 Detected by
 duplicated attribute checks in handlers
@@ -38769,7 +38828,7 @@ Measured by
 policy centralization
 
 Refactored by
-Extract Policy, Add Policy Engine
+[Policy as Code](21-Ontology.Principles#architecture-policy-as-code), [Policy Engine](22-Ontology.Lexicon#lexicon-policy-engine)
 
 Enforced by
 [policy-as-code](21-Ontology.Principles#architecture-policy-as-code)
@@ -38859,7 +38918,7 @@ Tensions
 [Input Validation / Input Flexibility](26-Ontology.Schema#tension-input-flexibility-input-validation)
 
 Violated by
-raw external data entering core logic
+[Trusting External Input](22-Ontology.Lexicon#lexicon-trusting-external-input)
 
 Detected by
 missing boundary validators
@@ -38868,7 +38927,7 @@ Measured by
 validation coverage
 
 Refactored by
-Add Validator, Add Schema
+[Schema Validation](21-Ontology.Principles#architecture-schema-validation)
 
 Enforced by
 validation middleware, [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -38951,7 +39010,7 @@ Tensions
 [Output Encoding / Formatting Flexibility](26-Ontology.Schema#tension-formatting-flexibility-output-encoding)
 
 Violated by
-unescaped user-controlled output
+[Raw Output Rendering](22-Ontology.Lexicon#lexicon-raw-output-rendering)
 
 Detected by
 raw HTML/SQL/shell output paths
@@ -38960,7 +39019,7 @@ Measured by
 unsafe sink count
 
 Refactored by
-Encode Output, Use Safe Templates
+[Context-Aware Encoding](22-Ontology.Lexicon#lexicon-context-aware-encoding)
 
 Enforced by
 security linting
@@ -39039,7 +39098,7 @@ Tensions
 [Encryption at Rest / Key Operations](26-Ontology.Schema#tension-encryption-at-rest-key-operations)
 
 Violated by
-sensitive data stored unencrypted
+[Plaintext Sensitive Storage](22-Ontology.Lexicon#lexicon-plaintext-sensitive-storage)
 
 Detected by
 storage config scan
@@ -39048,7 +39107,7 @@ Measured by
 encrypted storage coverage
 
 Refactored by
-Enable Encryption, Add KMS
+[Key Management](22-Ontology.Lexicon#lexicon-key-management)
 
 Enforced by
 infrastructure policy
@@ -39136,7 +39195,7 @@ Distinct from
 [TLS/mTLS](22-Ontology.Lexicon#lexicon-tls-mtls): Encryption in transit is the practice of encrypting traffic and verifying peers, while TLS and mutual TLS are the protocols that do it.
 
 Violated by
-sensitive traffic over plaintext
+[Plaintext Transport](22-Ontology.Lexicon#lexicon-plaintext-transport)
 
 Detected by
 HTTP/plain socket usage
@@ -39145,7 +39204,7 @@ Measured by
 encrypted transport coverage
 
 Refactored by
-Enable TLS/mTLS
+[TLS/mTLS](22-Ontology.Lexicon#lexicon-tls-mtls)
 
 Enforced by
 gateway/network policy
@@ -39231,7 +39290,7 @@ Tensions
 [Secrets Management / Operational Complexity](26-Ontology.Schema#tension-operational-complexity-secrets-management)
 
 Violated by
-secrets in code/config files/logs
+[Secret Sprawl](21-Ontology.Principles#architecture-secret-sprawl), [Hardcoded Secrets](22-Ontology.Lexicon#lexicon-hardcoded-secrets)
 
 Detected by
 secret scanning
@@ -39240,7 +39299,7 @@ Measured by
 secret exposure count
 
 Refactored by
-Move to Secret Manager, Rotate Secret
+[Secret Rotation](22-Ontology.Lexicon#lexicon-secret-rotation)
 
 Enforced by
 secret scans, CI gates
@@ -39324,7 +39383,7 @@ Distinct from
 [Data Minimization](22-Ontology.Lexicon#lexicon-data-minimization): Privacy by design covers collection, retention, visibility and defaults from the first version, while data minimization is its collection and retention part.
 
 Violated by
-collecting or retaining unnecessary personal data
+[Personal Data Oversharing](21-Ontology.Principles#architecture-personal-data-oversharing)
 
 Detected by
 personal-data flow without policy
@@ -39333,7 +39392,7 @@ Measured by
 personal-data surface, retention compliance
 
 Refactored by
-Minimize Data, Add Retention/Delete Controls
+[Purpose Binding](22-Ontology.Lexicon#lexicon-purpose-binding), [Retention Policy](22-Ontology.Lexicon#lexicon-retention-policy)
 
 Enforced by
 privacy review, [policy-as-code](21-Ontology.Principles#architecture-policy-as-code)
@@ -39420,7 +39479,7 @@ Tensions
 [Compliance / Delivery Speed](26-Ontology.Schema#tension-compliance-delivery-speed)
 
 Violated by
-missing controls/evidence for required regulation
+[Point-in-Time Audit Only](22-Ontology.Lexicon#lexicon-point-in-time-audit-only)
 
 Detected by
 compliance gap assessment
@@ -39429,7 +39488,7 @@ Measured by
 control pass rate
 
 Refactored by
-Add Control, Add Evidence Capture
+[Controls](22-Ontology.Lexicon#lexicon-controls), [Evidence Citation](22-Ontology.Lexicon#lexicon-evidence-citation)
 
 Enforced by
 compliance gates
@@ -39519,7 +39578,7 @@ Distinct from
 [Standardization](21-Ontology.Principles#architecture-standardization): Governance reviews and gates decisions against policy, while standardization is one policy it can enforce, one choice per concern.
 
 Violated by
-unmanaged architecture divergence
+[Uncontrolled Change](22-Ontology.Lexicon#lexicon-uncontrolled-change)
 
 Detected by
 standard violations, undocumented decisions
@@ -39528,7 +39587,7 @@ Measured by
 policy compliance
 
 Refactored by
-Add Standards, Add Review Process
+[Standardize the Interface](22-Ontology.Lexicon#lexicon-standardize-the-interface), [Design Review](21-Ontology.Principles#architecture-design-review)
 
 Enforced by
 architecture board, [policy-as-code](21-Ontology.Principles#architecture-policy-as-code)
@@ -39611,7 +39670,7 @@ Tensions
 [Policy Enforcement / False Positives](26-Ontology.Schema#tension-false-positives-policy-enforcement)
 
 Violated by
-unenforced policy
+[Manual-Only Governance](21-Ontology.Principles#architecture-manual-only-governance)
 
 Detected by
 policy drift
@@ -39620,7 +39679,7 @@ Measured by
 policy violation count
 
 Refactored by
-Codify Policy, Add Gate
+[Policy as Code](21-Ontology.Principles#architecture-policy-as-code), [Fitness Functions](21-Ontology.Principles#architecture-fitness-functions)
 
 Enforced by
 CI/CD, runtime policy engine
@@ -39703,7 +39762,7 @@ Tensions
 [Policy as Code / Policy Maintenance](26-Ontology.Schema#tension-policy-as-code-policy-maintenance)
 
 Violated by
-manual policy checks not represented in code
+[Manual-Only Review](22-Ontology.Lexicon#lexicon-manual-only-review)
 
 Detected by
 missing policy rule for known control
@@ -39712,7 +39771,7 @@ Measured by
 automated policy coverage
 
 Refactored by
-Encode Policy, Add CI Gate
+[Fitness Functions](21-Ontology.Principles#architecture-fitness-functions)
 
 Enforced by
 [policy engine](22-Ontology.Lexicon#lexicon-policy-engine)
@@ -39806,7 +39865,7 @@ Distinct from
 [Threat Modeling](21-Ontology.Principles#architecture-threat-modeling): Risk management covers every kind of risk, while threat modeling covers the security threats to one flow.
 
 Violated by
-critical risk without owner/mitigation
+[Unowned Risk](21-Ontology.Principles#architecture-unowned-risk)
 
 Detected by
 risk register gaps
@@ -39815,7 +39874,7 @@ Measured by
 residual risk score
 
 Refactored by
-Add Mitigation, Reduce Exposure
+[Mitigation Plan](22-Ontology.Lexicon#lexicon-mitigation-plan), [Restrict Exports](22-Ontology.Lexicon#lexicon-restrict-exports)
 
 Enforced by
 review gates
@@ -39908,7 +39967,7 @@ Distinct from
 [Ongoing Assurance](22-Ontology.Lexicon#lexicon-ongoing-assurance): Continuous compliance is checking on every change, while ongoing assurance is being able to show at any time that controls still work.
 
 Violated by
-compliance verified only manually/reactively
+[Point-in-Time Audit Only](22-Ontology.Lexicon#lexicon-point-in-time-audit-only)
 
 Detected by
 missing automated compliance checks
@@ -39917,7 +39976,7 @@ Measured by
 continuous control pass rate
 
 Refactored by
-Add Automated Evidence, Add Policy Gates
+[Automated Enforcement](22-Ontology.Lexicon#lexicon-automated-enforcement), [Policy as Code](21-Ontology.Principles#architecture-policy-as-code)
 
 Enforced by
 CI/CD controls
@@ -40000,7 +40059,7 @@ Tensions
 [CSRF Protection / Client Complexity](26-Ontology.Schema#tension-client-complexity-csrf-protection)
 
 Violated by
-state-changing requests trusted on cookie presence alone
+[Ambient-Credential Trust](22-Ontology.Lexicon#lexicon-ambient-credential-trust)
 
 Detected by
 no anti-forgery token on mutating endpoints
@@ -40009,7 +40068,7 @@ Measured by
 unprotected state-changing endpoint count
 
 Refactored by
-Add CSRF Tokens / SameSite Enforcement
+none
 
 Enforced by
 security review
@@ -40090,7 +40149,7 @@ Distinct from
 [Input Validation](21-Ontology.Principles#architecture-input-validation): Parameterized queries keep values out of query syntax whatever they contain, while input validation checks what values contain before use.
 
 Violated by
-SQL assembled by concatenating user input
+[String-Concatenated SQL](22-Ontology.Lexicon#lexicon-string-concatenated-sql)
 
 Detected by
 string interpolation into query text
@@ -40099,7 +40158,7 @@ Measured by
 concatenated-query count
 
 Refactored by
-Use Parameterized Queries
+none
 
 Enforced by
 security review
@@ -40178,7 +40237,7 @@ Tensions
 [Session Management / User Convenience](26-Ontology.Schema#tension-session-management-user-convenience)
 
 Violated by
-client-supplied identity trusted without server-side session
+[Immortal Client-Trusted Session](22-Ontology.Lexicon#lexicon-immortal-client-trusted-session)
 
 Detected by
 no expiry/rotation/revocation on sessions
@@ -40187,7 +40246,7 @@ Measured by
 unbounded-session count
 
 Refactored by
-Introduce Server-Side Session Management
+none
 
 Enforced by
 security review
@@ -40251,18 +40310,17 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_ports_and_adapters_architecture["Ports and Adapters Architecture"]
-n_hexagonal_architecture["Hexagonal Architecture"]
-n_clean_architecture["Clean Architecture"]
-n_layered_architecture["Layered Architecture"]
-n_component_based_architecture["Component-Based Architecture"]
-n_package_by_feature["Package by Feature"]
-n_microservices["Microservices"]
-n_monolith_architecture["Monolith Architecture"]
-n_pipes_and_filters["Pipes and Filters"]
-n_service_oriented_architecture["Service-Oriented Architecture"]
-n_space_based_architecture["Space-Based Architecture"]
-n_hexagonal_architecture --> n_clean_architecture
+    n_ports_and_adapters_architecture["Ports and Adapters Architecture"]
+    n_clean_architecture["Clean Architecture"]
+    n_layered_architecture["Layered Architecture"]
+    n_component_based_architecture["Component-Based Architecture"]
+    n_package_by_feature["Package by Feature"]
+    n_microservices["Microservices"]
+    n_monolith_architecture["Monolith Architecture"]
+    n_pipes_and_filters["Pipes and Filters"]
+    n_service_oriented_architecture["Service-Oriented Architecture"]
+    n_space_based_architecture["Space-Based Architecture"]
+    n_ports_and_adapters_architecture --> n_clean_architecture
 ```
 
 ### Ports and Adapters Architecture
@@ -40271,45 +40329,52 @@ n_hexagonal_architecture --> n_clean_architecture
 - Category: [Codebase / System Architecture Styles](21-Ontology.Principles#architecture-category-codebase-system-architecture-styles)
 - Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
 - Scope: application, service, component
+- Aliases: Hexagonal Architecture, Ports and Adapters
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
 
 Definition
-A convention of placing every external dependency behind a port the application owns, implemented by an adapter outside it.
+A convention of keeping a domain core free of framework and data types, with every external dependency behind a port the application owns and implemented by an adapter outside it.
 
 Requires
-[Ports](22-Ontology.Lexicon#lexicon-ports), [Adapters](22-Ontology.Lexicon#lexicon-adapters), [Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion)
+[Ports](22-Ontology.Lexicon#lexicon-ports), [Adapters](22-Ontology.Lexicon#lexicon-adapters), [Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion), [Domain Core](22-Ontology.Lexicon#lexicon-domain-core)
 
 Reinforces
-[Replaceability](21-Ontology.Principles#architecture-replaceability), [Testability](21-Ontology.Principles#architecture-testability)
+[Replaceability](21-Ontology.Principles#architecture-replaceability), [Testability](21-Ontology.Principles#architecture-testability), [Clean Architecture](21-Ontology.Principles#architecture-clean-architecture)
 
 Enables
-[Infrastructure Independence](22-Ontology.Lexicon#lexicon-infrastructure-independence)
+[Infrastructure Independence](22-Ontology.Lexicon#lexicon-infrastructure-independence), [External System Isolation](22-Ontology.Lexicon#lexicon-external-system-isolation)
 
 In tension with
-[Boilerplate](22-Ontology.Lexicon#lexicon-boilerplate)
+[Boilerplate](22-Ontology.Lexicon#lexicon-boilerplate), [Initial Complexity](22-Ontology.Lexicon#lexicon-initial-complexity)
 
 Conflicts with
 [Framework Leakage](21-Ontology.Principles#architecture-framework-leakage)
 
+Referenced by
+[Replaceability](21-Ontology.Principles#architecture-replaceability), [Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion)
+
 Tensions
-[Ports and Adapters Architecture / Boilerplate](26-Ontology.Schema#tension-boilerplate-ports-and-adapters-architecture)
+[Ports and Adapters Architecture / Boilerplate](26-Ontology.Schema#tension-boilerplate-ports-and-adapters-architecture), [Ports and Adapters Architecture / Initial Complexity](26-Ontology.Schema#tension-initial-complexity-ports-and-adapters-architecture)
+
+Distinct from
+[Clean Architecture](21-Ontology.Principles#architecture-clean-architecture): Ports and adapters isolates the core behind ports, while clean architecture arranges concentric layers whose dependencies point inward.
 
 Violated by
-domain/application importing infrastructure
+[Concrete Coupling](21-Ontology.Principles#architecture-concrete-coupling), [Framework Leakage](21-Ontology.Principles#architecture-framework-leakage)
 
 Detected by
-inward/outward dependency violations
+inward/outward dependency violations, dependency direction violations
 
 Measured by
-adapter coverage, boundary purity
+adapter coverage, boundary purity, core purity score
 
 Refactored by
-Introduce Port, Extract Adapter
+[Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter), [Move Framework Outward](22-Ontology.Lexicon#lexicon-move-framework-outward)
 
 Enforced by
-layer dependency rules
+layer dependency rules, architecture tests
 
 Before
 
@@ -40343,7 +40408,7 @@ class SqlFooAdapter implements SaveFooPort {
 How it is checked
 
 Checked by
-layer dependency rules
+layer dependency rules, architecture tests
 
 Population
 Every import, package and service boundary the style's dependency rules range over
@@ -40364,109 +40429,10 @@ Authoritative side
 The style's declared dependency rules, which every import and deployment edge conforms to
 
 Depends on
-[Ports](22-Ontology.Lexicon#lexicon-ports), [Adapters](22-Ontology.Lexicon#lexicon-adapters), [Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion), [Replaceability](21-Ontology.Principles#architecture-replaceability), [Testability](21-Ontology.Principles#architecture-testability), [Infrastructure Independence](22-Ontology.Lexicon#lexicon-infrastructure-independence)
+[Ports](22-Ontology.Lexicon#lexicon-ports), [Adapters](22-Ontology.Lexicon#lexicon-adapters), [Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion), [Domain Core](22-Ontology.Lexicon#lexicon-domain-core), [Replaceability](21-Ontology.Principles#architecture-replaceability), [Testability](21-Ontology.Principles#architecture-testability), [Clean Architecture](21-Ontology.Principles#architecture-clean-architecture), [Infrastructure Independence](22-Ontology.Lexicon#lexicon-infrastructure-independence), [External System Isolation](22-Ontology.Lexicon#lexicon-external-system-isolation)
 
 Shape it refuses
-[Framework Leakage](21-Ontology.Principles#architecture-framework-leakage), [Framework Leakage](21-Ontology.Principles#architecture-framework-leakage)
-
-### Hexagonal Architecture
-
-- Kind: [style](26-Ontology.Schema#kind-style)
-- Category: [Codebase / System Architecture Styles](21-Ontology.Principles#architecture-category-codebase-system-architecture-styles)
-- Severity: [recommended](26-Ontology.Schema#vocabulary-severity-recommended)
-- Scope: application, service
-- Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
-
-Details
-
-Definition
-A convention of keeping a domain core free of framework and data types, with every input and output reached through ports.
-
-Requires
-[Ports and Adapters](22-Ontology.Lexicon#lexicon-ports-and-adapters), [Domain Core](22-Ontology.Lexicon#lexicon-domain-core)
-
-Reinforces
-[Clean Architecture](21-Ontology.Principles#architecture-clean-architecture), [Testability](21-Ontology.Principles#architecture-testability)
-
-Enables
-[External System Isolation](22-Ontology.Lexicon#lexicon-external-system-isolation)
-
-In tension with
-[Initial Complexity](22-Ontology.Lexicon#lexicon-initial-complexity)
-
-Conflicts with
-[Framework-Centric Core](22-Ontology.Lexicon#lexicon-framework-centric-core)
-
-Tensions
-[Hexagonal Architecture / Initial Complexity](26-Ontology.Schema#tension-hexagonal-architecture-initial-complexity)
-
-Distinct from
-[Clean Architecture](21-Ontology.Principles#architecture-clean-architecture): Hexagonal architecture isolates the core behind ports, while clean architecture arranges concentric layers whose dependencies point inward.
-
-Violated by
-framework/data types in core
-
-Detected by
-dependency direction violations
-
-Measured by
-core purity score
-
-Refactored by
-Move Framework Outward, Add Ports
-
-Enforced by
-architecture tests
-
-Before
-
-```typescript
-app.post("/foo", async (request) => sqlFooStore.save(await request.json()));
-```
-
-After
-
-```typescript
-class CreateFooUseCase {
-  constructor(
-    private readonly foos: FooRepository,
-    private readonly events: EventPublisher,
-  ) {}
-  execute(input: CreateFoo) {
-    return createFooCore(input, this.foos, this.events);
-  }
-}
-httpAdapter.bind("POST", "/foo", (input) => useCase.execute(input));
-```
-
-How it is checked
-
-Checked by
-architecture tests
-
-Population
-Every import, package and service boundary the style's dependency rules range over
-
-Freshness
-A verdict stands until an import, a package boundary or a deployment unit changes
-
-Refusal
-The layer or dependency rule fails the build on an edge the style forbids
-
-Observation
-The import graph and the deployment topology, read from source and configuration
-
-Evidence
-None, because the catalog states this check as a class, so a watched run belongs to each system that adopts it
-
-Authoritative side
-The style's declared dependency rules, which every import and deployment edge conforms to
-
-Depends on
-[Ports and Adapters](22-Ontology.Lexicon#lexicon-ports-and-adapters), [Domain Core](22-Ontology.Lexicon#lexicon-domain-core), [Clean Architecture](21-Ontology.Principles#architecture-clean-architecture), [Testability](21-Ontology.Principles#architecture-testability), [External System Isolation](22-Ontology.Lexicon#lexicon-external-system-isolation)
-
-Shape it refuses
-[Framework-Centric Core](22-Ontology.Lexicon#lexicon-framework-centric-core)
+[Framework Leakage](21-Ontology.Principles#architecture-framework-leakage)
 
 ### Clean Architecture
 
@@ -40497,13 +40463,13 @@ Conflicts with
 [Layer Leakage](22-Ontology.Lexicon#lexicon-layer-leakage)
 
 Referenced by
-[Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion), [Hexagonal Architecture](21-Ontology.Principles#architecture-hexagonal-architecture)
+[Dependency Inversion Principle (DIP)](21-Ontology.Principles#architecture-dependency-inversion), [Ports and Adapters Architecture](21-Ontology.Principles#architecture-ports-and-adapters-architecture)
 
 Tensions
 [Clean Architecture / Boilerplate](26-Ontology.Schema#tension-boilerplate-clean-architecture)
 
 Violated by
-outer layers imported by inner layers
+[Layer Leakage](22-Ontology.Lexicon#lexicon-layer-leakage)
 
 Detected by
 dependency rule violations
@@ -40512,7 +40478,7 @@ Measured by
 inward dependency compliance
 
 Refactored by
-Move Logic Inward, Extract Interface, Add Adapter
+[Move Logic to the Domain](22-Ontology.Lexicon#lexicon-move-logic-to-the-domain), [Extract Interface](22-Ontology.Lexicon#lexicon-extract-interface), [Extract Adapter](22-Ontology.Lexicon#lexicon-extract-adapter)
 
 Enforced by
 dependency graph rules
@@ -40579,6 +40545,7 @@ Shape it refuses
 - Category: [Codebase / System Architecture Styles](21-Ontology.Principles#architecture-category-codebase-system-architecture-styles)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: application, system
+- Aliases: N-Tier Architecture
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
@@ -40608,7 +40575,7 @@ Tensions
 [Layered Architecture / Anemic Layers](26-Ontology.Schema#tension-anemic-layers-layered-architecture)
 
 Violated by
-presentation accessing persistence directly
+[Layer Skipping](22-Ontology.Lexicon#lexicon-layer-skipping)
 
 Detected by
 forbidden layer imports
@@ -40617,7 +40584,7 @@ Measured by
 layer violation count
 
 Refactored by
-Move Logic, Introduce Service/Repository Boundary
+[Move Behavior to Its Owner](22-Ontology.Lexicon#lexicon-move-behavior-to-its-owner), [Introduce Port](22-Ontology.Lexicon#lexicon-introduce-port)
 
 Enforced by
 layer rules
@@ -40707,7 +40674,7 @@ Tensions
 [Component-Based Architecture / Integration Overhead](26-Ontology.Schema#tension-component-based-architecture-integration-overhead)
 
 Violated by
-component internals accessed externally
+[Exposed Internals](22-Ontology.Lexicon#lexicon-exposed-internals)
 
 Detected by
 boundary import violations
@@ -40716,7 +40683,7 @@ Measured by
 component cohesion/coupling
 
 Refactored by
-Extract Component, Define Contract
+[Extract Module](22-Ontology.Lexicon#lexicon-extract-module), [Define Contract](22-Ontology.Lexicon#lexicon-define-contract)
 
 Enforced by
 component ownership rules
@@ -40804,7 +40771,7 @@ Tensions
 [Package by Feature / Shared Technical Concerns](26-Ontology.Schema#tension-package-by-feature-shared-technical-concerns)
 
 Violated by
-feature logic scattered across technical folders
+[Package by Technical Layer Only](22-Ontology.Lexicon#lexicon-package-by-technical-layer-only)
 
 Detected by
 change sets spanning many layer packages
@@ -40813,7 +40780,7 @@ Measured by
 change locality
 
 Refactored by
-Repackage by Feature, Move Classes
+[Repackage by Feature](22-Ontology.Lexicon#lexicon-repackage-by-feature), [Extract Module](22-Ontology.Lexicon#lexicon-extract-module)
 
 Enforced by
 package conventions
@@ -40875,6 +40842,7 @@ Shape it refuses
 - Category: [Codebase / System Architecture Styles](21-Ontology.Principles#architecture-category-codebase-system-architecture-styles)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: system, service, deployment
+- Aliases: Microservice Architecture
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
@@ -40904,7 +40872,7 @@ Tensions
 [Microservices / Operational Complexity](26-Ontology.Schema#tension-microservices-operational-complexity), [Microservices / Consistency](26-Ontology.Schema#tension-consistency-microservices)
 
 Violated by
-shared databases, synchronous service chains
+[Shared Database](22-Ontology.Lexicon#lexicon-shared-database), [Synchronous Chain Trap](21-Ontology.Principles#architecture-synchronous-chain-trap)
 
 Detected by
 deployment coupling, cross-service transactions
@@ -40913,7 +40881,7 @@ Measured by
 deploy independence, coupling metrics
 
 Refactored by
-Split Service, [Own Data](22-Ontology.Lexicon#lexicon-own-data), Add Events
+[Split Bounded Context](22-Ontology.Lexicon#lexicon-split-bounded-context), [Own Data per Service](22-Ontology.Lexicon#lexicon-own-data-per-service), [Domain Events](21-Ontology.Principles#architecture-domain-events)
 
 Enforced by
 service ownership, API contracts
@@ -40986,6 +40954,7 @@ Shape it refuses
 - Category: [Codebase / System Architecture Styles](21-Ontology.Principles#architecture-category-codebase-system-architecture-styles)
 - Severity: [contextual](26-Ontology.Schema#vocabulary-severity-contextual)
 - Scope: application, deployment
+- Aliases: Monolith
 - Layer: [Structural Core](26-Ontology.Schema#layer-structural-core)
 
 Details
@@ -41006,13 +40975,13 @@ In tension with
 [Team Autonomy](22-Ontology.Lexicon#lexicon-team-autonomy), [Independent Scaling](22-Ontology.Lexicon#lexicon-independent-scaling)
 
 Conflicts with
-[Unbounded Big Ball of Mud](22-Ontology.Lexicon#lexicon-unbounded-big-ball-of-mud)
+[Big Ball of Mud](21-Ontology.Principles#architecture-big-ball-of-mud)
 
 Tensions
 [Monolith Architecture / Team Autonomy](26-Ontology.Schema#tension-monolith-architecture-team-autonomy), [Monolith Architecture / Independent Scaling](26-Ontology.Schema#tension-independent-scaling-monolith-architecture)
 
 Violated by
-unclear internal boundaries
+[Big Ball of Mud](21-Ontology.Principles#architecture-big-ball-of-mud)
 
 Detected by
 cyclic packages, high global coupling
@@ -41021,7 +40990,7 @@ Measured by
 module boundary health
 
 Refactored by
-Modularize Internally, Add Boundaries
+[Define Module Boundaries](22-Ontology.Lexicon#lexicon-define-module-boundaries)
 
 Enforced by
 modular monolith rules
@@ -41075,7 +41044,7 @@ Depends on
 [Unified Deployment Boundary](22-Ontology.Lexicon#lexicon-unified-deployment-boundary), [Operational Simplicity](22-Ontology.Lexicon#lexicon-operational-simplicity), [Transactional Simplicity](22-Ontology.Lexicon#lexicon-transactional-simplicity)
 
 Shape it refuses
-[Unbounded Big Ball of Mud](22-Ontology.Lexicon#lexicon-unbounded-big-ball-of-mud)
+[Big Ball of Mud](21-Ontology.Principles#architecture-big-ball-of-mud)
 
 ### Pipes and Filters
 
@@ -41109,7 +41078,7 @@ Tensions
 [Pipes and Filters / End-to-End Traceability](26-Ontology.Schema#tension-end-to-end-traceability-pipes-and-filters)
 
 Violated by
-one function performing every transform step inline
+[Monolithic Transform Function](22-Ontology.Lexicon#lexicon-monolithic-transform-function)
 
 Detected by
 long sequential transform bodies
@@ -41118,7 +41087,7 @@ Measured by
 transform-step count per function
 
 Refactored by
-Extract Filters, Connect via Pipeline
+[Pipeline Architecture](21-Ontology.Principles#architecture-pipeline-architecture)
 
 Enforced by
 [design review](21-Ontology.Principles#architecture-design-review)
@@ -41203,7 +41172,7 @@ Tensions
 [Service-Oriented Architecture / Operational Overhead](26-Ontology.Schema#tension-operational-overhead-service-oriented-architecture)
 
 Violated by
-capabilities bundled in one application object
+[Shared Monolithic Application](22-Ontology.Lexicon#lexicon-shared-monolithic-application)
 
 Detected by
 unrelated operations sharing one class/module
@@ -41212,7 +41181,7 @@ Measured by
 capability cohesion per module
 
 Refactored by
-Expose Capabilities as Contracted Services
+none
 
 Enforced by
 [architecture review](21-Ontology.Principles#architecture-architecture-review)
@@ -41299,7 +41268,7 @@ Tensions
 [Space-Based Architecture / Consistency](26-Ontology.Schema#tension-consistency-space-based-architecture)
 
 Violated by
-all reads/writes funneled through one central database
+[Central Database Bottleneck](22-Ontology.Lexicon#lexicon-central-database-bottleneck)
 
 Detected by
 single datastore as the scaling limit
@@ -41308,7 +41277,7 @@ Measured by
 central-datastore contention rate
 
 Refactored by
-Adopt a Replicated Data Space
+none
 
 Enforced by
 [architecture review](21-Ontology.Principles#architecture-architecture-review)
@@ -41365,47 +41334,47 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_stated_invariant["Stated Invariant"]
-n_derived_record_state["Derived Record State"]
-n_declared_subject["Declared Subject"]
-n_write_barrier["Write Barrier"]
-n_operand_free_outcome_surface["Operand-Free Outcome Surface"]
-n_projection_channel["Projection Channel"]
-n_two_direction_index["Two-Direction Index"]
-n_independent_lifetime_axes["Independent Lifetime Axes"]
-n_section_lifetime_divergence["Section Lifetime Divergence"]
-n_write_scope_and_read_population["Write Scope and Read Population"]
-n_read_time_join["Read-Time Join"]
-n_one_sided_liveness["One-Sided Liveness"]
-n_reversible_channel_encoding["Reversible Channel Encoding"]
-n_declare_before_read_order["Declare-Before-Read Order"]
-n_period_decided_disposition["Period-Decided Disposition"]
-n_derived_party_count["Derived Party Count"]
-n_fan_in_ceiling["Fan-In Ceiling"]
-n_state_arity_limit["State-Arity Limit"]
-n_carrier_and_payload_split["Carrier and Payload Split"]
-n_joinable_mandated_field["Joinable Mandated Field"]
-n_single_aggregate["Single Aggregate"]
-n_contradicted_invariant["Contradicted Invariant"]
-n_written_status_marker["Written Status Marker"]
-n_invocation_keyed_report["Invocation-Keyed Report"]
-n_narrowed_aggregate["Narrowed Aggregate"]
-n_cyclic_tiebreak["Cyclic Tiebreak"]
-n_destructive_closure["Destructive Closure"]
-n_hand_kept_index["Hand-Kept Index"]
-n_stated_invariant --x n_contradicted_invariant
-n_derived_record_state --x n_written_status_marker
-n_operand_free_outcome_surface --> n_stated_invariant
-n_operand_free_outcome_surface --x n_contradicted_invariant
-n_two_direction_index --x n_hand_kept_index
-n_independent_lifetime_axes --x n_destructive_closure
-n_section_lifetime_divergence --> n_independent_lifetime_axes
-n_read_time_join --> n_write_scope_and_read_population
-n_period_decided_disposition --x n_cyclic_tiebreak
-n_fan_in_ceiling --> n_derived_party_count
-n_joinable_mandated_field --> n_carrier_and_payload_split
-n_single_aggregate --x n_invocation_keyed_report
-n_single_aggregate --x n_narrowed_aggregate
+    n_stated_invariant["Stated Invariant"]
+    n_derived_record_state["Derived Record State"]
+    n_declared_subject["Declared Subject"]
+    n_write_barrier["Write Barrier"]
+    n_operand_free_outcome_surface["Operand-Free Outcome Surface"]
+    n_projection_channel["Projection Channel"]
+    n_two_direction_index["Two-Direction Index"]
+    n_independent_lifetime_axes["Independent Lifetime Axes"]
+    n_section_lifetime_divergence["Section Lifetime Divergence"]
+    n_write_scope_and_read_population["Write Scope and Read Population"]
+    n_read_time_join["Read-Time Join"]
+    n_one_sided_liveness["One-Sided Liveness"]
+    n_reversible_channel_encoding["Reversible Channel Encoding"]
+    n_declare_before_read_order["Declare-Before-Read Order"]
+    n_period_decided_disposition["Period-Decided Disposition"]
+    n_derived_party_count["Derived Party Count"]
+    n_fan_in_ceiling["Fan-In Ceiling"]
+    n_state_arity_limit["State-Arity Limit"]
+    n_carrier_and_payload_split["Carrier and Payload Split"]
+    n_joinable_mandated_field["Joinable Mandated Field"]
+    n_single_aggregate["Single Aggregate"]
+    n_contradicted_invariant["Contradicted Invariant"]
+    n_written_status_marker["Written Status Marker"]
+    n_invocation_keyed_report["Invocation-Keyed Report"]
+    n_narrowed_aggregate["Narrowed Aggregate"]
+    n_cyclic_tiebreak["Cyclic Tiebreak"]
+    n_destructive_closure["Destructive Closure"]
+    n_hand_kept_index["Hand-Kept Index"]
+    n_stated_invariant --x n_contradicted_invariant
+    n_derived_record_state --x n_written_status_marker
+    n_operand_free_outcome_surface --> n_stated_invariant
+    n_operand_free_outcome_surface --x n_contradicted_invariant
+    n_two_direction_index --x n_hand_kept_index
+    n_independent_lifetime_axes --x n_destructive_closure
+    n_section_lifetime_divergence --> n_independent_lifetime_axes
+    n_read_time_join --> n_write_scope_and_read_population
+    n_period_decided_disposition --x n_cyclic_tiebreak
+    n_fan_in_ceiling --> n_derived_party_count
+    n_joinable_mandated_field --> n_carrier_and_payload_split
+    n_single_aggregate --x n_invocation_keyed_report
+    n_single_aggregate --x n_narrowed_aggregate
 ```
 
 ### Stated Invariant
@@ -41440,10 +41409,10 @@ Referenced by
 [Operand-Free Outcome Surface](21-Ontology.Principles#architecture-operand-free-outcome-surface)
 
 Expressed in the grammar by
-[invariant:INVARIANT](25-Ontology.Grammar#pag-keyword-invariant-invariant), [invariant_record](25-Ontology.Grammar#pag-production-invariant-record), [invariant_block](25-Ontology.Grammar#pag-production-invariant-block)
+[INVARIANT](25-Ontology.Grammar#pag-keyword-invariant), [invariant_record](25-Ontology.Grammar#pag-production-invariant-record), [invariant_block](25-Ontology.Grammar#pag-production-invariant-block)
 
 Violated by
-relying on a property that nothing would notice losing, or stating it in a surface the bound parties never receive
+[Unobjected Invariant](22-Ontology.Lexicon#lexicon-unobjected-invariant), [Unreceived Invariant](22-Ontology.Lexicon#lexicon-unreceived-invariant)
 
 Detected by
 an invariant with no objector, or one that names no set or no bound party
@@ -41452,7 +41421,7 @@ Measured by
 invariants stated without an objector and not marked unheld
 
 Refactored by
-Name the Objector, or Mark the Invariant Unheld and Every Derivation Resting on It
+[Name the Objector](22-Ontology.Lexicon#lexicon-name-the-objector), [Mark the Invariant Unheld](22-Ontology.Lexicon#lexicon-mark-the-invariant-unheld)
 
 Enforced by
 coordination review
@@ -41530,7 +41499,7 @@ Distinct from
 [Single Source of Truth](21-Ontology.Principles#architecture-single-source-of-truth): Derived record state applies one owning source to a record's status, while a single source of truth covers any fact, rule or configuration value.
 
 Violated by
-writing a status field on a record instead of deriving it from the record's edges
+[Written Status Marker](21-Ontology.Principles#architecture-written-status-marker)
 
 Detected by
 a record carrying a state that its edges no longer support
@@ -41539,10 +41508,10 @@ Measured by
 records whose written state differs from the derived one
 
 Refactored by
-Remove the Status Field, Derive the State From the Edges
+[Derive State from Edges](22-Ontology.Lexicon#lexicon-derive-state-from-edges)
 
 Enforced by
-the coordination closure check, which refuses a judgement closure that cites an artifact and an artifact closure that cites none
+the coordination closure check, which refuses a judgment closure that cites an artifact and an artifact closure that cites none
 
 Before
 
@@ -41559,7 +41528,7 @@ the record cites satisfied-by: <artifact> → the artifact resolves: absorbed �
 How it is checked
 
 Checked by
-the coordination closure check, which refuses a judgement closure that cites an artifact and an artifact closure that cites none
+the coordination closure check, which refuses a judgment closure that cites an artifact and an artifact closure that cites none
 
 Population
 Every coordination surface, record, run declaration and shared measurement a governed tree carries
@@ -41617,7 +41586,7 @@ Distinct from
 [Stable Identity](22-Ontology.Lexicon#lexicon-stable-identity): A declared subject keeps a record's id and its subject as two fields that survive different renames, while stable identity requires only that one identifier last the entity's lifetime.
 
 Violated by
-deriving a record's identity from its location or from its subject, so one of the two renames breaks it
+[Location-Derived Identity](22-Ontology.Lexicon#lexicon-location-derived-identity)
 
 Detected by
 a record whose id changes when its surface moves, or two records about one subject
@@ -41626,7 +41595,7 @@ Measured by
 records sharing a subject key
 
 Refactored by
-Allocate the Id Once, Declare the Subject Beside It
+[Allocate Identity Once](22-Ontology.Lexicon#lexicon-allocate-identity-once), [Declare the Subject Beside the Id](22-Ontology.Lexicon#lexicon-declare-the-subject-beside-the-id)
 
 Enforced by
 coordination review
@@ -41704,7 +41673,7 @@ Expressed in the grammar by
 [refusal_line](25-Ontology.Grammar#pag-production-refusal-line)
 
 Violated by
-rewriting a shared surface whole while a peer is still active on it
+[Whole-Surface Rewrite](22-Ontology.Lexicon#lexicon-whole-surface-rewrite)
 
 Detected by
 content a peer wrote missing after an exclusive write that reported success
@@ -41713,7 +41682,7 @@ Measured by
 exclusive writes taken without every peer observed parked
 
 Refactored by
-Hold the Barrier for Planned Writes, Compare-and-Swap for Every Other Write
+[Hold the Barrier for Planned Writes](22-Ontology.Lexicon#lexicon-hold-the-barrier-for-planned-writes), [Optimistic Locking](21-Ontology.Principles#architecture-optimistic-locking)
 
 Enforced by
 coordination review
@@ -41791,7 +41760,7 @@ Distinct from
 [Stated Invariant](21-Ontology.Principles#architecture-stated-invariant): An operand-free outcome surface declares where one invariant cannot apply, while a stated invariant is the form every invariant is written in.
 
 Violated by
-assuming the one-writer invariant covers a jointly authored surface, or fencing such a surface into per-party spans
+[Assumed Single Writer](22-Ontology.Lexicon#lexicon-assumed-single-writer), [Fenced Joint Surface](22-Ontology.Lexicon#lexicon-fenced-joint-surface)
 
 Detected by
 an outcome surface with no declaration that the invariant has no operand there
@@ -41800,7 +41769,7 @@ Measured by
 outcome surfaces missing the declaration
 
 Refactored by
-Declare the Missing Operand, Settle Collisions by Announcement
+[Declare the Missing Operand](22-Ontology.Lexicon#lexicon-declare-the-missing-operand), [Settle Collisions by Announcement](22-Ontology.Lexicon#lexicon-settle-collisions-by-announcement)
 
 Enforced by
 coordination review
@@ -41875,7 +41844,7 @@ Conflicts with
 none
 
 Violated by
-updating a surface and leaving its projection for a later change, or letting the projection grow past the shape its name claims
+[Deferred Projection](22-Ontology.Lexicon#lexicon-deferred-projection), [Overgrown Projection](22-Ontology.Lexicon#lexicon-overgrown-projection)
 
 Detected by
 a projection line that disagrees with the surface it summarizes
@@ -41884,7 +41853,7 @@ Measured by
 changes that moved a projected fact without the projection
 
 Refactored by
-Refresh the Projection in the Same Change, Check Its Shape
+[Refresh the Projection in the Same Change](22-Ontology.Lexicon#lexicon-refresh-the-projection-in-the-same-change), [Check the Projection's Shape](22-Ontology.Lexicon#lexicon-check-the-projection-s-shape)
 
 Enforced by
 coordination review
@@ -41959,7 +41928,7 @@ Conflicts with
 [Hand-Kept Index](21-Ontology.Principles#architecture-hand-kept-index)
 
 Violated by
-writing an index by hand, or checking it in one direction only
+[Hand-Kept Index](21-Ontology.Principles#architecture-hand-kept-index), [One-Way Index Check](22-Ontology.Lexicon#lexicon-one-way-index-check)
 
 Detected by
 an index entry that resolves to no file, or a file no entry names
@@ -41968,7 +41937,7 @@ Measured by
 index entries and files missing their counterpart
 
 Refactored by
-Generate the Index, Check Both Directions
+[Generate the Index from the Directory](22-Ontology.Lexicon#lexicon-generate-the-index-from-the-directory), [Check Both Directions](22-Ontology.Lexicon#lexicon-check-both-directions)
 
 Enforced by
 coordination review
@@ -42052,7 +42021,7 @@ Distinct from
 [Immutability](21-Ontology.Principles#architecture-immutability): Independent lifetime axes declare mutability as one of three questions about a surface, while immutability is the single rule that a value never changes after it is created.
 
 Violated by
-declaring a lifetime as one word, so a reader infers the other two axes
+[Single-Word Lifetime](22-Ontology.Lexicon#lexicon-single-word-lifetime)
 
 Detected by
 a surface whose lifetime names retention alone
@@ -42061,7 +42030,7 @@ Measured by
 surfaces missing a value on any axis
 
 Refactored by
-Declare All Three Axes From the Closed Sets
+[Declare All Three Lifetime Axes](22-Ontology.Lexicon#lexicon-declare-all-three-lifetime-axes)
 
 Enforced by
 the coordination declaration check, which reports a mechanism named for a lifetime axis that never reads that axis
@@ -42136,7 +42105,7 @@ Conflicts with
 none
 
 Violated by
-stating one lifetime for a file whose sections live differently, so the file's word authorizes operations on the part that forbids them
+[File-Wide Lifetime](22-Ontology.Lexicon#lexicon-file-wide-lifetime)
 
 Detected by
 an operation permitted by the file's lifetime acting on a section whose own lifetime forbids it
@@ -42145,7 +42114,7 @@ Measured by
 divergent sections carrying no declaration
 
 Refactored by
-Declare the File Default, Declare Each Divergent Section
+[Declare the File Default](22-Ontology.Lexicon#lexicon-declare-the-file-default), [Declare Each Divergent Section](22-Ontology.Lexicon#lexicon-declare-each-divergent-section)
 
 Enforced by
 coordination review
@@ -42229,7 +42198,7 @@ Distinct from
 [Determinism](21-Ontology.Principles#architecture-determinism): Write scope and read population separate what a run touches from what it read, while determinism requires that the same inputs produce the same result.
 
 Violated by
-declaring one scope and using it both to detect collisions and to decide whether a result answers a later question
+[Conflated Scope](22-Ontology.Lexicon#lexicon-conflated-scope)
 
 Detected by
 a run that reads more than it writes and publishes only its write scope
@@ -42238,7 +42207,7 @@ Measured by
 runs publishing no read population
 
 Refactored by
-Declare the Write Scope, Publish the Read Population
+[Declare the Write Scope](22-Ontology.Lexicon#lexicon-declare-the-write-scope), [Publish the Read Population](22-Ontology.Lexicon#lexicon-publish-the-read-population)
 
 Enforced by
 the coordination writer check, which fails a writer a run reaches outside the sanctioned set
@@ -42319,7 +42288,7 @@ Distinct from
 [Joiner](22-Ontology.Lexicon#lexicon-joiner): A read-time join is the mechanism that serves a covered question from a published result, while a joiner is the caller that uses it.
 
 Violated by
-attaching a second caller to a running process, or starting a duplicate run a live scope already covers
+[Attached Second Caller](22-Ontology.Lexicon#lexicon-attached-second-caller), [Duplicate Covered Run](22-Ontology.Lexicon#lexicon-duplicate-covered-run)
 
 Detected by
 two runs over one covered question, or a caller waiting on another run's handle
@@ -42328,7 +42297,7 @@ Measured by
 duplicate runs a live scope covered
 
 Refactored by
-Test Coverage First, Join by Reading the Published Result
+[Test Coverage First](22-Ontology.Lexicon#lexicon-test-coverage-first), [Join by Reading the Published Result](22-Ontology.Lexicon#lexicon-join-by-reading-the-published-result)
 
 Enforced by
 coordination review
@@ -42406,7 +42375,7 @@ Distinct from
 [Determinism](21-Ontology.Principles#architecture-determinism): One-sided liveness decides what a process's presence can prove, while determinism requires that the same inputs produce the same result.
 
 Violated by
-treating a present process as alive, or computing liveness separately in each consumer
+[Presence as Liveness](22-Ontology.Lexicon#lexicon-presence-as-liveness), [Per-Consumer Liveness](22-Ontology.Lexicon#lexicon-per-consumer-liveness)
 
 Detected by
 two consumers of one liveness question reaching different answers
@@ -42415,7 +42384,7 @@ Measured by
 liveness derivations outside the single one
 
 Refactored by
-Derive Liveness Once, Witness First, Window Second
+[Derive Liveness Once](22-Ontology.Lexicon#lexicon-derive-liveness-once), [Witness First](22-Ontology.Lexicon#lexicon-witness-first), [Window Second](22-Ontology.Lexicon#lexicon-window-second)
 
 Enforced by
 coordination review
@@ -42493,7 +42462,7 @@ Distinct from
 [Stable Identity](22-Ontology.Lexicon#lexicon-stable-identity): A reversible channel encoding lets the owning scope be read back out of a name, while stable identity requires only that the name not change.
 
 Violated by
-naming a channel by a digest of its scope, which separates channels but cannot be decoded
+[Digest-Named Channel](22-Ontology.Lexicon#lexicon-digest-named-channel)
 
 Detected by
 a channel whose name decodes to no scope
@@ -42502,7 +42471,7 @@ Measured by
 channels no remover can attribute to a scope
 
 Refactored by
-Encode the Scope Reversibly, Declare the Remover
+[Encode the Scope Reversibly](22-Ontology.Lexicon#lexicon-encode-the-scope-reversibly), [Declare the Remover](22-Ontology.Lexicon#lexicon-declare-the-remover)
 
 Enforced by
 the coordination channel check, which reports a channel whose decoded scope resolves to nothing
@@ -42577,7 +42546,7 @@ Conflicts with
 none
 
 Violated by
-reading the set of live runs before writing one's own entry, so two starters each see an empty set
+[Read Before Declare](22-Ontology.Lexicon#lexicon-read-before-declare)
 
 Detected by
 two runs over one scope that both proceeded
@@ -42586,7 +42555,7 @@ Measured by
 simultaneous starters that both proceeded
 
 Refactored by
-Write the Entry, Then Read the Set
+[Write the Entry Before Reading the Set](22-Ontology.Lexicon#lexicon-write-the-entry-before-reading-the-set)
 
 Enforced by
 coordination review
@@ -42667,7 +42636,7 @@ Distinct from
 [Single Source of Truth](21-Ontology.Principles#architecture-single-source-of-truth): Period-decided disposition decides what to do with the copies a fact already has, while a single source of truth is the state it restores.
 
 Violated by
-collapsing every copy toward the source without asking whether any edge ever runs again
+[Blanket Collapse](22-Ontology.Lexicon#lexicon-blanket-collapse)
 
 Detected by
 a collapse that removed a copy written once against an earlier state of its source
@@ -42676,7 +42645,7 @@ Measured by
 copies collapsed across one-shot edges
 
 Refactored by
-Count Distinguished Copies, Read Each Period, Repair the Source
+[Count Distinguished Copies](22-Ontology.Lexicon#lexicon-count-distinguished-copies), [Read Each Period](22-Ontology.Lexicon#lexicon-read-each-period), [Repair the Source](22-Ontology.Lexicon#lexicon-repair-the-source)
 
 Enforced by
 coordination review
@@ -42757,7 +42726,7 @@ Distinct from
 [Determinism](21-Ontology.Principles#architecture-determinism): A derived party count ties allocation to a partition of the work, while determinism requires that the same inputs produce the same result.
 
 Violated by
-choosing a party count as a preference and allocating work to fit it
+[Preferred Party Count](22-Ontology.Lexicon#lexicon-preferred-party-count)
 
 Detected by
 a count that moved while no partition moved
@@ -42766,7 +42735,7 @@ Measured by
 counts proposed with no partition behind them
 
 Refactored by
-Derive the Partition, Count Its Concerns
+[Derive the Partition](22-Ontology.Lexicon#lexicon-derive-the-partition), [Count the Partition's Concerns](22-Ontology.Lexicon#lexicon-count-the-partition-s-concerns)
 
 Enforced by
 none: no mechanism derives the partition, so the count rests on review
@@ -42841,7 +42810,7 @@ Conflicts with
 none
 
 Violated by
-adding parties who all reason about the same surface
+[Crowded Surface](22-Ontology.Lexicon#lexicon-crowded-surface)
 
 Detected by
 a surface whose claims are answered more often than they are used
@@ -42850,7 +42819,7 @@ Measured by
 stale claims published per surface
 
 Refactored by
-Mark Claims With the Moment Their Surface Was Read, or Partition the Surface
+[Mark Claims with Their Read Moment](22-Ontology.Lexicon#lexicon-mark-claims-with-their-read-moment), [Partition the Surface](22-Ontology.Lexicon#lexicon-partition-the-surface)
 
 Enforced by
 none: no mechanism counts fan-in, so the bound rests on review
@@ -42925,7 +42894,7 @@ Conflicts with
 none
 
 Violated by
-enforcing a rule about how content changes with a check that reads one state, or making a checker remember its prior output
+[Single-State Change Check](22-Ontology.Lexicon#lexicon-single-state-change-check), [Remembering Checker](22-Ontology.Lexicon#lexicon-remembering-checker)
 
 Detected by
 content removed from a required section while every single-state check passes
@@ -42934,7 +42903,7 @@ Measured by
 change rules held only by single-state checks
 
 Refactored by
-Retain the Prior State in the Spanning Layer, Compare the Two Readings
+[Retain the Prior State in the Spanning Layer](22-Ontology.Lexicon#lexicon-retain-the-prior-state-in-the-spanning-layer), [Compare the Two Readings](22-Ontology.Lexicon#lexicon-compare-the-two-readings)
 
 Enforced by
 coordination review
@@ -43015,7 +42984,7 @@ Distinct from
 [Closed Vocabulary](21-Ontology.Principles#architecture-closed-vocabulary): The carrier and payload split decides which fields are typed at all, while a closed vocabulary governs the words a typed name slot may take.
 
 Violated by
-making a mechanism interpret prose to compute a fact, or letting a payload restate a question its carrier already answers
+[Prose-Parsing Mechanism](22-Ontology.Lexicon#lexicon-prose-parsing-mechanism), [Restating Payload](22-Ontology.Lexicon#lexicon-restating-payload)
 
 Detected by
 a mechanism parsing a prose field, or a carrier and a payload that answer one question differently
@@ -43024,10 +42993,10 @@ Measured by
 fields no declaration assigns to either side
 
 Refactored by
-Type the Carrier, Leave the Payload Prose, Remove the Restating Payload
+[Type the Carrier](22-Ontology.Lexicon#lexicon-type-the-carrier), [Leave the Payload Prose](22-Ontology.Lexicon#lexicon-leave-the-payload-prose), [Remove the Restating Payload](22-Ontology.Lexicon#lexicon-remove-the-restating-payload)
 
 Enforced by
-none: whether a value is resolvable is a judgement at authoring, so the split rests on review
+none: whether a value is resolvable is a judgment at authoring, so the split rests on review
 
 Before
 
@@ -43044,7 +43013,7 @@ state: <closed value> as the carrier → reason: <prose> as the payload → the 
 How it is checked
 
 Checked by
-none: whether a value is resolvable is a judgement at authoring, so the split rests on review
+none: whether a value is resolvable is a judgment at authoring, so the split rests on review
 
 Population
 Every coordination surface, record, run declaration and shared measurement a governed tree carries
@@ -43099,7 +43068,7 @@ Conflicts with
 none
 
 Violated by
-mandating a field as free prose while assuming a consumer will read it
+[Unread Prose Mandate](22-Ontology.Lexicon#lexicon-unread-prose-mandate)
 
 Detected by
 a mandated prose field that no declaration marks as written for readers
@@ -43108,7 +43077,7 @@ Measured by
 mandated fields in neither a resolvable form nor declared for readers
 
 Refactored by
-Draw the Value From a Closed Set, or Declare the Field for Readers
+[Draw the Value from a Closed Set](22-Ontology.Lexicon#lexicon-draw-the-value-from-a-closed-set), [Declare the Field for Readers](22-Ontology.Lexicon#lexicon-declare-the-field-for-readers)
 
 Enforced by
 coordination review
@@ -43183,7 +43152,7 @@ Conflicts with
 [Invocation-Keyed Report](21-Ontology.Principles#architecture-invocation-keyed-report), [Narrowed Aggregate](21-Ontology.Principles#architecture-narrowed-aggregate)
 
 Violated by
-writing a report named for the scope or caller of a run beside the aggregate, or overwriting the aggregate from a narrowed run
+[Invocation-Keyed Report](21-Ontology.Principles#architecture-invocation-keyed-report), [Narrowed Aggregate](21-Ontology.Principles#architecture-narrowed-aggregate)
 
 Detected by
 a second report describing the aggregate's subject
@@ -43192,7 +43161,7 @@ Measured by
 reports beside the aggregate
 
 Refactored by
-Overwrite the Aggregate From Full Runs, Stream Narrowed Verdicts
+[Write the Aggregate Only from a Full Run](22-Ontology.Lexicon#lexicon-write-the-aggregate-only-from-a-full-run), [Stream Narrowed Verdicts](22-Ontology.Lexicon#lexicon-stream-narrowed-verdicts)
 
 Enforced by
 coordination review
@@ -43269,7 +43238,7 @@ none
 Referenced by
 [Stated Invariant](21-Ontology.Principles#architecture-stated-invariant), [Operand-Free Outcome Surface](21-Ontology.Principles#architecture-operand-free-outcome-surface)
 
-Violated by
+Formed by
 restating an invariant in a second surface and changing only one of the copies
 
 Detected by
@@ -43279,7 +43248,7 @@ Measured by
 invariants whose copies disagree
 
 Refactored by
-Treat the Set of Statements as the Unit, Re-Derive Every Copy on Change
+[Treat the Statements as One Unit](22-Ontology.Lexicon#lexicon-treat-the-statements-as-one-unit), [Re-Derive Every Copy on Change](22-Ontology.Lexicon#lexicon-re-derive-every-copy-on-change)
 
 Enforced by
 coordination review
@@ -43356,7 +43325,7 @@ none
 Referenced by
 [Derived Record State](21-Ontology.Principles#architecture-derived-record-state)
 
-Violated by
+Formed by
 adding a status field that parties are trusted to keep current
 
 Detected by
@@ -43366,7 +43335,7 @@ Measured by
 records carrying a written state
 
 Refactored by
-Derive the State From the Edges
+[Derive State from Edges](22-Ontology.Lexicon#lexicon-derive-state-from-edges)
 
 Enforced by
 coordination review
@@ -43443,7 +43412,7 @@ none
 Referenced by
 [Single Aggregate](21-Ontology.Principles#architecture-single-aggregate)
 
-Violated by
+Formed by
 keying a report's filename on the scope, the caller or the flags of a run
 
 Detected by
@@ -43453,7 +43422,7 @@ Measured by
 keyed reports beside the aggregate
 
 Refactored by
-Stream the Narrowed Verdict, Keep One Aggregate
+[Stream Narrowed Verdicts](22-Ontology.Lexicon#lexicon-stream-narrowed-verdicts), [Keep One Aggregate](22-Ontology.Lexicon#lexicon-keep-one-aggregate)
 
 Enforced by
 coordination review
@@ -43533,7 +43502,7 @@ Referenced by
 Distinct from
 [Invocation-Keyed Report](21-Ontology.Principles#architecture-invocation-keyed-report): A narrowed aggregate overwrites the one aggregate with a partial result, while an invocation-keyed report writes a second document beside it.
 
-Violated by
+Formed by
 writing the aggregate from a run that measured part of its population
 
 Detected by
@@ -43543,7 +43512,7 @@ Measured by
 aggregate writes from narrowed runs
 
 Refactored by
-Write the Aggregate Only From a Full Run
+[Write the Aggregate Only from a Full Run](22-Ontology.Lexicon#lexicon-write-the-aggregate-only-from-a-full-run)
 
 Enforced by
 coordination review
@@ -43620,7 +43589,7 @@ none
 Referenced by
 [Period-Decided Disposition](21-Ontology.Principles#architecture-period-decided-disposition)
 
-Violated by
+Formed by
 breaking a tie by recency, path order or authorship when no copy derives from another and none is resolved
 
 Detected by
@@ -43630,7 +43599,7 @@ Measured by
 collapses directed by a tiebreak
 
 Refactored by
-Refuse and Name the Cycle
+[Refuse and Name the Cycle](22-Ontology.Lexicon#lexicon-refuse-and-name-the-cycle)
 
 Enforced by
 coordination review
@@ -43707,7 +43676,7 @@ none
 Referenced by
 [Independent Lifetime Axes](21-Ontology.Principles#architecture-independent-lifetime-axes)
 
-Violated by
+Formed by
 implementing a lifetime stated as deleted by removing the venue from the repository
 
 Detected by
@@ -43717,7 +43686,7 @@ Measured by
 venues closed by deletion
 
 Refactored by
-Move the Venue to the Archive Once Its Outcome Is Absorbed
+[Archive the Absorbed Venue](22-Ontology.Lexicon#lexicon-archive-the-absorbed-venue)
 
 Enforced by
 coordination review
@@ -43794,7 +43763,7 @@ none
 Referenced by
 [Two-Direction Index](21-Ontology.Principles#architecture-two-direction-index)
 
-Violated by
+Formed by
 adding and removing index entries by hand
 
 Detected by
@@ -43804,7 +43773,7 @@ Measured by
 entries and files missing their counterpart
 
 Refactored by
-Generate the Index From the Directory
+[Generate the Index from the Directory](22-Ontology.Lexicon#lexicon-generate-the-index-from-the-directory)
 
 Enforced by
 coordination review
@@ -43860,52 +43829,52 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_closed_vocabulary["Closed Vocabulary"]
-n_positional_slot_resolution["Positional Slot Resolution"]
-n_concern_folder_correspondence["Concern-Folder Correspondence"]
-n_glob_resolvable_tree["Glob-Resolvable Tree"]
-n_declared_jurisdiction["Declared Jurisdiction"]
-n_bounded_nesting_depth["Bounded Nesting Depth"]
-n_sideways_overflow["Sideways Overflow"]
-n_one_concern_per_file["One Concern Per File"]
-n_narrowest_concern["Narrowest Concern"]
-n_layer_spine_precedence["Layer Spine Precedence"]
-n_agnostic_first_vocabulary["Agnostic-First Vocabulary"]
-n_guided_vocabulary_refusal["Guided Vocabulary Refusal"]
-n_derived_naming_registry["Derived Naming Registry"]
-n_set_relative_member_name["Set-Relative Member Name"]
-n_manual_identity_migration["Manual Identity Migration"]
-n_collision_consolidation["Collision Consolidation"]
-n_mirrored_test_placement["Mirrored Test Placement"]
-n_sanctioned_generic_subject["Sanctioned Generic Subject"]
-n_conformance_at_creation["Conformance at Creation"]
-n_registry_held_order["Registry-Held Order"]
-n_externally_resolved_slot["Externally Resolved Slot"]
-n_case_dialect["Case Dialect"]
-n_root_spine_files["Root Spine Files"]
-n_closed_vocabulary --> n_concern_folder_correspondence
-n_positional_slot_resolution --> n_closed_vocabulary
-n_positional_slot_resolution --> n_concern_folder_correspondence
-n_concern_folder_correspondence --> n_glob_resolvable_tree
-n_glob_resolvable_tree --> n_concern_folder_correspondence
-n_declared_jurisdiction --> n_bounded_nesting_depth
-n_declared_jurisdiction --> n_glob_resolvable_tree
-n_bounded_nesting_depth --> n_sideways_overflow
-n_sideways_overflow --> n_bounded_nesting_depth
-n_one_concern_per_file --> n_narrowest_concern
-n_narrowest_concern --> n_layer_spine_precedence
-n_layer_spine_precedence --> n_narrowest_concern
-n_agnostic_first_vocabulary --> n_closed_vocabulary
-n_guided_vocabulary_refusal --> n_closed_vocabulary
-n_guided_vocabulary_refusal --> n_agnostic_first_vocabulary
-n_derived_naming_registry --> n_declared_jurisdiction
-n_collision_consolidation --> n_one_concern_per_file
-n_sanctioned_generic_subject --> n_closed_vocabulary
-n_conformance_at_creation --> n_glob_resolvable_tree
-n_registry_held_order --> n_positional_slot_resolution
-n_externally_resolved_slot --> n_closed_vocabulary
-n_case_dialect --> n_positional_slot_resolution
-n_case_dialect --> n_closed_vocabulary
+    n_closed_vocabulary["Closed Vocabulary"]
+    n_positional_slot_resolution["Positional Slot Resolution"]
+    n_concern_folder_correspondence["Concern-Folder Correspondence"]
+    n_glob_resolvable_tree["Glob-Resolvable Tree"]
+    n_declared_jurisdiction["Declared Jurisdiction"]
+    n_bounded_nesting_depth["Bounded Nesting Depth"]
+    n_sideways_overflow["Sideways Overflow"]
+    n_one_concern_per_file["One Concern Per File"]
+    n_narrowest_concern["Narrowest Concern"]
+    n_layer_spine_precedence["Layer Spine Precedence"]
+    n_agnostic_first_vocabulary["Agnostic-First Vocabulary"]
+    n_guided_vocabulary_refusal["Guided Vocabulary Refusal"]
+    n_derived_naming_registry["Derived Naming Registry"]
+    n_set_relative_member_name["Set-Relative Member Name"]
+    n_manual_identity_migration["Manual Identity Migration"]
+    n_collision_consolidation["Collision Consolidation"]
+    n_mirrored_test_placement["Mirrored Test Placement"]
+    n_sanctioned_generic_subject["Sanctioned Generic Subject"]
+    n_conformance_at_creation["Conformance at Creation"]
+    n_registry_held_order["Registry-Held Order"]
+    n_externally_resolved_slot["Externally Resolved Slot"]
+    n_case_dialect["Case Dialect"]
+    n_root_spine_files["Root Spine Files"]
+    n_closed_vocabulary --> n_concern_folder_correspondence
+    n_positional_slot_resolution --> n_closed_vocabulary
+    n_positional_slot_resolution --> n_concern_folder_correspondence
+    n_concern_folder_correspondence --> n_glob_resolvable_tree
+    n_glob_resolvable_tree --> n_concern_folder_correspondence
+    n_declared_jurisdiction --> n_bounded_nesting_depth
+    n_declared_jurisdiction --> n_glob_resolvable_tree
+    n_bounded_nesting_depth --> n_sideways_overflow
+    n_sideways_overflow --> n_bounded_nesting_depth
+    n_one_concern_per_file --> n_narrowest_concern
+    n_narrowest_concern --> n_layer_spine_precedence
+    n_layer_spine_precedence --> n_narrowest_concern
+    n_agnostic_first_vocabulary --> n_closed_vocabulary
+    n_guided_vocabulary_refusal --> n_closed_vocabulary
+    n_guided_vocabulary_refusal --> n_agnostic_first_vocabulary
+    n_derived_naming_registry --> n_declared_jurisdiction
+    n_collision_consolidation --> n_one_concern_per_file
+    n_sanctioned_generic_subject --> n_closed_vocabulary
+    n_conformance_at_creation --> n_glob_resolvable_tree
+    n_registry_held_order --> n_positional_slot_resolution
+    n_externally_resolved_slot --> n_closed_vocabulary
+    n_case_dialect --> n_positional_slot_resolution
+    n_case_dialect --> n_closed_vocabulary
 ```
 
 ### Closed Vocabulary
@@ -43949,7 +43918,7 @@ Distinct from
 [Agnostic-First Vocabulary](21-Ontology.Principles#architecture-agnostic-first-vocabulary): A closed vocabulary admits a word only by approved edit, while agnostic-first decides which words to admit, domain-neutral roles before domain ones.
 
 Violated by
-adding a word so a check passes
+[Vocabulary Inflation](22-Ontology.Lexicon#lexicon-vocabulary-inflation)
 
 Detected by
 a name slot holding a word absent from its declared array
@@ -43958,7 +43927,7 @@ Measured by
 undeclared-word count per governed root
 
 Refactored by
-Rename to a Declared Word, Propose by Reasoning
+[Rename to a Declared Word](22-Ontology.Lexicon#lexicon-rename-to-a-declared-word), [Vocabulary Admission](22-Ontology.Lexicon#lexicon-vocabulary-admission)
 
 Enforced by
 registry-backed naming gate, developer approval
@@ -44048,7 +44017,7 @@ Distinct from
 [Variant Slot](22-Ontology.Lexicon#lexicon-variant-slot): Positional slot resolution is the reading rule, while the variant slot is one position it reads.
 
 Violated by
-reading a word by which vocabulary declares it rather than by the slot it lands in
+[Vocabulary-Bound Reading](22-Ontology.Lexicon#lexicon-vocabulary-bound-reading)
 
 Detected by
 a filename whose last segment before the extension is not a declared concern tag, or a folder carrying a concern tag's label that the resolver places in the subject role
@@ -44057,7 +44026,7 @@ Measured by
 unparseable filename count, and folders whose resolved role differs from the latest legal role for their word
 
 Refactored by
-Split the Compound, Move the Tag to the Concern Slot, Correct the Resolver
+[Split the Compound](22-Ontology.Lexicon#lexicon-split-the-compound), [Move the Tag to the Concern Slot](22-Ontology.Lexicon#lexicon-move-the-tag-to-the-concern-slot), [Correct the Resolver](22-Ontology.Lexicon#lexicon-correct-the-resolver)
 
 Enforced by
 filename parser, naming gate, placement gate
@@ -44138,7 +44107,7 @@ Contracts
 [Taxonomy Completion](23-Ontology.Algorithms#algorithms-taxonomy-completion)
 
 Violated by
-a file whose concern tag differs from its parent folder's label
+[Tag-Folder Mismatch](22-Ontology.Lexicon#lexicon-tag-folder-mismatch)
 
 Detected by
 tag/folder mismatch on a filesystem walk
@@ -44147,7 +44116,7 @@ Measured by
 mismatched file count
 
 Refactored by
-Move to the Matching Concern Folder, Reclassify the File
+[Move to the Matching Concern Folder](22-Ontology.Lexicon#lexicon-move-to-the-matching-concern-folder), [Reclassify the File](22-Ontology.Lexicon#lexicon-reclassify-the-file)
 
 Enforced by
 placement gate, naming gate
@@ -44231,7 +44200,7 @@ Distinct from
 [Shape-Discovered Surface](22-Ontology.Lexicon#lexicon-shape-discovered-surface): A glob-resolvable tree is the property that one pattern collects a concern at any depth, while a shape-discovered surface is a consumer that collects by such a pattern.
 
 Violated by
-anchoring discovery to a depth, so a grouped set falls out of the pattern
+[Depth-Anchored Discovery](22-Ontology.Lexicon#lexicon-depth-anchored-discovery)
 
 Detected by
 a pattern that must enumerate depths to collect one concern
@@ -44240,7 +44209,7 @@ Measured by
 depth-anchored pattern count
 
 Refactored by
-Unanchor the Pattern, Restore the Terminating Tag
+[Unanchor the Pattern](22-Ontology.Lexicon#lexicon-unanchor-the-pattern), [Restore the Terminating Tag](22-Ontology.Lexicon#lexicon-restore-the-terminating-tag)
 
 Enforced by
 aggregator review, placement gate
@@ -44321,7 +44290,7 @@ Contracts
 [Taxonomy Jurisdiction](23-Ontology.Algorithms#algorithms-taxonomy-jurisdiction), [Container Ladder](23-Ontology.Algorithms#algorithms-container-ladder)
 
 Violated by
-inferring jurisdiction from folder shape, exempting a file by adding its name to silence a finding, or keeping one exemption list per check for the same upstream tree
+[Shape-Inferred Jurisdiction](22-Ontology.Lexicon#lexicon-shape-inferred-jurisdiction), [Ignore-List Silencing](22-Ontology.Lexicon#lexicon-ignore-list-silencing), [Per-Check Exemption List](22-Ontology.Lexicon#lexicon-per-check-exemption-list)
 
 Detected by
 a folder at a governed root that is in neither the container nor the bucket declaration, an ignore entry naming authored source that belongs to no exempt class, or a declared root that holds another system's ownership marker
@@ -44330,7 +44299,7 @@ Measured by
 undeclared root-level folder count, ignore entries outside the exempt classes, and exemptions held outside the one upstream declaration
 
 Refactored by
-Declare the Root, Place the Folder Inside an Existing Container, Remove the Ignore Entry, Collapse the Exemption Lists into One Declaration
+[Declare the Root](22-Ontology.Lexicon#lexicon-declare-the-root), [Place the Folder in an Existing Container](22-Ontology.Lexicon#lexicon-place-the-folder-in-an-existing-container), [Remove the Ignore Entry](22-Ontology.Lexicon#lexicon-remove-the-ignore-entry), [Collapse the Exemption Lists](22-Ontology.Lexicon#lexicon-collapse-the-exemption-lists)
 
 Enforced by
 jurisdiction gate, the taxonomy validator, which refuses an ignore entry of wildcards or of a whole extension, and the coordination member's declaration check, which resolves every declared upstream root against the disk and refuses a root carrying a foreign ownership marker
@@ -44423,7 +44392,7 @@ Distinct from
 [Ordered Role Sequence](22-Ontology.Lexicon#lexicon-ordered-role-sequence): Bounded nesting depth joins two conditions on a path, while the ordered role sequence is the second, the order of roles.
 
 Violated by
-adding a level to relieve collision or breadth pressure
+[Downward Nesting](22-Ontology.Lexicon#lexicon-downward-nesting)
 
 Detected by
 a path over the cap, or a role repeated or revisited along it
@@ -44432,7 +44401,7 @@ Measured by
 over-cap path count
 
 Refactored by
-Take the Variant Slot, Add a Sibling Subject Folder
+[Take the Variant Slot](22-Ontology.Lexicon#lexicon-take-the-variant-slot), [Add a Sibling Subject Folder](22-Ontology.Lexicon#lexicon-add-a-sibling-subject-folder)
 
 Enforced by
 placement gate
@@ -44510,7 +44479,7 @@ Referenced by
 [Bounded Nesting Depth](21-Ontology.Principles#architecture-bounded-nesting-depth)
 
 Violated by
-relieving pressure downward, by nesting, instead of sideways
+[Downward Nesting](22-Ontology.Lexicon#lexicon-downward-nesting)
 
 Detected by
 a folder level introduced where a variant or a sibling subject folder resolves the collision
@@ -44519,7 +44488,7 @@ Measured by
 nesting-relief count
 
 Refactored by
-Insert a Declared Variant, Split into Sibling Subject Folders
+[Take the Variant Slot](22-Ontology.Lexicon#lexicon-take-the-variant-slot), [Add a Sibling Subject Folder](22-Ontology.Lexicon#lexicon-add-a-sibling-subject-folder)
 
 Enforced by
 placement gate, reshape review
@@ -44603,7 +44572,7 @@ Distinct from
 [Narrowest Concern](21-Ontology.Principles#architecture-narrowest-concern): One concern per file requires a single role, while narrowest concern chooses which declared role names it.
 
 Violated by
-forcing a two-role file under an arbitrary tag instead of splitting it
+[Multi-Role File](22-Ontology.Lexicon#lexicon-multi-role-file)
 
 Detected by
 a file that classifies equally well under two declared concerns
@@ -44612,7 +44581,7 @@ Measured by
 split-candidate count
 
 Refactored by
-Split by Responsibility
+[Split by Responsibility](22-Ontology.Lexicon#lexicon-split-by-responsibility)
 
 Enforced by
 classification review
@@ -44693,7 +44662,7 @@ Contracts
 [Concern Classification](23-Ontology.Algorithms#algorithms-concern-classification)
 
 Violated by
-classifying to a saturated high-level label where a narrower accurate one fits
+[Saturated Role Tag](22-Ontology.Lexicon#lexicon-saturated-role-tag)
 
 Detected by
 one tag carrying files of several distinct roles
@@ -44702,7 +44671,7 @@ Measured by
 files per tag, skew toward the broadest tags
 
 Refactored by
-Reclassify to the Narrower Role
+[Reclassify to the Narrower Role](22-Ontology.Lexicon#lexicon-reclassify-to-the-narrower-role)
 
 Enforced by
 classification review
@@ -44780,7 +44749,7 @@ Referenced by
 [Narrowest Concern](21-Ontology.Principles#architecture-narrowest-concern)
 
 Violated by
-reading the spine as a dependency-direction rule rather than a classification tie-break
+[Spine Read as a Dependency Rule](22-Ontology.Lexicon#lexicon-spine-read-as-a-dependency-rule)
 
 Detected by
 an irreducible two-concern overlap resolved by preference rather than by layer
@@ -44789,7 +44758,7 @@ Measured by
 unresolved overlap count
 
 Refactored by
-Apply the Domain-Ward Tie-Break
+[Apply the Domain-Ward Tie-Break](22-Ontology.Lexicon#lexicon-apply-the-domain-ward-tie-break)
 
 Enforced by
 classification review
@@ -44867,7 +44836,7 @@ Referenced by
 [Guided Vocabulary Refusal](21-Ontology.Principles#architecture-guided-vocabulary-refusal)
 
 Violated by
-restating an agnostic role in local domain dialect
+[Domain-Dialect Role](22-Ontology.Lexicon#lexicon-domain-dialect-role)
 
 Detected by
 a domain tag whose role a declared agnostic concern already covers
@@ -44876,7 +44845,7 @@ Measured by
 domain-tag share of the vocabulary
 
 Refactored by
-Classify to the Meta Concern
+[Classify to the Meta Concern](22-Ontology.Lexicon#lexicon-classify-to-the-meta-concern)
 
 Enforced by
 [rejection table](22-Ontology.Lexicon#lexicon-rejection-table), developer approval
@@ -44951,7 +44920,7 @@ Conflicts with
 [Unguided Refusal](22-Ontology.Lexicon#lexicon-unguided-refusal), [Borrowed Synonymy](22-Ontology.Lexicon#lexicon-borrowed-synonymy)
 
 Violated by
-reporting that a word is undeclared without resolving the declared word that covers it
+[Unguided Refusal](22-Ontology.Lexicon#lexicon-unguided-refusal)
 
 Detected by
 a refusal message naming only the rejected word, and a rejection table readable by the developer but not by the gate
@@ -44960,7 +44929,7 @@ Measured by
 share of refusals carrying a resolved replacement
 
 Refactored by
-Index the Rejection Table by Refused Word, Name the Covering Concern in the Refusal
+[Index the Rejection Table by Refused Word](22-Ontology.Lexicon#lexicon-index-the-rejection-table-by-refused-word), [Name the Covering Concern in the Refusal](22-Ontology.Lexicon#lexicon-name-the-covering-concern-in-the-refusal)
 
 Enforced by
 registry-backed naming gate, rejection-table index drift-check
@@ -45038,7 +45007,7 @@ Contracts
 [Taxonomy Ledger](23-Ontology.Algorithms#algorithms-taxonomy-ledger)
 
 Violated by
-keeping the vocabulary in prose the gate cannot read, or the reasoning in the file the gate does read
+[Prose-Only Vocabulary](22-Ontology.Lexicon#lexicon-prose-only-vocabulary), [Reasoning in the Registry](22-Ontology.Lexicon#lexicon-reasoning-in-the-registry)
 
 Detected by
 a tag in the document and absent from the registry, or either way round
@@ -45047,7 +45016,7 @@ Measured by
 document/registry drift count
 
 Refactored by
-Derive the Registry from the Document, Move Reasoning Back to the Document
+[Derive the Registry from the Document](22-Ontology.Lexicon#lexicon-derive-the-registry-from-the-document), [Move Reasoning Back to the Document](22-Ontology.Lexicon#lexicon-move-reasoning-back-to-the-document)
 
 Enforced by
 registry/document cross-check
@@ -45122,7 +45091,7 @@ Conflicts with
 [Restated Set Member](22-Ontology.Lexicon#lexicon-restated-set-member)
 
 Violated by
-repeating the grouping folder's subject in the filename
+[Restated Set Member](22-Ontology.Lexicon#lexicon-restated-set-member)
 
 Detected by
 a file subject equal to the subject folder above it
@@ -45131,7 +45100,7 @@ Measured by
 restated-member count
 
 Refactored by
-Drop the Redundant Head
+[Drop the Redundant Head](22-Ontology.Lexicon#lexicon-drop-the-redundant-head)
 
 Enforced by
 naming gate
@@ -45209,7 +45178,7 @@ Contracts
 [Reshape Risk Priority](23-Ontology.Algorithms#algorithms-reshape-risk-priority), [Container Reshape](23-Ontology.Algorithms#algorithms-container-reshape), [Export Triage Ladder](23-Ontology.Algorithms#algorithms-export-triage-ladder), [Alignment Cadence](23-Ontology.Algorithms#algorithms-alignment-cadence)
 
 Violated by
-renaming by tool across a tree whose aggregators resolve by pattern
+[Automated Reshape](22-Ontology.Lexicon#lexicon-automated-reshape)
 
 Detected by
 a shape-discovered surface whose collected count changed across a rename
@@ -45218,7 +45187,7 @@ Measured by
 collected-member delta per aggregator
 
 Refactored by
-Re-point the Pattern, Verify the Collected Count
+[Re-Point the Pattern](22-Ontology.Lexicon#lexicon-re-point-the-pattern), [Verify the Collected Count](22-Ontology.Lexicon#lexicon-verify-the-collected-count)
 
 Enforced by
 per-container reshape review, gate green between containers
@@ -45293,7 +45262,7 @@ Conflicts with
 [Variant-Masked Duplicate](22-Ontology.Lexicon#lexicon-variant-masked-duplicate)
 
 Violated by
-adding a variant to a colliding file without comparing its responsibilities with the file that holds the name
+[Variant-Masked Duplicate](22-Ontology.Lexicon#lexicon-variant-masked-duplicate)
 
 Detected by
 a variant whose sibling in the same folder shares its concern and one of its responsibilities
@@ -45302,7 +45271,7 @@ Measured by
 variants admitted without a consolidation verdict
 
 Refactored by
-Compare Both Files, Merge One Job or Name the Facet That Differs
+[Compare Both Files](22-Ontology.Lexicon#lexicon-compare-both-files), [Merge One Job or Name the Facet](22-Ontology.Lexicon#lexicon-merge-one-job-or-name-the-facet)
 
 Enforced by
 the duplicates verdict each conversion record carries, reviewed per file
@@ -45377,7 +45346,7 @@ Conflicts with
 [Stranded Test](22-Ontology.Lexicon#lexicon-stranded-test)
 
 Violated by
-leaving a test in its old folder after its subject moves, or keeping one test for several subjects
+[Stranded Test](22-Ontology.Lexicon#lexicon-stranded-test), [Shared-Subject Test](22-Ontology.Lexicon#lexicon-shared-subject-test)
 
 Detected by
 a test whose path does not mirror the concern folder of the file it names
@@ -45386,7 +45355,7 @@ Measured by
 tests off their mirrored path
 
 Refactored by
-Move the Test With Its Subject, Split One Test per Subject
+[Move the Test with Its Subject](22-Ontology.Lexicon#lexicon-move-the-test-with-its-subject), [Split One Test per Subject](22-Ontology.Lexicon#lexicon-split-one-test-per-subject)
 
 Enforced by
 the centralized-test and subjectless-test checks, and the taxonomy step's mirror check
@@ -45461,7 +45430,7 @@ Conflicts with
 [Grouping Label](22-Ontology.Lexicon#lexicon-grouping-label)
 
 Violated by
-naming a file with the generic subject while its source mentions the domain it serves
+[Generic Subject over a Domain File](22-Ontology.Lexicon#lexicon-generic-subject-over-a-domain-file)
 
 Detected by
 a file carrying the generic subject whose source names a domain noun
@@ -45470,7 +45439,7 @@ Measured by
 generic-subject files that fail either test
 
 Refactored by
-Take the Domain Noun as the Subject
+[Take the Domain Noun as the Subject](22-Ontology.Lexicon#lexicon-take-the-domain-noun-as-the-subject)
 
 Enforced by
 classification review
@@ -45545,7 +45514,7 @@ Conflicts with
 [Automated Reshape](22-Ontology.Lexicon#lexicon-automated-reshape)
 
 Violated by
-writing a file under a provisional name and leaving its correct name for a later sweep
+[Provisional Name](22-Ontology.Lexicon#lexicon-provisional-name)
 
 Detected by
 a newly created file that the naming or placement gate refuses
@@ -45554,7 +45523,7 @@ Measured by
 new files refused on their first run
 
 Refactored by
-Classify Before the First Write
+[Classify Before the First Write](22-Ontology.Lexicon#lexicon-classify-before-the-first-write)
 
 Enforced by
 naming gate, placement gate
@@ -45632,7 +45601,7 @@ Distinct from
 [Declarative Configuration](21-Ontology.Principles#architecture-declarative-configuration): Registry-held order keeps sequence out of filenames, while declarative configuration keeps settings in validated data.
 
 Violated by
-encoding the position of a file in a sequence into its name
+[Numeric Order Prefix](22-Ontology.Lexicon#lexicon-numeric-order-prefix)
 
 Detected by
 a filename whose first segment is a number
@@ -45641,7 +45610,7 @@ Measured by
 numerically prefixed filenames
 
 Refactored by
-Move the Order into the Registry, Drop the Prefix
+[Move the Order into the Registry](22-Ontology.Lexicon#lexicon-move-the-order-into-the-registry), [Drop the Prefix](22-Ontology.Lexicon#lexicon-drop-the-prefix)
 
 Enforced by
 naming gate
@@ -45716,7 +45685,7 @@ Conflicts with
 [Vocabulary Inflation](22-Ontology.Lexicon#lexicon-vocabulary-inflation), [Duplicated Authority](22-Ontology.Lexicon#lexicon-duplicated-authority)
 
 Violated by
-copying each word the source owns into the declared vocabulary, one entry per allocated identity or upstream key
+[Copied Slot Word](22-Ontology.Lexicon#lexicon-copied-slot-word)
 
 Detected by
 a vocabulary entry that mirrors a row of an allocating index, or a corpus file whose facet segment differs from the facet its own field declares
@@ -45725,7 +45694,7 @@ Measured by
 slot words held both in the vocabulary and in the source that owns them
 
 Refactored by
-Resolve the Slot Against Its Source, Remove the Copies
+[Resolve the Slot Against Its Source](22-Ontology.Lexicon#lexicon-resolve-the-slot-against-its-source), [Remove the Copies](22-Ontology.Lexicon#lexicon-remove-the-copies)
 
 Enforced by
 the coordination member's slot check, which resolves a seat letter against the index that allocates it
@@ -45803,7 +45772,7 @@ Contracts
 [Dialect Resolution](23-Ontology.Algorithms#algorithms-dialect-resolution)
 
 Violated by
-declaring a separate vocabulary per language instead of one set of slots read through each language's case
+[Per-Language Vocabulary](22-Ontology.Lexicon#lexicon-per-language-vocabulary)
 
 Detected by
 a dialect file whose trailing words are not a declared concern tag, or a dialect naming a case no splitter reads
@@ -45812,7 +45781,7 @@ Measured by
 dialect files that do not resolve to three declared slots
 
 Refactored by
-Declare the Dialect, Rename to the Case's Word Run
+[Declare the Dialect](22-Ontology.Lexicon#lexicon-declare-the-dialect), [Rename to the Case's Word Run](22-Ontology.Lexicon#lexicon-rename-to-the-case-s-word-run)
 
 Enforced by
 naming gate, which parses a dialect's word run, and the taxonomy validator, which refuses a case no splitter reads
@@ -45890,7 +45859,7 @@ Distinct from
 [Governed Root](22-Ontology.Lexicon#lexicon-governed-root): Root spine files limit which files may sit at a governed root, while the governed root is the declaration that brings a tree under the taxonomy.
 
 Violated by
-leaving a file at a root that is neither the entry document nor an accumulator
+[Loose Root File](22-Ontology.Lexicon#lexicon-loose-root-file)
 
 Detected by
 a loose file at a governed root
@@ -45899,7 +45868,7 @@ Measured by
 loose root files
 
 Refactored by
-Move the File into Its Concern Folder
+[Move the File into Its Concern Folder](22-Ontology.Lexicon#lexicon-move-the-file-into-its-concern-folder)
 
 Enforced by
 placement gate
@@ -45955,33 +45924,33 @@ The relations inside this category.
 
 ```mermaid
 flowchart LR
-n_idempotency["Idempotency"]
-n_atomicity["Atomicity"]
-n_acid["ACID"]
-n_transaction_boundary["Transaction Boundary"]
-n_unit_of_work_pattern["Unit of Work Pattern"]
-n_consistency["Consistency"]
-n_isolation["Isolation"]
-n_concurrency_control["Concurrency Control"]
-n_optimistic_locking["Optimistic Locking"]
-n_pessimistic_locking["Pessimistic Locking"]
-n_state_isolation["State Isolation"]
-n_controlled_side_effects["Controlled Side Effects"]
-n_petri_nets["Petri Nets"]
-n_atomicity --> n_transaction_boundary
-n_atomicity --> n_consistency
-n_acid --> n_atomicity
-n_acid --> n_consistency
-n_acid --> n_isolation
-n_transaction_boundary --> n_atomicity
-n_transaction_boundary --> n_unit_of_work_pattern
-n_unit_of_work_pattern --> n_transaction_boundary
-n_unit_of_work_pattern --> n_atomicity
-n_unit_of_work_pattern --> n_consistency
-n_isolation --> n_concurrency_control
-n_concurrency_control --> n_isolation
-n_optimistic_locking --> n_concurrency_control
-n_pessimistic_locking --> n_isolation
+    n_idempotency["Idempotency"]
+    n_atomicity["Atomicity"]
+    n_acid["ACID"]
+    n_transaction_boundary["Transaction Boundary"]
+    n_unit_of_work_pattern["Unit of Work Pattern"]
+    n_consistency["Consistency"]
+    n_isolation["Isolation"]
+    n_concurrency_control["Concurrency Control"]
+    n_optimistic_locking["Optimistic Locking"]
+    n_pessimistic_locking["Pessimistic Locking"]
+    n_state_isolation["State Isolation"]
+    n_controlled_side_effects["Controlled Side Effects"]
+    n_petri_nets["Petri Nets"]
+    n_atomicity --> n_transaction_boundary
+    n_atomicity --> n_consistency
+    n_acid --> n_atomicity
+    n_acid --> n_consistency
+    n_acid --> n_isolation
+    n_transaction_boundary --> n_atomicity
+    n_transaction_boundary --> n_unit_of_work_pattern
+    n_unit_of_work_pattern --> n_transaction_boundary
+    n_unit_of_work_pattern --> n_atomicity
+    n_unit_of_work_pattern --> n_consistency
+    n_isolation --> n_concurrency_control
+    n_concurrency_control --> n_isolation
+    n_optimistic_locking --> n_concurrency_control
+    n_pessimistic_locking --> n_isolation
 ```
 
 ### Idempotency
@@ -45990,6 +45959,7 @@ n_pessimistic_locking --> n_isolation
 - Category: [Transactions / State / Concurrency](21-Ontology.Principles#architecture-category-transactions-state-concurrency)
 - Severity: [mandatory](26-Ontology.Schema#vocabulary-severity-mandatory)
 - Scope: API, command, message handler
+- Aliases: Idempotence
 - Layer: [Atomic Boundary](26-Ontology.Schema#layer-atomic-boundary)
 
 Details
@@ -46019,7 +45989,7 @@ Tensions
 [Idempotency / State Tracking](26-Ontology.Schema#tension-idempotency-state-tracking)
 
 Violated by
-duplicate charges/orders/messages on retry
+[Non-Idempotent Operation](22-Ontology.Lexicon#lexicon-non-idempotent-operation), [Duplicate Side Effects](22-Ontology.Lexicon#lexicon-duplicate-side-effects)
 
 Detected by
 side-effectful handlers without deduplication
@@ -46028,7 +45998,7 @@ Measured by
 duplicate-effect defect rate
 
 Refactored by
-Add Idempotency Key, Add Dedup Store
+[Idempotency Key](22-Ontology.Lexicon#lexicon-idempotency-key), [Idempotent Consumer](21-Ontology.Principles#architecture-idempotent-consumer)
 
 Enforced by
 retry tests, API policy
@@ -46116,7 +46086,7 @@ Tensions
 [Atomicity / Distributed Scalability](26-Ontology.Schema#tension-atomicity-distributed-scalability)
 
 Violated by
-partial updates after failure
+[Partial Commit](22-Ontology.Lexicon#lexicon-partial-commit)
 
 Detected by
 multi-step writes without transaction/compensation
@@ -46125,7 +46095,7 @@ Measured by
 partial failure rate
 
 Refactored by
-Add Transaction, Add Saga/Compensation
+[Introduce Transaction Boundary](22-Ontology.Lexicon#lexicon-introduce-transaction-boundary), [Saga Pattern](21-Ontology.Principles#architecture-saga-pattern), [Compensating Transaction](21-Ontology.Principles#architecture-compensating-transaction)
 
 Enforced by
 transaction tests
@@ -46211,7 +46181,7 @@ Distinct from
 [BASE/Eventual Consistency](22-Ontology.Lexicon#lexicon-base-eventual-consistency): ACID keeps each transaction atomic, consistent, isolated and durable, while BASE favors availability and lets replicas converge later.
 
 Violated by
-inconsistent transactional boundaries
+[Partial Commit](22-Ontology.Lexicon#lexicon-partial-commit)
 
 Detected by
 non-transactional multi-write invariants
@@ -46220,7 +46190,7 @@ Measured by
 transactional invariant defects
 
 Refactored by
-Define Transaction Boundary, Add Constraints
+[Introduce Transaction Boundary](22-Ontology.Lexicon#lexicon-introduce-transaction-boundary), [Invariant Check](22-Ontology.Lexicon#lexicon-invariant-check)
 
 Enforced by
 DB transactions, isolation tests
@@ -46312,7 +46282,7 @@ Distinct from
 [Consistency Rules](22-Ontology.Lexicon#lexicon-consistency-rules): A transaction boundary fixes which writes one transaction covers, while consistency rules are the invariants it must keep inside that scope.
 
 Violated by
-spanning transactions across service boundaries
+[Hidden Distributed Transaction](22-Ontology.Lexicon#lexicon-hidden-distributed-transaction)
 
 Detected by
 transaction scope leakage
@@ -46321,7 +46291,7 @@ Measured by
 transaction size/duration
 
 Refactored by
-Shrink Boundary, Add Saga
+[Restrict Exports](22-Ontology.Lexicon#lexicon-restrict-exports), [Saga Pattern](21-Ontology.Principles#architecture-saga-pattern)
 
 Enforced by
 transaction policy
@@ -46410,7 +46380,7 @@ Tensions
 [Unit of Work Pattern / Repository Complexity](26-Ontology.Schema#tension-repository-complexity-unit-of-work-pattern)
 
 Violated by
-unmanaged partial persistence
+[Scattered Save Calls](22-Ontology.Lexicon#lexicon-scattered-save-calls)
 
 Detected by
 multiple independent saves in one use case
@@ -46419,7 +46389,7 @@ Measured by
 save coordination defects
 
 Refactored by
-Introduce Unit of Work
+none
 
 Enforced by
 persistence conventions
@@ -46542,7 +46512,7 @@ Distinct from
 [Simplicity](22-Ontology.Lexicon#lexicon-simplicity): Consistency is invariants holding, while simplicity is the absence of unneeded structure.
 
 Violated by
-invariant-breaking writes
+[Reachable Invalid State](22-Ontology.Lexicon#lexicon-reachable-invalid-state)
 
 Detected by
 data anomalies, failed invariant checks
@@ -46551,7 +46521,7 @@ Measured by
 consistency violation count
 
 Refactored by
-Add Constraints, Add Transaction, Add Reconciliation
+[Invariant Check](22-Ontology.Lexicon#lexicon-invariant-check), [Introduce Transaction Boundary](22-Ontology.Lexicon#lexicon-introduce-transaction-boundary), [Reconciliation Job](22-Ontology.Lexicon#lexicon-reconciliation-job)
 
 Enforced by
 database constraints, invariant tests
@@ -46636,7 +46606,7 @@ Tensions
 [Isolation / Throughput](26-Ontology.Schema#tension-isolation-throughput)
 
 Violated by
-race-condition state corruption
+[Dirty Reads/Writes](22-Ontology.Lexicon#lexicon-dirty-reads-writes)
 
 Detected by
 concurrency tests, isolation anomalies
@@ -46645,7 +46615,7 @@ Measured by
 anomaly rate, lock contention
 
 Refactored by
-Add Locking, Set Isolation Level
+[Pessimistic Locking](21-Ontology.Principles#architecture-pessimistic-locking), [Transaction Isolation Level](22-Ontology.Lexicon#lexicon-transaction-isolation-level)
 
 Enforced by
 DB isolation, concurrency tests
@@ -46731,7 +46701,7 @@ Tensions
 [Concurrency Control / Performance](26-Ontology.Schema#tension-concurrency-control-performance)
 
 Violated by
-unsynchronized shared mutation
+[Race Conditions](22-Ontology.Lexicon#lexicon-race-conditions)
 
 Detected by
 race detectors, flaky concurrent tests
@@ -46740,7 +46710,7 @@ Measured by
 race count, contention
 
 Refactored by
-Add Locking, Use Immutable State, Add CAS
+[Pessimistic Locking](21-Ontology.Principles#architecture-pessimistic-locking), [Make Immutable](22-Ontology.Lexicon#lexicon-make-immutable), [Optimistic Locking](21-Ontology.Principles#architecture-optimistic-locking)
 
 Enforced by
 thread-safety analysis, [tests](22-Ontology.Lexicon#lexicon-tests)
@@ -46830,7 +46800,7 @@ Tensions
 [Optimistic Locking / Retry Complexity](26-Ontology.Schema#tension-optimistic-locking-retry-complexity)
 
 Violated by
-[lost update](21-Ontology.Principles#architecture-lost-update)
+[Lost Update](21-Ontology.Principles#architecture-lost-update)
 
 Detected by
 updates without version check
@@ -46839,7 +46809,7 @@ Measured by
 conflict/retry rate
 
 Refactored by
-Add Version Column, Add Compare-And-Swap
+none
 
 Enforced by
 repository rules, integration tests
@@ -46922,7 +46892,7 @@ Tensions
 [Pessimistic Locking / Deadlock Freedom](26-Ontology.Schema#tension-deadlock-freedom-pessimistic-locking), [Pessimistic Locking / Latency](26-Ontology.Schema#tension-latency-pessimistic-locking), [Pessimistic Locking / Lock-Free Throughput](26-Ontology.Schema#tension-lock-free-throughput-pessimistic-locking)
 
 Violated by
-missing lock around critical mutation
+[Blind Overwrite](22-Ontology.Lexicon#lexicon-blind-overwrite)
 
 Detected by
 concurrent update conflicts
@@ -46931,7 +46901,7 @@ Measured by
 lock wait/deadlock rate
 
 Refactored by
-Add Lock, Narrow Lock Scope
+[Apply Concurrency Control](22-Ontology.Lexicon#lexicon-apply-concurrency-control)
 
 Enforced by
 transactional tests
@@ -47016,7 +46986,7 @@ Tensions
 [State Isolation / Data Sharing](26-Ontology.Schema#tension-data-sharing-state-isolation)
 
 Violated by
-[global mutable state](22-Ontology.Lexicon#lexicon-global-mutable-state)
+[Global Mutable State](22-Ontology.Lexicon#lexicon-global-mutable-state)
 
 Detected by
 static mutable fields, shared caches without ownership
@@ -47025,7 +46995,7 @@ Measured by
 global state count
 
 Refactored by
-Encapsulate State, Pass Explicit State, Use Immutable Data
+[Encapsulate State](22-Ontology.Lexicon#lexicon-encapsulate-state), [Pass Context Explicitly](22-Ontology.Lexicon#lexicon-pass-context-explicitly), [Make Immutable](22-Ontology.Lexicon#lexicon-make-immutable)
 
 Enforced by
 lint rules, architecture tests
@@ -47108,7 +47078,7 @@ In tension with
 [Performance Optimization](22-Ontology.Lexicon#lexicon-performance-optimization)
 
 Conflicts with
-[Hidden Side Effect](21-Ontology.Principles#architecture-hidden-side-effect), [Action at a Distance](21-Ontology.Principles#architecture-action-at-a-distance)
+[Action at a Distance](21-Ontology.Principles#architecture-action-at-a-distance), [Hidden Side Effect](21-Ontology.Principles#architecture-hidden-side-effect)
 
 Contracts
 [Execution Core](23-Ontology.Algorithms#algorithms-execution-core)
@@ -47117,7 +47087,7 @@ Tensions
 [Controlled Side Effects / Performance Optimization](26-Ontology.Schema#tension-controlled-side-effects-performance-optimization)
 
 Violated by
-mutation/network/persistence hidden in pure-looking code
+[Hidden Side Effect](21-Ontology.Principles#architecture-hidden-side-effect)
 
 Detected by
 side effects in domain/pure functions
@@ -47126,7 +47096,7 @@ Measured by
 side-effect boundary violations
 
 Refactored by
-Move Side Effect to Boundary, Return Command/Event
+[Make Effects Explicit](22-Ontology.Lexicon#lexicon-make-effects-explicit), [Separate Query from Command](22-Ontology.Lexicon#lexicon-separate-query-from-command)
 
 Enforced by
 effect linting, layer rules
@@ -47183,7 +47153,7 @@ Depends on
 [Effect Boundaries](22-Ontology.Lexicon#lexicon-effect-boundaries), [Predictability](21-Ontology.Principles#architecture-predictability), [Testability](21-Ontology.Principles#architecture-testability), [Pure Core / Imperative Shell](22-Ontology.Lexicon#lexicon-pure-core-imperative-shell)
 
 Shape it refuses
-[Hidden Side Effect](21-Ontology.Principles#architecture-hidden-side-effect), [Action at a Distance](21-Ontology.Principles#architecture-action-at-a-distance), [Hidden Side Effect](21-Ontology.Principles#architecture-hidden-side-effect)
+[Action at a Distance](21-Ontology.Principles#architecture-action-at-a-distance), [Hidden Side Effect](21-Ontology.Principles#architecture-hidden-side-effect)
 
 ### Petri Nets
 
@@ -47220,7 +47190,7 @@ Tensions
 [Petri Nets / Modeling Overhead](26-Ontology.Schema#tension-modeling-overhead-petri-nets)
 
 Violated by
-concurrent resource flows coordinated by hand-reasoned lock ordering
+[Ad-Hoc Lock Ordering](22-Ontology.Lexicon#lexicon-ad-hoc-lock-ordering)
 
 Detected by
 deadlocks or lost tokens found only at runtime
@@ -47229,7 +47199,7 @@ Measured by
 unreachable or deadlock-prone markings
 
 Refactored by
-Model concurrent flow as a Petri net and analyze reachability
+none
 
 Enforced by
 concurrency model review

@@ -1,6 +1,6 @@
-# Governance tree — Anatomy — Bane's Lab
+# GovLab Extension Host — Anatomy — Bane's Lab
 
-> A member holding 225 files, 20172 lines of code, 3630 definitions and 1416 call edges.
+> A member holding 229 files, 20425 lines of code, 3671 definitions and 1432 call edges.
 
 Canonical: https://banes-lab.com/anatomy/governance
 
@@ -8,7 +8,7 @@ Canonical: https://banes-lab.com/anatomy/governance
 
 Source trees, walks and definitions
 
-# Governance tree
+# GovLab Extension Host
 
 [View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/governance.host)
 
@@ -127,10 +127,13 @@ Source trees, walks and definitions
 - [no-raw-dom.eslint.rule.ts](#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
 - [no-raw-file-write.eslint.rule.ts](#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
 - [no-redundant-type-shim.eslint.rule.ts](#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+- [no-runtime-absent-member.eslint.rule.ts](#file-governance-rules-eslint-no-runtime-absent-member-eslint-rule-ts)
+- [no-secret-value.eslint.rule.ts](#file-governance-rules-eslint-no-secret-value-eslint-rule-ts)
 - [no-string-literal-ids.eslint.rule.ts](#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts)
 - [no-swallowed-failure.eslint.rule.ts](#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts)
 - [no-test-without-subject.eslint.rule.ts](#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 - [no-undeclared-dependency.eslint.rule.ts](#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+- [no-unsafe-switch.eslint.rule.ts](#file-governance-rules-eslint-no-unsafe-switch-eslint-rule-ts)
 - [require-cache-coverage.eslint.rule.ts](#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
 - [require-component.eslint.rule.ts](#file-governance-rules-eslint-require-component-eslint-rule-ts)
 - [require-pool-registration.eslint.rule.ts](#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
@@ -222,6 +225,7 @@ Source trees, walks and definitions
 - [layer.manifest.ts](#file-governance-shared-manifests-layer-manifest-ts)
 - [punctuation.manifest.ts](#file-governance-shared-manifests-punctuation-manifest-ts)
 - [sentence.manifest.ts](#file-governance-shared-manifests-sentence-manifest-ts)
+- [target.manifest.ts](#file-governance-shared-manifests-target-manifest-ts)
 - [taxonomy.manifest.ts](#file-governance-shared-manifests-taxonomy-manifest-ts)
 - [taxonomy.root.manifest.ts](#file-governance-shared-manifests-taxonomy-root-manifest-ts)
 - [verb.manifest.ts](#file-governance-shared-manifests-verb-manifest-ts)
@@ -304,55 +308,55 @@ Source trees, walks and definitions
 
 ## root
 
-A **member** holding **225** files, **20172** lines of code, **3630** definitions and **1416** call edges.
+A **member** holding **229** files, **20425** lines of code, **3671** definitions and **1432** call edges.
 
 ### Stats
 
-Files 225
+Files 229
 
-Lines of code 20172
+Lines of code 20425
 
-Blank lines 1864
+Blank lines 1881
 
-Bytes 875509
+Bytes 886920
 
-Definitions 3630
+Definitions 3671
 
-Exported 1394
+Exported 1412
 
-Callable 1307
+Callable 1322
 
-Call edges 1416
+Call edges 1432
 
-isolated flow 2583
+isolated flow 2612
 
-entry flow 390
+entry flow 398
 
-leaf flow 351
+leaf flow 354
 
-relay flow 306
+relay flow 307
 
 Findings no anomalies
 
-the folder's walk 286 steps
+the folder's walk 292 steps
 
 ### Folders
 
 [codemods](#folder-governance-codemods)
 
-A **container** holding **37** files, **3096** lines of code, **707** definitions and **199** call edges.
+A **container** holding **37** files, **3100** lines of code, **713** definitions and **202** call edges.
 
 [rules](#folder-governance-rules)
 
-A **container** holding **79** files, **7367** lines of code, **1500** definitions and **751** call edges.
+A **container** holding **82** files, **7523** lines of code, **1532** definitions and **764** call edges.
 
 [shared](#folder-governance-shared)
 
-A **container** holding **89** files, **8199** lines of code, **1315** definitions and **466** call edges.
+A **container** holding **90** files, **8277** lines of code, **1317** definitions and **466** call edges.
 
 [types](#folder-governance-types)
 
-A **container** holding **14** files, **589** lines of code, **107** definitions and **0** call edges.
+A **container** holding **14** files, **593** lines of code, **108** definitions and **0** call edges.
 
 ### Files
 
@@ -366,14 +370,14 @@ A **container** holding **14** files, **589** lines of code, **107** definitions
 [govlab.config.ts](#file-governance-govlab-config-ts)
 
 - outside the naming grammar
-- 502 lines of code
+- 508 lines of code
 - 1 definitions
 - 0 call edges
 
 [package.json](#file-governance-package-json)
 
 - outside the naming grammar
-- 32 lines of code
+- 34 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -382,7 +386,7 @@ A **container** holding **14** files, **589** lines of code, **107** definitions
 - outside the naming grammar
 - generated on build
 - boundary document
-- 246 lines of code
+- 249 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -429,7 +433,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9272c94b4ffb9f7f3436fb4eecaf494a033c3f36d81610e75f6dafc31b6e9b62.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.906d38ebc919de06d984457b38c6eb59d94b2b2900d512a36bffac81e0c2babc.generated.txt)
 
 [root](#folder-governance)
 
@@ -441,11 +445,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 502
+Lines of code 508
 
 Blank lines 7
 
-Bytes 20891
+Bytes 21290
 
 Definitions 1
 
@@ -464,15 +468,15 @@ TOOL_RUNNERS:7
 calls: none
 called by: none
 
-the file's walk 286 steps
+the file's walk 292 steps
 
 ### Syntax kinds
 
-string_fragment 606
+string_fragment 615
 
-string 560
+string 567
 
-pair 339
+pair 340
 
 property_identifier 187
 
@@ -480,9 +484,9 @@ array 76
 
 object 67
 
-identifier 50
+identifier 53
 
-true 45
+call_expression 45
 
 ### Once only
 
@@ -498,7 +502,7 @@ binary_expression 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bf86f1121f385ca296c2d011119e90801598f64009b2dc56ddf9e29f2ab5e5cb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1dcaaf0aa6013fd5683637c353516bfd3e1e3a6b3df565dbee3c61b54ae89d0a.generated.txt)
 
 [root](#folder-governance)
 
@@ -510,11 +514,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 32
+Lines of code 34
 
 Blank lines 0
 
-Bytes 1021
+Bytes 1082
 
 Definitions 0
 
@@ -528,7 +532,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f09c3730b514fc67506606497ad83cecd37b70189daa451cc82196b048f192de.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.610ee35d4b73fc88a59b337af5d21aa60f804c751cedeec8e017b3f37e3b550a.generated.txt)
 
 [root](#folder-governance)
 
@@ -542,11 +546,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 246
+Lines of code 249
 
 Blank lines 55
 
-Bytes 15278
+Bytes 15416
 
 Definitions 0
 
@@ -578,9 +582,9 @@ spine:1
 bare-path:33
 **conventions** · path in prose must be a code span — expected: `_code.info.generated/mermaid-charts.generated.md`
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.5d5f6290f308ffd456c8a4cb59ce4fc33f7b314a6b6075ba7386637809c3b677.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.13c10b46fc5191f4e79f77d4e9d1765cd572d2b7f0dcd59e777ba5d9227f6024.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5d5f6290f308ffd456c8a4cb59ce4fc33f7b314a6b6075ba7386637809c3b677.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.13c10b46fc5191f4e79f77d4e9d1765cd572d2b7f0dcd59e777ba5d9227f6024.generated.txt)
 
 [root](#folder-governance)
 
@@ -647,33 +651,33 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## codemods
 
-A **container** holding **37** files, **3096** lines of code, **707** definitions and **199** call edges.
+A **container** holding **37** files, **3100** lines of code, **713** definitions and **202** call edges.
 
 ### Stats
 
 Files 37
 
-Lines of code 3096
+Lines of code 3100
 
-Blank lines 345
+Blank lines 346
 
-Bytes 130916
+Bytes 130894
 
-Definitions 707
+Definitions 713
 
 Exported 166
 
-Callable 260
+Callable 261
 
-Call edges 199
+Call edges 202
 
-isolated flow 524
+isolated flow 527
 
-leaf flow 80
+leaf flow 82
 
 entry flow 57
 
-relay flow 46
+relay flow 47
 
 Findings no anomalies
 
@@ -681,7 +685,7 @@ Findings no anomalies
 
 [analyzers](#folder-governance-codemods-analyzers)
 
-A **concern** on the **processing** layer holding **15** files, **1838** lines of code, **439** definitions and **148** call edges.
+A **concern** on the **processing** layer holding **15** files, **1842** lines of code, **445** definitions and **151** call edges.
 
 [entrypoints](#folder-governance-codemods-entrypoints)
 
@@ -707,37 +711,37 @@ A **concern** on the **processing** layer holding **3** files, **102** lines of 
 
 ## analyzers
 
-A **concern** on the **processing** layer holding **15** files, **1838** lines of code, **439** definitions and **148** call edges.
+A **concern** on the **processing** layer holding **15** files, **1842** lines of code, **445** definitions and **151** call edges.
 
 ### Stats
 
 Files 15
 
-Lines of code 1838
+Lines of code 1842
 
-Blank lines 186
+Blank lines 187
 
-Bytes 74988
+Bytes 74966
 
-Definitions 439
+Definitions 445
 
 Exported 79
 
-Callable 168
+Callable 169
 
-Call edges 148
+Call edges 151
 
-isolated flow 315
+isolated flow 318
 
-leaf flow 49
+leaf flow 51
 
 entry flow 46
 
-relay flow 29
+relay flow 30
 
 Findings no anomalies
 
-the folder's walk 8165 steps
+the folder's walk 8191 steps
 
 ### Files
 
@@ -811,7 +815,7 @@ the folder's walk 8165 steps
 - Subject: literal
 - Concern: analyzer
 - Layer: processing
-- 80 lines of code
+- 78 lines of code
 - 15 definitions
 - 5 call edges
 
@@ -875,9 +879,9 @@ the folder's walk 8165 steps
 - Subject: word
 - Concern: analyzer
 - Layer: processing
-- 135 lines of code
-- 35 definitions
-- 11 call edges
+- 141 lines of code
+- 41 definitions
+- 14 call edges
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -916,21 +920,21 @@ Findings no anomalies
 findingsForImplements:60
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-binding-analyzer-ts)
 
 findingForMember:30
 **entry** · `in 0` · `out 5`
-calls: [unsafeReason](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+calls: [unsafeReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts), [lineOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [lineOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
 called by: none
 
 overridesOf:76
 **entry** · `in 0` · `out 2`
-calls: [clausesOfToken](31-Anatomy.Governance-tree#file-governance-codemods-selectors-heritage-selector-ts), [memberNamesOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-heritage-selector-ts)
+calls: [clausesOfToken](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-heritage-selector-ts), [memberNamesOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-heritage-selector-ts)
 called by: none
 
 visit:125
 **entry** · `in 0` · `out 2`
-calls: [findingsForImplements](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [implementsClauses](31-Anatomy.Governance-tree#file-governance-codemods-selectors-heritage-selector-ts)
+calls: [findingsForImplements](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-binding-analyzer-ts), [implementsClauses](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-heritage-selector-ts)
 called by: none
 
 callableFieldDecl:7
@@ -1089,16 +1093,16 @@ Findings no anomalies
 receiverReason:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-code-point-analyzer-ts)
+called by: [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-code-point-analyzer-ts)
 
 shapeReason:38
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-code-point-analyzer-ts)
+called by: [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-code-point-analyzer-ts)
 
 findingFor:48
 **entry** · `in 0` · `out 4`
-calls: [receiverReason](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-code-point-analyzer-ts), [shapeReason](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-code-point-analyzer-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+calls: [receiverReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-code-point-analyzer-ts), [shapeReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-code-point-analyzer-ts), [lineOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
 called by: none
 
 SOURCE_METHOD:5
@@ -1255,26 +1259,26 @@ Findings no anomalies
 rootType:13
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [scopeReach](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts)
+called by: [scopeReach](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-analyzer-ts)
 
 collectFields:53
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [scopeReach](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts)
+called by: [scopeReach](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-analyzer-ts)
 
 scopeReach:76
 **entry** · `in 0` · `out 4`
-calls: [collectFields](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts), [rootType](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts), [visitRead](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [within](31-Anatomy.Governance-tree#file-governance-codemods-selectors-field-selector-ts)
+calls: [collectFields](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-analyzer-ts), [rootType](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-analyzer-ts), [visitRead](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [within](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-field-selector-ts)
 called by: none
 
 fieldsOfType:35
 **entry** · `in 0` · `out 3`
-calls: [innerTypes](31-Anatomy.Governance-tree#file-governance-codemods-selectors-field-selector-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relative](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts)
+calls: [innerTypes](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-field-selector-ts), [lineOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relative](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts)
 called by: none
 
 seedTypes:22
 **entry** · `in 0` · `out 1`
-calls: [innerTypes](31-Anatomy.Governance-tree#file-governance-codemods-selectors-field-selector-ts)
+calls: [innerTypes](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-field-selector-ts)
 called by: none
 
 Found:8
@@ -1418,66 +1422,66 @@ Findings no anomalies
 markSymbol:8
 **leaf** · `in 5` · `out 0`
 calls: none
-called by: [markAccess](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markBinding](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markConverted](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markKeys](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markWhole](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+called by: [markAccess](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markBinding](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markConverted](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markKeys](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markWhole](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 
 markWhole:22
 **relay** · `in 3` · `out 1`
-calls: [markSymbol](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
-called by: [markGenericCall](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markSpreadAssignment](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markSpreadElement](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+calls: [markSymbol](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+called by: [markGenericCall](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markSpreadAssignment](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markSpreadElement](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 
 visitRead:166
 **relay** · `in 1` · `out 3`
-calls: [isHandedOn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markConverted](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [mark](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
-called by: [scopeReach](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts)
+calls: [isHandedOn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markConverted](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [mark](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+called by: [scopeReach](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-analyzer-ts)
 
 markConverted:149
 **relay** · `in 1` · `out 1`
-calls: [markSymbol](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
-called by: [visitRead](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+calls: [markSymbol](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+called by: [visitRead](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 
 keptBySpread:38
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [markSpreadAssignment](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+called by: [markSpreadAssignment](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 
 isGenericRead:97
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [markGenericCall](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+called by: [markGenericCall](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 
 isHandedOn:144
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [visitRead](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+called by: [visitRead](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 
 markKeys:58
 **entry** · `in 0` · `out 2`
-calls: [markSymbol](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [innerTypes](31-Anatomy.Governance-tree#file-governance-codemods-selectors-field-selector-ts)
+calls: [markSymbol](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [innerTypes](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-field-selector-ts)
 called by: none
 
 markSpreadAssignment:81
 **entry** · `in 0` · `out 2`
-calls: [keptBySpread](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markWhole](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+calls: [keptBySpread](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markWhole](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 called by: none
 
 markGenericCall:102
 **entry** · `in 0` · `out 2`
-calls: [isGenericRead](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markWhole](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+calls: [isGenericRead](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [markWhole](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 called by: none
 
 markAccess:50
 **entry** · `in 0` · `out 1`
-calls: [markSymbol](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+calls: [markSymbol](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 called by: none
 
 markBinding:71
 **entry** · `in 0` · `out 1`
-calls: [markSymbol](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+calls: [markSymbol](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 called by: none
 
 markSpreadElement:89
 **entry** · `in 0` · `out 1`
-calls: [markWhole](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+calls: [markWhole](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 called by: none
 
 Marker:4
@@ -1640,37 +1644,37 @@ Findings no anomalies
 
 isPlainString:31
 **relay** · `in 1` · `out 1`
-calls: [innerTypes](31-Anatomy.Governance-tree#file-governance-codemods-selectors-field-selector-ts)
-called by: [plainValueAt](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts)
+calls: [innerTypes](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-field-selector-ts)
+called by: [plainValueAt](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts)
 
 isLiteralSet:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [vocabularyOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts)
+called by: [vocabularyOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts)
 
 valuesUnder:95
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [plainClosedValues](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts)
+called by: [plainClosedValues](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts)
 
 plainValueAt:64
 **entry** · `in 0` · `out 3`
-calls: [isPlainString](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relative](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts)
+calls: [isPlainString](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [lineOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relative](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts)
 called by: none
 
 vocabularyOf:13
 **entry** · `in 0` · `out 2`
-calls: [isLiteralSet](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [within](31-Anatomy.Governance-tree#file-governance-codemods-selectors-field-selector-ts)
+calls: [isLiteralSet](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [within](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-field-selector-ts)
 called by: none
 
 plainClosedValues:105
 **entry** · `in 0` · `out 2`
-calls: [valuesUnder](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [within](31-Anatomy.Governance-tree#file-governance-codemods-selectors-field-selector-ts)
+calls: [valuesUnder](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [within](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-field-selector-ts)
 called by: none
 
 targetOf:40
 **entry** · `in 0` · `out 1`
-calls: [innerTypes](31-Anatomy.Governance-tree#file-governance-codemods-selectors-field-selector-ts)
+calls: [innerTypes](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-field-selector-ts)
 called by: none
 
 parts:9
@@ -1843,81 +1847,81 @@ Findings no anomalies
 isUpperAlpha:11
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [isPascalCase](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [coversSuffix](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts), [opensWith](31-Anatomy.Governance-tree#file-governance-shared-manifests-verb-manifest-ts)
+called by: [isPascalCase](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [coversSuffix](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts), [opensWith](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-verb-manifest-ts)
 
 visit:83
 **relay** · `in 2` · `out 1`
-calls: [isConstDeclaration](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
-called by: [declarationsOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [identifiersIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+calls: [isConstDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
+called by: [declarationsOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [identifiersIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 
 isGenerated:37
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+called by: [findingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [scanProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 
 unaliased:61
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [targetSymbol](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [targetSymbol](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+called by: [targetSymbol](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [targetSymbol](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 
 findingsIn:129
 **relay** · `in 1` · `out 6`
-calls: [blockedReason](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [isGenerated](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [nameTakenInFile](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [inRepo](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
-called by: [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+calls: [blockedReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [isGenerated](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [nameTakenInFile](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [inRepo](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [lineOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
+called by: [scanProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 
 isConstantCase:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isPascalCase](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+called by: [isPascalCase](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 
 isConstDeclaration:41
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 
 shorthandBlocked:76
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [collectReferences](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+called by: [collectReferences](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 
 nameTakenInFile:114
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+called by: [findingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 
 blockedReason:119
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+called by: [findingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 
 isPascalCase:26
 **entry** · `in 0` · `out 2`
-calls: [isConstantCase](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [isUpperAlpha](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+calls: [isConstantCase](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [isUpperAlpha](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 called by: none
 
 targetSymbol:68
 **entry** · `in 0` · `out 2`
-calls: [unaliased](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [unaliased](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+calls: [unaliased](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [unaliased](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 called by: none
 
 scanProgram:159
 **entry** · `in 0` · `out 2`
-calls: [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [isGenerated](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+calls: [findingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [isGenerated](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 called by: none
 
 declarationsOf:49
 **entry** · `in 0` · `out 1`
-calls: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+calls: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 called by: none
 
 identifiersIn:81
 **entry** · `in 0` · `out 1`
-calls: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+calls: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 called by: none
 
 collectReferences:93
 **entry** · `in 0` · `out 1`
-calls: [shorthandBlocked](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
+calls: [shorthandBlocked](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
 called by: none
 
 UPPER_A:5
@@ -1960,7 +1964,7 @@ allowed:18
 calls: none
 called by: none
 
-camelised:33
+camelized:33
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -2054,7 +2058,7 @@ object_type 1
 
 template_string 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2ad23fa6c2317e9586db648cc16d67b7f3494cabe2ff39d3b039467ee039e59f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4d8074867b0f90c6293ad1905919f7504b71aa7eb5b74b7595d1de294462c75a.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -2094,37 +2098,37 @@ Findings no anomalies
 
 findingFor:48
 **relay** · `in 1` · `out 4`
-calls: [operandReason](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts), [positionReason](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
-called by: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts)
+calls: [operandReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts), [positionReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts), [lineOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts)
 
 visit:71
 **relay** · `in 1` · `out 2`
-calls: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts), [isUpdateExpression](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts)
-called by: [scanSourceFile](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts)
+calls: [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts), [isUpdateExpression](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts)
+called by: [scanSourceFile](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts)
 
 positionReason:31
 **relay** · `in 1` · `out 1`
-calls: [discardsValue](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts)
-called by: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts)
+calls: [discardsValue](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts)
+called by: [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts)
 
 isUpdateExpression:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts)
 
 discardsValue:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [positionReason](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts)
+called by: [positionReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts)
 
 operandReason:38
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts)
+called by: [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts)
 
 scanSourceFile:69
 **entry** · `in 0` · `out 1`
-calls: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts)
+calls: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts)
 called by: none
 
 STEP:5
@@ -2200,17 +2204,17 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 80
+Lines of code 78
 
 Blank lines 7
 
-Bytes 3204
+Bytes 3122
 
 Definitions 15
 
 Exported 6
 
-Callable 7
+Callable 6
 
 Call edges 5
 
@@ -2226,22 +2230,22 @@ Findings no anomalies
 
 literalFindingsIn:27
 **relay** · `in 1` · `out 2`
-calls: [parsesAsJson](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts), [splice](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts)
-called by: [collectLiteralFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-literal-analyzer-ts)
+calls: [parsesAsJson](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts), [splice](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts)
+called by: [collectLiteralFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-literal-analyzer-ts)
 
-filesUnder:63
+filesUnder:61
 **relay** · `in 1` · `out 1`
-calls: [isExcluded](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-literal-analyzer-ts)
-called by: [collectLiteralFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-literal-analyzer-ts)
+calls: [isExcluded](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-literal-analyzer-ts)
+called by: [collectLiteralFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-literal-analyzer-ts)
 
 isExcluded:59
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [filesUnder](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-literal-analyzer-ts)
+called by: [filesUnder](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-literal-analyzer-ts)
 
-collectLiteralFindings:76
+collectLiteralFindings:74
 **entry** · `in 0` · `out 2`
-calls: [filesUnder](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-literal-analyzer-ts), [literalFindingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-literal-analyzer-ts)
+calls: [filesUnder](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-literal-analyzer-ts), [literalFindingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-literal-analyzer-ts)
 called by: none
 
 JSON_EXTENSION:10
@@ -2289,35 +2293,35 @@ reason:55
 calls: none
 called by: none
 
-full:68
+full:66
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-wanted:81
+wanted:79
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 329 steps
+the file's walk 320 steps
 
 ### Syntax kinds
 
-identifier 138
+identifier 134
 
-property_identifier 49
+property_identifier 48
 
-member_expression 39
+member_expression 38
 
-call_expression 37
+call_expression 36
 
-arguments 37
+arguments 36
 
-required_parameter 22
+required_parameter 21
 
-type_annotation 21
+type_annotation 19
 
-predefined_type 16
+lexical_declaration 15
 
 ### Once only
 
@@ -2333,7 +2337,7 @@ null 1
 
 template_string 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bee0d682b21bfc06d488939c44afbd4c2ead13c5ce5ae0456decbdcbc641e24f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.366099ae7582096de874766c87515a8629cadbc019ff75240f78a859bda29256.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods) [analyzers](#folder-governance-codemods-analyzers)
 
@@ -2374,56 +2378,56 @@ Findings no anomalies
 isPathName:70
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [usedAsPath](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [usedAsPath](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
+called by: [usedAsPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts), [usedAsPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
 
 calleeOf:75
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [usedAsPath](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [viaSsot](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
+called by: [usedAsPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts), [viaSsot](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
 
 findingFor:131
 **relay** · `in 1` · `out 3`
-calls: [viaSsot](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
-called by: [findingsInSource](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
+calls: [viaSsot](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts), [lineOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
+called by: [findingsInSource](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
 
 viaSsot:126
 **relay** · `in 1` · `out 1`
-calls: [calleeOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
-called by: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
+calls: [calleeOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
+called by: [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
 
 stringLiterals:160
 **relay** · `in 1` · `out 1`
-calls: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
-called by: [findingsInSource](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
+calls: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
+called by: [findingsInSource](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
 
 walk:36
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [keyIndex](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
+called by: [keyIndex](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
 
 visit:162
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [stringLiterals](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
+called by: [stringLiterals](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
 
 usedAsPath:80
 **entry** · `in 0` · `out 3`
-calls: [calleeOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [isPathName](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [isPathName](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
+calls: [calleeOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts), [isPathName](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts), [isPathName](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
 called by: none
 
 findingsInProgram:182
 **entry** · `in 0` · `out 3`
-calls: [inRepo](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [programFor](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [repoSourceFiles](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+calls: [inRepo](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [programFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [repoSourceFiles](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
 called by: none
 
 findingsInSource:176
 **entry** · `in 0` · `out 2`
-calls: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [stringLiterals](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
+calls: [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts), [stringLiterals](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
 called by: none
 
 keyIndex:34
 **entry** · `in 0` · `out 1`
-calls: [walk](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts)
+calls: [walk](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts)
 called by: none
 
 SSOT_MODULE:16
@@ -2660,32 +2664,32 @@ Findings no anomalies
 
 scanMarkup:87
 **relay** · `in 1` · `out 3`
-calls: [markupReferences](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-reference-analyzer-ts), [readText](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-reference-analyzer-ts), [tokenIn](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts)
-called by: [collectReferenceFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-reference-analyzer-ts)
+calls: [markupReferences](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-reference-analyzer-ts), [readText](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-reference-analyzer-ts), [tokenIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts)
+called by: [collectReferenceFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-reference-analyzer-ts)
 
 walk:10
 **relay** · `in 1` · `out 1`
-calls: [excluded](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-reference-analyzer-ts)
-called by: [collectReferenceFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-reference-analyzer-ts)
+calls: [excluded](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-reference-analyzer-ts)
+called by: [collectReferenceFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-reference-analyzer-ts)
 
 excluded:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [walk](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-reference-analyzer-ts)
+called by: [walk](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-reference-analyzer-ts)
 
 readText:19
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [scanMarkup](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-reference-analyzer-ts)
+called by: [scanMarkup](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-reference-analyzer-ts)
 
 markupReferences:78
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [scanMarkup](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-reference-analyzer-ts)
+called by: [scanMarkup](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-reference-analyzer-ts)
 
 collectReferenceFindings:96
 **entry** · `in 0` · `out 2`
-calls: [scanMarkup](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-reference-analyzer-ts), [walk](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-reference-analyzer-ts)
+calls: [scanMarkup](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-reference-analyzer-ts), [walk](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-reference-analyzer-ts)
 called by: none
 
 full:14
@@ -2858,61 +2862,61 @@ Findings no anomalies
 namedText:98
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [primitiveImportEdits](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts), [writerImportEdits](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: [primitiveImportEdits](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts), [writerImportEdits](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
 
 importsFrom:32
 **relay** · `in 1` · `out 1`
-calls: [moduleOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
-called by: [scanSourceFile](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+calls: [moduleOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: [scanSourceFile](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
 
 primitiveImportEdits:115
 **relay** · `in 1` · `out 1`
-calls: [namedText](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
-called by: [importEditsOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+calls: [namedText](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: [importEditsOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
 
 isTextEncoding:19
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [arityReason](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: [arityReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
 
 moduleOf:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [importsFrom](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: [importsFrom](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
 
 namedImportsOf:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [primitiveSpecifier](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: [primitiveSpecifier](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
 
 replacementOf:86
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [scanSourceFile](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+called by: [scanSourceFile](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
 
 scanSourceFile:154
 **entry** · `in 0` · `out 4`
-calls: [importsFrom](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts), [replacementOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+calls: [importsFrom](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts), [replacementOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts), [lineOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
 called by: none
 
 primitiveSpecifier:39
 **entry** · `in 0` · `out 1`
-calls: [namedImportsOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+calls: [namedImportsOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
 called by: none
 
 arityReason:72
 **entry** · `in 0` · `out 1`
-calls: [isTextEncoding](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+calls: [isTextEncoding](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
 called by: none
 
 writerImportEdits:102
 **entry** · `in 0` · `out 1`
-calls: [namedText](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+calls: [namedText](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
 called by: none
 
 importEditsOf:138
 **entry** · `in 0` · `out 1`
-calls: [primitiveImportEdits](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts)
+calls: [primitiveImportEdits](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts)
 called by: none
 
 PRIMITIVE:7
@@ -3195,42 +3199,42 @@ Findings no anomalies
 
 findingFor:84
 **relay** · `in 1` · `out 1`
-calls: [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
-called by: [findingsInSource](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts)
+calls: [lineOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
+called by: [findingsInSource](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts)
 
 exactMatch:40
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [publishedSpecifier](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts)
+called by: [publishedSpecifier](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts)
 
 patternMatch:55
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [publishedSpecifier](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts)
+called by: [publishedSpecifier](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts)
 
 findingsInProgram:124
 **entry** · `in 0` · `out 3`
-calls: [inRepo](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [programFor](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [repoSourceFiles](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+calls: [inRepo](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [programFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [repoSourceFiles](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
 called by: none
 
 publishedSpecifier:73
 **entry** · `in 0` · `out 2`
-calls: [exactMatch](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [patternMatch](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts)
+calls: [exactMatch](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts), [patternMatch](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts)
 called by: none
 
 findingsInSource:118
 **entry** · `in 0` · `out 2`
-calls: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [specifierNodes](31-Anatomy.Governance-tree#file-governance-shared-selectors-specifier-selector-ts)
+calls: [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts), [specifierNodes](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-specifier-selector-ts)
 called by: none
 
 manifestOf:19
 **entry** · `in 0` · `out 1`
-calls: [isManifestRecord](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+calls: [isManifestRecord](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 called by: none
 
 buildMembers:28
 **entry** · `in 0` · `out 1`
-calls: [memberRels](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+calls: [memberRels](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 called by: none
 
 ROOT_POSIX:17
@@ -3410,31 +3414,31 @@ Findings no anomalies
 filePartOf:22
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [reasonFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [specifierTargetExists](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
+called by: [reasonFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [specifierTargetExists](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
 findingFor:67
 **relay** · `in 1` · `out 4`
-calls: [relocatedSpecifier](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [specifierTargetExists](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [lineOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
-called by: [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
+calls: [relocatedSpecifier](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [specifierTargetExists](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [lineOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
+called by: [findingsInProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
 specifierTargetExists:56
 **relay** · `in 1` · `out 1`
-calls: [filePartOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
-called by: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
+calls: [filePartOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
+called by: [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
 relocatedSpecifier:36
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
+called by: [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
 reasonFor:49
 **entry** · `in 0` · `out 3`
-calls: [filePartOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [ambiguousTarget](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts), [missingTarget](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts)
+calls: [filePartOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [ambiguousTarget](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-strings-codemod-strings-ts), [missingTarget](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-strings-codemod-strings-ts)
 called by: none
 
 findingsInProgram:97
 **entry** · `in 0` · `out 3`
-calls: [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [repoSourceFiles](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [specifierNodes](31-Anatomy.Governance-tree#file-governance-shared-selectors-specifier-selector-ts)
+calls: [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [repoSourceFiles](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [specifierNodes](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-specifier-selector-ts)
 called by: none
 
 CURRENT:18
@@ -3612,67 +3616,67 @@ Findings no anomalies
 
 visit:111
 **relay** · `in 1` · `out 4`
-calls: [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [isModuleSpecifier](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [namesAField](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [rulesFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
-called by: [scriptFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+calls: [findingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [isModuleSpecifier](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [namesAField](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [rulesFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+called by: [scriptFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 
 findingsIn:49
 **relay** · `in 1` · `out 2`
-calls: [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [renamedSpans](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
-called by: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+calls: [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [renamedSpans](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 
 vocabularyFindingsIn:167
 **relay** · `in 1` · `out 2`
-calls: [markdownFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [scriptFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
-called by: [collectVocabularyFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+calls: [markdownFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [scriptFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+called by: [collectVocabularyFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 
 scriptFindings:106
 **relay** · `in 1` · `out 1`
-calls: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
-called by: [vocabularyFindingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+calls: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+called by: [vocabularyFindingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 
 markdownLines:138
 **relay** · `in 1` · `out 1`
-calls: [codeSpans](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
-called by: [markdownFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+calls: [codeSpans](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+called by: [markdownFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 
 markdownFindings:156
 **relay** · `in 1` · `out 1`
-calls: [markdownLines](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
-called by: [vocabularyFindingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+calls: [markdownLines](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+called by: [vocabularyFindingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 
 rulesFor:40
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 
 isModuleSpecifier:89
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 
 namesAField:93
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 
 codeSpans:124
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [markdownLines](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+called by: [markdownLines](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 
 isSkipped:180
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [wanted](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+called by: [wanted](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 
 collectVocabularyFindings:177
 **entry** · `in 0` · `out 1`
-calls: [vocabularyFindingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+calls: [vocabularyFindingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 called by: none
 
 wanted:182
 **entry** · `in 0` · `out 1`
-calls: [isSkipped](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
+calls: [isSkipped](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts)
 called by: none
 
 MarkdownLine:16
@@ -3918,73 +3922,88 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 135
+Lines of code 141
 
-Blank lines 15
+Blank lines 16
 
-Bytes 5337
+Bytes 5397
 
-Definitions 35
+Definitions 41
 
 Exported 11
 
-Callable 12
+Callable 14
 
-Call edges 11
+Call edges 14
 
-isolated flow 26
+isolated flow 29
 
-leaf flow 5
+leaf flow 7
+
+relay flow 3
 
 entry flow 2
 
-relay flow 2
-
 Findings no anomalies
 
-isLetter:34
-**leaf** · `in 3` · `out 0`
+isLetter:21
+**leaf** · `in 2` · `out 0`
 calls: none
-called by: [isWordPart](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts), [wordsOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts), [wordsOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
+called by: [wordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [wordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
 
-isWordPart:40
-**relay** · `in 2` · `out 1`
-calls: [isLetter](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
-called by: [wordsOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts), [wordsOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
+isUpper:25
+**leaf** · `in 2` · `out 0`
+calls: none
+called by: [startsPart](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [startsPart](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
 
-wordsOf:67
+isLower:29
+**leaf** · `in 2` · `out 0`
+calls: none
+called by: [startsPart](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [startsPart](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
+
+startsPart:33
 **relay** · `in 1` · `out 4`
-calls: [isLetter](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts), [isLetter](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts), [isWordPart](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts), [isWordPart](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
-called by: [lineFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
+calls: [isLower](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [isLower](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [isUpper](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [isUpper](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
+called by: [partsOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
 
-inCase:26
+wordsOf:75
+**relay** · `in 1` · `out 3`
+calls: [isLetter](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [isLetter](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [partsOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
+called by: [lineFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
+
+partsOf:63
+**relay** · `in 1` · `out 1`
+calls: [startsPart](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
+called by: [wordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
+
+inCase:13
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [lineFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
+called by: [lineFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
 
-insideSpan:58
+insideSpan:54
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [lineFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
+called by: [lineFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
 
-spellingFindingsIn:116
+spellingFindingsIn:123
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [collectSpellingFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
+called by: [collectSpellingFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
 
-filesUnder:131
+filesUnder:138
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [collectSpellingFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
+called by: [collectSpellingFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
 
-lineFindings:94
+lineFindings:100
 **entry** · `in 0` · `out 4`
-calls: [inCase](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts), [insideSpan](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts), [wordsOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+calls: [inCase](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [insideSpan](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [wordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
 called by: none
 
-collectSpellingFindings:144
+collectSpellingFindings:151
 **entry** · `in 0` · `out 2`
-calls: [filesUnder](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts), [spellingFindingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
+calls: [filesUnder](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts), [spellingFindingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
 called by: none
 
 MARKDOWN_EXTENSION:8
@@ -4007,135 +4026,150 @@ NEWLINE:11
 calls: none
 called by: none
 
-americanOf:13
+first:17
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-tail:18
+here:34
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-first:30
+before:35
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-WORD_JOINERS:38
+after:36
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-codeSpans:44
+codeSpans:40
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-open:46
+open:42
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-close:48
+close:44
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-WordSite:62
+WordSite:58
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-sites:68
+start:65
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-index:69
+at:66
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-end:75
+sites:76
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-LineSite:87
+index:77
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-spans:95
+end:83
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-american:97
+LineSite:93
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-markdown:117
+spans:101
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-findings:118
+lower:103
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-offset:119
+american:104
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-fenced:120
+markdown:124
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-fence:122
+findings:125
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-scanned:124
+offset:126
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-full:136
+fenced:127
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-wanted:145
+fence:129
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 568 steps
+scanned:131
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+full:143
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+wanted:152
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 603 steps
 
 ### Syntax kinds
 
-identifier 242
+identifier 260
 
-property_identifier 85
+property_identifier 83
 
-member_expression 68
+member_expression 66
+
+call_expression 62
 
 arguments 62
 
-call_expression 61
+binary_expression 46
 
-binary_expression 42
+type_annotation 45
 
-type_annotation 39
-
-lexical_declaration 34
+lexical_declaration 41
 
 ### Once only
 
@@ -4143,15 +4177,15 @@ program 1
 
 escape_sequence 1
 
-union_type 1
+break_statement 1
 
-literal_type 1
+readonly_type 1
 
-generic_type 1
+for_statement 1
 
-type_arguments 1
+continue_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0e68cdcf43df064a2698df5bfb867ff9aca3e342da8fd355b098f0f5d4e1cf9b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fd8b1f087e0b11b0a9e92c66420c0992e68de26278e720832e8764dc79ca90e8.generated.txt)
 
 [root](#folder-governance) [codemods](#folder-governance-codemods)
 
@@ -4328,11 +4362,11 @@ Findings no anomalies
 scanProgram:17
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [collect](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-binding-entrypoint-ts)
+called by: [collect](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-binding-entrypoint-ts)
 
 collect:58
 **entry** · `in 0` · `out 1`
-calls: [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-binding-entrypoint-ts)
+calls: [scanProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-binding-entrypoint-ts)
 called by: none
 
 RULE_ID:9
@@ -4527,12 +4561,12 @@ Findings no anomalies
 
 scanProgram:10
 **relay** · `in 1` · `out 1`
-calls: [repoSourceFiles](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
-called by: [collect](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-code-point-entrypoint-ts)
+calls: [repoSourceFiles](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
+called by: [collect](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-code-point-entrypoint-ts)
 
 collect:25
 **entry** · `in 0` · `out 1`
-calls: [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-code-point-entrypoint-ts)
+calls: [scanProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-code-point-entrypoint-ts)
 called by: none
 
 RULE_ID:8
@@ -4653,11 +4687,11 @@ Findings no anomalies
 merged:25
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [collect](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-identifier-entrypoint-ts)
+called by: [collect](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-identifier-entrypoint-ts)
 
 collect:34
 **entry** · `in 0` · `out 2`
-calls: [merged](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-identifier-entrypoint-ts), [repoSourceFiles](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+calls: [merged](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-identifier-entrypoint-ts), [repoSourceFiles](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
 called by: none
 
 RULE_ID:8
@@ -4787,12 +4821,12 @@ Findings no anomalies
 
 scanProgram:10
 **relay** · `in 1` · `out 2`
-calls: [programFor](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [repoSourceFiles](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
-called by: [collect](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-increment-entrypoint-ts)
+calls: [programFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [repoSourceFiles](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
+called by: [collect](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-increment-entrypoint-ts)
 
 collect:23
 **entry** · `in 0` · `out 1`
-calls: [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-increment-entrypoint-ts)
+calls: [scanProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-increment-entrypoint-ts)
 called by: none
 
 RULE_ID:8
@@ -5100,16 +5134,16 @@ Findings no anomalies
 isRecord:17
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [declaresWriter](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-sink-entrypoint-ts)
+called by: [declaresWriter](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-sink-entrypoint-ts)
 
 declaresWriter:40
 **entry** · `in 0` · `out 1`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-sink-entrypoint-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-sink-entrypoint-ts)
 called by: none
 
 collect:53
 **entry** · `in 0` · `out 1`
-calls: [repoSourceFiles](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+calls: [repoSourceFiles](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
 called by: none
 
 RULE_ID:12
@@ -5734,58 +5768,58 @@ Findings no anomalies
 
 readsThisMember:33
 **relay** · `in 3` · `out 1`
-calls: [visit](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
-called by: [constructionReadsMember](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts), [constructionReadsMember](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts), [initializedBeforeUse](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
+calls: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
+called by: [constructionReadsMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts), [constructionReadsMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts), [initializedBeforeUse](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
 
 bindingReason:127
 **relay** · `in 1` · `out 4`
-calls: [baseConstructionReads](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts), [declarationCount](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts), [initializedBeforeUse](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts), [usesSuper](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
-called by: [unsafeReason](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
+calls: [baseConstructionReads](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts), [declarationCount](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts), [initializedBeforeUse](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts), [usesSuper](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
+called by: [unsafeReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
 
 constructionReadsMember:80
 **relay** · `in 1` · `out 2`
-calls: [readsThisMember](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts), [readsThisMember](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
-called by: [baseConstructionReads](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
+calls: [readsThisMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts), [readsThisMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
+called by: [baseConstructionReads](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
 
 baseConstructionReads:96
 **relay** · `in 1` · `out 2`
-calls: [constructionReadsMember](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts), [baseChain](31-Anatomy.Governance-tree#file-governance-codemods-selectors-heritage-selector-ts)
-called by: [bindingReason](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
+calls: [constructionReadsMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts), [baseChain](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-heritage-selector-ts)
+called by: [bindingReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
 
 unsafeReason:151
 **relay** · `in 1` · `out 2`
-calls: [bindingReason](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts), [shapeReason](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
-called by: [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts)
+calls: [bindingReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts), [shapeReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
+called by: [findingForMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-binding-analyzer-ts)
 
 initializedBeforeUse:60
 **relay** · `in 1` · `out 1`
-calls: [readsThisMember](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
-called by: [bindingReason](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
+calls: [readsThisMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
+called by: [bindingReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
 
 shapeReason:105
 **relay** · `in 1` · `out 1`
-calls: [hasKind](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
-called by: [unsafeReason](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
+calls: [hasKind](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
+called by: [unsafeReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
 
 hasKind:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [shapeReason](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
+called by: [shapeReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
 
 usesSuper:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [bindingReason](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
+called by: [bindingReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
 
 visit:35
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readsThisMember](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
+called by: [readsThisMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
 
 declarationCount:50
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [bindingReason](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts)
+called by: [bindingReason](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts)
 
 BLOCKED_KINDS:5
 **isolated** · `in 0` · `out 0`
@@ -5965,31 +5999,31 @@ Findings no anomalies
 report:19
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [applyCodemod](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts), [applyCodemod](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts), [printMap](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts), [reportBlocked](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts)
+called by: [applyCodemod](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts), [applyCodemod](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts), [printMap](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts), [reportBlocked](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts)
 
 printMap:32
 **relay** · `in 1` · `out 3`
-calls: [locationOf](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts), [report](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts), [mapLine](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts)
-called by: [applyCodemod](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts)
+calls: [locationOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts), [mapLine](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-strings-codemod-strings-ts)
+called by: [applyCodemod](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts)
 
 reportBlocked:39
 **relay** · `in 1` · `out 3`
-calls: [report](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts), [gatedLine](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts), [noteLine](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts)
-called by: [applyCodemod](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts)
+calls: [report](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts), [gatedLine](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-strings-codemod-strings-ts), [noteLine](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-strings-codemod-strings-ts)
+called by: [applyCodemod](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts)
 
 locationOf:28
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [printMap](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts)
+called by: [printMap](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts)
 
 applyCodemod:53
 **entry** · `in 0` · `out 7`
-calls: [printMap](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts), [report](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts), [report](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts), [reportBlocked](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts), [appliedLine](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts), [handFixLine](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts), [leftAsWrittenLine](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts)
+calls: [printMap](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts), [reportBlocked](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts), [appliedLine](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-strings-codemod-strings-ts), [handFixLine](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-strings-codemod-strings-ts), [leftAsWrittenLine](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-strings-codemod-strings-ts)
 called by: none
 
 refuse:23
 **entry** · `in 0` · `out 1`
-calls: [refusedLine](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts)
+calls: [refusedLine](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-strings-codemod-strings-ts)
 called by: none
 
 MAP:16
@@ -6106,37 +6140,37 @@ Findings no anomalies
 
 syntaxErrors:36
 **relay** · `in 2` · `out 1`
-calls: [parsesAsJson](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts)
-called by: [applyEdits](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts), [applyEdits](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts)
+calls: [parsesAsJson](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts)
+called by: [applyEdits](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts), [applyEdits](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts)
 
 parsesAsJson:10
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [literalFindingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-literal-analyzer-ts), [syntaxErrors](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts)
+called by: [literalFindingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-literal-analyzer-ts), [syntaxErrors](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts)
 
 applyEdits:56
 **relay** · `in 1` · `out 3`
-calls: [syntaxErrors](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts), [syntaxErrors](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts), [syntaxRefusal](31-Anatomy.Governance-tree#file-governance-codemods-strings-codemod-strings-ts)
-called by: [applyByFile](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts)
+calls: [syntaxErrors](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts), [syntaxErrors](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts), [syntaxRefusal](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-strings-codemod-strings-ts)
+called by: [applyByFile](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts)
 
 overlaps:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [disjoint](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts)
+called by: [disjoint](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts)
 
 splice:48
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [literalFindingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-literal-analyzer-ts)
+called by: [literalFindingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-literal-analyzer-ts)
 
 disjoint:26
 **entry** · `in 0` · `out 1`
-calls: [overlaps](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts)
+calls: [overlaps](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts)
 called by: none
 
 applyByFile:70
 **entry** · `in 0` · `out 1`
-calls: [applyEdits](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts)
+calls: [applyEdits](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts)
 called by: none
 
 JSON_EXTENSION:8
@@ -6250,12 +6284,12 @@ Findings no anomalies
 innerTypes:26
 **leaf** · `in 5` · `out 0`
 calls: none
-called by: [fieldsOfType](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts), [seedTypes](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts), [markKeys](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts), [isPlainString](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [targetOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts)
+called by: [fieldsOfType](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-analyzer-ts), [seedTypes](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-analyzer-ts), [markKeys](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts), [isPlainString](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [targetOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts)
 
 within:4
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [scopeReach](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts), [plainClosedValues](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [vocabularyOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts)
+called by: [scopeReach](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-analyzer-ts), [plainClosedValues](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [vocabularyOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts)
 
 posix:5
 **isolated** · `in 0` · `out 0`
@@ -6390,22 +6424,22 @@ Findings no anomalies
 clausesOfToken:16
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [overridesOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [implementsClauses](31-Anatomy.Governance-tree#file-governance-codemods-selectors-heritage-selector-ts)
+called by: [overridesOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-binding-analyzer-ts), [implementsClauses](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-heritage-selector-ts)
 
 baseChain:29
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [baseConstructionReads](31-Anatomy.Governance-tree#file-governance-codemods-predicates-binding-predicate-ts), [implementsClauses](31-Anatomy.Governance-tree#file-governance-codemods-selectors-heritage-selector-ts)
+called by: [baseConstructionReads](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-predicates-binding-predicate-ts), [implementsClauses](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-heritage-selector-ts)
 
 implementsClauses:50
 **relay** · `in 1` · `out 2`
-calls: [baseChain](31-Anatomy.Governance-tree#file-governance-codemods-selectors-heritage-selector-ts), [clausesOfToken](31-Anatomy.Governance-tree#file-governance-codemods-selectors-heritage-selector-ts)
-called by: [visit](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts)
+calls: [baseChain](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-heritage-selector-ts), [clausesOfToken](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-heritage-selector-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-binding-analyzer-ts)
 
 memberNamesOf:61
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [overridesOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts)
+called by: [overridesOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-binding-analyzer-ts)
 
 FLAG_PARITY:3
 **isolated** · `in 0` · `out 0`
@@ -6526,32 +6560,32 @@ Findings no anomalies
 lineOf:55
 **leaf** · `in 11` · `out 0`
 calls: none
-called by: [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-code-point-analyzer-ts), [fieldsOfType](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts), [plainValueAt](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [scanSourceFile](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
+called by: [findingForMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-binding-analyzer-ts), [findingForMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-binding-analyzer-ts), [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-code-point-analyzer-ts), [fieldsOfType](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-analyzer-ts), [plainValueAt](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [findingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts), [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts), [scanSourceFile](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts), [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts), [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
 relPath:30
 **relay** · `in 10` · `out 2`
-calls: [toPosix](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relative](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts)
-called by: [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingForMember](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-binding-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-code-point-analyzer-ts), [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-increment-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [scanSourceFile](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-sink-analyzer-ts), [findingFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [lineFindings](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-word-analyzer-ts)
+calls: [toPosix](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relative](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts)
+called by: [findingForMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-binding-analyzer-ts), [findingForMember](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-binding-analyzer-ts), [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-code-point-analyzer-ts), [findingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-increment-analyzer-ts), [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts), [scanSourceFile](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-sink-analyzer-ts), [findingFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [findingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [lineFindings](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-word-analyzer-ts)
 
 repoSourceFiles:49
 **relay** · `in 7` · `out 1`
-calls: [inRepo](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
-called by: [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-code-point-entrypoint-ts), [collect](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-identifier-entrypoint-ts), [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-increment-entrypoint-ts), [collect](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-sink-entrypoint-ts)
+calls: [inRepo](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
+called by: [findingsInProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts), [findingsInProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts), [findingsInProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [scanProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-code-point-entrypoint-ts), [collect](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-identifier-entrypoint-ts), [scanProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-increment-entrypoint-ts), [collect](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-sink-entrypoint-ts)
 
 inRepo:34
 **relay** · `in 4` · `out 2`
-calls: [toPosix](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [toPosix](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
-called by: [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts), [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [repoSourceFiles](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+calls: [toPosix](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [toPosix](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
+called by: [findingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts), [findingsInProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts), [findingsInProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts), [repoSourceFiles](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
 
 toPosix:26
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [inRepo](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [inRepo](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+called by: [inRepo](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [inRepo](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts), [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
 
 programFor:38
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-location-analyzer-ts), [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [scanProgram](31-Anatomy.Governance-tree#file-governance-codemods-entrypoints-increment-entrypoint-ts)
+called by: [findingsInProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-location-analyzer-ts), [findingsInProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts), [scanProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-entrypoints-increment-entrypoint-ts)
 
 REPO_ROOT:6
 **isolated** · `in 0` · `out 0`
@@ -6744,52 +6778,52 @@ Findings no anomalies
 syntaxRefusal:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [applyEdits](31-Anatomy.Governance-tree#file-governance-codemods-selectors-edit-selector-ts)
+called by: [applyEdits](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-edit-selector-ts)
 
 refusedLine:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [refuse](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts)
+called by: [refuse](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts)
 
 mapLine:31
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [printMap](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts)
+called by: [printMap](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts)
 
 gatedLine:39
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reportBlocked](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts)
+called by: [reportBlocked](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts)
 
 noteLine:43
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reportBlocked](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts)
+called by: [reportBlocked](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts)
 
 appliedLine:47
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [applyCodemod](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts)
+called by: [applyCodemod](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts)
 
 handFixLine:57
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [applyCodemod](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts)
+called by: [applyCodemod](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts)
 
 leftAsWrittenLine:61
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [applyCodemod](31-Anatomy.Governance-tree#file-governance-codemods-selectors-codemod-selector-ts)
+called by: [applyCodemod](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-codemod-selector-ts)
 
 missingTarget:65
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reasonFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
+called by: [reasonFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
 ambiguousTarget:69
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reasonFor](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
+called by: [reasonFor](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts)
 
 VOCABULARY_SUMMARY:1
 **isolated** · `in 0` · `out 0`
@@ -7119,11 +7153,11 @@ Findings no anomalies
 isCarried:19
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unreadOf](31-Anatomy.Governance-tree#file-governance-codemods-validators-field-validator-ts)
+called by: [unreadOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-validators-field-validator-ts)
 
 unreadOf:24
 **entry** · `in 0` · `out 1`
-calls: [isCarried](31-Anatomy.Governance-tree#file-governance-codemods-validators-field-validator-ts)
+calls: [isCarried](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-validators-field-validator-ts)
 called by: none
 
 FAILURE:17
@@ -7374,33 +7408,33 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## rules
 
-A **container** holding **79** files, **7367** lines of code, **1500** definitions and **751** call edges.
+A **container** holding **82** files, **7523** lines of code, **1532** definitions and **764** call edges.
 
 ### Stats
 
-Files 79
+Files 82
 
-Lines of code 7367
+Lines of code 7523
 
-Blank lines 631
+Blank lines 644
 
-Bytes 343655
+Bytes 351561
 
-Definitions 1500
+Definitions 1532
 
-Exported 423
+Exported 438
 
-Callable 548
+Callable 562
 
-Call edges 751
+Call edges 764
 
-isolated flow 1038
+isolated flow 1061
 
-entry flow 235
+entry flow 243
 
 relay flow 122
 
-leaf flow 105
+leaf flow 106
 
 Findings no anomalies
 
@@ -7412,7 +7446,7 @@ A **concern** on the **runtime** layer holding **3** files, **275** lines of cod
 
 [eslint](#folder-governance-rules-eslint)
 
-A **concern** on the **infrastructure** layer holding **73** files, **6908** lines of code, **1385** definitions and **737** call edges.
+A **concern** on the **infrastructure** layer holding **76** files, **7064** lines of code, **1417** definitions and **750** call edges.
 
 [plugins](#folder-governance-rules-plugins)
 
@@ -8009,37 +8043,37 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## eslint
 
-A **concern** on the **infrastructure** layer holding **73** files, **6908** lines of code, **1385** definitions and **737** call edges.
+A **concern** on the **infrastructure** layer holding **76** files, **7064** lines of code, **1417** definitions and **750** call edges.
 
 ### Stats
 
-Files 73
+Files 76
 
-Lines of code 6908
+Lines of code 7064
 
-Blank lines 561
+Blank lines 574
 
-Bytes 323422
+Bytes 331328
 
-Definitions 1385
+Definitions 1417
 
-Exported 423
+Exported 438
 
-Callable 521
+Callable 535
 
-Call edges 737
+Call edges 750
 
-isolated flow 938
+isolated flow 961
 
-entry flow 228
+entry flow 236
 
 relay flow 120
 
-leaf flow 99
+leaf flow 100
 
 Findings no anomalies
 
-the folder's walk 21935 steps
+the folder's walk 22440 steps
 
 ### Files
 
@@ -8375,9 +8409,9 @@ the folder's walk 21935 steps
 [no-port-literal.eslint.rule.ts](#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 
 - outside the naming grammar
-- 177 lines of code
-- 43 definitions
-- 38 call edges
+- 186 lines of code
+- 46 definitions
+- 37 call edges
 
 [no-raw-dom.eslint.rule.ts](#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
 
@@ -8399,6 +8433,20 @@ the folder's walk 21935 steps
 - 151 lines of code
 - 42 definitions
 - 10 call edges
+
+[no-runtime-absent-member.eslint.rule.ts](#file-governance-rules-eslint-no-runtime-absent-member-eslint-rule-ts)
+
+- outside the naming grammar
+- 52 lines of code
+- 9 definitions
+- 5 call edges
+
+[no-secret-value.eslint.rule.ts](#file-governance-rules-eslint-no-secret-value-eslint-rule-ts)
+
+- outside the naming grammar
+- 49 lines of code
+- 9 definitions
+- 4 call edges
 
 [no-string-literal-ids.eslint.rule.ts](#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts)
 
@@ -8427,6 +8475,13 @@ the folder's walk 21935 steps
 - 176 lines of code
 - 43 definitions
 - 11 call edges
+
+[no-unsafe-switch.eslint.rule.ts](#file-governance-rules-eslint-no-unsafe-switch-eslint-rule-ts)
+
+- outside the naming grammar
+- 46 lines of code
+- 11 definitions
+- 5 call edges
 
 [require-cache-coverage.eslint.rule.ts](#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
 
@@ -8589,11 +8644,11 @@ Findings no anomalies
 inAnyFolder:18
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-centralized-events-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-centralized-events-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-centralized-events-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-centralized-events-eslint-rule-ts)
 
 create:24
 **entry** · `in 0` · `out 4`
-calls: [inAnyFolder](31-Anatomy.Governance-tree#file-governance-rules-eslint-centralized-events-eslint-rule-ts), [inAnyFolder](31-Anatomy.Governance-tree#file-governance-rules-eslint-centralized-events-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [inAnyFolder](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-centralized-events-eslint-rule-ts), [inAnyFolder](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-centralized-events-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 LISTENER_CONCERN:8
@@ -8722,16 +8777,16 @@ Findings no anomalies
 isStringsFile:12
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-centralized-strings-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-centralized-strings-eslint-rule-ts)
 
 isInStringsRoot:16
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-centralized-strings-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-centralized-strings-eslint-rule-ts)
 
 create:22
 **entry** · `in 0` · `out 3`
-calls: [isInStringsRoot](31-Anatomy.Governance-tree#file-governance-rules-eslint-centralized-strings-eslint-rule-ts), [isStringsFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-centralized-strings-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isInStringsRoot](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-centralized-strings-eslint-rule-ts), [isStringsFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-centralized-strings-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 STRINGS_CONCERN:8
@@ -8840,31 +8895,31 @@ Findings no anomalies
 readEntries:51
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts)
 
 fileExportsSymbol:111
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [verdictFor](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts)
+called by: [verdictFor](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts)
 
 referencedElsewhere:119
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [verdictFor](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts)
+called by: [verdictFor](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts)
 
 verdictFor:124
 **entry** · `in 0` · `out 2`
-calls: [fileExportsSymbol](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts), [referencedElsewhere](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts)
+calls: [fileExportsSymbol](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts), [referencedElsewhere](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts)
 called by: none
 
 create:156
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 program:161
 **entry** · `in 0` · `out 1`
-calls: [readEntries](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts)
+calls: [readEntries](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts)
 called by: none
 
 ROOT:19
@@ -9065,17 +9120,17 @@ Findings no anomalies
 
 isGlobCall:18
 **entry** · `in 0` · `out 7`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 isRelativeSideEffectImport:46
 **entry** · `in 0` · `out 1`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:55
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 BARREL_MARKER:8
@@ -9231,7 +9286,7 @@ Findings no anomalies
 
 create:30
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 SOURCE_EXTENSION:11
@@ -9346,42 +9401,42 @@ Findings no anomalies
 
 declaresNever:73
 **relay** · `in 1` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isAssertNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isAssertNever](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts)
 
 isAssertNever:88
 **relay** · `in 1` · `out 3`
-calls: [callsNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [declaresNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [ifStatement](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts)
+calls: [callsNever](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [declaresNever](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [ifStatement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts)
 
 callsNever:80
 **relay** · `in 1` · `out 1`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isAssertNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isAssertNever](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts)
 
 isExemptFile:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts)
 
 memberKey:32
 **entry** · `in 0` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:131
 **entry** · `in 0` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 extractDiscriminator:62
 **entry** · `in 0` · `out 1`
-calls: [stringAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [stringAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 ifStatement:137
 **entry** · `in 0` · `out 1`
-calls: [isAssertNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts)
+calls: [isAssertNever](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts)
 called by: none
 
 EXEMPT_BASENAME_SUFFIXES:16
@@ -9589,27 +9644,27 @@ Findings no anomalies
 
 hasOnlyPlaceholderEvents:31
 **relay** · `in 1` · `out 4`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [declaresRealEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [declaresRealEvents](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts)
 
 declaresRealEvents:48
 **relay** · `in 1` · `out 3`
-calls: [hasOnlyPlaceholderEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts)
+calls: [hasOnlyPlaceholderEvents](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts)
 
 isEventTypesFile:21
 **relay** · `in 1` · `out 2`
-calls: [resolveFile](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [projectFiles](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts)
+calls: [resolveFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [projectFiles](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts)
 
 create:56
 **entry** · `in 0` · `out 2`
-calls: [isEventTypesFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isEventTypesFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 program:61
 **entry** · `in 0` · `out 1`
-calls: [declaresRealEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts)
+calls: [declaresRealEvents](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts)
 called by: none
 
 LISTENER_REGISTRAR:11
@@ -9744,52 +9799,52 @@ Findings no anomalies
 
 calleeNameOf:39
 **relay** · `in 1` · `out 4`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [boundLifecycleName](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [boundLifecycleName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
 
 isReturnDiscarded:68
 **relay** · `in 1` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
 
 isLifecycleCall:56
 **relay** · `in 1` · `out 1`
-calls: [isVerbOrOpensWith](31-Anatomy.Governance-tree#file-governance-shared-manifests-verb-manifest-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
+calls: [isVerbOrOpensWith](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-verb-manifest-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
 
 isWrappedInVoid:79
 **relay** · `in 1` · `out 1`
-calls: [stringAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
+calls: [stringAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
 
 returnsNothing:103
 **relay** · `in 1` · `out 1`
-calls: [isTypedServices](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
+calls: [isTypedServices](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
 
 isExemptFile:34
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
 
 isTypedServices:89
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [returnsNothing](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
+called by: [returnsNothing](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
 
 callExpression:128
 **entry** · `in 0` · `out 4`
-calls: [isLifecycleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isReturnDiscarded](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isWrappedInVoid](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [returnsNothing](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
+calls: [isLifecycleCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isReturnDiscarded](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isWrappedInVoid](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [returnsNothing](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
 called by: none
 
 boundLifecycleName:112
 **entry** · `in 0` · `out 2`
-calls: [calleeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [calleeNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:123
 **entry** · `in 0` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 LIFECYCLE_VERBS:9
@@ -9958,21 +10013,21 @@ Findings no anomalies
 derivationImportsIn:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts)
 
 browserFiles:13
 **entry** · `in 0` · `out 2`
-calls: [buildImportGraph](31-Anatomy.Governance-tree#file-governance-shared-analyzers-liveness-analyzer-ts), [walkReachable](31-Anatomy.Governance-tree#file-governance-shared-analyzers-liveness-analyzer-ts)
+calls: [buildImportGraph](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-liveness-analyzer-ts), [walkReachable](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-liveness-analyzer-ts)
 called by: none
 
 create:29
 **entry** · `in 0` · `out 2`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 program:42
 **entry** · `in 0` · `out 1`
-calls: [derivationImportsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts)
+calls: [derivationImportsIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts)
 called by: none
 
 ENTRYPOINT_SUFFIX:11
@@ -10076,26 +10131,26 @@ Findings no anomalies
 isFoundationFile:10
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts)
 
 isAllowedBase:29
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [checkClass](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts)
+called by: [checkClass](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts)
 
 extendedClassName:14
 **entry** · `in 0` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:34
 **entry** · `in 0` · `out 2`
-calls: [isFoundationFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isFoundationFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 checkClass:38
 **entry** · `in 0` · `out 2`
-calls: [isAllowedBase](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isAllowedBase](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 ALLOWED_BUILTIN_BASES:8
@@ -10206,26 +10261,26 @@ Findings no anomalies
 relative:37
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [fieldsOfType](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-analyzer-ts), [plainValueAt](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [relPath](31-Anatomy.Governance-tree#file-governance-codemods-selectors-program-selector-ts)
+called by: [fieldsOfType](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-analyzer-ts), [plainValueAt](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-vocabulary-analyzer-ts), [relPath](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-selectors-program-selector-ts)
 
 packageNameOf:15
 **relay** · `in 1` · `out 1`
-calls: [noPackageName](31-Anatomy.Governance-tree#file-governance-shared-strings-manifest-strings-ts)
-called by: [buildMembers](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts)
+calls: [noPackageName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-manifest-strings-ts)
+called by: [buildMembers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts)
 
 buildMembers:23
 **entry** · `in 0` · `out 2`
-calls: [packageNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts), [memberRels](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+calls: [packageNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts), [memberRels](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 called by: none
 
 create:42
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 check:43
 **entry** · `in 0` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 Member:10
@@ -10370,27 +10425,27 @@ Findings no anomalies
 
 isInFoundation:11
 **relay** · `in 1` · `out 1`
-calls: [relativeFromMember](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts)
+calls: [relativeFromMember](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-layer-manifest-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts)
 
 isAllowedFromFoundation:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [importDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts)
+called by: [importDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts)
 
 create:26
 **entry** · `in 0` · `out 2`
-calls: [isInFoundation](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isInFoundation](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 resolveFromMember:15
 **entry** · `in 0` · `out 1`
-calls: [collapsePath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [collapsePath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 called by: none
 
 importDeclaration:32
 **entry** · `in 0` · `out 1`
-calls: [isAllowedFromFoundation](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts)
+calls: [isAllowedFromFoundation](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts)
 called by: none
 
 TYPES_ROOT:9
@@ -10499,16 +10554,16 @@ Findings no anomalies
 isBannedDirective:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-disable-comments-eslint-rule-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-disable-comments-eslint-rule-ts)
 
 create:14
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 program:17
 **entry** · `in 0` · `out 1`
-calls: [isBannedDirective](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-disable-comments-eslint-rule-ts)
+calls: [isBannedDirective](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-disable-comments-eslint-rule-ts)
 called by: none
 
 BANNED_PREFIXES:5
@@ -10612,21 +10667,21 @@ Findings no anomalies
 isExemptFile:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts)
 
 isAsExpression:16
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts)
+called by: [tSAsExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts)
 
 tSAsExpression:26
 **entry** · `in 0` · `out 3`
-calls: [isAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isAsExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:21
 **entry** · `in 0` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 AS_EXPRESSIONS:8
@@ -10722,36 +10777,36 @@ Findings no anomalies
 addEdge:12
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [buildGraph](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts), [buildGraph](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
+called by: [buildGraph](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts), [buildGraph](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
 
 visit:56
 **relay** · `in 1` · `out 1`
-calls: [step](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
-called by: [findCycles](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
+calls: [step](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
+called by: [findCycles](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
 
 step:59
 **relay** · `in 1` · `out 1`
-calls: [cycleThrough](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
-called by: [visit](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
+calls: [cycleThrough](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
 
 cycleThrough:40
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [step](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
+called by: [step](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
 
 buildGraph:10
 **entry** · `in 0` · `out 2`
-calls: [addEdge](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts), [addEdge](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
+calls: [addEdge](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts), [addEdge](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
 called by: none
 
 findCycles:51
 **entry** · `in 0` · `out 1`
-calls: [visit](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
+calls: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts)
 called by: none
 
 create:121
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 FileGraph:8
@@ -10969,12 +11024,12 @@ Findings no anomalies
 
 isExemptFile:15
 **relay** · `in 1` · `out 4`
-calls: [concernForPath](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isImportedRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isTestRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts), [isInContainer](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts)
+calls: [concernForPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isImportedRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isTestRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-root-manifest-ts), [isInContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts)
 
 create:29
 **entry** · `in 0` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 TYPES_CONCERN:9
@@ -11098,21 +11153,21 @@ Findings no anomalies
 isExemptFile:36
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts)
 
 constructorNameOf:44
 **entry** · `in 0` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:60
 **entry** · `in 0` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 exportNamedDeclaration:65
 **entry** · `in 0` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 ALLOWED_BUILTIN_CONSTRUCTORS:8
@@ -11246,31 +11301,31 @@ Findings no anomalies
 isNullLiteral:45
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts)
+called by: [nullCastTarget](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [nullCastTarget](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts)
 
 isExemptFile:25
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts)
 
 endsWithManagedSuffix:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts)
+called by: [nullCastTarget](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts)
 
 nullCastTarget:49
 **entry** · `in 0` · `out 7`
-calls: [endsWithManagedSuffix](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [isNullLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [isNullLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [endsWithManagedSuffix](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [isNullLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [isNullLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 typeNameOf:34
 **entry** · `in 0` · `out 6`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:68
 **entry** · `in 0` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 pascal:8
@@ -11400,52 +11455,52 @@ Findings no anomalies
 
 redefinesCapability:86
 **relay** · `in 1` · `out 3`
-calls: [basenameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts), [nameSlots](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts), [relativeToProject](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
-called by: [offencesForCapability](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
+calls: [basenameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts), [nameSlots](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts), [relativeToProject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
+called by: [offencesForCapability](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
 
 offencesForCapability:93
 **relay** · `in 1` · `out 1`
-calls: [redefinesCapability](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
-called by: [findOffences](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
+calls: [redefinesCapability](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
+called by: [findOffences](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
 
 relativeToProject:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [redefinesCapability](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
+called by: [redefinesCapability](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
 
 walk:26
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
+called by: [readTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
 
 nameSlots:41
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [redefinesCapability](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
+called by: [redefinesCapability](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
 
 consumerDirs:52
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [findOffences](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
+called by: [findOffences](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
 
 basenameOf:78
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [redefinesCapability](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
+called by: [redefinesCapability](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
 
 findOffences:111
 **entry** · `in 0` · `out 3`
-calls: [consumerDirs](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts), [offencesForCapability](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts), [platformCapabilities](31-Anatomy.Governance-tree#file-governance-shared-manifests-capability-manifest-ts)
+calls: [consumerDirs](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts), [offencesForCapability](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts), [platformCapabilities](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-capability-manifest-ts)
 called by: none
 
 readTexts:82
 **entry** · `in 0` · `out 1`
-calls: [walk](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
+calls: [walk](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
 called by: none
 
 create:130
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 ROOT:11
@@ -11623,17 +11678,17 @@ Findings no anomalies
 
 productImportsIn:10
 **relay** · `in 1` · `out 2`
-calls: [classifyFile](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts), [relativeFromMember](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts)
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts)
+calls: [classifyFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-layer-manifest-ts), [relativeFromMember](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-layer-manifest-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts)
 
 create:28
 **entry** · `in 0` · `out 2`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [classifyFile](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [classifyFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-layer-manifest-ts)
 called by: none
 
 program:34
 **entry** · `in 0` · `out 1`
-calls: [productImportsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts)
+calls: [productImportsIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts)
 called by: none
 
 GRAPH:8
@@ -11730,21 +11785,21 @@ Findings no anomalies
 isAllowed:12
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [computeDeadExports](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts)
+called by: [computeDeadExports](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts)
 
 create:51
 **entry** · `in 0` · `out 2`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 exportNamedDeclaration:66
 **entry** · `in 0` · `out 2`
-calls: [exportedNamesOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [exportedNamesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 computeDeadExports:30
 **entry** · `in 0` · `out 1`
-calls: [isAllowed](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts)
+calls: [isAllowed](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts)
 called by: none
 
 ALLOWED_KEYS:10
@@ -11883,16 +11938,16 @@ Findings no anomalies
 deriveLayer:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [collectDrift](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-type-layer-drift-eslint-rule-ts)
+called by: [collectDrift](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-type-layer-drift-eslint-rule-ts)
 
 create:46
 **entry** · `in 0` · `out 2`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [relativeFromMember](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [relativeFromMember](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-layer-manifest-ts)
 called by: none
 
 collectDrift:32
 **entry** · `in 0` · `out 1`
-calls: [deriveLayer](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-type-layer-drift-eslint-rule-ts)
+calls: [deriveLayer](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-type-layer-drift-eslint-rule-ts)
 called by: none
 
 MANIFEST_BASENAME:16
@@ -12000,12 +12055,12 @@ Findings no anomalies
 
 isTypesFile:12
 **relay** · `in 1` · `out 1`
-calls: [hasConcern](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-undeclared-type-layer-eslint-rule-ts)
+calls: [hasConcern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-undeclared-type-layer-eslint-rule-ts)
 
 create:18
 **entry** · `in 0` · `out 2`
-calls: [isTypesFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-undeclared-type-layer-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isTypesFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-undeclared-type-layer-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 TYPES_CONCERN:9
@@ -12104,21 +12159,21 @@ Findings no anomalies
 add:14
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [buildGraph](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts), [buildGraph](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts)
+called by: [buildGraph](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts), [buildGraph](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts)
 
 isInsideMember:82
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts)
 
 create:87
 **entry** · `in 0` · `out 4`
-calls: [isInsideMember](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [isSourceFile](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [isInsideMember](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [isSourceFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 called by: none
 
 buildGraph:12
 **entry** · `in 0` · `out 2`
-calls: [add](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts), [add](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts)
+calls: [add](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts), [add](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts)
 called by: none
 
 ENTRYPOINT_SUFFIX:10
@@ -12291,37 +12346,37 @@ Findings no anomalies
 
 viaSsot:62
 **relay** · `in 1` · `out 1`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
 callExpression:79
 **entry** · `in 0` · `out 4`
-calls: [boundNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isMetaClimb](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [boundNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isMetaClimb](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 importDeclaration:103
 **entry** · `in 0` · `out 4`
-calls: [isMemberPathsSource](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isMemberPathsSource](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 literal:115
 **entry** · `in 0` · `out 4`
-calls: [viaSsot](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [anchoredBySsot](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isPathShaped](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isProseContext](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
+calls: [viaSsot](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [anchoredBySsot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [isPathShaped](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [isProseContext](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
 called by: none
 
 variableDeclarator:148
 **entry** · `in 0` · `out 3`
-calls: [holdsMeta](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [holdsMeta](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:48
 **entry** · `in 0` · `out 2`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [isSsotExemptFile](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [isSsotExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
 called by: none
 
 templateElement:129
 **entry** · `in 0` · `out 1`
-calls: [isProseContext](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
+calls: [isProseContext](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
 called by: none
 
 SSOT_MODULE:37
@@ -12536,27 +12591,27 @@ Findings no anomalies
 
 coversSuffix:48
 **relay** · `in 1` · `out 1`
-calls: [isUpperAlpha](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
-called by: [findOrphanRegistries](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts)
+calls: [isUpperAlpha](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
+called by: [findOrphanRegistries](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts)
 
 registrarSuffixes:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [findOrphanRegistries](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts)
+called by: [findOrphanRegistries](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts)
 
 findOrphanRegistries:64
 **entry** · `in 0` · `out 2`
-calls: [coversSuffix](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts), [registrarSuffixes](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts)
+calls: [coversSuffix](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts), [registrarSuffixes](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts)
 called by: none
 
 create:79
 **entry** · `in 0` · `out 2`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 callExpression:91
 **entry** · `in 0` · `out 1`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 REGISTER_VERB:11
@@ -12703,21 +12758,21 @@ Findings no anomalies
 isSkippedFile:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts)
 
 isExportedFunction:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [functionDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts)
+called by: [functionDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts)
 
 create:29
 **entry** · `in 0` · `out 2`
-calls: [isSkippedFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isSkippedFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 functionDeclaration:34
 **entry** · `in 0` · `out 2`
-calls: [isExportedFunction](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isExportedFunction](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 REGISTER_VERB:10
@@ -12837,32 +12892,32 @@ Findings no anomalies
 
 hasStandardConsumer:37
 **relay** · `in 1` · `out 1`
-calls: [matchesSuffix](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts)
-called by: [findNonStandardRegistries](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts)
+calls: [matchesSuffix](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts)
+called by: [findNonStandardRegistries](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts)
 
 registrarFiles:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [findNonStandardRegistries](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts)
+called by: [findNonStandardRegistries](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts)
 
 matchesSuffix:33
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [hasStandardConsumer](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts)
+called by: [hasStandardConsumer](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts)
 
 findNonStandardRegistries:46
 **entry** · `in 0` · `out 2`
-calls: [hasStandardConsumer](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts), [registrarFiles](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts)
+calls: [hasStandardConsumer](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts), [registrarFiles](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts)
 called by: none
 
 create:61
 **entry** · `in 0` · `out 2`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 functionDeclaration:78
 **entry** · `in 0` · `out 1`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 REGISTER_VERB:11
@@ -13012,37 +13067,37 @@ Findings no anomalies
 
 declaringFiles:43
 **relay** · `in 1` · `out 2`
-calls: [declaresPaths](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts), [namesIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
-called by: [findUnresolved](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
+calls: [declaresPaths](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts), [namesIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
+called by: [findUnresolved](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
 
 unresolvedIn:51
 **relay** · `in 1` · `out 1`
-calls: [stringLiteralsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
-called by: [findUnresolved](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
+calls: [stringLiteralsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
+called by: [findUnresolved](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
 
 declaresPaths:31
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [declaringFiles](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
+called by: [declaringFiles](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
 
 namesIn:39
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [declaringFiles](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
+called by: [declaringFiles](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
 
 findUnresolved:70
 **entry** · `in 0` · `out 2`
-calls: [declaringFiles](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts), [unresolvedIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
+calls: [declaringFiles](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts), [unresolvedIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
 called by: none
 
 isUnresolved:56
 **entry** · `in 0` · `out 1`
-calls: [resolvesAgainst](31-Anatomy.Governance-tree#file-governance-shared-loaders-index-loader-ts)
+calls: [resolvesAgainst](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-index-loader-ts)
 called by: none
 
 create:78
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 ANCHOR_SUFFIX:26
@@ -13177,47 +13232,47 @@ Findings no anomalies
 
 reportMetaDefects:56
 **relay** · `in 1` · `out 4`
-calls: [declaresInDocs](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [propertyNamed](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [propertyNamed](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts)
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
+calls: [declaresInDocs](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [isNonEmptyString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [propertyNamed](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [propertyNamed](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
 
 reportShapeDefects:27
 **relay** · `in 1` · `out 2`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
 
 isRuleFile:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
 
 declaresInDocs:51
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reportMetaDefects](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
+called by: [reportMetaDefects](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
 
 reportMessageDefects:80
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
 
 program:107
 **entry** · `in 0` · `out 5`
-calls: [reportMessageDefects](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [reportMetaDefects](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [reportShapeDefects](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [declaredIds](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [reportedIds](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts)
+calls: [reportMessageDefects](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [reportMetaDefects](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [reportShapeDefects](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [declaredIds](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [reportedIds](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts)
 called by: none
 
 declaresAtModule:39
 **entry** · `in 0` · `out 2`
-calls: [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:102
 **entry** · `in 0` · `out 2`
-calls: [isRuleFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isRuleFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 docsField:46
 **entry** · `in 0` · `out 1`
-calls: [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 RULE_TAG:18
@@ -13367,31 +13422,31 @@ Findings no anomalies
 isLiteralValue:19
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [binaryExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [logicalExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts)
+called by: [binaryExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [logicalExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts)
 
 isExemptFile:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts)
 
 binaryExpression:41
 **entry** · `in 0` · `out 3`
-calls: [isLiteralValue](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isLiteralValue](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 logicalExpression:50
 **entry** · `in 0` · `out 3`
-calls: [isLiteralValue](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isLiteralValue](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 flaggedName:23
 **entry** · `in 0` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:36
 **entry** · `in 0` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 EXEMPT_BASENAME_SUFFIXES:9
@@ -13497,7 +13552,7 @@ Findings no anomalies
 
 create:16
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 LIST_JOINER:8
@@ -13616,11 +13671,11 @@ Findings no anomalies
 isTestFile:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-tests-centralized-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-tests-centralized-eslint-rule-ts)
 
 create:13
 **entry** · `in 0` · `out 2`
-calls: [isTestFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-tests-centralized-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isTestFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-tests-centralized-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 TEST_SUFFIXES:6
@@ -13711,12 +13766,12 @@ Findings no anomalies
 
 create:41
 **entry** · `in 0` · `out 2`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 exportNamedDeclaration:56
 **entry** · `in 0` · `out 2`
-calls: [exportedNamesOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [exportedNamesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 ENTRYPOINT_GLOB_SUFFIXES:12
@@ -13866,17 +13921,17 @@ Findings no anomalies
 
 inTypeBucket:14
 **relay** · `in 1` · `out 4`
-calls: [concernForPath](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isImportedRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [rootFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isInContainer](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
+calls: [concernForPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isImportedRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [rootFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isInContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
 
 isTypesFile:10
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
 
 create:23
 **entry** · `in 0` · `out 3`
-calls: [inTypeBucket](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts), [isTypesFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [inTypeBucket](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts), [isTypesFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 TYPES_CONCERN:7
@@ -13979,37 +14034,37 @@ Findings no anomalies
 
 typeReferenceName:8
 **relay** · `in 2` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [tSAsExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts)
 
 check:23
 **relay** · `in 2` · `out 1`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [tSAsExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts)
 
 declaredAt:12
 **relay** · `in 1` · `out 6`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts)
 
 tSAsExpression:38
 **entry** · `in 0` · `out 4`
-calls: [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [check](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 variableDeclarator:41
 **entry** · `in 0` · `out 3`
-calls: [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [check](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 program:31
 **entry** · `in 0` · `out 2`
-calls: [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [declaredAt](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:21
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 inner:13
@@ -14102,12 +14157,12 @@ Findings no anomalies
 
 isExempt:11
 **relay** · `in 1` · `out 1`
-calls: [isStandaloneScript](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-file-length-eslint-rule-ts)
+calls: [isStandaloneScript](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-file-length-eslint-rule-ts)
 
 create:35
 **entry** · `in 0` · `out 2`
-calls: [isExempt](31-Anatomy.Governance-tree#file-governance-rules-eslint-file-length-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExempt](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-file-length-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 EXEMPT_SUFFIXES:9
@@ -14221,16 +14276,16 @@ Findings no anomalies
 isDirective:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-comments-eslint-rule-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-comments-eslint-rule-ts)
 
 create:27
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 program:30
 **entry** · `in 0` · `out 1`
-calls: [isDirective](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-comments-eslint-rule-ts)
+calls: [isDirective](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-comments-eslint-rule-ts)
 called by: none
 
 DIRECTIVE_PREFIXES:5
@@ -14384,37 +14439,37 @@ Findings no anomalies
 
 holdsMarkers:36
 **relay** · `in 3` · `out 8`
-calls: [derivedFrom](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isMarkerSource](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [argumentAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts)
+calls: [derivedFrom](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isMarkerSource](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [argumentAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts)
 
 isMarkerSource:23
 **relay** · `in 1` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [holdsMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts)
 
 derivedFrom:30
 **relay** · `in 1` · `out 1`
-calls: [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts)
+calls: [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [holdsMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts)
 
 newExpression:79
 **entry** · `in 0` · `out 5`
-calls: [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [argumentAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [holdsMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [argumentAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 callExpression:70
 **entry** · `in 0` · `out 4`
-calls: [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [holdsMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 variableDeclarator:84
 **entry** · `in 0` · `out 4`
-calls: [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [holdsMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:67
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 SET_CONSTRUCTOR:21
@@ -14513,46 +14568,46 @@ Findings no anomalies
 isNode:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [asNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
+called by: [asNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
 
 normalize:35
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
 
 inGuardPath:39
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
 
 continuationOf:48
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [pop](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
+called by: [pop](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
 
 createTracker:111
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
 
 listenersFor:128
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
 
 create:146
 **entry** · `in 0` · `out 4`
-calls: [createTracker](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts), [inGuardPath](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts), [listenersFor](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts), [normalize](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
+calls: [createTracker](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts), [inGuardPath](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts), [listenersFor](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts), [normalize](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
 called by: none
 
 asNode:31
 **entry** · `in 0` · `out 1`
-calls: [isNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
+calls: [isNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
 called by: none
 
 pop:78
 **entry** · `in 0` · `out 1`
-calls: [continuationOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
+calls: [continuationOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-fail-open-guard-eslint-rule-ts)
 called by: none
 
 AstNode:8
@@ -14752,42 +14807,42 @@ Findings no anomalies
 
 holdsSsotCall:70
 **relay** · `in 1` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts)
 
 isExemptFile:44
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts)
 
 namesAnExclusion:48
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts)
+called by: [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts)
 
 variableDeclarator:95
 **entry** · `in 0` · `out 4`
-calls: [holdsSsotCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [namesAnExclusion](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [holdsSsotCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [namesAnExclusion](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 literalsIn:53
 **entry** · `in 0` · `out 3`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:90
 **entry** · `in 0` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literalsOf:66
 **entry** · `in 0` · `out 1`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 arrayOf:79
 **entry** · `in 0` · `out 1`
-calls: [argumentAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [argumentAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 EXCLUSION_NAME_PARTS:20
@@ -14925,37 +14980,37 @@ Findings no anomalies
 
 isEnvBaseUrl:55
 **relay** · `in 1` · `out 7`
-calls: [isImportMeta](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [memberExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
+calls: [isImportMeta](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [memberExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
 
 isImportMeta:48
 **relay** · `in 1` · `out 5`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isEnvBaseUrl](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
 
 isAllowedFile:36
 **relay** · `in 1` · `out 1`
-calls: [isStandaloneScript](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
+calls: [isStandaloneScript](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
 
 create:67
 **entry** · `in 0` · `out 2`
-calls: [isAllowedFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isAllowedFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literal:72
 **entry** · `in 0` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 memberExpression:79
 **entry** · `in 0` · `out 1`
-calls: [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
+calls: [isEnvBaseUrl](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
 called by: none
 
 templateElement:84
 **entry** · `in 0` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 CORE_CONTAINER:26
@@ -15089,16 +15144,16 @@ Findings no anomalies
 isExemptFile:13
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-icon-options-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-icon-options-eslint-rule-ts)
 
 create:34
 **entry** · `in 0` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-icon-options-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-icon-options-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 propertyKeys:18
 **entry** · `in 0` · `out 1`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 ICON_SHAPE_KEYS:9
@@ -15211,37 +15266,37 @@ Findings no anomalies
 
 isPresentationAccessor:20
 **relay** · `in 3` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isDeclarationCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isDeclarationCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationTarget](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationTarget](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts)
 
 isDeclarationCall:28
 **relay** · `in 1` · `out 5`
-calls: [isPresentationAccessor](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts)
+calls: [isPresentationAccessor](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts)
 
 isPresentationTarget:24
 **relay** · `in 1` · `out 3`
-calls: [isPresentationAccessor](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAccessor](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts)
+calls: [isPresentationAccessor](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAccessor](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [assignmentExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts)
 
 isPresentationAttributeCall:36
 **relay** · `in 1` · `out 3`
-calls: [argumentAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts)
+calls: [argumentAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts)
 
 create:50
 **entry** · `in 0` · `out 2`
-calls: [declaredModules](31-Anatomy.Governance-tree#file-governance-shared-allowlists-factory-allowlist-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [declaredModules](28-Anatomy.GovLab-Extension-Host#file-governance-shared-allowlists-factory-allowlist-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 assignmentExpression:55
 **entry** · `in 0` · `out 2`
-calls: [isPresentationTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isPresentationTarget](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 callExpression:60
 **entry** · `in 0` · `out 2`
-calls: [isDeclarationCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAttributeCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts)
+calls: [isDeclarationCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAttributeCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts)
 called by: none
 
 PRESENTATION_ACCESSORS:9
@@ -15357,32 +15412,32 @@ Findings no anomalies
 
 statementHasReturn:33
 **relay** · `in 2` · `out 1`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [bodyHasEarlyReturn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [bodyHasEarlyReturn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts)
 
 bodyHasEarlyReturn:43
 **relay** · `in 1` · `out 6`
-calls: [statementHasReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [statementHasReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [forOfStatement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts)
+calls: [statementHasReturn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [statementHasReturn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [forOfStatement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts)
 
 callsValues:21
 **relay** · `in 1` · `out 4`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [forOfStatement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [forOfStatement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts)
 
 isPlatformFile:13
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts)
 
 forOfStatement:61
 **entry** · `in 0` · `out 4`
-calls: [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [callsValues](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [bodyHasEarlyReturn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [callsValues](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:56
 **entry** · `in 0` · `out 2`
-calls: [isPlatformFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isPlatformFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 PLATFORM_ROOTS:10
@@ -15482,67 +15537,67 @@ Findings no anomalies
 
 isRegistryMetadataObject:122
 **relay** · `in 1` · `out 5`
-calls: [isUnderMetadataKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [argumentAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [objectExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
+calls: [isUnderMetadataKey](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [argumentAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [objectExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
 
 userVisibleArrayLiterals:90
 **relay** · `in 1` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [objectExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [objectExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
 
 propertyKey:64
 **relay** · `in 1` · `out 2`
-calls: [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isUnderMetadataKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
+calls: [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isUnderMetadataKey](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
 
 userVisibleLiteralProps:75
 **relay** · `in 1` · `out 2`
-calls: [textOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [objectExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
+calls: [textOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [objectExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
 
 isUnderMetadataKey:111
 **relay** · `in 1` · `out 2`
-calls: [propertyKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isRegistryMetadataObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
+calls: [propertyKey](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isRegistryMetadataObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
 
 textOf:56
 **relay** · `in 1` · `out 1`
-calls: [copyTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
-called by: [userVisibleLiteralProps](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
+calls: [copyTextOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
+called by: [userVisibleLiteralProps](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
 
 isExemptFile:51
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
 
 objectExpression:170
 **entry** · `in 0` · `out 4`
-calls: [isRegistryMetadataObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [userVisibleArrayLiterals](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [userVisibleLiteralProps](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isRegistryMetadataObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [userVisibleArrayLiterals](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [userVisibleLiteralProps](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:135
 **entry** · `in 0` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 callExpression:148
 **entry** · `in 0` · `out 2`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 copyResolver:60
 **entry** · `in 0` · `out 1`
-calls: [boundCopyOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [boundCopyOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 called by: none
 
 assignmentExpression:140
 **entry** · `in 0` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 newExpression:162
 **entry** · `in 0` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 USER_VISIBLE_OBJECT_KEYS:27
@@ -15713,36 +15768,36 @@ Findings no anomalies
 isPlaintextUrl:22
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts)
 
 serverBlocksOf:35
 **relay** · `in 1` · `out 4`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [property](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [property](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts)
 
 property:59
 **entry** · `in 0` · `out 3`
-calls: [serverBlocksOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [propertyKeyName](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [serverBlocksOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [propertyKeyName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 templateLiteral:67
 **entry** · `in 0` · `out 3`
-calls: [isPlaintextUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [templateShapeOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isPlaintextUrl](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [templateShapeOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 keysOf:29
 **entry** · `in 0` · `out 1`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:51
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literal:53
 **entry** · `in 0` · `out 1`
-calls: [isPlaintextUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts)
+calls: [isPlaintextUrl](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts)
 called by: none
 
 PLAINTEXT_SCHEMES:17
@@ -15837,21 +15892,21 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 177
+Lines of code 186
 
-Blank lines 9
+Blank lines 11
 
-Bytes 7474
+Bytes 7849
 
-Definitions 43
+Definitions 46
 
 Exported 23
 
-Callable 17
+Callable 18
 
-Call edges 38
+Call edges 37
 
-isolated flow 26
+isolated flow 29
 
 entry flow 8
 
@@ -15863,87 +15918,87 @@ Findings no anomalies
 
 isPortName:45
 **relay** · `in 5` · `out 1`
-calls: [segmentsOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
-called by: [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [namesPort](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [property](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+calls: [segmentsOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+called by: [assignmentExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [namesPort](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [property](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 
-isPortLiteral:58
-**relay** · `in 4` · `out 4`
-calls: [isDigits](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [numberAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [property](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+isPortLiteral:60
+**relay** · `in 4` · `out 3`
+calls: [isDigits](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [assignmentExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [property](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 
-reportLiteral:101
+reportLiteral:112
 **relay** · `in 4` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [property](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [assignmentExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [property](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 
-reportHost:104
+reportHost:115
 **relay** · `in 2` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 
-namesPort:69
+namesPort:80
 **relay** · `in 1` · `out 3`
-calls: [isPortName](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [logicalExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+calls: [isPortName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [logicalExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 
-quasiTexts:93
+quasiTexts:104
 **relay** · `in 1` · `out 3`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 
 segmentsOf:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isPortName](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+called by: [isPortName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 
 isDigits:49
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isPortLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+called by: [isPortLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 
-mark:105
+mark:116
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [visitRead](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-field-reference-analyzer-ts)
+called by: [visitRead](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-field-reference-analyzer-ts)
 
-assignmentExpression:111
+assignmentExpression:122
 **entry** · `in 0` · `out 6`
-calls: [isPortLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortName](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isPortLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
-variableDeclarator:157
+variableDeclarator:168
 **entry** · `in 0` · `out 6`
-calls: [isPortLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortName](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isPortLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
-callExpression:118
+callExpression:129
 **entry** · `in 0` · `out 3`
-calls: [isPortLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortName](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+calls: [isPortLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 called by: none
 
-logicalExpression:135
+logicalExpression:146
 **entry** · `in 0` · `out 3`
-calls: [namesPort](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [namesPort](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
-property:147
+property:158
 **entry** · `in 0` · `out 3`
-calls: [isPortLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortName](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+calls: [isPortLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 called by: none
 
-templateLiteral:154
+templateLiteral:165
 **entry** · `in 0` · `out 2`
-calls: [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportHost](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+calls: [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportHost](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 called by: none
 
-create:100
+create:111
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
-literal:129
+literal:140
 **entry** · `in 0` · `out 1`
-calls: [reportHost](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+calls: [reportHost](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
 called by: none
 
 PORT_WORD:22
@@ -15996,105 +16051,120 @@ upper:34
 calls: none
 called by: none
 
-found:73
+SYSTEM_ASSIGNED_TEXT:58
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-hostPortIn:82
+digitRunAt:72
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-at:84
+end:73
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-next:85
+found:84
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-callee:119
+hostPortIn:93
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-first:120
+at:95
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-listensOnLiteral:124
+run:96
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-text:130
+callee:130
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-left:139
+first:131
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-right:140
+listensOnLiteral:135
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-literalSide:141
+text:141
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-readSide:142
+left:150
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-value:148
+right:151
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-key:149
+literalSide:152
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-id:158
+readSide:153
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-init:159
+value:159
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 600 steps
+key:160
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+id:169
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+init:170
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 644 steps
 
 ### Syntax kinds
 
-identifier 267
+identifier 292
 
-arguments 77
+arguments 80
 
-call_expression 75
+call_expression 78
 
-property_identifier 53
+property_identifier 55
+
+binary_expression 48
 
 string 47
 
 string_fragment 43
 
-binary_expression 42
-
-lexical_declaration 39
+lexical_declaration 43
 
 ### Once only
 
@@ -16106,11 +16176,11 @@ spread_element 1
 
 for_statement 1
 
-export_statement 1
+while_statement 1
 
-satisfies_expression 1
+true 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.6fe7ca35c6e863e9922e7a3c0cefe66189e451a307f322e73294c3838b5d2a5d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b2e20c9d254eeaef9dd0b14e7285a79aa46eead2bc553fc0ab97c4b1c31d0cca.generated.txt)
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
@@ -16146,37 +16216,37 @@ Findings no anomalies
 
 isDocumentCreateElement:19
 **relay** · `in 1` · `out 5`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
 
 isMarkupAssignment:37
 **relay** · `in 1` · `out 4`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [assignmentExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
 
 isMarkupParser:32
 **relay** · `in 1` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [newExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
 
 create:50
 **entry** · `in 0` · `out 2`
-calls: [declaredModules](31-Anatomy.Governance-tree#file-governance-shared-allowlists-factory-allowlist-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [declaredModules](28-Anatomy.GovLab-Extension-Host#file-governance-shared-allowlists-factory-allowlist-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 assignmentExpression:55
 **entry** · `in 0` · `out 1`
-calls: [isMarkupAssignment](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
+calls: [isMarkupAssignment](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
 called by: none
 
 callExpression:60
 **entry** · `in 0` · `out 1`
-calls: [isDocumentCreateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
+calls: [isDocumentCreateElement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
 called by: none
 
 newExpression:65
 **entry** · `in 0` · `out 1`
-calls: [isMarkupParser](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
+calls: [isMarkupParser](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
 called by: none
 
 DOCUMENT_OBJECT:13
@@ -16288,22 +16358,22 @@ Findings no anomalies
 
 reportWrite:47
 **relay** · `in 1` · `out 3`
-calls: [rootsAtEphemeralDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts), [targetIsUnmarkedGenerated](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts), [calledName](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
-called by: [handleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
+calls: [rootsAtEphemeralDir](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-generator-analyzer-ts), [targetIsUnmarkedGenerated](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-generator-analyzer-ts), [calledName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
+called by: [handleCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
 
 reportSpacing:32
 **relay** · `in 1` · `out 1`
-calls: [parentWriteMissingUtf8](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
-called by: [handleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
+calls: [parentWriteMissingUtf8](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
+called by: [handleCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
 
 handleCall:69
 **entry** · `in 0` · `out 3`
-calls: [reportSpacing](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts), [reportWrite](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts), [isJsonStringify](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
+calls: [reportSpacing](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts), [reportWrite](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts), [isJsonStringify](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
 called by: none
 
 resolve:56
 **entry** · `in 0` · `out 1`
-calls: [variableInit](31-Anatomy.Governance-tree#file-governance-shared-resolvers-scope-resolver-ts)
+calls: [variableInit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-scope-resolver-ts)
 called by: none
 
 REQUIRED_SPACING:19
@@ -16459,51 +16529,51 @@ Findings no anomalies
 isRecord:37
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [declaresSurface](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [declaresValue](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [onModule](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [typeOfNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+called by: [declaresSurface](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [declaresValue](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [onModule](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [typeOfNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
 
 declaresValue:114
 **relay** · `in 1` · `out 2`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [typeOfNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
-called by: [declaresSurface](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [typeOfNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+called by: [declaresSurface](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
 
 declaresSurface:125
 **relay** · `in 1` · `out 2`
-calls: [declaresValue](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [isRecord](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
-called by: [onModule](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+calls: [declaresValue](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+called by: [onModule](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
 
 typeOfNode:106
 **relay** · `in 1` · `out 1`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
-called by: [declaresValue](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+called by: [declaresValue](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
 
 isNode:25
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [asNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+called by: [asNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
 
 isExternal:44
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [onModule](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+called by: [onModule](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
 
 shipsOwnTypes:73
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [realTypesSource](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+called by: [realTypesSource](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
 
 onModule:137
 **entry** · `in 0` · `out 3`
-calls: [declaresSurface](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [isExternal](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [isRecord](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+calls: [declaresSurface](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [isExternal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts), [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
 called by: none
 
 asNode:29
 **entry** · `in 0` · `out 1`
-calls: [isNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+calls: [isNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
 called by: none
 
 realTypesSource:84
 **entry** · `in 0` · `out 1`
-calls: [shipsOwnTypes](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
+calls: [shipsOwnTypes](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-redundant-type-shim-eslint-rule-ts)
 called by: none
 
 AstNode:10
@@ -16704,6 +16774,229 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
+## no-runtime-absent-member.eslint.rule.ts
+
+- outside the naming grammar
+
+### Stats
+
+Files 1
+
+Lines of code 52
+
+Blank lines 4
+
+Bytes 2822
+
+Definitions 9
+
+Exported 5
+
+Callable 4
+
+Call edges 5
+
+isolated flow 6
+
+entry flow 3
+
+Findings no anomalies
+
+memberName:19
+**entry** · `in 0` · `out 3`
+calls: [booleanAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: none
+
+create:25
+**entry** · `in 0` · `out 1`
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
+called by: none
+
+memberExpression:32
+**entry** · `in 0` · `out 1`
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: none
+
+BOUND:10
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+runtimeOf:15
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+property:20
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+runtime:26
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+absent:27
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+member:33
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 167 steps
+
+### Syntax kinds
+
+identifier 64
+
+property_identifier 28
+
+call_expression 18
+
+arguments 18
+
+string_fragment 17
+
+string 16
+
+import_specifier 15
+
+pair 15
+
+### Once only
+
+program 1
+
+template_string 1
+
+template_substitution 1
+
+optional_chain 1
+
+export_statement 1
+
+satisfies_expression 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d35a611dfd780d90f1a158c07dd8d96e8a7e9e47005958e52bf9fa77743855d1.generated.txt)
+
+[root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
+
+## no-secret-value.eslint.rule.ts
+
+- outside the naming grammar
+
+### Stats
+
+Files 1
+
+Lines of code 49
+
+Blank lines 4
+
+Bytes 2497
+
+Definitions 9
+
+Exported 5
+
+Callable 5
+
+Call edges 4
+
+isolated flow 7
+
+entry flow 2
+
+Findings no anomalies
+
+quasiTexts:10
+**entry** · `in 0` · `out 3`
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: none
+
+create:20
+**entry** · `in 0` · `out 1`
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
+called by: none
+
+DETECTORS:8
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+firstKind:14
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+[kind]: 15
+
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+literal:22
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+text:23
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+templateLiteral:29
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+kind:30
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 150 steps
+
+### Syntax kinds
+
+identifier 55
+
+property_identifier 21
+
+string 17
+
+string_fragment 17
+
+call_expression 15
+
+arguments 15
+
+pair 14
+
+import_specifier 12
+
+### Once only
+
+program 1
+
+await_expression 1
+
+union_type 1
+
+literal_type 1
+
+array_pattern 1
+
+export_statement 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.080ee785d6804227bdad19aa68d80955a989e040009448f28f8bda672609d64d.generated.txt)
+
+[root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
+
 ## no-string-literal-ids.eslint.rule.ts
 
 - outside the naming grammar
@@ -16737,26 +17030,26 @@ Findings no anomalies
 isExemptFile:28
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts)
 
 staticText:36
 **entry** · `in 0` · `out 4`
-calls: [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 idProperty:50
 **entry** · `in 0` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 callExpression:73
 **entry** · `in 0` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:68
 **entry** · `in 0` · `out 2`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 ALLOWED_CONCERNS:19
@@ -16912,42 +17205,42 @@ Findings no anomalies
 
 dropsFailure:41
 **relay** · `in 2` · `out 4`
-calls: [readsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [throwsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [catchClause](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts)
+calls: [readsIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [throwsIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [catchClause](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts)
 
 readsIn:31
 **relay** · `in 1` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [dropsFailure](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [dropsFailure](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts)
 
 throwsIn:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [dropsFailure](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts)
+called by: [dropsFailure](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts)
 
 handler:65
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [bind](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+called by: [bind](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 
 catchClause:74
 **entry** · `in 0` · `out 3`
-calls: [dropsFailure](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [dropsFailure](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 callExpression:64
 **entry** · `in 0` · `out 2`
-calls: [dropsFailure](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [dropsFailure](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 rejectionHandlerOf:51
 **entry** · `in 0` · `out 1`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:62
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 HANDLER_TYPES:15
@@ -17053,97 +17346,97 @@ Findings no anomalies
 
 countSubject:90
 **relay** · `in 2` · `out 1`
-calls: [isRuntimeOnly](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
-called by: [handleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [onImport](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+calls: [isRuntimeOnly](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [handleCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [onImport](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 handleCall:96
 **relay** · `in 1` · `out 4`
-calls: [callSpecifier](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [countSubject](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [isImportExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [isRequireCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
-called by: [onCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+calls: [callSpecifier](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [countSubject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [isImportExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [isRequireCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [onCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 onImport:107
 **relay** · `in 1` · `out 3`
-calls: [asNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [countSubject](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [specifierOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
-called by: [importHandler](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+calls: [asNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [countSubject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [specifierOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [importHandler](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 asNode:34
 **relay** · `in 1` · `out 1`
-calls: [isDomNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
-called by: [onImport](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+calls: [isDomNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [onImport](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 onCall:111
 **relay** · `in 1` · `out 1`
-calls: [handleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
-called by: [callHandler](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+calls: [handleCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [callHandler](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 isDomNode:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [asNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [asNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 normalizedFilename:38
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 isTestFile:42
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 isRuntimeOnly:46
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [countSubject](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [countSubject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 specifierOf:58
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [onImport](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [onImport](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 callSpecifier:63
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [handleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [handleCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 isRequireCall:68
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [handleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [handleCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 isImportExpression:72
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [handleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [handleCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 onProgramExit:118
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [exitHandler](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [exitHandler](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 buildHandlers:124
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 
 create:146
 **entry** · `in 0` · `out 3`
-calls: [buildHandlers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [isTestFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [normalizedFilename](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+calls: [buildHandlers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [isTestFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts), [normalizedFilename](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 called by: none
 
 callHandler:128
 **entry** · `in 0` · `out 1`
-calls: [onCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+calls: [onCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 called by: none
 
 importHandler:131
 **entry** · `in 0` · `out 1`
-calls: [onImport](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+calls: [onImport](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 called by: none
 
 exitHandler:134
 **entry** · `in 0` · `out 1`
-calls: [onProgramExit](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
+calls: [onProgramExit](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-test-without-subject-eslint-rule-ts)
 called by: none
 
 DomNode:6
@@ -17293,67 +17586,67 @@ Findings no anomalies
 
 reportUndeclared:121
 **relay** · `in 3` · `out 2`
-calls: [isAllowed](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts), [isExternal](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
-called by: [makeFromSource](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts), [makeOnCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts), [makeOnImportExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+calls: [isAllowed](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts), [isExternal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+called by: [makeFromSource](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts), [makeOnCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts), [makeOnImportExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 
 isRecord:46
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [addDepsFrom](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts), [makeFromSource](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+called by: [addDepsFrom](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts), [makeFromSource](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 
 addDepsFrom:79
 **relay** · `in 1` · `out 1`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
-called by: [collectDeclared](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+called by: [collectDeclared](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 
 collectDeclared:94
 **relay** · `in 1` · `out 1`
-calls: [addDepsFrom](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
-called by: [isAllowed](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+calls: [addDepsFrom](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+called by: [isAllowed](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 
 isAllowed:113
 **relay** · `in 1` · `out 1`
-calls: [collectDeclared](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
-called by: [reportUndeclared](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+calls: [collectDeclared](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+called by: [reportUndeclared](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 
 isNode:26
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [asNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+called by: [asNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 
 isReportNode:34
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [asReportNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+called by: [asReportNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 
 isExternal:66
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reportUndeclared](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+called by: [reportUndeclared](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 
 makeFromSource:140
 **entry** · `in 0` · `out 2`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts), [reportUndeclared](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts), [reportUndeclared](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 called by: none
 
 asNode:30
 **entry** · `in 0` · `out 1`
-calls: [isNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+calls: [isNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 called by: none
 
 asReportNode:38
 **entry** · `in 0` · `out 1`
-calls: [isReportNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+calls: [isReportNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 called by: none
 
 makeOnCall:149
 **entry** · `in 0` · `out 1`
-calls: [reportUndeclared](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+calls: [reportUndeclared](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 called by: none
 
 makeOnImportExpression:161
 **entry** · `in 0` · `out 1`
-calls: [reportUndeclared](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
+calls: [reportUndeclared](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-undeclared-dependency-eslint-rule-ts)
 called by: none
 
 AstNode:11
@@ -17545,6 +17838,131 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 [root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
 
+## no-unsafe-switch.eslint.rule.ts
+
+- outside the naming grammar
+
+### Stats
+
+Files 1
+
+Lines of code 46
+
+Blank lines 3
+
+Bytes 2212
+
+Definitions 11
+
+Exported 5
+
+Callable 4
+
+Call edges 5
+
+isolated flow 7
+
+entry flow 3
+
+leaf flow 1
+
+Findings no anomalies
+
+isUnsafeSwitch:11
+**leaf** · `in 2` · `out 0`
+calls: none
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-unsafe-switch-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-unsafe-switch-eslint-rule-ts)
+
+templateLiteral:28
+**entry** · `in 0` · `out 3`
+calls: [isUnsafeSwitch](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-unsafe-switch-eslint-rule-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: none
+
+create:20
+**entry** · `in 0` · `out 1`
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
+called by: none
+
+literal:22
+**entry** · `in 0` · `out 1`
+calls: [isUnsafeSwitch](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-unsafe-switch-eslint-rule-ts)
+called by: none
+
+SWITCH_PREFIX:6
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+VALUE_SEPARATOR:7
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+WORD_SEPARATOR:8
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+SAFETY_OFF_WORDS:9
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+[name = ""]: 15
+
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+text:23
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+[head]: 29
+
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 144 steps
+
+### Syntax kinds
+
+identifier 50
+
+property_identifier 24
+
+string 18
+
+string_fragment 17
+
+arguments 17
+
+call_expression 16
+
+pair 12
+
+import_specifier 9
+
+### Once only
+
+program 1
+
+generic_type 1
+
+type_arguments 1
+
+new_expression 1
+
+function_expression 1
+
+unary_expression 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.08c51284a6ac88eaf059834b905621b5f7c492b150268af7fd5c61055710a14d.generated.txt)
+
+[root](#folder-governance) [rules](#folder-governance-rules) [eslint](#folder-governance-rules-eslint)
+
 ## require-cache-coverage.eslint.rule.ts
 
 - outside the naming grammar
@@ -17579,42 +17997,42 @@ Findings no anomalies
 
 isMapField:44
 **relay** · `in 1` · `out 6`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [countMapFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [countMapFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
 
 countMapFields:57
 **relay** · `in 1` · `out 3`
-calls: [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [classDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
+calls: [isMapField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [classDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
 
 isStatefulPlatformFile:32
 **relay** · `in 1` · `out 1`
-calls: [inPlatformTier](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
+calls: [inPlatformTier](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
 
 inPlatformTier:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isStatefulPlatformFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
+called by: [isStatefulPlatformFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
 
 importSourceMentionsCache:40
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [importDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
+called by: [importDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
 
 create:64
 **entry** · `in 0` · `out 2`
-calls: [isStatefulPlatformFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isStatefulPlatformFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 classDeclaration:75
 **entry** · `in 0` · `out 1`
-calls: [countMapFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
+calls: [countMapFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
 called by: none
 
 importDeclaration:78
 **entry** · `in 0` · `out 1`
-calls: [importSourceMentionsCache](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
+calls: [importSourceMentionsCache](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts)
 called by: none
 
 PLATFORM_ROOTS:10
@@ -17779,27 +18197,27 @@ Findings no anomalies
 
 isRawFactoryCall:31
 **relay** · `in 1` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-component-eslint-rule-ts)
 
 isComponentFile:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-component-eslint-rule-ts)
 
 literalTag:36
 **entry** · `in 0` · `out 3`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:53
 **entry** · `in 0` · `out 2`
-calls: [isComponentFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isComponentFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-component-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 callExpression:59
 **entry** · `in 0` · `out 1`
-calls: [isRawFactoryCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts)
+calls: [isRawFactoryCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-component-eslint-rule-ts)
 called by: none
 
 INTERACTIVE_TAGS:23
@@ -17915,47 +18333,47 @@ Findings no anomalies
 
 primitiveDirs:25
 **relay** · `in 1` · `out 2`
-calls: [projectDirs](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts), [concernFolders](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts)
-called by: [derivePrimitives](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
+calls: [projectDirs](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts), [concernFolders](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-container-resolver-ts)
+called by: [derivePrimitives](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
 
 hasRegisterPoolCall:104
 **relay** · `in 1` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
 
 isAllowedFile:68
 **relay** · `in 1` · `out 1`
-calls: [basenameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
+calls: [basenameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
 
 basenameOf:62
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isAllowedFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
+called by: [isAllowedFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
 
 poolConstructorName:73
 **entry** · `in 0` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:115
 **entry** · `in 0` · `out 2`
-calls: [isAllowedFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [isAllowedFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 program:120
 **entry** · `in 0` · `out 2`
-calls: [hasRegisterPoolCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [hasRegisterPoolCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 derivePrimitives:38
 **entry** · `in 0` · `out 1`
-calls: [primitiveDirs](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
+calls: [primitiveDirs](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
 called by: none
 
 topLevelPoolConstructions:85
 **entry** · `in 0` · `out 1`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 REGISTER_CALL_NAME:12
@@ -18145,37 +18563,37 @@ Findings no anomalies
 
 isVariantFile:61
 **relay** · `in 1` · `out 1`
-calls: [isParsed](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
-called by: [surfaceFor](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-self-registration-eslint-rule-ts)
+calls: [isParsed](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
+called by: [surfaceFor](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-self-registration-eslint-rule-ts)
 
 isTopLevelCallTo:88
 **relay** · `in 1` · `out 1`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-self-registration-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-self-registration-eslint-rule-ts)
 
 walk:18
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [barrelFolders](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-self-registration-eslint-rule-ts)
+called by: [barrelFolders](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-self-registration-eslint-rule-ts)
 
 program:103
 **entry** · `in 0` · `out 2`
-calls: [isTopLevelCallTo](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-self-registration-eslint-rule-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isTopLevelCallTo](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-self-registration-eslint-rule-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 barrelFolders:15
 **entry** · `in 0` · `out 1`
-calls: [walk](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-self-registration-eslint-rule-ts)
+calls: [walk](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-self-registration-eslint-rule-ts)
 called by: none
 
 surfaceFor:75
 **entry** · `in 0` · `out 1`
-calls: [isVariantFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-self-registration-eslint-rule-ts)
+calls: [isVariantFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-self-registration-eslint-rule-ts)
 called by: none
 
 create:97
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 BARREL_MARKER:12
@@ -18346,17 +18764,17 @@ Findings no anomalies
 
 asNode:23
 **relay** · `in 1` · `out 1`
-calls: [isNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-signal-guard-eslint-rule-ts)
-called by: [makeOnDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-signal-guard-eslint-rule-ts)
+calls: [isNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-signal-guard-eslint-rule-ts)
+called by: [makeOnDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-signal-guard-eslint-rule-ts)
 
 isNode:19
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [asNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-signal-guard-eslint-rule-ts)
+called by: [asNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-signal-guard-eslint-rule-ts)
 
 makeOnDeclarator:42
 **entry** · `in 0` · `out 1`
-calls: [asNode](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-signal-guard-eslint-rule-ts)
+calls: [asNode](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-signal-guard-eslint-rule-ts)
 called by: none
 
 AstNode:6
@@ -18501,47 +18919,47 @@ Findings no anomalies
 
 referencesField:51
 **relay** · `in 2` · `out 2`
-calls: [calledMethodNames](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
-called by: [uncoveredFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [uncoveredFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
+calls: [calledMethodNames](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
+called by: [uncoveredFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [uncoveredFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
 
 calledMethodNames:33
 **relay** · `in 1` · `out 5`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [referencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [referencesField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
 
 methodReferencesField:19
 **relay** · `in 1` · `out 4`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [referencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [referencesField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
 
 uncoveredFields:104
 **relay** · `in 1` · `out 3`
-calls: [isExcluded](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [referencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [referencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
-called by: [checkClass](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
+calls: [isExcluded](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [referencesField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [referencesField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
+called by: [checkClass](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
 
 isExcluded:81
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [uncoveredFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
+called by: [uncoveredFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts)
 
 fieldNameOf:73
 **entry** · `in 0` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 isMethod:11
 **entry** · `in 0` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 checkClass:127
 **entry** · `in 0` · `out 2`
-calls: [uncoveredFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [uncoveredFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:126
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 SNAPSHOT_METHOD:8
@@ -18721,27 +19139,27 @@ Findings no anomalies
 
 check:25
 **relay** · `in 2` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts), [templateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts), [templateElement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts)
 
 closingWidth:19
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [templateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts)
+called by: [templateElement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts)
 
 templateElement:47
 **entry** · `in 0` · `out 2`
-calls: [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts), [closingWidth](31-Anatomy.Governance-tree#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts)
+calls: [check](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts), [closingWidth](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts)
 called by: none
 
 create:24
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literal:42
 **entry** · `in 0` · `out 1`
-calls: [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts)
+calls: [check](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts)
 called by: none
 
 RULES:10
@@ -18852,72 +19270,72 @@ Findings no anomalies
 
 check:132
 **relay** · `in 2` · `out 2`
-calls: [reportFinding](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [compositionFindingsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
+calls: [reportFinding](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [compositionFindingsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
 
 excerpt:61
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [reportFinding](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [reportFinding](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
+called by: [reportFinding](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [reportFinding](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
 
 reportFinding:103
 **relay** · `in 1` · `out 5`
-calls: [excerpt](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [excerpt](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [isCheckEnforced](31-Anatomy.Governance-tree#file-governance-shared-manifests-writing-canon-manifest-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
+calls: [excerpt](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [excerpt](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [isCheckEnforced](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-writing-canon-manifest-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [check](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
 
 isLesson:97
 **relay** · `in 1` · `out 4`
-calls: [keyOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [objectExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
+calls: [keyOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [objectExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
 
 keyOf:74
 **relay** · `in 1` · `out 2`
-calls: [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isLesson](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
+calls: [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isLesson](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
 
 reportFields:112
 **relay** · `in 1` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [objectExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [objectExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
 
 report:105
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reportFinding](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
+called by: [reportFinding](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
 
 textOf:65
 **entry** · `in 0` · `out 4`
-calls: [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 objectExpression:142
 **entry** · `in 0` · `out 2`
-calls: [isLesson](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [reportFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
+calls: [isLesson](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [reportFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
 called by: none
 
 fieldsOf:88
 **entry** · `in 0` · `out 1`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:127
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literal:139
 **entry** · `in 0` · `out 1`
-calls: [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
+calls: [check](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
 called by: none
 
 program:147
 **entry** · `in 0` · `out 1`
-calls: [codeLiteralsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [codeLiteralsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 called by: none
 
 templateLiteral:150
 **entry** · `in 0` · `out 1`
-calls: [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
+calls: [check](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts)
 called by: none
 
 STRINGS_SUFFIX:22
@@ -19085,27 +19503,27 @@ Findings no anomalies
 
 report:23
 **relay** · `in 2` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts)
 
 quasiTexts:14
 **relay** · `in 1` · `out 3`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts)
 
 templateLiteral:37
 **entry** · `in 0` · `out 2`
-calls: [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts)
+calls: [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts)
 called by: none
 
 create:19
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literal:31
 **entry** · `in 0` · `out 1`
-calls: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts)
+calls: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts)
 called by: none
 
 STRINGS_SUFFIX:11
@@ -19203,27 +19621,27 @@ Findings no anomalies
 
 quasiText:13
 **relay** · `in 1` · `out 3`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [sourceOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [sourceOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts)
 
 report:28
 **relay** · `in 1` · `out 3`
-calls: [isDiagramSource](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts), [reservedNodeIdsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts)
+calls: [isDiagramSource](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts), [reservedNodeIdsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts)
 
 sourceOf:19
 **entry** · `in 0` · `out 2`
-calls: [quasiText](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [quasiText](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 program:42
 **entry** · `in 0` · `out 2`
-calls: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [diagramLiteralsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [diagramLiteralsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 called by: none
 
 create:24
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 STRINGS_SUFFIX:11
@@ -19306,27 +19724,27 @@ Findings no anomalies
 
 report:22
 **relay** · `in 2` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts)
 
 quasiTexts:13
 **relay** · `in 1` · `out 3`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts)
 
 templateLiteral:35
 **entry** · `in 0` · `out 2`
-calls: [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts)
+calls: [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts)
 called by: none
 
 create:18
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literal:29
 **entry** · `in 0` · `out 1`
-calls: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts)
+calls: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts)
 called by: none
 
 STRINGS_SUFFIX:11
@@ -19416,37 +19834,37 @@ Findings no anomalies
 
 propertyKeyOf:38
 **relay** · `in 2` · `out 2`
-calls: [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isLessonObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [stringFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts)
+calls: [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isLessonObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [stringFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts)
 
 isLessonObject:46
 **relay** · `in 1` · `out 4`
-calls: [propertyKeyOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [objectExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts)
+calls: [propertyKeyOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [objectExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts)
 
 stringFields:76
 **relay** · `in 1` · `out 2`
-calls: [propertyKeyOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [objectExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts)
+calls: [propertyKeyOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [objectExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts)
 
 templateReading:58
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readingOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts)
+called by: [readingOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts)
 
 objectExpression:106
 **entry** · `in 0` · `out 4`
-calls: [isLessonObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [stringFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isLessonObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [stringFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 readingOf:71
 **entry** · `in 0` · `out 1`
-calls: [templateReading](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts)
+calls: [templateReading](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts)
 called by: none
 
 create:101
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 STRINGS_SUFFIX:21
@@ -19615,22 +20033,22 @@ Findings no anomalies
 
 report:30
 **relay** · `in 2` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts)
 
 templateLiteral:42
 **entry** · `in 0` · `out 4`
-calls: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:26
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literal:36
 **entry** · `in 0` · `out 1`
-calls: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts)
+calls: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts)
 called by: none
 
 STRINGS_SUFFIX:9
@@ -19740,57 +20158,57 @@ Findings no anomalies
 
 report:78
 **relay** · `in 2` · `out 3`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
 
 quasiTexts:66
 **relay** · `in 1` · `out 3`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
 
 isNumeric:45
 **relay** · `in 1` · `out 1`
-calls: [isDigit](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
-called by: [isDigitMetric](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
+calls: [isDigit](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
+called by: [isDigitMetric](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
 
 isDigit:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isNumeric](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
+called by: [isNumeric](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
 
 trimTerminal:37
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [digitMetricIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
+called by: [digitMetricIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
 
 templateLiteral:103
 **entry** · `in 0` · `out 2`
-calls: [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
+calls: [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
 called by: none
 
 isDigitMetric:55
 **entry** · `in 0` · `out 1`
-calls: [isNumeric](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
+calls: [isNumeric](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
 called by: none
 
 digitMetricIn:61
 **entry** · `in 0` · `out 1`
-calls: [trimTerminal](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
+calls: [trimTerminal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
 called by: none
 
 create:73
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literal:94
 **entry** · `in 0` · `out 1`
-calls: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
+calls: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts)
 called by: none
 
 program:100
 **entry** · `in 0` · `out 1`
-calls: [codeLiteralsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [codeLiteralsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 called by: none
 
 STRINGS_SUFFIX:11
@@ -19935,37 +20353,37 @@ Findings no anomalies
 
 report:45
 **relay** · `in 2` · `out 2`
-calls: [reportShape](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [shapesOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
+calls: [reportShape](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [shapesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
 
 quasiTexts:20
 **relay** · `in 1` · `out 3`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
 
 reportShape:26
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
+called by: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
 
 templateLiteral:63
 **entry** · `in 0` · `out 2`
-calls: [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
+calls: [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
 called by: none
 
 create:40
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literal:54
 **entry** · `in 0` · `out 1`
-calls: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
+calls: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
 called by: none
 
 program:60
 **entry** · `in 0` · `out 1`
-calls: [codeLiteralsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [codeLiteralsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 called by: none
 
 STRINGS_SUFFIX:14
@@ -20080,47 +20498,47 @@ Findings no anomalies
 
 report:53
 **relay** · `in 2` · `out 1`
-calls: [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
+calls: [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
 
 quasiTexts:41
 **relay** · `in 1` · `out 3`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
 
 isRecord:17
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isTermRecord](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
+called by: [isTermRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
 
 isStringArray:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isTermRecord](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
+called by: [isTermRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
 
 isTermRecord:25
 **entry** · `in 0` · `out 2`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [isStringArray](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [isStringArray](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
 called by: none
 
 templateLiteral:74
 **entry** · `in 0` · `out 2`
-calls: [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
+calls: [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
 called by: none
 
 create:46
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literal:65
 **entry** · `in 0` · `out 1`
-calls: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
+calls: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts)
 called by: none
 
 program:71
 **entry** · `in 0` · `out 1`
-calls: [codeLiteralsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [codeLiteralsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 called by: none
 
 STRINGS_SUFFIX:14
@@ -20253,37 +20671,37 @@ Findings no anomalies
 
 report:52
 **relay** · `in 2` · `out 3`
-calls: [reportKnown](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
+calls: [reportKnown](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
 
 quasiTexts:23
 **relay** · `in 1` · `out 3`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
 
 reportKnown:39
 **relay** · `in 1` · `out 2`
-calls: [replaceKnown](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts), [locOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
+calls: [replaceKnown](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts), [locOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
 
 templateLiteral:77
 **entry** · `in 0` · `out 2`
-calls: [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
+calls: [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
 called by: none
 
 create:33
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 literal:68
 **entry** · `in 0` · `out 1`
-calls: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
+calls: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
 called by: none
 
 program:74
 **entry** · `in 0` · `out 1`
-calls: [codeLiteralsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [codeLiteralsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 called by: none
 
 STRINGS_SUFFIX:18
@@ -20426,22 +20844,22 @@ Findings no anomalies
 
 isMethodCallOn:8
 **relay** · `in 2` · `out 6`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [bindingIsValidated](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [bindingIsValidated](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [newExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts)
 
 bindingIsValidated:17
 **relay** · `in 1` · `out 4`
-calls: [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts)
+calls: [isMethodCallOn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [newExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts)
 
 newExpression:38
 **entry** · `in 0` · `out 3`
-calls: [bindingIsValidated](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [bindingIsValidated](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 create:36
 **entry** · `in 0` · `out 1`
-calls: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 called by: none
 
 declarator:23
@@ -20590,36 +21008,36 @@ Findings no anomalies
 isRecord:9
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [filenameOf](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts), [isRuleModule](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts), [isWorkspaceWide](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts), [isWorkspaceWide](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts)
+called by: [filenameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts), [isRuleModule](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts), [isWorkspaceWide](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts), [isWorkspaceWide](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts)
 
 isObject:54
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [mergePluginInto](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts), [mergePluginInto](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts)
+called by: [mergePluginInto](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts), [mergePluginInto](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts)
 
 filenameOf:17
 **relay** · `in 1` · `out 1`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts)
 
 create:31
 **entry** · `in 0` · `out 2`
-calls: [filenameOf](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts), [isGovernedFile](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [filenameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts), [isGovernedFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 called by: none
 
 isWorkspaceWide:38
 **entry** · `in 0` · `out 2`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts), [isRecord](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts), [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts)
 called by: none
 
 mergePluginInto:58
 **entry** · `in 0` · `out 2`
-calls: [isObject](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts), [isObject](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts)
+calls: [isObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts), [isObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts)
 called by: none
 
 isRuleModule:13
 **entry** · `in 0` · `out 1`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts)
 called by: none
 
 RuleModule:4
@@ -20746,17 +21164,17 @@ Findings no anomalies
 
 isPlugin:14
 **relay** · `in 1` · `out 1`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-rules-plugins-stylelint-plugin-ts)
-called by: [scopeToProject](31-Anatomy.Governance-tree#file-governance-rules-plugins-stylelint-plugin-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-stylelint-plugin-ts)
+called by: [scopeToProject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-stylelint-plugin-ts)
 
 isRecord:10
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isPlugin](31-Anatomy.Governance-tree#file-governance-rules-plugins-stylelint-plugin-ts)
+called by: [isPlugin](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-stylelint-plugin-ts)
 
 scopeToProject:18
 **entry** · `in 0` · `out 2`
-calls: [isPlugin](31-Anatomy.Governance-tree#file-governance-rules-plugins-stylelint-plugin-ts), [stylesheetRuleUnnamed](31-Anatomy.Governance-tree#file-governance-shared-strings-rule-strings-ts)
+calls: [isPlugin](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-stylelint-plugin-ts), [stylesheetRuleUnnamed](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-rule-strings-ts)
 called by: none
 
 RULE_NAMESPACE:8
@@ -20903,26 +21321,26 @@ Findings no anomalies
 isRecord:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [resolves](31-Anatomy.Governance-tree#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts)
+called by: [resolves](28-Anatomy.GovLab-Extension-Host#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts)
 
 unquoted:26
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [importTargetOf](31-Anatomy.Governance-tree#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts)
+called by: [importTargetOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts)
 
 quotedHead:32
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [importTargetOf](31-Anatomy.Governance-tree#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts)
+called by: [importTargetOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts)
 
 importTargetOf:38
 **entry** · `in 0` · `out 2`
-calls: [quotedHead](31-Anatomy.Governance-tree#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts), [unquoted](31-Anatomy.Governance-tree#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts)
+calls: [quotedHead](28-Anatomy.GovLab-Extension-Host#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts), [unquoted](28-Anatomy.GovLab-Extension-Host#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts)
 called by: none
 
 resolves:51
 **entry** · `in 0` · `out 1`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-rules-stylelint-no-unresolved-import-stylelint-rule-ts)
 called by: none
 
 { createPlugin, utils }:8
@@ -21055,27 +21473,27 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## shared
 
-A **container** holding **89** files, **8199** lines of code, **1315** definitions and **466** call edges.
+A **container** holding **90** files, **8277** lines of code, **1317** definitions and **466** call edges.
 
 ### Stats
 
-Files 89
+Files 90
 
-Lines of code 8199
+Lines of code 8277
 
-Blank lines 731
+Blank lines 733
 
-Bytes 338039
+Bytes 340871
 
-Definitions 1315
+Definitions 1317
 
-Exported 698
+Exported 700
 
 Callable 499
 
 Call edges 466
 
-isolated flow 913
+isolated flow 915
 
 leaf flow 166
 
@@ -21097,7 +21515,7 @@ A **concern** on the **processing** layer holding **15** files, **1523** lines o
 
 [configs](#folder-governance-shared-configs)
 
-A **concern** on the **infrastructure** layer holding **1** file, **590** lines of code, **19** definitions and **0** call edges.
+A **concern** on the **infrastructure** layer holding **1** file, **609** lines of code, **19** definitions and **0** call edges.
 
 [exclusions](#folder-governance-shared-exclusions)
 
@@ -21113,7 +21531,7 @@ A **concern** on the **processing** layer holding **1** file, **70** lines of co
 
 [generated](#folder-governance-shared-generated)
 
-A **subject** holding **5** files, **1087** lines of code, **7** definitions and **0** call edges.
+A **subject** holding **5** files, **1132** lines of code, **7** definitions and **0** call edges.
 
 [loaders](#folder-governance-shared-loaders)
 
@@ -21121,7 +21539,7 @@ A **concern** on the **infrastructure** layer holding **5** files, **272** lines
 
 [manifests](#folder-governance-shared-manifests)
 
-A **concern** on the **infrastructure** layer holding **31** files, **2226** lines of code, **209** definitions and **31** call edges.
+A **concern** on the **infrastructure** layer holding **32** files, **2240** lines of code, **211** definitions and **31** call edges.
 
 [matchers](#folder-governance-shared-matchers)
 
@@ -21322,16 +21740,16 @@ Findings no anomalies
 declaredModules:55
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts)
 
 isRecord:34
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-allowlists-factory-allowlist-ts)
+called by: [declaredNames](28-Anatomy.GovLab-Extension-Host#file-governance-shared-allowlists-factory-allowlist-ts)
 
 declaredNames:38
 **entry** · `in 0` · `out 1`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-shared-allowlists-factory-allowlist-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-shared-allowlists-factory-allowlist-ts)
 called by: none
 
 RAW_ELEMENT_FACTORIES:3
@@ -21505,7 +21923,7 @@ Lines of code 1523
 
 Blank lines 160
 
-Bytes 61645
+Bytes 61643
 
 Definitions 366
 
@@ -21704,32 +22122,32 @@ Findings no anomalies
 
 visit:43
 **relay** · `in 1` · `out 2`
-calls: [declarationOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-check-analyzer-ts), [isDeclaringCall](31-Anatomy.Governance-tree#file-governance-shared-analyzers-check-analyzer-ts)
-called by: [declarationsIn](31-Anatomy.Governance-tree#file-governance-shared-analyzers-check-analyzer-ts)
+calls: [declarationOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-check-analyzer-ts), [isDeclaringCall](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-check-analyzer-ts)
+called by: [declarationsIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-check-analyzer-ts)
 
 stringsOf:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [fieldOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-check-analyzer-ts)
+called by: [fieldOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-check-analyzer-ts)
 
 declarationOf:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [visit](31-Anatomy.Governance-tree#file-governance-shared-analyzers-check-analyzer-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-check-analyzer-ts)
 
 isDeclaringCall:33
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [visit](31-Anatomy.Governance-tree#file-governance-shared-analyzers-check-analyzer-ts)
+called by: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-check-analyzer-ts)
 
 fieldOf:16
 **entry** · `in 0` · `out 1`
-calls: [stringsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-check-analyzer-ts)
+calls: [stringsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-check-analyzer-ts)
 called by: none
 
 declarationsIn:37
 **entry** · `in 0` · `out 1`
-calls: [visit](31-Anatomy.Governance-tree#file-governance-shared-analyzers-check-analyzer-ts)
+calls: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-check-analyzer-ts)
 called by: none
 
 DECLARING_CALLEE:4
@@ -21830,7 +22248,7 @@ Lines of code 117
 
 Blank lines 17
 
-Bytes 5175
+Bytes 5173
 
 Definitions 39
 
@@ -21852,42 +22270,42 @@ Findings no anomalies
 
 contentWordsOf:74
 **relay** · `in 2` · `out 3`
-calls: [hasLetter](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts), [withoutTags](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts), [sentenceWordsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts)
-called by: [restates](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts), [restates](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts)
+calls: [hasLetter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts), [withoutTags](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts), [sentenceWordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts)
+called by: [restates](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts), [restates](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts)
 
 compositionFindingsOf:131
 **relay** · `in 2` · `out 1`
-calls: [findingsAt](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts)
-called by: [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [documentFindingsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts)
+calls: [findingsAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts)
+called by: [check](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [documentFindingsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts)
 
 restates:90
 **relay** · `in 1` · `out 3`
-calls: [contentWordsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts), [contentWordsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts), [overlapOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts)
-called by: [fieldRestates](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts)
+calls: [contentWordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts), [contentWordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts), [overlapOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts)
+called by: [fieldRestates](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts)
 
 withoutTags:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [contentWordsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts)
+called by: [contentWordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts)
 
 hasLetter:65
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [contentWordsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts)
+called by: [contentWordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts)
 
 overlapOf:82
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [restates](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts)
+called by: [restates](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts)
 
 findingsAt:107
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [compositionFindingsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts)
+called by: [compositionFindingsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts)
 
 fieldRestates:94
 **entry** · `in 0` · `out 1`
-calls: [restates](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts)
+calls: [restates](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts)
 called by: none
 
 TAG_OPEN:19
@@ -22079,7 +22497,7 @@ new_expression 1
 
 spread_element 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.02dc705ee23c591c88ddeb0b9381ece2c06c766653753919d715cc0ff55aee21.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.62bde6f4a243055e936fe7fa5b46c0a3077f7340ef6f0ecb0cc40a68a00f4a28.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [analyzers](#folder-governance-shared-analyzers)
 
@@ -22118,52 +22536,52 @@ Findings no anomalies
 skipQuoted:27
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [nodeTokensOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts), [skipBracket](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
+called by: [nodeTokensOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts), [skipBracket](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
 
 nodeTokensOf:107
 **relay** · `in 1` · `out 5`
-calls: [groupIdEnd](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts), [skipBracket](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts), [skipEdge](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts), [skipLabel](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts), [skipQuoted](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
-called by: [reservedNodeIdsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
+calls: [groupIdEnd](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts), [skipBracket](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts), [skipEdge](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts), [skipLabel](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts), [skipQuoted](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
+called by: [reservedNodeIdsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
 
 reservedNodeIdsOf:148
 **relay** · `in 1` · `out 2`
-calls: [nodeTokensOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts), [usedAsNode](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
-called by: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts)
+calls: [nodeTokensOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts), [usedAsNode](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
+called by: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts)
 
 skipBracket:32
 **relay** · `in 1` · `out 1`
-calls: [skipQuoted](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
-called by: [nodeTokensOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
+calls: [skipQuoted](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
+called by: [nodeTokensOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
 
 groupIdEnd:102
 **relay** · `in 1` · `out 1`
-calls: [readToken](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
-called by: [nodeTokensOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
+calls: [readToken](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
+called by: [nodeTokensOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
 
 skipLabel:55
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [nodeTokensOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
+called by: [nodeTokensOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
 
 skipEdge:76
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [nodeTokensOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
+called by: [nodeTokensOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
 
 readToken:94
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [groupIdEnd](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
+called by: [groupIdEnd](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
 
 usedAsNode:141
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reservedNodeIdsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-diagram-analyzer-ts)
+called by: [reservedNodeIdsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-diagram-analyzer-ts)
 
 isDiagramSource:161
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts)
+called by: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts)
 
 LINE_END:11
 **isolated** · `in 0` · `out 0`
@@ -22390,26 +22808,26 @@ Findings no anomalies
 found:17
 **leaf** · `in 6` · `out 0`
 calls: none
-called by: [composedFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts), [sentenceFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts), [sentenceFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts), [sentenceFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts), [sentenceFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts), [sentenceFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts)
+called by: [composedFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts), [sentenceFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts), [sentenceFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts), [sentenceFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts), [sentenceFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts), [sentenceFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts)
 
 sentenceFindings:21
 **entry** · `in 0` · `out 7`
-calls: [found](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts), [found](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts), [found](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts), [found](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts), [found](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts), [firstKnownIn](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts), [firstTermIn](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts)
+calls: [found](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts), [found](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts), [found](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts), [found](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts), [found](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts), [firstKnownIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts), [firstTermIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts)
 called by: none
 
 documentFindingsOf:37
 **entry** · `in 0` · `out 2`
-calls: [compositionFindingsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts), [sentencesOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts)
+calls: [compositionFindingsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts), [sentencesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts)
 called by: none
 
 isEnforced:13
 **entry** · `in 0` · `out 1`
-calls: [isCheckEnforced](31-Anatomy.Governance-tree#file-governance-shared-manifests-writing-canon-manifest-ts)
+calls: [isCheckEnforced](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-writing-canon-manifest-ts)
 called by: none
 
 composedFinding:32
 **entry** · `in 0` · `out 1`
-calls: [found](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts)
+calls: [found](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts)
 called by: none
 
 KNOWN_TERMS:11
@@ -22502,31 +22920,31 @@ Findings no anomalies
 literalChildren:8
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [collectLiterals](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts), [rootsAtEphemeralDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts)
+called by: [collectLiterals](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-generator-analyzer-ts), [rootsAtEphemeralDir](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-generator-analyzer-ts)
 
 collectLiterals:30
 **relay** · `in 1` · `out 2`
-calls: [literalChildren](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts), [ownLiterals](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts)
-called by: [targetLiterals](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts)
+calls: [literalChildren](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-generator-analyzer-ts), [ownLiterals](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-generator-analyzer-ts)
+called by: [targetLiterals](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-generator-analyzer-ts)
 
 rootsAtEphemeralDir:37
 **relay** · `in 1` · `out 2`
-calls: [literalChildren](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts), [calledName](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
-called by: [reportWrite](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
+calls: [literalChildren](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-generator-analyzer-ts), [calledName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
+called by: [reportWrite](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
 
 ownLiterals:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [collectLiterals](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts)
+called by: [collectLiterals](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-generator-analyzer-ts)
 
 targetIsUnmarkedGenerated:79
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reportWrite](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
+called by: [reportWrite](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
 
 targetLiterals:67
 **entry** · `in 0` · `out 1`
-calls: [collectLiterals](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts)
+calls: [collectLiterals](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-generator-analyzer-ts)
 called by: none
 
 EPHEMERAL_ROOT_FNS:5
@@ -22679,26 +23097,26 @@ Findings no anomalies
 addEdge:5
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [buildImportGraph](31-Anatomy.Governance-tree#file-governance-shared-analyzers-liveness-analyzer-ts), [buildImportGraph](31-Anatomy.Governance-tree#file-governance-shared-analyzers-liveness-analyzer-ts)
+called by: [buildImportGraph](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-liveness-analyzer-ts), [buildImportGraph](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-liveness-analyzer-ts)
 
 walkReachable:47
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [browserFiles](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts), [externalReach](31-Anatomy.Governance-tree#file-governance-shared-analyzers-liveness-analyzer-ts)
+called by: [browserFiles](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts), [externalReach](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-liveness-analyzer-ts)
 
 buildImportGraph:15
 **relay** · `in 1` · `out 2`
-calls: [addEdge](31-Anatomy.Governance-tree#file-governance-shared-analyzers-liveness-analyzer-ts), [addEdge](31-Anatomy.Governance-tree#file-governance-shared-analyzers-liveness-analyzer-ts)
-called by: [browserFiles](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts)
+calls: [addEdge](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-liveness-analyzer-ts), [addEdge](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-liveness-analyzer-ts)
+called by: [browserFiles](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts)
 
 findEntrypoints:26
 **entry** · `in 0` · `out 1`
-calls: [matchesBarrelPattern](31-Anatomy.Governance-tree#file-governance-shared-loaders-barrel-loader-ts)
+calls: [matchesBarrelPattern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-barrel-loader-ts)
 called by: none
 
 externalReach:67
 **entry** · `in 0` · `out 1`
-calls: [walkReachable](31-Anatomy.Governance-tree#file-governance-shared-analyzers-liveness-analyzer-ts)
+calls: [walkReachable](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-liveness-analyzer-ts)
 called by: none
 
 edges:10
@@ -22843,42 +23261,42 @@ Findings no anomalies
 
 holdsMeta:80
 **relay** · `in 3` · `out 3`
-calls: [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isMetaClimb](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts)
+calls: [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [isFileDir](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isMetaClimb](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts)
 
 isFileDir:121
 **relay** · `in 2` · `out 6`
-calls: [holdsMeta](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [staticTargetOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts)
+calls: [holdsMeta](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [staticTargetOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts)
 
 isMetaClimb:174
 **relay** · `in 1` · `out 4`
-calls: [climbCountOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [holdsMeta](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
+calls: [climbCountOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [holdsMeta](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
 boundNameOf:165
 **relay** · `in 1` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
 cookedOf:39
 **relay** · `in 1` · `out 2`
-calls: [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [foldTemplate](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts)
+calls: [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [foldTemplate](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts)
 
 climbCountOf:99
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isMetaClimb](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts)
+called by: [isMetaClimb](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts)
 
 staticTargetOf:138
 **entry** · `in 0` · `out 2`
-calls: [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isFileDir](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 composedKeyOf:55
 **entry** · `in 0` · `out 1`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 PATH_CALLEES:17
@@ -23076,47 +23494,47 @@ Findings no anomalies
 
 textOf:19
 **relay** · `in 2` · `out 2`
-calls: [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [collectRuleFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [keyNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts)
+calls: [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [collectRuleFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [keyNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts)
 
 propertyNamed:34
 **relay** · `in 2` · `out 2`
-calls: [keyNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [propertiesOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts)
-called by: [reportMetaDefects](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [reportMetaDefects](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
+calls: [keyNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [propertiesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts)
+called by: [reportMetaDefects](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [reportMetaDefects](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
 
 propertiesOf:30
 **relay** · `in 2` · `out 1`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [declaredIds](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [propertyNamed](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [declaredIds](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [propertyNamed](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts)
 
 isNonEmptyString:38
 **relay** · `in 1` · `out 6`
-calls: [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [reportMetaDefects](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
+calls: [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [reportMetaDefects](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
 
 keyNameOf:26
 **relay** · `in 1` · `out 2`
-calls: [textOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [propertyNamed](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts)
+calls: [textOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [propertyNamed](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts)
 
 declaredIds:98
 **relay** · `in 1` · `out 2`
-calls: [propertiesOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
+calls: [propertiesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
 
 reportedIds:83
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts)
 
 collectRuleFile:54
 **entry** · `in 0` · `out 2`
-calls: [textOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [textOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 collectRuleObject:78
 **entry** · `in 0` · `out 1`
-calls: [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 GUARD_IMPORTS:15
@@ -23252,42 +23670,42 @@ Findings no anomalies
 
 arrayJoinObject:32
 **relay** · `in 1` · `out 4`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [foldCall](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [foldCall](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts)
 
 foldSegments:87
 **relay** · `in 1` · `out 1`
-calls: [fold](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts)
-called by: [foldCall](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts)
+calls: [fold](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts)
+called by: [foldCall](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts)
 
 foldParts:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [foldCall](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts)
+called by: [foldCall](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts)
 
 fold:91
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [foldSegments](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts)
+called by: [foldSegments](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts)
 
 foldCall:65
 **entry** · `in 0` · `out 4`
-calls: [arrayJoinObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [foldParts](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [foldSegments](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [arrayJoinObject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts), [foldParts](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts), [foldSegments](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 foldTemplate:40
 **entry** · `in 0` · `out 3`
-calls: [cookedOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [cookedOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 foldConcat:56
 **entry** · `in 0` · `out 1`
-calls: [stringAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [stringAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 composedTokenOf:95
 **entry** · `in 0` · `out 1`
-calls: [tokenIn](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts)
+calls: [tokenIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts)
 called by: none
 
 BUILDERS:16
@@ -23435,46 +23853,46 @@ Findings no anomalies
 sentencesOf:16
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [documentFindingsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts), [shapesOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts)
+called by: [documentFindingsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts), [shapesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts)
 
 isParticiple:53
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [participleAfter](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts), [participleAfter](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts)
+called by: [participleAfter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts), [participleAfter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts)
 
 shapesOf:98
 **relay** · `in 1` · `out 1`
-calls: [sentencesOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts)
-called by: [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
+calls: [sentencesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts)
+called by: [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts)
 
 sentenceWordsOf:34
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [contentWordsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-composition-analyzer-ts)
+called by: [contentWordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-composition-analyzer-ts)
 
 isAdverb:63
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [participleAfter](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts)
+called by: [participleAfter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts)
 
 isAgentlessPassive:76
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [shapeOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts)
+called by: [shapeOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts)
 
 joinsOf:89
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [shapeOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts)
+called by: [shapeOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts)
 
 participleAfter:67
 **entry** · `in 0` · `out 3`
-calls: [isAdverb](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts), [isParticiple](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts), [isParticiple](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts)
+calls: [isAdverb](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts), [isParticiple](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts), [isParticiple](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts)
 called by: none
 
 shapeOf:93
 **entry** · `in 0` · `out 2`
-calls: [isAgentlessPassive](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts), [joinsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sentence-analyzer-ts)
+calls: [isAgentlessPassive](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts), [joinsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sentence-analyzer-ts)
 called by: none
 
 sentences:17
@@ -23592,36 +24010,36 @@ Findings no anomalies
 identName:11
 **leaf** · `in 5` · `out 0`
 calls: none
-called by: [calledName](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts), [calledName](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts), [isJsonStringify](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts), [isJsonStringify](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts), [parentWriteMissingUtf8](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
+called by: [calledName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts), [calledName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts), [isJsonStringify](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts), [isJsonStringify](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts), [parentWriteMissingUtf8](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
 
 calledName:15
 **relay** · `in 3` · `out 2`
-calls: [identName](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts), [identName](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
-called by: [reportWrite](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts), [rootsAtEphemeralDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-generator-analyzer-ts), [isFileWriteCall](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
+calls: [identName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts), [identName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
+called by: [reportWrite](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts), [rootsAtEphemeralDir](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-generator-analyzer-ts), [isFileWriteCall](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
 
 parentWriteMissingUtf8:36
 **relay** · `in 1` · `out 3`
-calls: [encodingOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts), [identName](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts), [stringValue](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
-called by: [reportSpacing](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
+calls: [encodingOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts), [identName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts), [stringValue](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
+called by: [reportSpacing](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
 
 isJsonStringify:23
 **relay** · `in 1` · `out 2`
-calls: [identName](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts), [identName](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
-called by: [handleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
+calls: [identName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts), [identName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
+called by: [handleCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
 
 encodingOf:7
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [parentWriteMissingUtf8](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
+called by: [parentWriteMissingUtf8](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
 
 stringValue:32
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [parentWriteMissingUtf8](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
+called by: [parentWriteMissingUtf8](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
 
 isFileWriteCall:47
 **entry** · `in 0` · `out 1`
-calls: [calledName](31-Anatomy.Governance-tree#file-governance-shared-analyzers-sink-analyzer-ts)
+calls: [calledName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-sink-analyzer-ts)
 called by: none
 
 WRITE_METHODS:3
@@ -23724,61 +24142,61 @@ Findings no anomalies
 absoluteOf:102
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [gateTargets](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [scriptTargets](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [specifierTarget](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts)
+called by: [gateTargets](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [scriptTargets](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [specifierTarget](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts)
 
 applicationEdges:136
 **relay** · `in 1` · `out 1`
-calls: [sourceFilesUnder](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts)
-called by: [applicationImporters](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts)
+calls: [sourceFilesUnder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts)
+called by: [applicationImporters](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts)
 
 subpathTarget:93
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [specifierTarget](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts)
+called by: [specifierTarget](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts)
 
 resolve:116
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [specifierTarget](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts)
+called by: [specifierTarget](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts)
 
 sourceFilesUnder:120
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [applicationEdges](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts)
+called by: [applicationEdges](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts)
 
 specifierTarget:106
 **entry** · `in 0` · `out 4`
-calls: [absoluteOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [resolve](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [subpathTarget](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [collapsePath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [absoluteOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [resolve](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [subpathTarget](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [collapsePath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 called by: none
 
 scriptTargets:181
 **entry** · `in 0` · `out 3`
-calls: [absoluteOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [memberDirs](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts), [collapsePath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [absoluteOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [memberDirs](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts), [collapsePath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 called by: none
 
 gateTargets:197
 **entry** · `in 0` · `out 2`
-calls: [absoluteOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [collapsePath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [absoluteOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [collapsePath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 called by: none
 
 exportPairsOf:19
 **entry** · `in 0` · `out 1`
-calls: [isManifestRecord](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+calls: [isManifestRecord](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 called by: none
 
 packageTargets:38
 **entry** · `in 0` · `out 1`
-calls: [memberDirs](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+calls: [memberDirs](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 called by: none
 
 subpathImportsOf:64
 **entry** · `in 0` · `out 1`
-calls: [isManifestRecord](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+calls: [isManifestRecord](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 called by: none
 
 applicationImporters:148
 **entry** · `in 0` · `out 1`
-calls: [applicationEdges](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts)
+calls: [applicationEdges](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts)
 called by: none
 
 SOURCE_EXTENSION:10
@@ -24053,27 +24471,27 @@ Findings no anomalies
 
 testFinding:76
 **relay** · `in 1` · `out 3`
-calls: [mirroredFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [testMarkers](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts)
-called by: [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+calls: [mirroredFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts), [isNameExempt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [testMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-root-manifest-ts)
+called by: [fileFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
 namingFinding:94
 **relay** · `in 1` · `out 2`
-calls: [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isParsed](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
-called by: [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+calls: [isNameExempt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isParsed](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
+called by: [fileFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
 mirroredFinding:57
 **relay** · `in 1` · `out 1`
-calls: [testMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts)
-called by: [testFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts)
+calls: [testMarkerOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-root-manifest-ts)
+called by: [testFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts)
 
 placementFinding:34
 **entry** · `in 0` · `out 2`
-calls: [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [markerFolderOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [isNameExempt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [markerFolderOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 markerFinding:20
 **entry** · `in 0` · `out 1`
-calls: [isMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [isMarkerFolder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 PATH_SEPARATOR:18
@@ -24219,31 +24637,31 @@ Findings no anomalies
 isDirectory:15
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [fileCount](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
+called by: [fileCount](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [treeFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
 treeFindings:39
 **relay** · `in 1` · `out 5`
-calls: [fileFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isDirectory](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [generatedFolderFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [isGeneratedFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [coverageFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
+calls: [fileFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isDirectory](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [generatedFolderFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [isGeneratedFolder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isIgnoredName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [coverageFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
 isExemptFile:28
 **relay** · `in 1` · `out 2`
-calls: [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [fileFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
+calls: [isIgnoredName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [fileFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
 fileFinding:32
 **relay** · `in 1` · `out 1`
-calls: [isExemptFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
-called by: [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
+calls: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
+called by: [treeFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
 coverageFindings:66
 **entry** · `in 0` · `out 3`
-calls: [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [excludedTrees](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [taxonomyRoots](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts)
+calls: [treeFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [excludedTrees](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [taxonomyRoots](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-root-manifest-ts)
 called by: none
 
 fileCount:19
 **entry** · `in 0` · `out 2`
-calls: [isDirectory](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [isDirectory](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isIgnoredName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 PATH_SEPARATOR:9
@@ -24342,36 +24760,36 @@ Findings no anomalies
 at:63
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+called by: [fileFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fileFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fileFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
 fileFindings:67
 **relay** · `in 2` · `out 8`
-calls: [namingFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [testFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [at](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [at](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [at](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fixtureMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts), [isTestRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts), [testMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts)
-called by: [bucketFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [containerFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+calls: [namingFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts), [testFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts), [at](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [at](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [at](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fixtureMarkerOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-root-manifest-ts), [isTestRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-root-manifest-ts), [testMarkerOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-root-manifest-ts)
+called by: [bucketFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [containerFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
 generatedFolderFindings:46
 **relay** · `in 1` · `out 2`
-calls: [carriesMarker](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [filesUnder](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
-called by: [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
+calls: [carriesMarker](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [filesUnder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+called by: [treeFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
 bucketFindings:78
 **relay** · `in 1` · `out 1`
-calls: [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
-called by: [containerFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+calls: [fileFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+called by: [containerFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
 filesUnder:35
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [generatedFolderFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+called by: [generatedFolderFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
 carriesMarker:41
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [generatedFolderFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+called by: [generatedFolderFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
 containerFindings:88
 **entry** · `in 0` · `out 4`
-calls: [bucketFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [isDeclaredContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isSpecialContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [bucketFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [fileFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [isDeclaredContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isSpecialContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 PATH_SEPARATOR:19
@@ -24564,17 +24982,17 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## configs
 
-A **concern** on the **infrastructure** layer holding **1** file, **590** lines of code, **19** definitions and **0** call edges.
+A **concern** on the **infrastructure** layer holding **1** file, **609** lines of code, **19** definitions and **0** call edges.
 
 ### Stats
 
 Files 1
 
-Lines of code 590
+Lines of code 609
 
 Blank lines 13
 
-Bytes 21007
+Bytes 21412
 
 Definitions 19
 
@@ -24588,7 +25006,7 @@ isolated flow 19
 
 Findings no anomalies
 
-the folder's walk 403 steps
+the folder's walk 405 steps
 
 ### Files
 
@@ -24597,7 +25015,7 @@ the folder's walk 403 steps
 - Subject: taxonomy
 - Concern: config
 - Layer: infrastructure
-- 590 lines of code
+- 609 lines of code
 - 19 definitions
 - 0 call edges
 
@@ -24613,11 +25031,11 @@ the folder's walk 403 steps
 
 Files 1
 
-Lines of code 590
+Lines of code 609
 
 Blank lines 13
 
-Bytes 21007
+Bytes 21412
 
 Definitions 19
 
@@ -24651,100 +25069,100 @@ taxonomy:24
 calls: none
 called by: none
 
-imports:569
+imports:588
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-TaxonomyConfig:571
+TaxonomyConfig:590
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-Subject:573
+Subject:592
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-Variant:574
+Variant:593
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ConcernEntry:575
+ConcernEntry:594
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ConcernTag:576
+ConcernTag:595
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-ConcernFolder:577
+ConcernFolder:596
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-GovernedRoot:578
+GovernedRoot:597
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-CompoundMarker:579
+CompoundMarker:598
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-Assert:581
+Assert:600
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-NO_SUBJECT_CONCERN_OVERLAP:583
+NO_SUBJECT_CONCERN_OVERLAP:602
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-NO_VARIANT_SUBJECT_OVERLAP:588
+NO_VARIANT_SUBJECT_OVERLAP:607
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-NO_VARIANT_CONCERN_OVERLAP:590
+NO_VARIANT_CONCERN_OVERLAP:609
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-NO_MARKER_CONCERN_OVERLAP:595
+NO_MARKER_CONCERN_OVERLAP:614
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-EVERY_LAYER_DECLARED:600
+EVERY_LAYER_DECLARED:619
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 403 steps
+the file's walk 405 steps
 
 ### Syntax kinds
 
-string 833
+string 850
 
-string_fragment 833
+string_fragment 850
 
-pair 361
+pair 364
 
 property_identifier 300
 
 object 99
 
-array 56
+array 58
 
 type_identifier 42
 
-identifier 22
+identifier 23
 
 ### Once only
 
@@ -24760,7 +25178,7 @@ computed_property_name 1
 
 index_type_query 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2c4af1d61dd8584cd585215335f3807fff8b3ddcd6e1df53b9bd9df31ed0f3bc.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.42f04e45473e4c4102d6646ab89a90e89cb748fdf7dd7f84b195157f622e285c.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared)
 
@@ -24965,19 +25383,19 @@ leaf flow 1
 Findings no anomalies
 
 listener:18
-**relay** · `in 74` · `out 3`
-calls: [bind](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [bind](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [nodeTypeOf](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-centralized-events-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-centralized-events-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-centralized-strings-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-build-script-unimported-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-disable-comments-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-type-layer-drift-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-undeclared-type-layer-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-standalone-script-imported-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-tests-centralized-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-transitive-liveness-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-transitive-liveness-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-file-length-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-comments-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-icon-options-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-self-registration-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts)
+**relay** · `in 77` · `out 3`
+calls: [bind](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [bind](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [nodeTypeOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-centralized-events-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-centralized-events-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-centralized-strings-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-allowlist-entries-are-wired-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-build-script-unimported-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-browser-derivation-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-disable-comments-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-import-cycles-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-type-layer-drift-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-undeclared-type-layer-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-standalone-script-imported-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-tests-centralized-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-transitive-liveness-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-transitive-liveness-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-file-length-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-comments-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-icon-options-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-runtime-absent-member-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-secret-value-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-unsafe-switch-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-component-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-self-registration-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts)
 
 bind:9
 **relay** · `in 2` · `out 1`
-calls: [handler](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts)
-called by: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts), [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+calls: [handler](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts)
+called by: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts), [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 
 nodeTypeOf:4
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [listener](31-Anatomy.Governance-tree#file-governance-shared-factories-listener-factory-ts)
+called by: [listener](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-listener-factory-ts)
 
 head:5
 **isolated** · `in 0` · `out 0`
@@ -25072,16 +25490,16 @@ Findings no anomalies
 importedRootsOf:7
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [importEntries](31-Anatomy.Governance-tree#file-governance-shared-registries-taxonomy-registry-ts)
+called by: [importEntries](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-taxonomy-registry-ts)
 
 grammarRolesOf:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [createVocabulary](31-Anatomy.Governance-tree#file-governance-shared-factories-vocabulary-factory-ts)
+called by: [createVocabulary](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-vocabulary-factory-ts)
 
 createVocabulary:33
 **entry** · `in 0` · `out 1`
-calls: [grammarRolesOf](31-Anatomy.Governance-tree#file-governance-shared-factories-vocabulary-factory-ts)
+calls: [grammarRolesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-vocabulary-factory-ts)
 called by: none
 
 DEPTH_KEYS:3
@@ -25247,11 +25665,11 @@ Findings no anomalies
 stateOf:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [checkLabel](31-Anatomy.Governance-tree#file-governance-shared-formatters-writing-formatter-ts)
+called by: [checkLabel](28-Anatomy.GovLab-Extension-Host#file-governance-shared-formatters-writing-formatter-ts)
 
 checkLabel:25
 **entry** · `in 0` · `out 1`
-calls: [stateOf](31-Anatomy.Governance-tree#file-governance-shared-formatters-writing-formatter-ts)
+calls: [stateOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-formatters-writing-formatter-ts)
 called by: none
 
 LINE:3
@@ -25394,17 +25812,17 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## generated
 
-A **subject** holding **5** files, **1087** lines of code, **7** definitions and **0** call edges.
+A **subject** holding **5** files, **1132** lines of code, **7** definitions and **0** call edges.
 
 ### Stats
 
 Files 5
 
-Lines of code 1087
+Lines of code 1132
 
 Blank lines 6
 
-Bytes 39017
+Bytes 40554
 
 Definitions 7
 
@@ -25418,7 +25836,7 @@ isolated flow 7
 
 Findings no anomalies
 
-the folder's walk 173 steps
+the folder's walk 179 steps
 
 ### Files
 
@@ -25426,7 +25844,7 @@ the folder's walk 173 steps
 
 - outside the naming grammar
 - generated on build
-- 830 lines of code
+- 865 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -25434,7 +25852,7 @@ the folder's walk 173 steps
 
 - outside the naming grammar
 - generated on build
-- 30 lines of code
+- 31 lines of code
 - 1 definitions
 - 0 call edges
 
@@ -25442,7 +25860,7 @@ the folder's walk 173 steps
 
 - outside the naming grammar
 - generated on build
-- 222 lines of code
+- 231 lines of code
 - 4 definitions
 - 0 call edges
 
@@ -25473,11 +25891,11 @@ the folder's walk 173 steps
 
 Files 1
 
-Lines of code 830
+Lines of code 865
 
 Blank lines 0
 
-Bytes 23434
+Bytes 24440
 
 Definitions 0
 
@@ -25502,11 +25920,11 @@ Findings no anomalies
 
 Files 1
 
-Lines of code 30
+Lines of code 31
 
 Blank lines 0
 
-Bytes 566
+Bytes 584
 
 Definitions 1
 
@@ -25529,9 +25947,9 @@ the file's walk 3 steps
 
 ### Syntax kinds
 
-string 28
+string 29
 
-string_fragment 28
+string_fragment 29
 
 program 1
 
@@ -25570,11 +25988,11 @@ type_annotation 1
 
 Files 1
 
-Lines of code 222
+Lines of code 231
 
 Blank lines 5
 
-Bytes 14754
+Bytes 15267
 
 Definitions 4
 
@@ -25588,41 +26006,41 @@ isolated flow 4
 
 Findings no anomalies
 
-LOCAL_RULES:76
+LOCAL_RULES:79
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-LOCAL_SEVERITIES:146
+LOCAL_SEVERITIES:152
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-PLUGIN_MODULES:216
+PLUGIN_MODULES:225
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-LOCAL_STYLELINT_SEVERITIES:225
+LOCAL_STYLELINT_SEVERITIES:234
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-the file's walk 161 steps
+the file's walk 167 steps
 
 ### Syntax kinds
 
-string 275
+string 287
 
-string_fragment 275
+string_fragment 287
 
-identifier 150
+identifier 156
 
-pair 135
+pair 141
 
-import_statement 73
+import_statement 76
 
-import_clause 73
+import_clause 76
 
 predefined_type 7
 
@@ -25893,27 +26311,27 @@ Findings no anomalies
 
 matchesBarrelPattern:88
 **relay** · `in 1` · `out 2`
-calls: [basenameOf](31-Anatomy.Governance-tree#file-governance-shared-loaders-barrel-loader-ts), [dirMatches](31-Anatomy.Governance-tree#file-governance-shared-loaders-barrel-loader-ts)
-called by: [findEntrypoints](31-Anatomy.Governance-tree#file-governance-shared-analyzers-liveness-analyzer-ts)
+calls: [basenameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-barrel-loader-ts), [dirMatches](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-barrel-loader-ts)
+called by: [findEntrypoints](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-liveness-analyzer-ts)
 
 patternsUnder:53
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [deriveBarrelPatterns](31-Anatomy.Governance-tree#file-governance-shared-loaders-barrel-loader-ts)
+called by: [deriveBarrelPatterns](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-barrel-loader-ts)
 
 dirMatches:68
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [matchesBarrelPattern](31-Anatomy.Governance-tree#file-governance-shared-loaders-barrel-loader-ts)
+called by: [matchesBarrelPattern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-barrel-loader-ts)
 
 basenameOf:83
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [matchesBarrelPattern](31-Anatomy.Governance-tree#file-governance-shared-loaders-barrel-loader-ts)
+called by: [matchesBarrelPattern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-barrel-loader-ts)
 
 deriveBarrelPatterns:64
 **entry** · `in 0` · `out 1`
-calls: [patternsUnder](31-Anatomy.Governance-tree#file-governance-shared-loaders-barrel-loader-ts)
+calls: [patternsUnder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-barrel-loader-ts)
 called by: none
 
 BARREL_MARKER:6
@@ -26089,16 +26507,16 @@ Findings no anomalies
 relativeLabel:10
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [governedDocumentTexts](31-Anatomy.Governance-tree#file-governance-shared-loaders-document-loader-ts)
+called by: [governedDocumentTexts](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-document-loader-ts)
 
 governedDocumentTexts:20
 **entry** · `in 0` · `out 2`
-calls: [relativeLabel](31-Anatomy.Governance-tree#file-governance-shared-loaders-document-loader-ts), [markdownTexts](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
+calls: [relativeLabel](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-document-loader-ts), [markdownTexts](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-document-selector-ts)
 called by: none
 
 governedManifests:14
 **entry** · `in 0` · `out 1`
-calls: [memberDirs](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+calls: [memberDirs](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 called by: none
 
 DOC_MANIFEST:8
@@ -26189,17 +26607,17 @@ Findings no anomalies
 
 isClosureGraph:44
 **relay** · `in 1` · `out 1`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-shared-loaders-graph-loader-ts)
-called by: [loadClosureGraph](31-Anatomy.Governance-tree#file-governance-shared-loaders-graph-loader-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-graph-loader-ts)
+called by: [loadClosureGraph](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-graph-loader-ts)
 
 isRecord:40
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isClosureGraph](31-Anatomy.Governance-tree#file-governance-shared-loaders-graph-loader-ts)
+called by: [isClosureGraph](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-graph-loader-ts)
 
 loadClosureGraph:48
 **entry** · `in 0` · `out 2`
-calls: [isClosureGraph](31-Anatomy.Governance-tree#file-governance-shared-loaders-graph-loader-ts), [malformedClosureGraph](31-Anatomy.Governance-tree#file-governance-shared-strings-graph-strings-ts)
+calls: [isClosureGraph](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-graph-loader-ts), [malformedClosureGraph](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-graph-strings-ts)
 called by: none
 
 normalizeImport:6
@@ -26300,31 +26718,31 @@ Findings no anomalies
 entriesIn:11
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [ruleHostPaths](31-Anatomy.Governance-tree#file-governance-shared-loaders-index-loader-ts), [scanRoots](31-Anatomy.Governance-tree#file-governance-shared-loaders-index-loader-ts), [topLevelOf](31-Anatomy.Governance-tree#file-governance-shared-loaders-index-loader-ts), [walk](31-Anatomy.Governance-tree#file-governance-shared-loaders-index-loader-ts)
+called by: [ruleHostPaths](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-index-loader-ts), [scanRoots](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-index-loader-ts), [topLevelOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-index-loader-ts), [walk](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-index-loader-ts)
 
 resolvesAgainst:58
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isUnresolved](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
+called by: [isUnresolved](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts)
 
 ruleHostPaths:34
 **entry** · `in 0` · `out 2`
-calls: [entriesIn](31-Anatomy.Governance-tree#file-governance-shared-loaders-index-loader-ts), [labelOf](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [entriesIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-index-loader-ts), [labelOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 called by: none
 
 scanRoots:15
 **entry** · `in 0` · `out 1`
-calls: [entriesIn](31-Anatomy.Governance-tree#file-governance-shared-loaders-index-loader-ts)
+calls: [entriesIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-index-loader-ts)
 called by: none
 
 walk:21
 **entry** · `in 0` · `out 1`
-calls: [entriesIn](31-Anatomy.Governance-tree#file-governance-shared-loaders-index-loader-ts)
+calls: [entriesIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-index-loader-ts)
 called by: none
 
 topLevelOf:30
 **entry** · `in 0` · `out 1`
-calls: [entriesIn](31-Anatomy.Governance-tree#file-governance-shared-loaders-index-loader-ts)
+calls: [entriesIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-index-loader-ts)
 called by: none
 
 ROOT:9
@@ -26442,31 +26860,31 @@ Findings no anomalies
 isManifestRecord:11
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [manifestOf](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [exportPairsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [subpathImportsOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [jsonRecordAt](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+called by: [manifestOf](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts), [exportPairsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [subpathImportsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [jsonRecordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 
 memberDirs:55
 **relay** · `in 3` · `out 1`
-calls: [memberRels](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
-called by: [packageTargets](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [scriptTargets](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [governedManifests](31-Anatomy.Governance-tree#file-governance-shared-loaders-document-loader-ts)
+calls: [memberRels](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
+called by: [packageTargets](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [scriptTargets](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [governedManifests](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-document-loader-ts)
 
 memberRels:49
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [buildMembers](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [buildMembers](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts), [memberDirs](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+called by: [buildMembers](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts), [buildMembers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts), [memberDirs](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 
 jsonRecordAt:24
 **relay** · `in 1` · `out 2`
-calls: [isManifestRecord](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts), [notJsonObject](31-Anatomy.Governance-tree#file-governance-shared-strings-manifest-strings-ts)
-called by: [manifestAt](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+calls: [isManifestRecord](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts), [notJsonObject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-manifest-strings-ts)
+called by: [manifestAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 
 parsedAt:15
 **entry** · `in 0` · `out 1`
-calls: [notValidJson](31-Anatomy.Governance-tree#file-governance-shared-strings-manifest-strings-ts)
+calls: [notValidJson](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-manifest-strings-ts)
 called by: none
 
 manifestAt:32
 **entry** · `in 0` · `out 1`
-calls: [jsonRecordAt](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+calls: [jsonRecordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 called by: none
 
 MANIFEST:6
@@ -26569,27 +26987,27 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## manifests
 
-A **concern** on the **infrastructure** layer holding **31** files, **2226** lines of code, **209** definitions and **31** call edges.
+A **concern** on the **infrastructure** layer holding **32** files, **2240** lines of code, **211** definitions and **31** call edges.
 
 ### Stats
 
-Files 31
+Files 32
 
-Lines of code 2226
+Lines of code 2240
 
-Blank lines 167
+Blank lines 169
 
-Bytes 97041
+Bytes 97933
 
-Definitions 209
+Definitions 211
 
-Exported 177
+Exported 179
 
 Callable 61
 
 Call edges 31
 
-isolated flow 166
+isolated flow 168
 
 leaf flow 17
 
@@ -26599,7 +27017,7 @@ entry flow 9
 
 Findings no anomalies
 
-the folder's walk 3057 steps
+the folder's walk 3077 steps
 
 ### Files
 
@@ -26718,6 +27136,15 @@ the folder's walk 3057 steps
 - Layer: infrastructure
 - 124 lines of code
 - 15 definitions
+- 0 call edges
+
+[target.manifest.ts](#file-governance-shared-manifests-target-manifest-ts)
+
+- Subject: target
+- Concern: manifest
+- Layer: infrastructure
+- 5 lines of code
+- 2 definitions
 - 0 call edges
 
 [taxonomy.manifest.ts](#file-governance-shared-manifests-taxonomy-manifest-ts)
@@ -26873,7 +27300,7 @@ the folder's walk 3057 steps
 - Concern: manifest
 - Variant: source
 - Layer: infrastructure
-- 75 lines of code
+- 84 lines of code
 - 1 definitions
 - 0 call edges
 
@@ -26931,7 +27358,7 @@ Findings no anomalies
 
 assetFolder:6
 **entry** · `in 0` · `out 1`
-calls: [undeclaredConcernTag](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
+calls: [undeclaredConcernTag](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
 called by: none
 
 ASSET_TAG:4
@@ -27025,7 +27452,7 @@ Findings no anomalies
 platformCapabilities:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [findOffences](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
+called by: [findOffences](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-capability-redefine-eslint-rule-ts)
 
 CAPABILITY_CONTAINER:8
 **isolated** · `in 0` · `out 0`
@@ -27094,7 +27521,7 @@ Lines of code 156
 
 Blank lines 14
 
-Bytes 3120
+Bytes 3119
 
 Definitions 14
 
@@ -27118,7 +27545,7 @@ COMMENT_OPENERS:10
 calls: none
 called by: none
 
-LABELLING_OPENERS:31
+LABELING_OPENERS:31
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -27208,7 +27635,7 @@ import_clause 1
 
 named_imports 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e5ab9052690d6c06135b6c53c2368f67d6939dbcc6128ddb6e5753d6f6b12fab.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bf8c9a5ed27c727f98b07ac26e660a05c84b8c5ee1b3d08f975d12ed1cbee6d5.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -27793,31 +28220,31 @@ Findings no anomalies
 relativeFromMember:52
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [isInFoundation](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts), [productImportsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts), [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-type-layer-drift-eslint-rule-ts)
+called by: [isInFoundation](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts), [productImportsIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts), [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-type-layer-drift-eslint-rule-ts)
 
 classifyFile:77
 **relay** · `in 2` · `out 1`
-calls: [prefixTier](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts), [productImportsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts)
+calls: [prefixTier](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-layer-manifest-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts), [productImportsIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-platform-product-import-eslint-rule-ts)
 
 prefixTier:70
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [classifyFile](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts)
+called by: [classifyFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-layer-manifest-ts)
 
 container:7
 **entry** · `in 0` · `out 2`
-calls: [isDeclaredContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [undeclaredTierContainer](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
+calls: [isDeclaredContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [undeclaredTierContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
 called by: none
 
 concern:14
 **entry** · `in 0` · `out 1`
-calls: [undeclaredConcernTag](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
+calls: [undeclaredConcernTag](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
 called by: none
 
 resolveImportPath:89
 **entry** · `in 0` · `out 1`
-calls: [collapsePath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [collapsePath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 called by: none
 
 MEMBER_PREFIX:5
@@ -28168,6 +28595,82 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
+## target.manifest.ts
+
+- Subject: target
+- Concern: manifest
+- Layer: infrastructure
+
+### Stats
+
+Files 1
+
+Lines of code 5
+
+Blank lines 2
+
+Bytes 328
+
+Definitions 2
+
+Exported 2
+
+Callable 0
+
+Call edges 0
+
+isolated flow 2
+
+Findings no anomalies
+
+RUNTIME_BINDINGS:3
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+ABSENT_MEMBERS:5
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 17 steps
+
+### Syntax kinds
+
+identifier 5
+
+string 5
+
+string_fragment 5
+
+array 4
+
+type_identifier 3
+
+export_statement 2
+
+lexical_declaration 2
+
+variable_declarator 2
+
+### Once only
+
+program 1
+
+import_statement 1
+
+import_clause 1
+
+named_imports 1
+
+import_specifier 1
+
+readonly_type 1
+
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ab8d84c1ef3b6637794e3f2d9e3421d8ba12316f4d0c521ee5206886ff056f9d.generated.txt)
+
+[root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
+
 ## taxonomy.manifest.ts
 
 - Subject: taxonomy
@@ -28205,131 +28708,131 @@ Findings no anomalies
 vocabularyFor:33
 **leaf** · `in 16` · `out 0`
 calls: none
-called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isCompoundMarker](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isConcern](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isConcernFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredVariant](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isImportedRoot](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [layerFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [fixtureMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts), [testMarkerOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-root-manifest-ts), [isKebab](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [slotError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [labelError](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
+called by: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isCompoundMarker](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isConcern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isConcernFolder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredSubject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredVariant](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isIgnoredName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isImportedRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isMarkerFolder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [layerFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [fixtureMarkerOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-root-manifest-ts), [testMarkerOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-root-manifest-ts), [isKebab](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [slotError](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [labelError](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
 
 isDeclaredContainer:66
 **relay** · `in 5` · `out 2`
-calls: [isContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isSpecialContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [containerFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [container](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts), [placementOf](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [holdsRole](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts), [containerPathOf](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [isContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isSpecialContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [containerFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [container](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-layer-manifest-ts), [placementOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [holdsRole](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts), [containerPathOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 
 isIgnoredName:74
 **relay** · `in 4` · `out 2`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [matchesPattern](31-Anatomy.Governance-tree#file-governance-shared-matchers-pattern-matcher-ts)
-called by: [fileCount](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isExemptFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [matchesPattern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-pattern-matcher-ts)
+called by: [fileCount](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [treeFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts), [isNameExempt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 
 isLegalSubject:158
 **relay** · `in 4` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [headSlotsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [headSlotsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [slotError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [holdsRole](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [headSlotsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [headSlotsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [slotError](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [holdsRole](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
 
 isNameExempt:101
 **relay** · `in 3` · `out 2`
-calls: [isCompoundMarker](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [namingFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [placementFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [testFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts)
+calls: [isCompoundMarker](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isIgnoredName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [namingFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts), [placementFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts), [testFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts)
 
 isCompoundMarker:91
 **relay** · `in 3` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [isNameExempt](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [parseDialect](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [parseFilename](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [isNameExempt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [parseDialect](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [parseFilename](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 governedRoots:29
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [presentRoots](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts), [containerPaths](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts), [projectRelativeRoots](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts)
+called by: [presentRoots](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts), [containerPaths](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-container-resolver-ts), [projectRelativeRoots](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-container-resolver-ts)
 
 rootFor:45
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [inTypeBucket](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts), [concernForPath](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isEnforced](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [inTypeBucket](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts), [concernForPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isEnforced](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 
 concernForPath:193
 **relay** · `in 2` · `out 2`
-calls: [rootFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [tagForFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [inTypeBucket](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
+calls: [rootFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [tagForFolder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [inTypeBucket](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
 
 isImportedRoot:37
 **relay** · `in 2` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [inTypeBucket](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [inTypeBucket](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
 
 isMarkerFolder:116
 **relay** · `in 2` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [markerFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [holdsRole](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [markerFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts), [holdsRole](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
 
 isConcern:150
 **relay** · `in 2` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [concernRunOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [shapeError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [concernRunOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [shapeError](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 isDeclaredSubject:162
 **relay** · `in 2` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [headSlotsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [slotError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [headSlotsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [slotError](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 isDeclaredVariant:166
 **relay** · `in 2` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [headSlotsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [slotError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [headSlotsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [slotError](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 containersFor:41
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [containerPath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts), [containerPaths](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts)
+called by: [containerPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-container-resolver-ts), [containerPaths](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-container-resolver-ts)
 
 isSpecialContainer:58
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [containerFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [isDeclaredContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [containerFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts), [isDeclaredContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 
 isConcernFolder:154
 **relay** · `in 1` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [holdsRole](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [holdsRole](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
 
 isContainer:54
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isDeclaredContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [isDeclaredContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 
 isGeneratedFolder:78
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [treeFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
+called by: [treeFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
 excludedTrees:87
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [coverageFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
+called by: [coverageFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
 markerFolderOf:110
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [placementFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts)
+called by: [placementFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts)
 
 tagForFolder:178
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [concernForPath](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [concernForPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 
 isEnforced:50
 **entry** · `in 0` · `out 1`
-calls: [rootFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [rootFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 placementOf:130
 **entry** · `in 0` · `out 1`
-calls: [isDeclaredContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [isDeclaredContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 layerFor:174
 **entry** · `in 0` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 concernSuffix:204
 **entry** · `in 0` · `out 1`
-calls: [undeclaredConcernTag](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
+calls: [undeclaredConcernTag](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
 called by: none
 
 HOST:6
@@ -28585,28 +29088,28 @@ Findings no anomalies
 
 testMarkerOf:23
 **relay** · `in 2` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [mirroredFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [mirroredFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts), [fileFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
 isTestRoot:14
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+called by: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [fileFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
 fixtureMarkerOf:28
 **relay** · `in 1` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [fileFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [fileFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-tree-analyzer-ts)
 
 taxonomyRoots:6
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [coverageFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
+called by: [coverageFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-coverage-analyzer-ts)
 
 testMarkers:33
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [testFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts)
+called by: [testFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts)
 
 { mirrors: MIRRORS, roots: TAXONOMY_ROOTS }:4
 **isolated** · `in 0` · `out 0`
@@ -28706,17 +29209,17 @@ Findings no anomalies
 
 opensWith:18
 **relay** · `in 2` · `out 1`
-calls: [isUpperAlpha](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-identifier-analyzer-ts)
-called by: [isVerbOrOpensWith](31-Anatomy.Governance-tree#file-governance-shared-manifests-verb-manifest-ts), [suffixAfterVerb](31-Anatomy.Governance-tree#file-governance-shared-manifests-verb-manifest-ts)
+calls: [isUpperAlpha](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-identifier-analyzer-ts)
+called by: [isVerbOrOpensWith](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-verb-manifest-ts), [suffixAfterVerb](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-verb-manifest-ts)
 
 isVerbOrOpensWith:24
 **relay** · `in 1` · `out 1`
-calls: [opensWith](31-Anatomy.Governance-tree#file-governance-shared-manifests-verb-manifest-ts)
-called by: [isLifecycleCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
+calls: [opensWith](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-verb-manifest-ts)
+called by: [isLifecycleCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts)
 
 suffixAfterVerb:28
 **entry** · `in 0` · `out 1`
-calls: [opensWith](31-Anatomy.Governance-tree#file-governance-shared-manifests-verb-manifest-ts)
+calls: [opensWith](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-verb-manifest-ts)
 called by: none
 
 LOOKUP_VERBS:3
@@ -28932,7 +29435,7 @@ Findings no anomalies
 isCheckEnforced:26
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [reportFinding](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [isEnforced](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts)
+called by: [reportFinding](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [isEnforced](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts)
 
 WRITING_CANON:10
 **isolated** · `in 0` · `out 0`
@@ -29742,11 +30245,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 75
+Lines of code 84
 
 Blank lines 1
 
-Bytes 2981
+Bytes 3546
 
 Definitions 1
 
@@ -29765,23 +30268,23 @@ SOURCE_RULES:3
 calls: none
 called by: none
 
-the file's walk 52 steps
+the file's walk 55 steps
 
 ### Syntax kinds
 
-pair 46
+pair 49
 
-property_identifier 46
+property_identifier 49
 
-string 30
+string 34
 
-string_fragment 30
+string_fragment 34
 
 array 21
 
-object 7
+object 8
 
-null 7
+null 8
 
 identifier 2
 
@@ -29799,7 +30302,7 @@ import_specifier 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.727811bd8fbf3084e338fa9f3b324ae1b15f1b35fdde3d2f883fef23860a0bfb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.02e5a9e0c9b1496e393f6c94b376df7c26f352293eb96f311b3a3930098b9113.generated.txt)
 
 [root](#folder-governance) [shared](#folder-governance-shared) [manifests](#folder-governance-shared-manifests)
 
@@ -30084,67 +30587,67 @@ Findings no anomalies
 
 resolveFile:192
 **relay** · `in 3` · `out 2`
-calls: [ambiguousCoordinate](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unresolvedCoordinate](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
-called by: [isEventTypesFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [exemptBasenames](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [exemptBasenames](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
+calls: [ambiguousCoordinate](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [unresolvedCoordinate](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
+called by: [isEventTypesFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [exemptBasenames](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [exemptBasenames](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
 
 isParsed:179
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [isVariantFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-self-registration-eslint-rule-ts), [namingFinding](31-Anatomy.Governance-tree#file-governance-shared-analyzers-taxonomy-analyzer-ts), [hasConcern](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+called by: [isVariantFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-self-registration-eslint-rule-ts), [namingFinding](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-taxonomy-analyzer-ts), [hasConcern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 hasConcern:183
 **relay** · `in 2` · `out 1`
-calls: [isParsed](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
-called by: [isTypesFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-undeclared-type-layer-eslint-rule-ts), [filesWithConcern](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+calls: [isParsed](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
+called by: [isTypesFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-undeclared-type-layer-eslint-rule-ts), [filesWithConcern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 slotError:72
 **relay** · `in 1` · `out 4`
-calls: [isDeclaredSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredVariant](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [parseDialect](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+calls: [isDeclaredSubject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredVariant](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [parseDialect](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 parseDialect:117
 **relay** · `in 1` · `out 3`
-calls: [isCompoundMarker](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [slotError](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [noSplitter](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
-called by: [parseFilename](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+calls: [isCompoundMarker](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [slotError](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [noSplitter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
+called by: [parseFilename](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 isKebabChar:18
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isKebab](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+called by: [isKebab](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 hasKebabEdges:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isKebab](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+called by: [isKebab](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 headSlotsOf:99
 **entry** · `in 0` · `out 4`
-calls: [isDeclaredSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredVariant](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [isDeclaredSubject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredVariant](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 isKebab:31
 **entry** · `in 0` · `out 3`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [hasKebabEdges](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [isKebabChar](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [hasKebabEdges](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [isKebabChar](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 called by: none
 
 concernRunOf:90
 **entry** · `in 0` · `out 2`
-calls: [isConcern](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [slotWordOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
+calls: [isConcern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [slotWordOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
 called by: none
 
 parseFilename:150
 **entry** · `in 0` · `out 2`
-calls: [isCompoundMarker](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [parseDialect](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+calls: [isCompoundMarker](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [parseDialect](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 called by: none
 
 shapeError:52
 **entry** · `in 0` · `out 1`
-calls: [isConcern](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [isConcern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 filesWithConcern:188
 **entry** · `in 0` · `out 1`
-calls: [hasConcern](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+calls: [hasConcern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 called by: none
 
 KEBAB_EXTRA:14
@@ -30389,37 +30892,37 @@ Findings no anomalies
 
 ranksAtDepth:23
 **relay** · `in 2` · `out 1`
-calls: [holdsRole](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
-called by: [assignRoles](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts), [roleAtDepth](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
+calls: [holdsRole](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
+called by: [assignRoles](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts), [roleAtDepth](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
 
 holdsRole:10
 **relay** · `in 1` · `out 4`
-calls: [isConcernFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [isMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [ranksAtDepth](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
+calls: [isConcernFolder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isDeclaredContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isLegalSubject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [isMarkerFolder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [ranksAtDepth](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
 
 assignRoles:44
 **relay** · `in 1` · `out 2`
-calls: [ranksAtDepth](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts), [terminalRankOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
-called by: [folderPathError](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
+calls: [ranksAtDepth](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts), [terminalRankOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
+called by: [folderPathError](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
 
 terminalRankOf:39
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assignRoles](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
+called by: [assignRoles](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
 
 roleAtDepth:35
 **entry** · `in 0` · `out 1`
-calls: [ranksAtDepth](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
+calls: [ranksAtDepth](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
 called by: none
 
 labelError:75
 **entry** · `in 0` · `out 1`
-calls: [vocabularyFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [vocabularyFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 folderPathError:87
 **entry** · `in 0` · `out 1`
-calls: [assignRoles](31-Anatomy.Governance-tree#file-governance-shared-matchers-folder-matcher-ts)
+calls: [assignRoles](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-folder-matcher-ts)
 called by: none
 
 { roleOrder, rolesAtDepth }:24
@@ -30577,61 +31080,61 @@ Findings no anomalies
 stringLiteralsOf:111
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [unresolvedIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts), [hintLiteralsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+called by: [unresolvedIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-declarations-resolve-eslint-rule-ts), [hintLiteralsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 
 isSegmentLike:7
 **relay** · `in 1` · `out 1`
-calls: [isSpecifier](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
-called by: [isPathLike](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+calls: [isSpecifier](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
+called by: [isPathLike](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 
 isMediaType:59
 **relay** · `in 1` · `out 1`
-calls: [wordBefore](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
-called by: [isPathLike](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+calls: [wordBefore](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
+called by: [isPathLike](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 
 isSpecifier:3
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isSegmentLike](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+called by: [isSegmentLike](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 
 segmentCount:29
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isPathLike](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+called by: [isPathLike](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 
 isSystemPath:33
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isPathLike](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+called by: [isPathLike](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 
 wordBefore:51
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isMediaType](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+called by: [isMediaType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 
 skipToLineEnd:83
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [stripComments](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+called by: [stripComments](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 
 skipToBlockEnd:88
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [stripComments](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+called by: [stripComments](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 
 isPathLike:67
 **entry** · `in 0` · `out 4`
-calls: [isMediaType](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts), [isSegmentLike](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts), [isSystemPath](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts), [segmentCount](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+calls: [isMediaType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts), [isSegmentLike](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts), [isSystemPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts), [segmentCount](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 called by: none
 
 stripComments:93
 **entry** · `in 0` · `out 2`
-calls: [skipToBlockEnd](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts), [skipToLineEnd](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+calls: [skipToBlockEnd](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts), [skipToLineEnd](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 called by: none
 
 hintLiteralsOf:169
 **entry** · `in 0` · `out 1`
-calls: [stringLiteralsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-location-matcher-ts)
+calls: [stringLiteralsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-location-matcher-ts)
 called by: none
 
 NON_PATH_CHARS:1
@@ -30814,7 +31317,7 @@ Findings no anomalies
 matchesPattern:3
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isIgnoredName](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [isIgnoredName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 
 WILDCARD:1
 **isolated** · `in 0` · `out 0`
@@ -30921,56 +31424,56 @@ Findings no anomalies
 isUpper:12
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [humpedWords](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [humpedWords](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [humpedWords](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isWellFormedJoiner](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
+called by: [humpedWords](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [humpedWords](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [humpedWords](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isWellFormedJoiner](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
 
 isLower:8
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [humpedWords](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isLowerOrDigit](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isWellFormedJoiner](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
+called by: [humpedWords](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isLowerOrDigit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isWellFormedJoiner](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
 
 isDigit:16
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [fitsLetters](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isLowerOrDigit](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isWellFormedJoiner](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
+called by: [fitsLetters](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isLowerOrDigit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isWellFormedJoiner](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
 
 humpedWords:34
 **relay** · `in 1` · `out 5`
-calls: [isLower](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isLowerOrDigit](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isUpper](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isUpper](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isUpper](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
-called by: [wordsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
+calls: [isLower](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isLowerOrDigit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isUpper](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isUpper](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isUpper](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
+called by: [wordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
 
 isWellFormedJoiner:57
 **relay** · `in 1` · `out 3`
-calls: [isDigit](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isLower](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isUpper](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
-called by: [assertSplitters](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+calls: [isDigit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isLower](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isUpper](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
+called by: [assertSplitters](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 isLowerOrDigit:20
 **relay** · `in 1` · `out 2`
-calls: [isDigit](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isLower](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
-called by: [humpedWords](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
+calls: [isDigit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isLower](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
+called by: [humpedWords](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
 
 fitsLetters:24
 **relay** · `in 1` · `out 2`
-calls: [isDigit](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [isLetter](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
-called by: [joinedWords](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
+calls: [isDigit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [isLetter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
+called by: [joinedWords](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
 
 joinedWords:29
 **relay** · `in 1` · `out 1`
-calls: [fitsLetters](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
-called by: [wordsOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
+calls: [fitsLetters](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
+called by: [wordsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
 
 isLetter:25
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [fitsLetters](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
+called by: [fitsLetters](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
 
 slotWordOf:72
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [concernRunOf](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+called by: [concernRunOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 wordsOf:66
 **entry** · `in 0` · `out 2`
-calls: [humpedWords](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [joinedWords](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts)
+calls: [humpedWords](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [joinedWords](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts)
 called by: none
 
 LOWER:3
@@ -31083,46 +31586,46 @@ Findings no anomalies
 isBoundary:22
 **leaf** · `in 5` · `out 0`
 calls: none
-called by: [numberedPhraseIn](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts), [occursAsWord](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts), [occursAsWord](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts), [wordAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts), [wordAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts)
+called by: [numberedPhraseIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts), [occursAsWord](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts), [occursAsWord](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts), [wordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts), [wordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts)
 
 wordAt:44
 **relay** · `in 2` · `out 2`
-calls: [isBoundary](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts), [isBoundary](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts)
-called by: [knownAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts), [knownAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts)
+calls: [isBoundary](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts), [isBoundary](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts)
+called by: [knownAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts), [knownAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts)
 
 occursAsWord:26
 **relay** · `in 1` · `out 2`
-calls: [isBoundary](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts), [isBoundary](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts)
-called by: [firstTermIn](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts)
+calls: [isBoundary](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts), [isBoundary](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts)
+called by: [firstTermIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts)
 
 firstTermIn:39
 **relay** · `in 1` · `out 1`
-calls: [occursAsWord](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts)
-called by: [sentenceFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts)
+calls: [occursAsWord](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts)
+called by: [sentenceFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts)
 
 replaceKnown:106
 **relay** · `in 1` · `out 1`
-calls: [casedLike](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts)
-called by: [reportKnown](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
+calls: [casedLike](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts)
+called by: [reportKnown](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
 
 casedLike:75
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [replaceKnown](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts)
+called by: [replaceKnown](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts)
 
 firstKnownIn:90
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [sentenceFindings](31-Anatomy.Governance-tree#file-governance-shared-analyzers-document-analyzer-ts)
+called by: [sentenceFindings](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-document-analyzer-ts)
 
 knownAt:81
 **entry** · `in 0` · `out 2`
-calls: [wordAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts), [wordAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts)
+calls: [wordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts), [wordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts)
 called by: none
 
 numberedPhraseIn:60
 **entry** · `in 0` · `out 1`
-calls: [isBoundary](31-Anatomy.Governance-tree#file-governance-shared-matchers-vocabulary-matcher-ts)
+calls: [isBoundary](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-vocabulary-matcher-ts)
 called by: none
 
 TERM_STOPS:1
@@ -31289,97 +31792,97 @@ Findings no anomalies
 
 isWordPart:29
 **relay** · `in 5` · `out 1`
-calls: [isLetter](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
-called by: [endsSegment](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [openShape](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [precedingSegment](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [wordSpanAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [wordSpanAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [isLetter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
+called by: [endsSegment](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [openShape](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [precedingSegment](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [wordSpanAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [wordSpanAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 isLetter:25
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [isWordPart](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [namesCollection](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [wordEnd](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [wordSpanAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+called by: [isWordPart](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [namesCollection](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [wordEnd](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [wordSpanAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 isIdStart:33
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [anchorShape](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [reference](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+called by: [anchorShape](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [reference](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 closesText:37
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [closingPrefix](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [reference](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+called by: [closingPrefix](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [reference](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 renamedSpans:146
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [findingsIn](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [renamedText](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+called by: [findingsIn](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-vocabulary-analyzer-ts), [renamedText](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 openShape:83
 **relay** · `in 1` · `out 4`
-calls: [closingPrefix](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [isWordPart](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [namesCollection](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [reference](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
-called by: [idSpanAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [closingPrefix](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [isWordPart](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [namesCollection](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [reference](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
+called by: [idSpanAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 wordSpanAt:116
 **relay** · `in 1` · `out 4`
-calls: [casedLike](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [isLetter](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [isWordPart](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [isWordPart](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
-called by: [spanAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [casedLike](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [isLetter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [isWordPart](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [isWordPart](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
+called by: [spanAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 pathShape:60
 **relay** · `in 1` · `out 2`
-calls: [endsSegment](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [precedingSegment](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
-called by: [idSpanAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [endsSegment](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [precedingSegment](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
+called by: [idSpanAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 reference:79
 **relay** · `in 1` · `out 2`
-calls: [closesText](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [isIdStart](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
-called by: [openShape](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [closesText](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [isIdStart](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
+called by: [openShape](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 precedingSegment:41
 **relay** · `in 1` · `out 1`
-calls: [isWordPart](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
-called by: [pathShape](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [isWordPart](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
+called by: [pathShape](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 endsSegment:49
 **relay** · `in 1` · `out 1`
-calls: [isWordPart](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
-called by: [pathShape](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [isWordPart](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
+called by: [pathShape](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 anchorShape:54
 **relay** · `in 1` · `out 1`
-calls: [isIdStart](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
-called by: [idSpanAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [isIdStart](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
+called by: [idSpanAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 closingPrefix:69
 **relay** · `in 1` · `out 1`
-calls: [closesText](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
-called by: [openShape](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [closesText](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
+called by: [openShape](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 namesCollection:73
 **relay** · `in 1` · `out 1`
-calls: [isLetter](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
-called by: [openShape](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [isLetter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
+called by: [openShape](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 casedLike:100
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [wordSpanAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+called by: [wordSpanAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 
 idSpanAt:87
 **entry** · `in 0` · `out 3`
-calls: [anchorShape](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [openShape](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts), [pathShape](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [anchorShape](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [openShape](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts), [pathShape](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 called by: none
 
 wordEnd:108
 **entry** · `in 0` · `out 1`
-calls: [isLetter](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [isLetter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 called by: none
 
 spanAt:133
 **entry** · `in 0` · `out 1`
-calls: [wordSpanAt](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [wordSpanAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 called by: none
 
 renamedText:166
 **entry** · `in 0` · `out 1`
-calls: [renamedSpans](31-Anatomy.Governance-tree#file-governance-shared-matchers-word-matcher-ts)
+calls: [renamedSpans](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-word-matcher-ts)
 called by: none
 
 IdSite:3
@@ -31643,57 +32146,57 @@ Findings no anomalies
 
 isProseContext:88
 **relay** · `in 2` · `out 3`
-calls: [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [templateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
+calls: [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [templateElement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
 isStandaloneScript:51
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [isExempt](31-Anatomy.Governance-tree#file-governance-rules-eslint-file-length-eslint-rule-ts), [isAllowedFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
+called by: [isExempt](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-file-length-eslint-rule-ts), [isAllowedFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts)
 
 holdsSsotCall:187
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [anchoredBySsot](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [anchoredBySsot](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
+called by: [anchoredBySsot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [anchoredBySsot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
 
 anchoredBySsot:203
 **relay** · `in 1` · `out 4`
-calls: [holdsSsotCall](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [holdsSsotCall](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
+calls: [holdsSsotCall](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [holdsSsotCall](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
 isPathShaped:172
 **relay** · `in 1` · `out 2`
-calls: [isDisqualified](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [resolvesOnDisk](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
-called by: [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
+calls: [isDisqualified](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [resolvesOnDisk](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
+called by: [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
 isMemberPathsSource:55
 **relay** · `in 1` · `out 1`
-calls: [collapsePath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
-called by: [importDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
+calls: [collapsePath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [importDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
 isDisqualified:162
 **relay** · `in 1` · `out 1`
-calls: [isSystemPath](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
-called by: [isPathShaped](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
+calls: [isSystemPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
+called by: [isPathShaped](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
 
 isSsotExemptFile:40
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts)
 
 isSystemPath:124
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isDisqualified](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
+called by: [isDisqualified](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
 
 resolvesOnDisk:146
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isPathShaped](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
+called by: [isPathShaped](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
 
 exemptBasenames:27
 **entry** · `in 0` · `out 2`
-calls: [resolveFile](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts), [resolveFile](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+calls: [resolveFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts), [resolveFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 called by: none
 
 SSOT_RULE_FILE:18
@@ -31982,46 +32485,46 @@ Findings no anomalies
 tokenIn:89
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [scanMarkup](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-reference-analyzer-ts), [composedTokenOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts)
+called by: [scanMarkup](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-reference-analyzer-ts), [composedTokenOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts)
 
 walk:60
 **relay** · `in 1` · `out 2`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts), [recordLocation](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts)
-called by: [keyIndex](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts)
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts), [recordLocation](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts)
+called by: [keyIndex](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts)
 
 toPosix:6
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [keyForLocation](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts)
+called by: [keyForLocation](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts)
 
 collectDeclared:10
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [build](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts)
+called by: [build](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts)
 
 isRecord:26
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [walk](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts)
+called by: [walk](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts)
 
 recordLocation:48
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [walk](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts)
+called by: [walk](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts)
 
 build:32
 **entry** · `in 0` · `out 1`
-calls: [collectDeclared](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts)
+calls: [collectDeclared](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts)
 called by: none
 
 keyIndex:46
 **entry** · `in 0` · `out 1`
-calls: [walk](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts)
+calls: [walk](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts)
 called by: none
 
 keyForLocation:81
 **entry** · `in 0` · `out 1`
-calls: [toPosix](31-Anatomy.Governance-tree#file-governance-shared-registries-location-registry-ts)
+calls: [toPosix](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-location-registry-ts)
 called by: none
 
 ROOT_POSIX:4
@@ -32161,17 +32664,17 @@ Findings no anomalies
 
 assertHost:48
 **relay** · `in 1` · `out 1`
-calls: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
-called by: [buildJurisdiction](31-Anatomy.Governance-tree#file-governance-shared-registries-taxonomy-registry-ts)
+calls: [assertTaxonomy](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [buildJurisdiction](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-taxonomy-registry-ts)
 
 buildJurisdiction:72
 **entry** · `in 0` · `out 2`
-calls: [assertHost](31-Anatomy.Governance-tree#file-governance-shared-registries-taxonomy-registry-ts), [assertMirrors](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+calls: [assertHost](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-taxonomy-registry-ts), [assertMirrors](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 called by: none
 
 importEntries:25
 **entry** · `in 0` · `out 1`
-calls: [importedRootsOf](31-Anatomy.Governance-tree#file-governance-shared-factories-vocabulary-factory-ts)
+calls: [importedRootsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-factories-vocabulary-factory-ts)
 called by: none
 
 RootEntry:6
@@ -32393,71 +32896,71 @@ Findings no anomalies
 collapsePath:72
 **leaf** · `in 6` · `out 0`
 calls: none
-called by: [resolveFromMember](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts), [gateTargets](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [scriptTargets](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [specifierTarget](31-Anatomy.Governance-tree#file-governance-shared-analyzers-specifier-analyzer-ts), [resolveImportPath](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts), [isMemberPathsSource](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts)
+called by: [resolveFromMember](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-subsystem-import-eslint-rule-ts), [gateTargets](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [scriptTargets](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [specifierTarget](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-specifier-analyzer-ts), [resolveImportPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-layer-manifest-ts), [isMemberPathsSource](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts)
 
 normalizePath:48
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [belowRoot](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts), [isInContainer](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts), [isSourceFile](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [belowRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts), [isInContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts), [isSourceFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 
 belowRoot:116
 **relay** · `in 2` · `out 2`
-calls: [normalizePath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts), [rootRelative](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
-called by: [collectDirs](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts), [collectFiles](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [normalizePath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts), [rootRelative](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [collectDirs](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts), [collectFiles](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 
 isInContainer:101
 **relay** · `in 2` · `out 1`
-calls: [normalizePath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
-called by: [isExemptFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [inTypeBucket](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
+calls: [normalizePath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [isExemptFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-inline-exported-types-eslint-rule-ts), [inTypeBucket](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-types-centralized-eslint-rule-ts)
 
 presentRoots:135
 **relay** · `in 2` · `out 1`
-calls: [governedRoots](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
-called by: [projectDirs](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts), [projectFiles](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [governedRoots](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [projectDirs](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts), [projectFiles](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 
 projectDirs:141
 **relay** · `in 1` · `out 2`
-calls: [collectDirs](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts), [presentRoots](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
-called by: [primitiveDirs](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
+calls: [collectDirs](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts), [presentRoots](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [primitiveDirs](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
 
 projectFiles:145
 **relay** · `in 1` · `out 2`
-calls: [collectFiles](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts), [presentRoots](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
-called by: [isEventTypesFile](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts)
+calls: [collectFiles](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts), [presentRoots](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [isEventTypesFile](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts)
 
 isSourceFile:108
 **relay** · `in 1` · `out 1`
-calls: [normalizePath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts)
+calls: [normalizePath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-unreachable-file-eslint-rule-ts)
 
 collectDirs:121
 **relay** · `in 1` · `out 1`
-calls: [belowRoot](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
-called by: [projectDirs](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [belowRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [projectDirs](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 
 collectFiles:128
 **relay** · `in 1` · `out 1`
-calls: [belowRoot](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
-called by: [projectFiles](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [belowRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [projectFiles](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 
 labelOf:44
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [ruleHostPaths](31-Anatomy.Governance-tree#file-governance-shared-loaders-index-loader-ts)
+called by: [ruleHostPaths](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-index-loader-ts)
 
 isGovernedFile:88
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [create](31-Anatomy.Governance-tree#file-governance-rules-plugins-rule-plugin-ts)
+called by: [create](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-rule-plugin-ts)
 
 rootRelative:112
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [belowRoot](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+called by: [belowRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 
 containerPathOf:93
 **entry** · `in 0` · `out 2`
-calls: [isDeclaredContainer](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [containerPath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts)
+calls: [isDeclaredContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [containerPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-container-resolver-ts)
 called by: none
 
 MEMBER_KEY:7
@@ -32694,22 +33197,22 @@ Findings no anomalies
 
 containerPath:19
 **relay** · `in 1` · `out 4`
-calls: [containersFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [ambiguousContainer](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [rootScope](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [undeclaredContainerPath](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
-called by: [containerPathOf](31-Anatomy.Governance-tree#file-governance-shared-resolvers-anchor-resolver-ts)
+calls: [containersFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [ambiguousContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [rootScope](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [undeclaredContainerPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
+called by: [containerPathOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-anchor-resolver-ts)
 
 concernFolders:39
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [primitiveDirs](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
+called by: [primitiveDirs](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts)
 
 containerPaths:8
 **entry** · `in 0` · `out 2`
-calls: [containersFor](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts), [governedRoots](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [containersFor](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts), [governedRoots](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 projectRelativeRoots:4
 **entry** · `in 0` · `out 1`
-calls: [governedRoots](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+calls: [governedRoots](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 called by: none
 
 paths:9
@@ -32957,27 +33460,27 @@ Findings no anomalies
 
 variableInit:46
 **relay** · `in 1` · `out 2`
-calls: [declaratorInit](31-Anatomy.Governance-tree#file-governance-shared-resolvers-scope-resolver-ts), [lastWrittenValue](31-Anatomy.Governance-tree#file-governance-shared-resolvers-scope-resolver-ts)
-called by: [resolve](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
+calls: [declaratorInit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-scope-resolver-ts), [lastWrittenValue](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-scope-resolver-ts)
+called by: [resolve](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-file-write-eslint-rule-ts)
 
 isWriteNode:4
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [asWriteNode](31-Anatomy.Governance-tree#file-governance-shared-resolvers-scope-resolver-ts)
+called by: [asWriteNode](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-scope-resolver-ts)
 
 declaratorInit:28
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [variableInit](31-Anatomy.Governance-tree#file-governance-shared-resolvers-scope-resolver-ts)
+called by: [variableInit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-scope-resolver-ts)
 
 lastWrittenValue:38
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [variableInit](31-Anatomy.Governance-tree#file-governance-shared-resolvers-scope-resolver-ts)
+called by: [variableInit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-scope-resolver-ts)
 
 asWriteNode:8
 **entry** · `in 0` · `out 1`
-calls: [isWriteNode](31-Anatomy.Governance-tree#file-governance-shared-resolvers-scope-resolver-ts)
+calls: [isWriteNode](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-scope-resolver-ts)
 called by: none
 
 findVariable:12
@@ -33167,32 +33670,32 @@ Findings no anomalies
 
 lineTexts:39
 **relay** · `in 1` · `out 1`
-calls: [isRuleCell](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
-called by: [markdownTexts](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
+calls: [isRuleCell](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-document-selector-ts)
+called by: [markdownTexts](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-document-selector-ts)
 
 markdownTexts:54
 **relay** · `in 1` · `out 1`
-calls: [lineTexts](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
-called by: [governedDocumentTexts](31-Anatomy.Governance-tree#file-governance-shared-loaders-document-loader-ts)
+calls: [lineTexts](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-document-selector-ts)
+called by: [governedDocumentTexts](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-document-loader-ts)
 
 withoutCode:16
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [jsonTexts](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
+called by: [jsonTexts](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-document-selector-ts)
 
 isRuleCell:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [lineTexts](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
+called by: [lineTexts](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-document-selector-ts)
 
 unfencedLines:71
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [jsonTexts](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
+called by: [jsonTexts](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-document-selector-ts)
 
 jsonTexts:84
 **entry** · `in 0` · `out 2`
-calls: [unfencedLines](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts), [withoutCode](31-Anatomy.Governance-tree#file-governance-shared-selectors-document-selector-ts)
+calls: [unfencedLines](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-document-selector-ts), [withoutCode](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-document-selector-ts)
 called by: none
 
 LINE:3
@@ -33384,92 +33887,92 @@ Findings no anomalies
 
 codeLiteralsOf:161
 **relay** · `in 5` · `out 1`
-calls: [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
+calls: [literalsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
 
 literalsOf:135
 **relay** · `in 2` · `out 7`
-calls: [isTextNode](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [isTextNode](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [codeLiteralsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [diagramLiteralsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [isTextNode](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [isTextNode](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [codeLiteralsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [diagramLiteralsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 side:55
 **relay** · `in 2` · `out 4`
-calls: [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [templatePartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [concatPartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [templatePartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [concatPartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 templatePartsOf:33
 **relay** · `in 2` · `out 3`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [side](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [templateShapeOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [side](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [templateShapeOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 kindedTextValue:116
 **relay** · `in 2` · `out 2`
-calls: [propertyOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [codeSlotValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [diagramSlotValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [propertyOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [codeSlotValue](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [diagramSlotValue](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 isCopy:83
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [boundCopyOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [boundCopyOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+called by: [boundCopyOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [boundCopyOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 isTextNode:105
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+called by: [literalsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [literalsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 concatPartsOf:51
 **relay** · `in 1` · `out 6`
-calls: [side](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [side](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [side](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [side](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [side](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [side](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 copyTextOf:68
 **relay** · `in 1` · `out 3`
-calls: [wordedConcatOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [wordedTemplateOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [staticTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [textOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
+calls: [wordedConcatOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [wordedTemplateOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [staticTextOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [textOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
 
 templateShapeOf:37
 **relay** · `in 1` · `out 2`
-calls: [templatePartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts)
+calls: [templatePartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts)
 
 wordedTemplateOf:41
 **relay** · `in 1` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [copyTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [copyTextOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 boundCopyOf:88
 **relay** · `in 1` · `out 2`
-calls: [isCopy](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [isCopy](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
-called by: [copyResolver](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
+calls: [isCopy](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [isCopy](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
+called by: [copyResolver](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts)
 
 propertyOf:109
 **relay** · `in 1` · `out 1`
-calls: [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [kindedTextValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [kindedTextValue](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 diagramLiteralsOf:165
 **relay** · `in 1` · `out 1`
-calls: [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
-called by: [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts)
+calls: [literalsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
+called by: [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts)
 
 wordedConcatOf:60
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [copyTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+called by: [copyTextOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 codeSlotValue:124
 **entry** · `in 0` · `out 4`
-calls: [kindedTextValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [propertyKeyName](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [kindedTextValue](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [propertyKeyName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 boundInitOf:72
 **entry** · `in 0` · `out 1`
-calls: [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 diagramSlotValue:131
 **entry** · `in 0` · `out 1`
-calls: [kindedTextValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [kindedTextValue](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 called by: none
 
 LETTERS:18
@@ -33673,27 +34176,27 @@ Findings no anomalies
 
 errorMessageSink:16
 **entry** · `in 0` · `out 4`
-calls: [argumentAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [argumentAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 renderableTextAssignment:54
 **entry** · `in 0` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 streamWrite:24
 **entry** · `in 0` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 consoleCall:32
 **entry** · `in 0` · `out 2`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 terminalSink:40
 **entry** · `in 0` · `out 2`
-calls: [argumentAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [argumentAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 ERROR_CONSTRUCTOR_SUFFIX:5
@@ -33884,17 +34387,17 @@ Findings no anomalies
 
 specifierNodes:3
 **relay** · `in 3` · `out 1`
-calls: [visit](31-Anatomy.Governance-tree#file-governance-shared-selectors-specifier-selector-ts)
-called by: [findingsInSource](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-analyzer-ts), [findingsInProgram](31-Anatomy.Governance-tree#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [specifiersOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-specifier-selector-ts)
+calls: [visit](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-specifier-selector-ts)
+called by: [findingsInSource](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-analyzer-ts), [findingsInProgram](28-Anatomy.GovLab-Extension-Host#file-governance-codemods-analyzers-specifier-target-analyzer-ts), [specifiersOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-specifier-selector-ts)
 
 visit:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [specifierNodes](31-Anatomy.Governance-tree#file-governance-shared-selectors-specifier-selector-ts)
+called by: [specifierNodes](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-specifier-selector-ts)
 
 specifiersOf:29
 **entry** · `in 0` · `out 1`
-calls: [specifierNodes](31-Anatomy.Governance-tree#file-governance-shared-selectors-specifier-selector-ts)
+calls: [specifierNodes](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-specifier-selector-ts)
 called by: none
 
 out:4
@@ -33988,111 +34491,111 @@ Findings no anomalies
 isType:64
 **leaf** · `in 110` · `out 0`
 calls: none
-called by: [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [callsNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [declaresNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [memberKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [declaresRealEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [hasOnlyPlaceholderEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [hasOnlyPlaceholderEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [boundLifecycleName](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [calleeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isReturnDiscarded](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [extendedClassName](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [constructorNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [exportNamedDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [importDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [viaSsot](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts), [functionDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts), [functionDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts), [flaggedName](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [flaggedName](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isMarkerSource](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isMarkerSource](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsSsotCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isDeclarationCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAccessor](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAttributeCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [callsValues](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [callsValues](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [callsValues](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [isRegistryMetadataObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [isRegistryMetadataObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [userVisibleArrayLiterals](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [serverBlocksOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [serverBlocksOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [serverBlocksOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [namesPort](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isDocumentCreateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isDocumentCreateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isDocumentCreateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupAssignment](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupAssignment](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupParser](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [idProperty](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [dropsFailure](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [readsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [rejectionHandlerOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isRawFactoryCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts), [hasRegisterPoolCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [poolConstructorName](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [poolConstructorName](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [isTopLevelCallTo](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-self-registration-eslint-rule-ts), [calledMethodNames](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [calledMethodNames](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [calledMethodNames](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [fieldNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isMethod](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [bindingIsValidated](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [boundNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [boundNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [composedKeyOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [arrayJoinObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [codeSlotValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [kindedTextValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [side](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [templateShapeOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [wordedTemplateOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [consoleCall](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [errorMessageSink](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [renderableTextAssignment](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [streamWrite](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [terminalSink](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [exportedNamesOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isGlobCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [isGlobCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [isGlobCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [isGlobCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [callsNever](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [declaresNever](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [memberKey](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [declaresRealEvents](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [hasOnlyPlaceholderEvents](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [hasOnlyPlaceholderEvents](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [boundLifecycleName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [calleeNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isReturnDiscarded](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [extendedClassName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [tSAsExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [constructorNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [exportNamedDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [nullCastTarget](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [nullCastTarget](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [importDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [viaSsot](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-needs-consumer-eslint-rule-ts), [functionDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-register-verb-reserved-eslint-rule-ts), [functionDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-registry-consumer-naming-eslint-rule-ts), [flaggedName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [flaggedName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [check](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [declaredAt](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isMarkerSource](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isMarkerSource](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsSsotCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [isEnvBaseUrl](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isDeclarationCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAccessor](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAttributeCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [bodyHasEarlyReturn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [callsValues](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [callsValues](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [callsValues](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [isRegistryMetadataObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [isRegistryMetadataObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [userVisibleArrayLiterals](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [serverBlocksOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [serverBlocksOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [serverBlocksOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [assignmentExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isPortLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [namesPort](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isDocumentCreateElement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isDocumentCreateElement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isDocumentCreateElement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupAssignment](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupAssignment](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupParser](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [idProperty](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [dropsFailure](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [readsIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [rejectionHandlerOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [isMapField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isRawFactoryCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-component-eslint-rule-ts), [hasRegisterPoolCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [poolConstructorName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [poolConstructorName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [isTopLevelCallTo](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-self-registration-eslint-rule-ts), [calledMethodNames](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [calledMethodNames](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [calledMethodNames](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [fieldNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isMethod](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [bindingIsValidated](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [boundNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [boundNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [composedKeyOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [arrayJoinObject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts), [codeSlotValue](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [kindedTextValue](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [literalsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [literalsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [side](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [templateShapeOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [wordedTemplateOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [consoleCall](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [errorMessageSink](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [renderableTextAssignment](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [streamWrite](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [terminalSink](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [declaredNames](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [exportedNamesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 nodeAt:19
 **relay** · `in 83` · `out 1`
-calls: [asNode](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [declaresNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [hasOnlyPlaceholderEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [calleeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isReturnDiscarded](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [checkClass](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [nullCastTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [declaresAtModule](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [docsField](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [binaryExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [logicalExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [tSAsExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [derivedFrom](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isDeclarationCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isDeclarationCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAccessor](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationTarget](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [forOfStatement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [forOfStatement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [isUnderMetadataKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [property](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [serverBlocksOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [idProperty](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [catchClause](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [catchClause](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [countMapFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [calledMethodNames](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isLesson](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [isLessonObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [bindingIsValidated](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [bindingIsValidated](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [holdsMeta](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [collectRuleFile](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [collectRuleObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [declaredIds](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [keyNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [arrayJoinObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [arrayJoinObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [anchoredBySsot](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isProseContext](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [isProseContext](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [boundInitOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [codeSlotValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [propertyOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [calleeName](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [propertyKeyName](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [asNode](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isGlobCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [declaresNever](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [hasOnlyPlaceholderEvents](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [calleeNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [isReturnDiscarded](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [checkClass](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [tSAsExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-double-cast-eslint-rule-ts), [nullCastTarget](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [nullCastTarget](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [declaresAtModule](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [docsField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [binaryExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [logicalExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [declaredAt](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [declaredAt](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [tSAsExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [tSAsExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [derivedFrom](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isEnvBaseUrl](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isEnvBaseUrl](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isEnvBaseUrl](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [assignmentExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isDeclarationCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isDeclarationCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAccessor](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationTarget](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [bodyHasEarlyReturn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [bodyHasEarlyReturn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [forOfStatement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [forOfStatement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [isUnderMetadataKey](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [property](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [serverBlocksOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [idProperty](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [catchClause](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [catchClause](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [countMapFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [calledMethodNames](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isLesson](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [isLessonObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [bindingIsValidated](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [bindingIsValidated](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [isMethodCallOn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [newExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [holdsMeta](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [collectRuleFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [collectRuleObject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [declaredIds](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [isNonEmptyString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [isNonEmptyString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [keyNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [arrayJoinObject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts), [arrayJoinObject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts), [anchoredBySsot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [isProseContext](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [isProseContext](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [boundInitOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [codeSlotValue](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [concatPartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [literalsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [propertyOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [calleeName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [propertyKeyName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 nameOf:90
-**relay** · `in 73` · `out 2`
-calls: [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [memberKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [memberKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [hasOnlyPlaceholderEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [calleeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [calleeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [extendedClassName](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [extendedClassName](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [constructorNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [constructorNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [typeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [importDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isMarkerSource](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isEnvBaseUrl](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isDeclarationCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAccessor](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [callsValues](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [isRegistryMetadataObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [propertyKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [namesPort](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isDocumentCreateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isDocumentCreateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupAssignment](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupParser](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [dropsFailure](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [readsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isRawFactoryCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts), [calledMethodNames](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [fieldNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isMethod](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [keyOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [propertyKeyOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [isMethodCallOn](31-Anatomy.Governance-tree#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [boundNameOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [holdsMeta](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isMetaClimb](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [textOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [arrayJoinObject](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [isProseContext](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [literalsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [consoleCall](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [errorMessageSink](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [errorMessageSink](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [renderableTextAssignment](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [renderableTextAssignment](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [streamWrite](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [calleeName](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [calleeName](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [exportedNamesOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [propertyKeyName](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+**relay** · `in 74` · `out 2`
+calls: [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isGlobCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [memberKey](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [memberKey](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [hasOnlyPlaceholderEvents](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [calleeNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [calleeNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [extendedClassName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [extendedClassName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-business-inheritance-eslint-rule-ts), [constructorNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [constructorNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [typeNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [typeNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-null-managed-instance-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [importDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [declaredAt](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [declaredAt](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [typeReferenceName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [holdsMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isMarkerSource](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [isEnvBaseUrl](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isEnvBaseUrl](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isImportMeta](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [isDeclarationCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isPresentationAccessor](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [callsValues](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [isRegistryMetadataObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [propertyKey](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [assignmentExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [assignmentExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [namesPort](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isDocumentCreateElement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isDocumentCreateElement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupAssignment](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [isMarkupParser](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [memberName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-runtime-absent-member-eslint-rule-ts), [dropsFailure](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [readsIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-swallowed-failure-eslint-rule-ts), [isMapField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isMapField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [isRawFactoryCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-component-eslint-rule-ts), [calledMethodNames](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [fieldNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isMethod](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [methodReferencesField](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [keyOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [propertyKeyOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [isMethodCallOn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-validated-construction-eslint-rule-ts), [boundNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [holdsMeta](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isMetaClimb](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [textOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [arrayJoinObject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts), [isProseContext](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [literalsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [literalsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [consoleCall](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [errorMessageSink](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [errorMessageSink](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [renderableTextAssignment](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [renderableTextAssignment](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [streamWrite](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [calleeName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [calleeName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [exportedNamesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [propertyKeyName](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 nodesAt:23
-**leaf** · `in 58` · `out 0`
+**leaf** · `in 59` · `out 0`
 calls: none
-called by: [isGlobCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [isRelativeSideEffectImport](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [declaresNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [isAssertNever](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [declaresRealEvents](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [importDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [declaresAtModule](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [declaredAt](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsSsotCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [literalsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [literalsOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [propertyKeys](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-icon-options-eslint-rule-ts), [bodyHasEarlyReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [statementHasReturn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [userVisibleArrayLiterals](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [userVisibleArrayLiterals](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [userVisibleLiteralProps](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [keysOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [idProperty](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [staticText](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [countMapFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [literalTag](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts), [hasRegisterPoolCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [topLevelPoolConstructions](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-self-registration-eslint-rule-ts), [fieldsOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [isLesson](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [textOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [quasiText](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [isLessonObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [stringFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [holdsMeta](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isMetaClimb](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [staticTargetOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [propertiesOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [foldCall](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [foldTemplate](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [foldTemplate](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [anchoredBySsot](31-Anatomy.Governance-tree#file-governance-shared-predicates-location-predicate-ts), [templatePartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [wordedTemplateOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [argumentAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [exportedNamesOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [staticTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isGlobCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [isRelativeSideEffectImport](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-barrel-must-be-glob-eslint-rule-ts), [declaresNever](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [isAssertNever](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [declaresRealEvents](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-event-system-has-trajectory-eslint-rule-ts), [importDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-paths-via-ssot-eslint-rule-ts), [declaresAtModule](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [declaredAt](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-factory-owned-value-eslint-rule-ts), [holdsMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [holdsSsotCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [literalsIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [literalsOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [propertyKeys](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-icon-options-eslint-rule-ts), [bodyHasEarlyReturn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [statementHasReturn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-linear-scan-lookup-eslint-rule-ts), [userVisibleArrayLiterals](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [userVisibleArrayLiterals](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [userVisibleLiteralProps](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [keysOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-secret-value-eslint-rule-ts), [idProperty](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [staticText](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [countMapFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-cache-coverage-eslint-rule-ts), [literalTag](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-component-eslint-rule-ts), [hasRegisterPoolCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [topLevelPoolConstructions](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-self-registration-eslint-rule-ts), [fieldsOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [isLesson](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [textOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [quasiText](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [isLessonObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [stringFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [holdsMeta](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isFileDir](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isMetaClimb](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [staticTargetOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isNonEmptyString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [propertiesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [foldCall](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts), [foldTemplate](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts), [foldTemplate](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts), [anchoredBySsot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-predicates-location-predicate-ts), [templatePartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [wordedTemplateOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [argumentAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [declaredNames](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [exportedNamesOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [staticTextOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 locOf:3
-**leaf** · `in 40` · `out 0`
+**leaf** · `in 41` · `out 0`
 calls: none
-called by: [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts), [exportNamedDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [exportNamedDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts), [reportShapeDefects](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [reportShapeDefects](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [exportNamedDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-transitive-liveness-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [variableDeclarator](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [literal](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [templateElement](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [assignmentExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [objectExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [logicalExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportHost](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [callExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [program](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [checkClass](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [check](31-Anatomy.Governance-tree#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts), [reportFields](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [reportFinding](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [objectExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [objectExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [report](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [reportKnown](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
+called by: [check](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts), [exportNamedDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-module-singleton-eslint-rule-ts), [exportNamedDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts), [reportShapeDefects](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [reportShapeDefects](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-rule-shape-eslint-rule-ts), [exportNamedDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-transitive-liveness-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [variableDeclarator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [literal](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [templateElement](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-asset-path-eslint-rule-ts), [assignmentExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [newExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [objectExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [logicalExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportHost](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [reportLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [memberExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-runtime-absent-member-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [callExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [program](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-pool-registration-eslint-rule-ts), [checkClass](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [check](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-retired-collection-id-eslint-rule-ts), [reportFields](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [reportFinding](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [objectExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [objectExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [report](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [reportKnown](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts)
 
 recordAt:37
-**relay** · `in 17` · `out 1`
-calls: [isRecord](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [literalsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [staticText](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [literalTag](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts), [textOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [quasiText](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [cookedOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [templatePartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [staticTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+**relay** · `in 19` · `out 1`
+calls: [isRecord](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literalsIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-secret-value-eslint-rule-ts), [staticText](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-unsafe-switch-eslint-rule-ts), [literalTag](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-component-eslint-rule-ts), [textOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [quasiText](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [cookedOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isNonEmptyString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [templatePartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [staticTextOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 stringIn:42
-**leaf** · `in 17` · `out 0`
+**leaf** · `in 19` · `out 0`
 calls: none
-called by: [literalsIn](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [staticText](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [literalTag](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-component-eslint-rule-ts), [textOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [quasiText](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [templateLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [quasiTexts](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [cookedOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-location-analyzer-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [templatePartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [staticTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+called by: [literalsIn](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-secret-value-eslint-rule-ts), [staticText](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-unsafe-switch-eslint-rule-ts), [literalTag](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-component-eslint-rule-ts), [textOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-derived-numbering-eslint-rule-ts), [quasiText](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-harness-neutral-eslint-rule-ts), [templateLiteral](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-link-construction-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-punctuation-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-sentence-shape-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-terminology-eslint-rule-ts), [quasiTexts](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-vocabulary-eslint-rule-ts), [cookedOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-location-analyzer-ts), [isNonEmptyString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [templatePartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [staticTextOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 literalString:68
-**relay** · `in 15` · `out 1`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [isPresentationAttributeCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [propertyKey](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [staticText](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [fieldNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isLesson](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [keyOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [textOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [sourceOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [isLessonObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [propertyKeyOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [isNonEmptyString](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [textOf](31-Anatomy.Governance-tree#file-governance-shared-analyzers-rule-analyzer-ts), [side](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [staticTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+**relay** · `in 16` · `out 1`
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [isPresentationAttributeCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [propertyKey](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [memberName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-runtime-absent-member-eslint-rule-ts), [staticText](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-string-literal-ids-eslint-rule-ts), [fieldNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-require-snapshot-coverage-eslint-rule-ts), [isLesson](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [keyOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [textOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-composition-eslint-rule-ts), [sourceOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-diagram-identifiers-eslint-rule-ts), [isLessonObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [propertyKeyOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-strings-lesson-fields-eslint-rule-ts), [isNonEmptyString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [textOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-rule-analyzer-ts), [side](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [staticTextOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 stringAt:28
 **leaf** · `in 9` · `out 0`
 calls: none
-called by: [extractDiscriminator](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [isWrappedInVoid](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [binaryExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [logicalExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [logicalExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isMarkupAssignment](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [foldConcat](31-Anatomy.Governance-tree#file-governance-shared-analyzers-segment-analyzer-ts), [concatPartsOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+called by: [extractDiscriminator](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-discriminated-union-must-be-exhaustive-eslint-rule-ts), [isWrappedInVoid](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-lifecycle-handle-must-be-stored-eslint-rule-ts), [binaryExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [logicalExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-show-flag-polarity-eslint-rule-ts), [logicalExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-port-literal-eslint-rule-ts), [isMarkupAssignment](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-raw-dom-eslint-rule-ts), [foldConcat](28-Anatomy.GovLab-Extension-Host#file-governance-shared-analyzers-segment-analyzer-ts), [concatPartsOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 argumentAt:115
 **relay** · `in 7` · `out 1`
-calls: [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [holdsMarkers](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [arrayOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [isPresentationAttributeCall](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isRegistryMetadataObject](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [errorMessageSink](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts), [terminalSink](31-Anatomy.Governance-tree#file-governance-shared-selectors-sink-selector-ts)
+calls: [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [holdsMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [newExpression](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-exclusion-membership-eslint-rule-ts), [arrayOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-hardcoded-exclusions-eslint-rule-ts), [isPresentationAttributeCall](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-inline-style-write-eslint-rule-ts), [isRegistryMetadataObject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-literal-strings-eslint-rule-ts), [errorMessageSink](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts), [terminalSink](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-sink-selector-ts)
 
 exportedNamesOf:137
 **relay** · `in 2` · `out 3`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [exportNamedDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts), [exportNamedDeclaration](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-transitive-liveness-eslint-rule-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [exportNamedDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-reachable-dead-exports-eslint-rule-ts), [exportNamedDeclaration](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-transitive-liveness-eslint-rule-ts)
 
 propertyKeyName:111
 **relay** · `in 2` · `out 2`
-calls: [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [property](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [codeSlotValue](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [property](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-plaintext-transport-eslint-rule-ts), [codeSlotValue](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 staticTextOf:76
 **relay** · `in 1` · `out 4`
-calls: [literalString](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [stringIn](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [copyTextOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-literal-selector-ts)
+calls: [literalString](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [stringIn](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [copyTextOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-literal-selector-ts)
 
 asNode:15
 **relay** · `in 1` · `out 1`
-calls: [isAstNode](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isAstNode](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 childrenOf:158
 **relay** · `in 1` · `out 1`
-calls: [membersOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
-called by: [walk](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [membersOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
+called by: [walk](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 isAstNode:7
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [asNode](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+called by: [asNode](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 isRecord:33
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [recordAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+called by: [recordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
-numberAt:47
+booleanAt:52
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isPortLiteral](31-Anatomy.Governance-tree#file-governance-rules-eslint-no-port-literal-eslint-rule-ts)
+called by: [memberName](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-no-runtime-absent-member-eslint-rule-ts)
 
 membersOf:150
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [childrenOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+called by: [childrenOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 
 declaredNames:121
 **entry** · `in 0` · `out 7`
-calls: [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [isType](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [isType](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodesAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 calleeName:100
 **entry** · `in 0` · `out 3`
-calls: [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nameOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nameOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts), [nodeAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 walk:164
 **entry** · `in 0` · `out 1`
-calls: [childrenOf](31-Anatomy.Governance-tree#file-governance-shared-selectors-syntax-selector-ts)
+calls: [childrenOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-selectors-syntax-selector-ts)
 called by: none
 
 candidate:11
@@ -34100,7 +34603,7 @@ candidate:11
 calls: none
 called by: none
 
-booleanAt:52
+numberAt:47
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -34324,7 +34827,7 @@ Findings no anomalies
 malformedClosureGraph:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [loadClosureGraph](31-Anatomy.Governance-tree#file-governance-shared-loaders-graph-loader-ts)
+called by: [loadClosureGraph](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-graph-loader-ts)
 
 the file's walk 14 steps
 
@@ -34395,17 +34898,17 @@ Findings no anomalies
 notValidJson:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [parsedAt](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+called by: [parsedAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 
 notJsonObject:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [jsonRecordAt](31-Anatomy.Governance-tree#file-governance-shared-loaders-manifest-loader-ts)
+called by: [jsonRecordAt](28-Anatomy.GovLab-Extension-Host#file-governance-shared-loaders-manifest-loader-ts)
 
 noPackageName:9
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [packageNameOf](31-Anatomy.Governance-tree#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts)
+called by: [packageNameOf](28-Anatomy.GovLab-Extension-Host#file-governance-rules-eslint-closure-no-cross-member-relative-eslint-rule-ts)
 
 the file's walk 27 steps
 
@@ -34468,7 +34971,7 @@ Findings no anomalies
 stylesheetRuleUnnamed:13
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [scopeToProject](31-Anatomy.Governance-tree#file-governance-rules-plugins-stylelint-plugin-ts)
+called by: [scopeToProject](28-Anatomy.GovLab-Extension-Host#file-governance-rules-plugins-stylelint-plugin-ts)
 
 budgetNotNumber:1
 **isolated** · `in 0` · `out 0`
@@ -34566,142 +35069,142 @@ Findings no anomalies
 undeclaredConcernTag:176
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [assetFolder](31-Anatomy.Governance-tree#file-governance-shared-manifests-asset-manifest-ts), [concern](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts), [concernSuffix](31-Anatomy.Governance-tree#file-governance-shared-manifests-taxonomy-manifest-ts)
+called by: [assetFolder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-asset-manifest-ts), [concern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-layer-manifest-ts), [concernSuffix](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-taxonomy-manifest-ts)
 
 unboundMarkerFolder:19
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts), [assertMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 redundantSubject:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertConcerns](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 markerShadowsConcern:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 unboundTestMarker:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 unknownMirrorSource:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertMirrors](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertMirrors](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 mirrorIsRoot:31
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertMirrors](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertMirrors](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 markerFolderShadowsConcern:35
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 emptyRoot:39
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertRoot](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 duplicateContainer:43
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertRoot](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 containerAndBucket:47
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertRoot](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 bucketNotConcern:51
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertRoot](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 wildcardIgnore:55
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertIgnored](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertIgnored](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 extensionIgnore:59
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertIgnored](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertIgnored](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 unknownSplitter:63
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertDialects](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertDialects](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 duplicateSplitter:67
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertSplitters](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertSplitters](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 malformedJoiner:71
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertSplitters](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertSplitters](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 unboundDialect:75
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertDialects](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertDialects](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 doubleBoundExtension:79
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertDialects](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertDialects](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 undeclaredBucketRoot:83
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertTaxonomy](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 shallowCap:87
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertTaxonomy](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 undeclaredTierContainer:91
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [container](31-Anatomy.Governance-tree#file-governance-shared-manifests-layer-manifest-ts)
+called by: [container](28-Anatomy.GovLab-Extension-Host#file-governance-shared-manifests-layer-manifest-ts)
 
 noSplitter:95
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [parseDialect](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+called by: [parseDialect](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 undeclaredContainerPath:99
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [containerPath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts)
+called by: [containerPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-container-resolver-ts)
 
 ambiguousContainer:103
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [containerPath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts)
+called by: [containerPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-container-resolver-ts)
 
 rootScope:107
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [containerPath](31-Anatomy.Governance-tree#file-governance-shared-resolvers-container-resolver-ts)
+called by: [containerPath](28-Anatomy.GovLab-Extension-Host#file-governance-shared-resolvers-container-resolver-ts)
 
 unresolvedCoordinate:111
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [resolveFile](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+called by: [resolveFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 ambiguousCoordinate:115
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [resolveFile](31-Anatomy.Governance-tree#file-governance-shared-matchers-filename-matcher-ts)
+called by: [resolveFile](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-filename-matcher-ts)
 
 DUPLICATE_CONCERN_TAG:1
 **isolated** · `in 0` · `out 0`
@@ -34975,47 +35478,47 @@ Findings no anomalies
 
 assertTaxonomy:150
 **relay** · `in 1` · `out 7`
-calls: [shallowCap](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [undeclaredBucketRoot](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertDialects](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertIgnored](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertMarkers](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts), [assertRoot](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
-called by: [assertHost](31-Anatomy.Governance-tree#file-governance-shared-registries-taxonomy-registry-ts)
+calls: [shallowCap](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [undeclaredBucketRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [assertConcerns](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts), [assertDialects](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts), [assertIgnored](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts), [assertMarkers](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts), [assertRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertHost](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-taxonomy-registry-ts)
 
 assertMarkers:50
 **relay** · `in 1` · `out 5`
-calls: [markerFolderShadowsConcern](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [markerShadowsConcern](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unboundMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unboundMarkerFolder](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unboundTestMarker](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
-called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+calls: [markerFolderShadowsConcern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [markerShadowsConcern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [unboundMarkerFolder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [unboundMarkerFolder](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [unboundTestMarker](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
+called by: [assertTaxonomy](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 assertRoot:74
 **relay** · `in 1` · `out 4`
-calls: [bucketNotConcern](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [containerAndBucket](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [duplicateContainer](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [emptyRoot](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
-called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+calls: [bucketNotConcern](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [containerAndBucket](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [duplicateContainer](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [emptyRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
+called by: [assertTaxonomy](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 assertDialects:117
 **relay** · `in 1` · `out 3`
-calls: [doubleBoundExtension](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unboundDialect](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unknownSplitter](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
-called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+calls: [doubleBoundExtension](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [unboundDialect](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [unknownSplitter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
+called by: [assertTaxonomy](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 assertConcerns:36
 **relay** · `in 1` · `out 2`
-calls: [redundantSubject](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [tagCountOf](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
-called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+calls: [redundantSubject](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [tagCountOf](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertTaxonomy](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 assertIgnored:91
 **relay** · `in 1` · `out 2`
-calls: [extensionIgnore](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [wildcardIgnore](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
-called by: [assertTaxonomy](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+calls: [extensionIgnore](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [wildcardIgnore](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
+called by: [assertTaxonomy](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 assertMirrors:136
 **relay** · `in 1` · `out 2`
-calls: [mirrorIsRoot](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [unknownMirrorSource](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
-called by: [buildJurisdiction](31-Anatomy.Governance-tree#file-governance-shared-registries-taxonomy-registry-ts)
+calls: [mirrorIsRoot](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [unknownMirrorSource](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
+called by: [buildJurisdiction](28-Anatomy.GovLab-Extension-Host#file-governance-shared-registries-taxonomy-registry-ts)
 
 tagCountOf:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertConcerns](31-Anatomy.Governance-tree#file-governance-shared-validators-taxonomy-validator-ts)
+called by: [assertConcerns](28-Anatomy.GovLab-Extension-Host#file-governance-shared-validators-taxonomy-validator-ts)
 
 assertSplitters:103
 **entry** · `in 0` · `out 3`
-calls: [isWellFormedJoiner](31-Anatomy.Governance-tree#file-governance-shared-matchers-segment-matcher-ts), [duplicateSplitter](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts), [malformedJoiner](31-Anatomy.Governance-tree#file-governance-shared-strings-taxonomy-strings-ts)
+calls: [isWellFormedJoiner](28-Anatomy.GovLab-Extension-Host#file-governance-shared-matchers-segment-matcher-ts), [duplicateSplitter](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts), [malformedJoiner](28-Anatomy.GovLab-Extension-Host#file-governance-shared-strings-taxonomy-strings-ts)
 called by: none
 
 MIN_DEPTH:28
@@ -35083,31 +35586,31 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## types
 
-A **container** holding **14** files, **589** lines of code, **107** definitions and **0** call edges.
+A **container** holding **14** files, **593** lines of code, **108** definitions and **0** call edges.
 
 ### Stats
 
 Files 14
 
-Lines of code 589
+Lines of code 593
 
-Blank lines 95
+Blank lines 96
 
-Bytes 16679
+Bytes 16776
 
-Definitions 107
+Definitions 108
 
-Exported 107
+Exported 108
 
 Callable 0
 
 Call edges 0
 
-isolated flow 107
+isolated flow 108
 
 Findings no anomalies
 
-the folder's walk 835 steps
+the folder's walk 839 steps
 
 ### Files
 
@@ -35188,8 +35691,8 @@ the folder's walk 835 steps
 - Subject: manifest
 - Concern: types
 - Layer: infrastructure
-- 12 lines of code
-- 3 definitions
+- 16 lines of code
+- 4 definitions
 - 0 call edges
 
 [rule.types.ts](#file-governance-types-rule-types-ts)
@@ -35989,21 +36492,21 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 12
+Lines of code 16
 
-Blank lines 2
+Blank lines 3
 
-Bytes 312
+Bytes 409
 
-Definitions 3
+Definitions 4
 
-Exported 3
+Exported 4
 
 Callable 0
 
 Call edges 0
 
-isolated flow 3
+isolated flow 4
 
 Findings no anomalies
 
@@ -36022,25 +36525,30 @@ OptionsCarrier:12
 calls: none
 called by: none
 
-the file's walk 12 steps
+RuntimeBinding:16
+**isolated** · `in 0` · `out 0`
+calls: none
+called by: none
+
+the file's walk 16 steps
 
 ### Syntax kinds
 
-property_signature 6
+property_signature 8
 
-property_identifier 6
+property_identifier 8
 
-type_annotation 6
+type_annotation 8
 
-predefined_type 6
+predefined_type 8
 
-export_statement 3
+export_statement 4
 
-interface_declaration 3
+interface_declaration 4
 
-type_identifier 3
+type_identifier 4
 
-interface_body 3
+interface_body 4
 
 ### Once only
 
@@ -36050,7 +36558,7 @@ readonly_type 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.3f61d5435ab8bef46914f376e51cf13012a939e65a73bb234ea888083c528d1c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b1b6925ac4ff4b507d9b7c1fbbd70600c9ff0dc52dfed0016017fea240168d48.generated.txt)
 
 [root](#folder-governance) [types](#folder-governance-types)
 
@@ -36648,4 +37156,4 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ---
 
-[Configs](30-Anatomy.Configs) · [FAQ](32-FAQ)
+[Reading](27-Anatomy.Reading) · [Bane's Lab Build Scripts](29-Anatomy.Bane's-Lab-Build-Scripts)

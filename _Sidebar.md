@@ -45,15 +45,34 @@
 **Anatomy**
 
 - [Reading](27-Anatomy.Reading)
-- [Site tree](https://banes-lab.com/anatomy/tree)
-- [Build tree](28-Anatomy.Build-tree)
-- [Coordination tree](29-Anatomy.Coordination-tree)
-- [Configs](30-Anatomy.Configs)
-- [Governance tree](31-Anatomy.Governance-tree)
+- [Bane's Lab Site](https://banes-lab.com/anatomy/tree)
+- [GovLab Extension Host](28-Anatomy.GovLab-Extension-Host)
+- [Bane's Lab Build Scripts](29-Anatomy.Bane's-Lab-Build-Scripts)
+- [Bane's Lab Content](30-Anatomy.Bane's-Lab-Content)
+- [Coordination Surface](31-Anatomy.Coordination-Surface)
+- [Bane's Lab Deploy](32-Anatomy.Bane's-Lab-Deploy)
+- [Bane's Lab Server](33-Anatomy.Bane's-Lab-Server)
+- [Bane's Lab Social Share](34-Anatomy.Bane's-Lab-Social-Share)
+- [Codebase Testing](35-Anatomy.Codebase-Testing)
+- [GovLab Constants](36-Anatomy.GovLab-Constants)
+- [GovLab Context](37-Anatomy.GovLab-Context)
+- [GovLab Docs](38-Anatomy.GovLab-Docs)
+- [GovLab Patterns](39-Anatomy.GovLab-Patterns)
+- [GovLab Pipeline](40-Anatomy.GovLab-Pipeline)
+- [GovLab Quality](41-Anatomy.GovLab-Quality)
+- [GovLab Stats](42-Anatomy.GovLab-Stats)
+- [Argv Contract](43-Anatomy.Argv-Contract)
+- [Canonical Write](44-Anatomy.Canonical-Write)
+- [Code Parse](45-Anatomy.Code-Parse)
+- [Content Fingerprint](46-Anatomy.Content-Fingerprint)
+- [GovLab Paths](47-Anatomy.GovLab-Paths)
+- [Project Scripts](48-Anatomy.Project-Scripts)
+- [Secrets](49-Anatomy.Secrets)
+- [Configs](50-Anatomy.Configs)
 
 **FAQ**
 
-- [FAQ](32-FAQ)
+- [FAQ](51-FAQ)
 
 ---
 

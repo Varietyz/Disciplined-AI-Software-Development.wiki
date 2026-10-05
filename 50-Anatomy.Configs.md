@@ -1,6 +1,6 @@
 # Configs — Anatomy — Bane's Lab
 
-> A member holding 8 files, 3579 lines of code, 0 definitions and 0 call edges.
+> A member holding 8 files, 3610 lines of code, 0 definitions and 0 call edges.
 
 Canonical: https://banes-lab.com/anatomy/configs
 
@@ -27,17 +27,17 @@ Source trees, walks and definitions
 
 ## root
 
-A **member** holding **8** files, **3579** lines of code, **0** definitions and **0** call edges.
+A **member** holding **8** files, **3610** lines of code, **0** definitions and **0** call edges.
 
 ### Stats
 
 Files 8
 
-Lines of code 3579
+Lines of code 3610
 
 Blank lines 0
 
-Bytes 135462
+Bytes 136200
 
 Definitions 0
 
@@ -57,7 +57,7 @@ Findings no anomalies
 
 - outside the naming grammar
 - generated on build
-- 2123 lines of code
+- 2128 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -65,7 +65,7 @@ Findings no anomalies
 
 - outside the naming grammar
 - generated on build
-- 57 lines of code
+- 58 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -73,7 +73,7 @@ Findings no anomalies
 
 - outside the naming grammar
 - generated on build
-- 41 lines of code
+- 42 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -81,7 +81,7 @@ Findings no anomalies
 
 - outside the naming grammar
 - generated on build
-- 87 lines of code
+- 89 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -89,7 +89,7 @@ Findings no anomalies
 
 - outside the naming grammar
 - generated on build
-- 123 lines of code
+- 124 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -97,7 +97,7 @@ Findings no anomalies
 
 - outside the naming grammar
 - generated on build
-- 52 lines of code
+- 53 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -105,7 +105,7 @@ Findings no anomalies
 
 - outside the naming grammar
 - generated on build
-- 201 lines of code
+- 202 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -113,7 +113,7 @@ Findings no anomalies
 
 - outside the naming grammar
 - generated on build
-- 895 lines of code
+- 914 lines of code
 - 0 definitions
 - 0 call edges
 
@@ -128,11 +128,11 @@ Findings no anomalies
 
 Files 1
 
-Lines of code 2123
+Lines of code 2128
 
 Blank lines 0
 
-Bytes 90320
+Bytes 90517
 
 Definitions 0
 
@@ -146,7 +146,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a5afbbe4ff75b817e76cdf95f4ecd955b835c499bdd89815563df266e59a7dc7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e33879ced097ca2aedfe6c97741c1ab794f115c2b7bc90b82b784758b1e1a4dc.generated.txt)
 
 [root](#folder-configs)
 
@@ -159,11 +159,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 57
+Lines of code 58
 
 Blank lines 0
 
-Bytes 1404
+Bytes 1425
 
 Definitions 0
 
@@ -177,7 +177,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.29e8f2da5409dfd06285e8d5cdb470ef6feff1482a368761297d614660c85fa4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.134cc841226638cf41283568796cb619cfb6039dd0f4b954fa4392ca2263895f.generated.txt)
 
 [root](#folder-configs)
 
@@ -190,11 +190,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 41
+Lines of code 42
 
 Blank lines 0
 
-Bytes 943
+Bytes 964
 
 Definitions 0
 
@@ -208,7 +208,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.716653fd3ab3d56334e2683d00765b293f9cbf3eb0e51cefd6e4ea81480fbf1b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.20ed95cc95aacc2031cc6b8872219dab857b2ce8ba735d178ea9db1e7bd13397.generated.txt)
 
 [root](#folder-configs)
 
@@ -221,11 +221,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 87
+Lines of code 89
 
 Blank lines 0
 
-Bytes 2772
+Bytes 2857
 
 Definitions 0
 
@@ -239,7 +239,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a3b10cbc0cbf0d86412b5fe24997ac484d9d570de665999a503f39d6af208a9a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.80360eda8d6cf9bc6685fed8d88f0ad1fc2af74373a4d617dfec35e348c7bdf5.generated.txt)
 
 [root](#folder-configs)
 
@@ -252,11 +252,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 123
+Lines of code 124
 
 Blank lines 0
 
-Bytes 4026
+Bytes 4047
 
 Definitions 0
 
@@ -270,7 +270,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8c7c8c700525f55507340775c98c5ba5ac1e604ec9b5af6e0f9b4d341e1dba41.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.687457bbe30d1efcb17f0c7730012935b84ccd5c4914663d51b78d0eed50de10.generated.txt)
 
 [root](#folder-configs)
 
@@ -283,11 +283,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 52
+Lines of code 53
 
 Blank lines 0
 
-Bytes 1180
+Bytes 1201
 
 Definitions 0
 
@@ -301,7 +301,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7985aac502818696e6bcd77c3ecc1a3a70273b8506a6351fc96974b6317aebb9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c99a969d19cd7b4f5065b1958b79c7c0ce7895d840d6355656ff932ac4a3a936.generated.txt)
 
 [root](#folder-configs)
 
@@ -314,11 +314,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 201
+Lines of code 202
 
 Blank lines 0
 
-Bytes 5590
+Bytes 5611
 
 Definitions 0
 
@@ -332,7 +332,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.044439b265b3bdc820206fc4405212123d0d102afe77d79b4de6ffea9374dfa7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e64456c2214f82b09a99e3e4b6301cc03f94aeed6839b42bf9110443daecacd9.generated.txt)
 
 [root](#folder-configs)
 
@@ -345,11 +345,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 895
+Lines of code 914
 
 Blank lines 0
 
-Bytes 29227
+Bytes 29578
 
 Definitions 0
 
@@ -363,8 +363,8 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1b125534bf2cade474244bcb3333c0f0d16d1b7b5b0ff1120061ebc9d63d670d.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e9f59a03c1db64f746b938d9aeb6a169526ed4c9b082709e16ad0909a61c5215.generated.txt)
 
 ---
 
-[Coordination tree](29-Anatomy.Coordination-tree) · [Governance tree](31-Anatomy.Governance-tree)
+[Secrets](49-Anatomy.Secrets) · [FAQ](51-FAQ)

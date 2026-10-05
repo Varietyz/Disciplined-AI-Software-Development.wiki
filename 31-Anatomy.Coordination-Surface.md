@@ -1,6 +1,6 @@
-# Coordination tree — Anatomy — Bane's Lab
+# Coordination Surface — Anatomy — Bane's Lab
 
-> A member holding 391 files, 45577 lines of code, 5195 definitions and 1583 call edges.
+> A member holding 391 files, 45572 lines of code, 5195 definitions and 1583 call edges.
 
 Canonical: https://banes-lab.com/anatomy/coordination
 
@@ -8,7 +8,7 @@ Canonical: https://banes-lab.com/anatomy/coordination
 
 Source trees, walks and definitions
 
-# Coordination tree
+# Coordination Surface
 
 [View on GitHub](https://github.com/Varietyz/Disciplined-AI-Software-Development/tree/main/coordination.surface)
 
@@ -512,17 +512,17 @@ Source trees, walks and definitions
 
 ## root
 
-A **member** holding **391** files, **45577** lines of code, **5195** definitions and **1583** call edges.
+A **member** holding **391** files, **45572** lines of code, **5195** definitions and **1583** call edges.
 
 ### Stats
 
 Files 391
 
-Lines of code 45577
+Lines of code 45572
 
 Blank lines 6999
 
-Bytes 3340656
+Bytes 3340441
 
 Definitions 5195
 
@@ -586,7 +586,7 @@ A **container** holding **8** files, **1051** lines of code, **0** definitions a
 
 [tools](#folder-coordination-tools)
 
-A **container** holding **306** files, **24387** lines of code, **5093** definitions and **1559** call edges.
+A **container** holding **306** files, **24382** lines of code, **5093** definitions and **1559** call edges.
 
 ### Files
 
@@ -803,7 +803,7 @@ Lines of code 346
 
 Blank lines 0
 
-Bytes 39397
+Bytes 39386
 
 Definitions 0
 
@@ -817,7 +817,7 @@ Flow classes none found
 
 Findings no anomalies
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.20f6f4e27916ac745a7e795ddd0e9422f09231dd7c61d38a006bf661e6e57829.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9f9040c6ecac18d0e8de568e0adcb07b480563d19da503353c2362784d14b97b.generated.txt)
 
 [root](#folder-coordination)
 
@@ -835,7 +835,7 @@ Lines of code 254
 
 Blank lines 58
 
-Bytes 78782
+Bytes 78758
 
 Definitions 0
 
@@ -864,9 +864,9 @@ Frontmatter fields 4
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.01cc76efd205784b2390b992d5c5d5e9aa2cd9b575061e602db10933a1c927c6.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.ce0b03ba0640310018cc7406c467221649cb6f746c980d21e88cda4171c54e70.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.01cc76efd205784b2390b992d5c5d5e9aa2cd9b575061e602db10933a1c927c6.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ce0b03ba0640310018cc7406c467221649cb6f746c980d21e88cda4171c54e70.generated.txt)
 
 [root](#folder-coordination)
 
@@ -883,7 +883,7 @@ Lines of code 50
 
 Blank lines 26
 
-Bytes 10951
+Bytes 10950
 
 Definitions 0
 
@@ -912,9 +912,9 @@ Frontmatter fields 3
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.27eee8e11194e79d967532deb563a1d1f97bec01c4409a4bfe01944663763bf9.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.b73c333a2fdad1a40a24cab163a095c63e35cc7bf9dd6bf8a3aa42bbff6e8a3f.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.27eee8e11194e79d967532deb563a1d1f97bec01c4409a4bfe01944663763bf9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b73c333a2fdad1a40a24cab163a095c63e35cc7bf9dd6bf8a3aa42bbff6e8a3f.generated.txt)
 
 [root](#folder-coordination)
 
@@ -1021,9 +1021,9 @@ Frontmatter fields 0
 bare-path:41
 **conventions** · path in prose must be a code span — expected: `_code.info.generated/mermaid-charts.generated.md`
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.09563ead2c42a920796ee6d91c0ed7dc1450e22191bb895c3e065466eb4ff76b.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.1991b2c47101acded69c0d3f31f76056d441f1f54fcacbbea88aa112273f9589.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.09563ead2c42a920796ee6d91c0ed7dc1450e22191bb895c3e065466eb4ff76b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1991b2c47101acded69c0d3f31f76056d441f1f54fcacbbea88aa112273f9589.generated.txt)
 
 [root](#folder-coordination)
 
@@ -1069,7 +1069,7 @@ Lines of code 9418
 
 Blank lines 0
 
-Bytes 794973
+Bytes 794925
 
 Definitions 0
 
@@ -1423,7 +1423,7 @@ Lines of code 20
 
 Blank lines 0
 
-Bytes 1384
+Bytes 1383
 
 Definitions 0
 
@@ -1452,7 +1452,7 @@ Lines of code 124
 
 Blank lines 0
 
-Bytes 4811
+Bytes 4810
 
 Definitions 0
 
@@ -1655,7 +1655,7 @@ Lines of code 233
 
 Blank lines 0
 
-Bytes 14704
+Bytes 14702
 
 Definitions 0
 
@@ -1713,7 +1713,7 @@ Lines of code 1448
 
 Blank lines 0
 
-Bytes 55281
+Bytes 55276
 
 Definitions 0
 
@@ -1829,7 +1829,7 @@ Lines of code 2695
 
 Blank lines 0
 
-Bytes 357269
+Bytes 357249
 
 Definitions 0
 
@@ -1858,7 +1858,7 @@ Lines of code 78
 
 Blank lines 0
 
-Bytes 43153
+Bytes 43152
 
 Definitions 0
 
@@ -1945,7 +1945,7 @@ Lines of code 399
 
 Blank lines 0
 
-Bytes 16653
+Bytes 16643
 
 Definitions 0
 
@@ -2206,7 +2206,7 @@ Lines of code 560
 
 Blank lines 0
 
-Bytes 36758
+Bytes 36752
 
 Definitions 0
 
@@ -2235,7 +2235,7 @@ Lines of code 480
 
 Blank lines 0
 
-Bytes 25322
+Bytes 25321
 
 Definitions 0
 
@@ -2409,7 +2409,7 @@ Lines of code 33
 
 Blank lines 0
 
-Bytes 4319
+Bytes 4318
 
 Definitions 0
 
@@ -2465,7 +2465,7 @@ Lines of code 6805
 
 Blank lines 1675
 
-Bytes 902262
+Bytes 902253
 
 Definitions 0
 
@@ -2519,7 +2519,7 @@ Lines of code 249
 
 Blank lines 141
 
-Bytes 59694
+Bytes 59692
 
 Definitions 0
 
@@ -2570,7 +2570,7 @@ Lines of code 80
 
 Blank lines 47
 
-Bytes 17444
+Bytes 17443
 
 Definitions 0
 
@@ -2599,9 +2599,9 @@ Frontmatter fields 2
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.350dd9f996d62f444bacca12e745a737dea2eefb9956401ad61de71af222e8d5.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.a6b0d44032adca6d5b3d2aefcc1264f843e21b9786b8272b5494d8bac617a7ea.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.350dd9f996d62f444bacca12e745a737dea2eefb9956401ad61de71af222e8d5.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a6b0d44032adca6d5b3d2aefcc1264f843e21b9786b8272b5494d8bac617a7ea.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [agents](#folder-coordination-provider-agents)
 
@@ -2617,7 +2617,7 @@ Lines of code 86
 
 Blank lines 47
 
-Bytes 23300
+Bytes 23299
 
 Definitions 0
 
@@ -2646,9 +2646,9 @@ Frontmatter fields 2
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.72582f486a6516c371a28aac575c217088eca7a39add32e9dbee48f1edc1a140.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.d218d0c07202e7a9448fe5f598b928fffe96d90a3a82ea9233f183e973b99636.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.72582f486a6516c371a28aac575c217088eca7a39add32e9dbee48f1edc1a140.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d218d0c07202e7a9448fe5f598b928fffe96d90a3a82ea9233f183e973b99636.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [agents](#folder-coordination-provider-agents)
 
@@ -2781,9 +2781,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.89f4cb7650082904742ff5aa941758df278290e3d25c68479988b7914acffb5e.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.784553c096ae33856661a4e05a93143839dad477b0dfa7ee84d73cf6f1089d2f.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.89f4cb7650082904742ff5aa941758df278290e3d25c68479988b7914acffb5e.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.784553c096ae33856661a4e05a93143839dad477b0dfa7ee84d73cf6f1089d2f.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider)
 
@@ -2953,7 +2953,7 @@ Lines of code 2603
 
 Blank lines 849
 
-Bytes 400850
+Bytes 400848
 
 Definitions 0
 
@@ -3126,9 +3126,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.a46935b07bbeb9c89b6fd42697256fb1804443e1565e9be24f72ab107345aedb.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.26acd8b30c52460f9e04f710460444fcfd5848b431df3f4a612ad33fd3c2ea4a.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a46935b07bbeb9c89b6fd42697256fb1804443e1565e9be24f72ab107345aedb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.26acd8b30c52460f9e04f710460444fcfd5848b431df3f4a612ad33fd3c2ea4a.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [rules](#folder-coordination-provider-rules)
 
@@ -3293,7 +3293,7 @@ Lines of code 170
 
 Blank lines 62
 
-Bytes 29545
+Bytes 29543
 
 Definitions 0
 
@@ -3322,9 +3322,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.26d2ec25a2c3a3d7032a2cb3a9317245edab353aa721d236982852d77a03c3bb.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.d468bef9b8a20c539e379da0798af3bc75a5772a08ed55bdaecc72b4c7d5d83e.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.26d2ec25a2c3a3d7032a2cb3a9317245edab353aa721d236982852d77a03c3bb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d468bef9b8a20c539e379da0798af3bc75a5772a08ed55bdaecc72b4c7d5d83e.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [rules](#folder-coordination-provider-rules)
 
@@ -3389,7 +3389,7 @@ Lines of code 467
 
 Blank lines 164
 
-Bytes 38731
+Bytes 38730
 
 Definitions 0
 
@@ -3523,7 +3523,7 @@ Lines of code 189
 
 Blank lines 64
 
-Bytes 16676
+Bytes 16675
 
 Definitions 0
 
@@ -3560,7 +3560,7 @@ Lines of code 189
 
 Blank lines 64
 
-Bytes 16676
+Bytes 16675
 
 Definitions 0
 
@@ -3589,9 +3589,9 @@ Frontmatter fields 2
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.28f0f59a4b6880ee0a1eb97a19a9da24547556e87a8e5e8d81b1ac8cb4b82966.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.216e3e6fc2be3268d31c7d6bf34e617e4423ec986e094f2b19d06066cc205116.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.28f0f59a4b6880ee0a1eb97a19a9da24547556e87a8e5e8d81b1ac8cb4b82966.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.216e3e6fc2be3268d31c7d6bf34e617e4423ec986e094f2b19d06066cc205116.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [skills](#folder-coordination-provider-skills)
 
@@ -3859,7 +3859,7 @@ Lines of code 3244
 
 Blank lines 477
 
-Bytes 274786
+Bytes 274782
 
 Definitions 0
 
@@ -3948,7 +3948,7 @@ Lines of code 699
 
 Blank lines 102
 
-Bytes 57622
+Bytes 57621
 
 Definitions 0
 
@@ -3977,9 +3977,9 @@ Frontmatter fields 11
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.bf80e6e323e03fd7cc4d21e98ce0fb882cecb9fd2d12f967866a8406ee8e3290.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.1f53dd9cf1a383c52e6518d9ef56d0677bbae759cc333a179f3cd6c7ecac8f3d.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.bf80e6e323e03fd7cc4d21e98ce0fb882cecb9fd2d12f967866a8406ee8e3290.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1f53dd9cf1a383c52e6518d9ef56d0677bbae759cc333a179f3cd6c7ecac8f3d.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [templates](#folder-coordination-provider-templates)
 
@@ -4028,9 +4028,9 @@ Frontmatter fields 11
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.23019b9156684422c8a54fe797f06803c68fce02e0fc1ec2876090220f8acd1f.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.21e15044d305a5db638438e92c1cd3781bd4b6bfcbba5ff2aeb6a7094fd8f426.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.23019b9156684422c8a54fe797f06803c68fce02e0fc1ec2876090220f8acd1f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.21e15044d305a5db638438e92c1cd3781bd4b6bfcbba5ff2aeb6a7094fd8f426.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [templates](#folder-coordination-provider-templates)
 
@@ -4101,7 +4101,7 @@ Lines of code 431
 
 Blank lines 85
 
-Bytes 40418
+Bytes 40417
 
 Definitions 0
 
@@ -4130,9 +4130,9 @@ Frontmatter fields 11
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.61ae4fdf6548b5d7484155c468a785180871d2f197fce273d67572ffeac1ba87.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.ea4ca38ed18ebafe50ad2e2c2810f41f09217c7470064ea0ec7a75dec2423bcd.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.61ae4fdf6548b5d7484155c468a785180871d2f197fce273d67572ffeac1ba87.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.ea4ca38ed18ebafe50ad2e2c2810f41f09217c7470064ea0ec7a75dec2423bcd.generated.txt)
 
 [root](#folder-coordination) [.{provider}](#folder-coordination-provider) [templates](#folder-coordination-provider-templates)
 
@@ -4152,7 +4152,7 @@ Lines of code 480
 
 Blank lines 79
 
-Bytes 40868
+Bytes 40866
 
 Definitions 0
 
@@ -4181,9 +4181,9 @@ Frontmatter fields 11
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.96dbe0ed7bf36f350238a1c49b97b5031d52a6806f976c818265e74401c00077.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.7f7b4052a30c5ab61ab28d07622e8343b566c1818a16a81279db9ad3f86ef668.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.96dbe0ed7bf36f350238a1c49b97b5031d52a6806f976c818265e74401c00077.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.7f7b4052a30c5ab61ab28d07622e8343b566c1818a16a81279db9ad3f86ef668.generated.txt)
 
 [root](#folder-coordination)
 
@@ -4227,7 +4227,7 @@ Lines of code 1028
 
 Blank lines 120
 
-Bytes 66347
+Bytes 66335
 
 Definitions 102
 
@@ -4385,7 +4385,7 @@ Lines of code 721
 
 Blank lines 90
 
-Bytes 54026
+Bytes 54014
 
 Definitions 72
 
@@ -4407,112 +4407,112 @@ Findings no anomalies
 
 surfacePath:809
 **relay** · `in 23` · `out 2`
-calls: [packagePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [slotText](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [historyPath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [lifetimeOf](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [within](29-Anatomy.Coordination-tree#file-coordination-tools-core-constants-template-constants-ts), [half](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [halfOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [index](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [index](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [role](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [role](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [role](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [surfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [transition](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [transition](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [siblingSurfaces](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts), [agenda](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts), [leftoverFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-declaration-factory-ts), [immutableRoot](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [pairsFor](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [slotMandates](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [gateFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts), [gateFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts), [unfixturedFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts), [unfixturedFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
+calls: [packagePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [slotText](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [historyPath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [lifetimeOf](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [within](31-Anatomy.Coordination-Surface#file-coordination-tools-core-constants-template-constants-ts), [half](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [halfOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [index](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [index](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [role](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [role](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [role](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [surfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [transition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [transition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [siblingSurfaces](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts), [agenda](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts), [leftoverFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-declaration-factory-ts), [immutableRoot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [pairsFor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [slotMandates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [gateFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts), [gateFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts), [unfixturedFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts), [unfixturedFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts)
 
 isResolved:778
 **relay** · `in 14` · `out 1`
-calls: [slot](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [contentDivides](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [historyPath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [lifetimeOf](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [lifetimeOf](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [regionsOf](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [livenessWindow](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-document-entrypoint-ts), [liveWindow](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [parseConditional](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-coverage-resolver-ts), [immutableRoot](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [isDeclaredSlot](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [pairsFor](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [boundAuthority](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts), [qualityFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts)
+calls: [slot](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [contentDivides](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [historyPath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [lifetimeOf](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [lifetimeOf](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [regionsOf](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [livenessWindow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-document-entrypoint-ts), [liveWindow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [parseConditional](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-coverage-resolver-ts), [immutableRoot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [isDeclaredSlot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [pairsFor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [boundAuthority](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts), [qualityFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-quality-step-ts)
 
 projectRoot:786
 **relay** · `in 5` · `out 2`
-calls: [slotText](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfaceRoot](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [surfacePrefix](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [deliverSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [release](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [extractionCitationRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts), [extractionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+calls: [slotText](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfaceRoot](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [surfacePrefix](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [deliverSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [release](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [extractionCitationRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts), [extractionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 slotText:754
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [historyPath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [projectRoot](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
+called by: [historyPath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [projectRoot](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
 
 declaredFor:283
 **relay** · `in 3` · `out 1`
-calls: [venueLifetime](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [lifetimeOf](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [lifetimeOf](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [seededLifetimeOf](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [venueLifetime](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [lifetimeOf](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [lifetimeOf](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [seededLifetimeOf](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 
 surfaceRoot:782
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [projectRoot](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePrefix](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [rootsOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-reference-rule-ts)
+called by: [projectRoot](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePrefix](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [rootsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-reference-rule-ts)
 
 surfacePrefix:796
 **relay** · `in 2` · `out 3`
-calls: [projectRoot](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfaceRoot](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [toPosix](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [siblingSurfaces](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts), [citedAbsolute](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-claim-validator-ts)
+calls: [projectRoot](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfaceRoot](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [toPosix](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [siblingSurfaces](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts), [citedAbsolute](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-claim-validator-ts)
 
 venueLifetime:262
 **relay** · `in 2` · `out 1`
-calls: [parseVenueLifetime](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [declaredFor](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [regionsFor](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [parseVenueLifetime](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [declaredFor](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [regionsFor](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 
 regionSlots:295
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [contentDivides](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [regionsOf](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+called by: [contentDivides](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [regionsOf](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 
 contentIsImmutable:350
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [isRewritable](29-Anatomy.Coordination-tree#file-coordination-tools-core-filters-checklist-filter-ts), [tenseRoute](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
+called by: [isRewritable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-filters-checklist-filter-ts), [tenseRoute](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
 
 slotList:764
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [absenceFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts), [declaredKinds](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts)
+called by: [absenceFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-quality-step-ts), [declaredKinds](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-quality-step-ts)
 
 slotCount:770
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [livenessWindow](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [liveWindow](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [livenessWindow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [liveWindow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 lifetimeOf:364
 **relay** · `in 1` · `out 5`
-calls: [declaredFor](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [declaredFor](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [permanentSpan](29-Anatomy.Coordination-tree#file-coordination-tools-rules-governance-rule-ts)
+calls: [declaredFor](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [declaredFor](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [permanentSpan](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-governance-rule-ts)
 
 contentDivides:327
 **relay** · `in 1` · `out 2`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [regionSlots](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [regionSlots](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
 
 seededLifetimeOf:288
 **relay** · `in 1` · `out 1`
-calls: [declaredFor](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [runSurfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts)
+calls: [declaredFor](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [runSurfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts)
 
 parseVenueLifetime:209
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [venueLifetime](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+called by: [venueLifetime](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 
 slot:744
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+called by: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 
 toPosix:790
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [surfacePrefix](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+called by: [surfacePrefix](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 
 packagePath:804
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+called by: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 
 historyPath:800
 **entry** · `in 0` · `out 3`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [slotText](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [slotText](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 regionsOf:300
 **entry** · `in 0` · `out 2`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [regionSlots](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [regionSlots](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 regionsFor:278
 **entry** · `in 0` · `out 1`
-calls: [venueLifetime](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [venueLifetime](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 SlotState:5
@@ -4736,12 +4736,12 @@ root:377
 calls: none
 called by: none
 
-BEHAVIOUR_TREE:389
+BEHAVIOR_TREE:389
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-inBehaviourTree:391
+inBehaviorTree:391
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -4800,7 +4800,7 @@ function_expression 1
 
 meta_property 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.442d71ff8524f2d34f2eedaa59f0609970081c73af74b59a6626c4ee7860de62.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.16f9aeadda58bb31143e5fcb79422514048e2685eb61702d53b5ed415578096a.generated.txt)
 
 [root](#folder-coordination) [config](#folder-coordination-config)
 
@@ -5511,7 +5511,7 @@ Lines of code 1051
 
 Blank lines 334
 
-Bytes 103884
+Bytes 103883
 
 Definitions 0
 
@@ -5717,7 +5717,7 @@ Lines of code 163
 
 Blank lines 47
 
-Bytes 15980
+Bytes 15979
 
 Definitions 0
 
@@ -5746,9 +5746,9 @@ Frontmatter fields 0
 Document findings
 none
 
-The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.2a249f6e0dd8c8d07bb5181fef2044ea58cd6f95fda1b86156edf8fe4697ed1c.generated.txt)
+The source is served as text at [the document](https://banes-lab.com/static/source/generated/source.f03996d4024691213cd7569754a5f5313fc81b7db4ec71d7863ea994398ca7d6.generated.txt)
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2a249f6e0dd8c8d07bb5181fef2044ea58cd6f95fda1b86156edf8fe4697ed1c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f03996d4024691213cd7569754a5f5313fc81b7db4ec71d7863ea994398ca7d6.generated.txt)
 
 [root](#folder-coordination) [templates](#folder-coordination-templates)
 
@@ -6001,17 +6001,17 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## tools
 
-A **container** holding **306** files, **24387** lines of code, **5093** definitions and **1559** call edges.
+A **container** holding **306** files, **24382** lines of code, **5093** definitions and **1559** call edges.
 
 ### Stats
 
 Files 306
 
-Lines of code 24387
+Lines of code 24382
 
 Blank lines 4075
 
-Bytes 1117840
+Bytes 1117731
 
 Definitions 5093
 
@@ -6035,7 +6035,7 @@ Findings no anomalies
 
 [core](#folder-coordination-tools-core)
 
-A **container** holding **275** files, **20869** lines of code, **4529** definitions and **1425** call edges.
+A **container** holding **275** files, **20864** lines of code, **4529** definitions and **1425** call edges.
 
 [rules](#folder-coordination-tools-rules)
 
@@ -6121,17 +6121,17 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## core
 
-A **container** holding **275** files, **20869** lines of code, **4529** definitions and **1425** call edges.
+A **container** holding **275** files, **20864** lines of code, **4529** definitions and **1425** call edges.
 
 ### Stats
 
 Files 275
 
-Lines of code 20869
+Lines of code 20864
 
 Blank lines 3671
 
-Bytes 928265
+Bytes 928162
 
 Definitions 4529
 
@@ -6159,7 +6159,7 @@ A **concern** on the **processing** layer holding **13** files, **1234** lines o
 
 [comparators](#folder-coordination-tools-core-comparators)
 
-A **concern** on the **processing** layer holding **2** files, **136** lines of code, **34** definitions and **15** call edges.
+A **concern** on the **processing** layer holding **2** files, **131** lines of code, **34** definitions and **15** call edges.
 
 [constants](#folder-coordination-tools-core-constants)
 
@@ -6454,8 +6454,8 @@ Findings no anomalies
 
 filedNotice:33
 **relay** · `in 4` · `out 1`
-calls: [classesFiled](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts)
-called by: [runEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts), [runEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts), [runExtend](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts), [runRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+calls: [classesFiled](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts)
+called by: [runEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts), [runEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts), [runExtend](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts), [runRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 ENTRY_MARKER:4
 **isolated** · `in 0` · `out 0`
@@ -6629,23 +6629,23 @@ Findings no anomalies
 
 slotsIn:36
 **relay** · `in 2` · `out 1`
-calls: [slotNamesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-binding-analyzer-ts)
-called by: [slotStates](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-binding-analyzer-ts), [honoredIn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts)
+calls: [slotNamesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-binding-analyzer-ts)
+called by: [slotStates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-binding-analyzer-ts), [honoredIn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts)
 
 slotNamesOf:20
 **relay** · `in 1` · `out 1`
-calls: [isSlotName](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-binding-analyzer-ts)
-called by: [slotsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-binding-analyzer-ts)
+calls: [isSlotName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-binding-analyzer-ts)
+called by: [slotsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-binding-analyzer-ts)
 
 slotStates:40
 **relay** · `in 1` · `out 1`
-calls: [slotsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-binding-analyzer-ts)
-called by: [declaredIn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts)
+calls: [slotsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-binding-analyzer-ts)
+called by: [declaredIn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts)
 
 isSlotName:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [slotNamesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-binding-analyzer-ts)
+called by: [slotNamesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-binding-analyzer-ts)
 
 SLOT_OPEN:4
 **isolated** · `in 0` · `out 0`
@@ -6774,18 +6774,18 @@ Findings no anomalies
 
 nextWidth:31
 **relay** · `in 1` · `out 1`
-calls: [isSeparator](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-blocking-analyzer-ts)
-called by: [ungatedRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-blocking-analyzer-ts)
+calls: [isSeparator](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-blocking-analyzer-ts)
+called by: [ungatedRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-blocking-analyzer-ts)
 
 ungatedRows:38
 **relay** · `in 1` · `out 1`
-calls: [nextWidth](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-blocking-analyzer-ts)
-called by: [recordFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+calls: [nextWidth](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-blocking-analyzer-ts)
+called by: [recordFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
 
 isSeparator:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [nextWidth](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-blocking-analyzer-ts)
+called by: [nextWidth](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-blocking-analyzer-ts)
 
 CELL:3
 **isolated** · `in 0` · `out 0`
@@ -6917,36 +6917,36 @@ Findings no anomalies
 boardRecords:137
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [activeSeats](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts), [activeSet](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts), [venueRecords](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-venue-reader-ts), [holdsRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [activeSeats](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts), [activeSet](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts), [venueRecords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-venue-reader-ts), [holdsRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 activeSeats:167
 **relay** · `in 3` · `out 2`
-calls: [boardRecords](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts), [stateOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts)
-called by: [activeAgents](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts), [receiverResolves](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts), [seatedLetters](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
+calls: [boardRecords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts), [stateOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts)
+called by: [activeAgents](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts), [receiverResolves](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts), [seatedLetters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
 
 unresolvedAddressing:31
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [checkItemAddressing](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts)
+called by: [checkItemAddressing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts)
 
 closesRecord:98
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [advance](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts)
+called by: [advance](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts)
 
 stateOf:168
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [activeSeats](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts)
+called by: [activeSeats](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts)
 
 advance:116
 **entry** · `in 0` · `out 1`
-calls: [closesRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts)
+calls: [closesRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts)
 called by: none
 
 activeAgents:176
 **entry** · `in 0` · `out 1`
-calls: [activeSeats](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts)
+calls: [activeSeats](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts)
 called by: none
 
 AGENT_PREFIX:6
@@ -7247,11 +7247,11 @@ Findings no anomalies
 close:11
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [phaseSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-checklist-analyzer-ts), [phaseSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-checklist-analyzer-ts), [phaseSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-checklist-analyzer-ts)
+called by: [phaseSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-checklist-analyzer-ts), [phaseSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-checklist-analyzer-ts), [phaseSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-checklist-analyzer-ts)
 
 phaseSpans:4
 **entry** · `in 0` · `out 3`
-calls: [close](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-checklist-analyzer-ts), [close](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-checklist-analyzer-ts), [close](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-checklist-analyzer-ts)
+calls: [close](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-checklist-analyzer-ts), [close](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-checklist-analyzer-ts), [close](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-checklist-analyzer-ts)
 called by: none
 
 out:5
@@ -7353,72 +7353,72 @@ Findings no anomalies
 
 clauseLines:148
 **relay** · `in 5` · `out 1`
-calls: [clauseSection](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
-called by: [strandedDeferrals](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts), [successorView](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts), [unarrivedDeferrals](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts), [unoriginatedInheritance](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts), [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+calls: [clauseSection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+called by: [strandedDeferrals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts), [successorView](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts), [unarrivedDeferrals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts), [unoriginatedInheritance](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts), [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 opensSection:103
 **relay** · `in 2` · `out 1`
-calls: [isSectionBoundary](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
-called by: [clauseSection](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [insideFlags](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+calls: [isSectionBoundary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+called by: [clauseSection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [insideFlags](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 
 isSectionBoundary:80
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [insideFlags](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [opensSection](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+called by: [insideFlags](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [opensSection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 
 isStatedClause:99
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [clauseSection](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [clauseSection](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+called by: [clauseSection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [clauseSection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 
 clauseSection:119
 **relay** · `in 1` · `out 4`
-calls: [isStatedClause](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [isStatedClause](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [opensSection](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [receiverOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
-called by: [clauseLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+calls: [isStatedClause](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [isStatedClause](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [opensSection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [receiverOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+called by: [clauseLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 
 isHeadingCharacter:34
 **relay** · `in 1` · `out 1`
-calls: [isDigit](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
-called by: [headingIsWhole](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+calls: [isDigit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+called by: [headingIsWhole](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 
 isDigit:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isHeadingCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+called by: [isHeadingCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 
 declaredHeading:38
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [headingOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [headingOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 receiverOf:61
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [clauseSection](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+called by: [clauseSection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 
-unemphasised:72
+unemphasized:72
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [clauseOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+called by: [clauseOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 
 deferredClauses:139
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [successorView](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
+called by: [successorView](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
 
 insideFlags:107
 **entry** · `in 0` · `out 2`
-calls: [isSectionBoundary](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [opensSection](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+calls: [isSectionBoundary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [opensSection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 called by: none
 
 headingIsWhole:42
 **entry** · `in 0` · `out 1`
-calls: [isHeadingCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+calls: [isHeadingCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 called by: none
 
 clauseOf:94
 **entry** · `in 0` · `out 1`
-calls: [unemphasised](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+calls: [unemphasized](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 called by: none
 
 SIGN_OFF_ABSENT:4
@@ -7600,7 +7600,7 @@ object_type 1
 
 literal_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c48aa721874e14bff838cd53cd1fef6145d75ece91eebb2b73048126dc00bc9a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b5d8cd19fcd78e47d570f5611d8cf50cd9ab561f37e38732283d3d1386b1fcd5.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [analyzers](#folder-coordination-tools-core-analyzers)
 
@@ -7639,21 +7639,21 @@ Findings no anomalies
 delimitersIn:67
 **leaf** · `in 7` · `out 0`
 calls: none
-called by: [itemSpanFlags](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-fence-analyzer-ts), [spansOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-fence-analyzer-ts), [anchorsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-snapshot-analyzer-ts), [nextOrdinal](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts), [fenceCounts](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-fence-inspector-ts), [recordSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-fence-inspector-ts), [depthChanges](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [itemSpanFlags](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-fence-analyzer-ts), [spansOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-fence-analyzer-ts), [anchorsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-snapshot-analyzer-ts), [nextOrdinal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts), [fenceCounts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-fence-inspector-ts), [recordSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-fence-inspector-ts), [depthChanges](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 
 runEnd:28
 **entry** · `in 0` · `out 1`
-calls: [accepts](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+calls: [accepts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 called by: none
 
 spansOf:81
 **entry** · `in 0` · `out 1`
-calls: [delimitersIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-fence-analyzer-ts)
+calls: [delimitersIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-fence-analyzer-ts)
 called by: none
 
 itemSpanFlags:119
 **entry** · `in 0` · `out 1`
-calls: [delimitersIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-fence-analyzer-ts)
+calls: [delimitersIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-fence-analyzer-ts)
 called by: none
 
 OPEN_MARKER:4
@@ -7899,26 +7899,26 @@ Findings no anomalies
 localImports:54
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [moduleSource](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-graph-analyzer-ts), [claimedByRule](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts), [reachableFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-writer-validator-ts)
+called by: [moduleSource](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-graph-analyzer-ts), [claimedByRule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts), [reachableFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-writer-validator-ts)
 
 walk:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [cyclesIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-graph-analyzer-ts)
+called by: [cyclesIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-graph-analyzer-ts)
 
 withoutTypeImports:77
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [moduleSource](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-graph-analyzer-ts)
+called by: [moduleSource](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-graph-analyzer-ts)
 
 moduleSource:95
 **entry** · `in 0` · `out 3`
-calls: [localImports](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-graph-analyzer-ts), [withoutTypeImports](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-graph-analyzer-ts), [isFilesystemRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
+calls: [localImports](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-graph-analyzer-ts), [withoutTypeImports](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-graph-analyzer-ts), [isFilesystemRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
 called by: none
 
 cyclesIn:11
 **entry** · `in 0` · `out 1`
-calls: [walk](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-graph-analyzer-ts)
+calls: [walk](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-graph-analyzer-ts)
 called by: none
 
 CYCLE_JOIN:4
@@ -8115,32 +8115,32 @@ Findings no anomalies
 
 enumerationAt:57
 **relay** · `in 1` · `out 2`
-calls: [lineOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-literal-analyzer-ts), [nameEndingAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-literal-analyzer-ts)
-called by: [unboundedEnumerations](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-literal-analyzer-ts)
+calls: [lineOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-literal-analyzer-ts), [nameEndingAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-literal-analyzer-ts)
+called by: [unboundedEnumerations](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-literal-analyzer-ts)
 
 unboundedEnumerations:71
 **relay** · `in 1` · `out 2`
-calls: [enumerationAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-literal-analyzer-ts), [endOfQuoted](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-comment-predicate-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-literal-rule-ts)
+calls: [enumerationAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-literal-analyzer-ts), [endOfQuoted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-comment-predicate-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-literal-rule-ts)
 
 nameEndingAt:49
 **relay** · `in 1` · `out 1`
-calls: [isWordCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
-called by: [enumerationAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-literal-analyzer-ts)
+calls: [isWordCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
+called by: [enumerationAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-literal-analyzer-ts)
 
 lineOf:32
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [enumerationAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-literal-analyzer-ts)
+called by: [enumerationAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-literal-analyzer-ts)
 
 endsLine:105
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [closingQuote](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-literal-analyzer-ts)
+called by: [closingQuote](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-literal-analyzer-ts)
 
 closingQuote:102
 **entry** · `in 0` · `out 1`
-calls: [endsLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-literal-analyzer-ts)
+calls: [endsLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-literal-analyzer-ts)
 called by: none
 
 MODULE_SUFFIX:6
@@ -8355,37 +8355,37 @@ Findings no anomalies
 
 carriesMarker:117
 **relay** · `in 2` · `out 2`
-calls: [standsAlone](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts), [terminatesClause](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts)
-called by: [checkMarkers](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [historyIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+calls: [standsAlone](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts), [terminatesClause](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts)
+called by: [checkMarkers](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [historyIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 
 standsAlone:111
 **relay** · `in 1` · `out 3`
-calls: [joinedToWord](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts), [isWordCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts), [isWordCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
-called by: [carriesMarker](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts)
+calls: [joinedToWord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts), [isWordCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts), [isWordCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
+called by: [carriesMarker](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts)
 
 joinedToWord:88
 **relay** · `in 1` · `out 1`
-calls: [isWordCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
-called by: [standsAlone](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts)
+calls: [isWordCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
+called by: [standsAlone](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts)
 
 terminatesClause:99
 **relay** · `in 1` · `out 1`
-calls: [isWordCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
-called by: [carriesMarker](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts)
+calls: [isWordCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
+called by: [carriesMarker](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts)
 
 balanced:49
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [quotedSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts)
+called by: [quotedSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts)
 
 spansFor:60
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [quotedSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts)
+called by: [quotedSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts)
 
 quotedSpans:75
 **entry** · `in 0` · `out 2`
-calls: [balanced](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts), [spansFor](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts)
+calls: [balanced](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts), [spansFor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts)
 called by: none
 
 QUOTES:3
@@ -8566,26 +8566,26 @@ Findings no anomalies
 markOf:19
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [measured](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-snapshot-analyzer-ts)
+called by: [measured](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-snapshot-analyzer-ts)
 
 isFrozen:80
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [measured](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-snapshot-analyzer-ts)
+called by: [measured](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-snapshot-analyzer-ts)
 
 lifetimeLabel:84
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [measured](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-snapshot-analyzer-ts)
+called by: [measured](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-snapshot-analyzer-ts)
 
 measured:88
 **entry** · `in 0` · `out 3`
-calls: [isFrozen](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-snapshot-analyzer-ts), [lifetimeLabel](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-snapshot-analyzer-ts), [markOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-snapshot-analyzer-ts)
+calls: [isFrozen](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-snapshot-analyzer-ts), [lifetimeLabel](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-snapshot-analyzer-ts), [markOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-snapshot-analyzer-ts)
 called by: none
 
 anchorsOf:39
 **entry** · `in 0` · `out 1`
-calls: [delimitersIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-fence-analyzer-ts)
+calls: [delimitersIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-fence-analyzer-ts)
 called by: none
 
 MARKDOWN:7
@@ -8752,42 +8752,42 @@ Findings no anomalies
 
 isWordChar:21
 **relay** · `in 4` · `out 1`
-calls: [isWordCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
-called by: [identifiersIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts), [matchesAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts), [matchesAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts), [wordFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts)
+calls: [isWordCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
+called by: [identifiersIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts), [matchesAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts), [matchesAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts), [wordFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts)
 
 isAllLetters:29
 **relay** · `in 2` · `out 1`
-calls: [isLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts)
-called by: [memberKey](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts), [memberValue](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts)
+calls: [isLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts)
+called by: [memberKey](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts), [memberValue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts)
 
 memberKey:115
 **relay** · `in 1` · `out 1`
-calls: [isAllLetters](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts)
-called by: [factsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
+calls: [isAllLetters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts)
+called by: [factsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
 
 isLetter:25
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isAllLetters](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts)
+called by: [isAllLetters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts)
 
 matchesAt:61
 **entry** · `in 0` · `out 2`
-calls: [isWordChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts), [isWordChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts)
+calls: [isWordChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts), [isWordChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts)
 called by: none
 
 wordFrom:79
 **entry** · `in 0` · `out 1`
-calls: [isWordChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts)
+calls: [isWordChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts)
 called by: none
 
 identifiersIn:87
 **entry** · `in 0` · `out 1`
-calls: [isWordChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts)
+calls: [isWordChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts)
 called by: none
 
 memberValue:105
 **entry** · `in 0` · `out 1`
-calls: [isAllLetters](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts)
+calls: [isAllLetters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts)
 called by: none
 
 QUOTES:3
@@ -8975,36 +8975,36 @@ Findings no anomalies
 splitOn:66
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [axisNamedBy](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts), [definesTheAxis](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
+called by: [axisNamedBy](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts), [definesTheAxis](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
 
 declaredRow:148
 **relay** · `in 1` · `out 2`
-calls: [definesTheAxis](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts), [statesTheSet](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
-called by: [declaredIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
+calls: [definesTheAxis](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts), [statesTheSet](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
+called by: [declaredIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
 
 definesTheAxis:128
 **relay** · `in 1` · `out 1`
-calls: [splitOn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
-called by: [declaredRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
+calls: [splitOn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
+called by: [declaredRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
 
 columnsOf:96
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [declaredIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
+called by: [declaredIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
 
 statesTheSet:113
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [declaredRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
+called by: [declaredRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
 
 declaredIn:157
 **entry** · `in 0` · `out 2`
-calls: [columnsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts), [declaredRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
+calls: [columnsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts), [declaredRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
 called by: none
 
 axisNamedBy:87
 **entry** · `in 0` · `out 1`
-calls: [splitOn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
+calls: [splitOn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-vocabulary-analyzer-ts)
 called by: none
 
 CELL:4
@@ -9192,17 +9192,17 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 ## comparators
 
-A **concern** on the **processing** layer holding **2** files, **136** lines of code, **34** definitions and **15** call edges.
+A **concern** on the **processing** layer holding **2** files, **131** lines of code, **34** definitions and **15** call edges.
 
 ### Stats
 
 Files 2
 
-Lines of code 136
+Lines of code 131
 
 Blank lines 18
 
-Bytes 6330
+Bytes 6294
 
 Definitions 34
 
@@ -9240,7 +9240,7 @@ the folder's walk 667 steps
 - Subject: snapshot
 - Concern: comparator
 - Layer: processing
-- 96 lines of code
+- 91 lines of code
 - 23 definitions
 - 14 call edges
 
@@ -9281,11 +9281,11 @@ Findings no anomalies
 worstOf:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [worstVerdicts](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-gate-comparator-ts)
+called by: [worstVerdicts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-gate-comparator-ts)
 
 worstVerdicts:21
 **entry** · `in 0` · `out 1`
-calls: [worstOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-gate-comparator-ts)
+calls: [worstOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-gate-comparator-ts)
 called by: none
 
 CLEAR_STATES:3
@@ -9381,11 +9381,11 @@ The source is served as text at [the source](https://banes-lab.com/static/source
 
 Files 1
 
-Lines of code 96
+Lines of code 91
 
 Blank lines 11
 
-Bytes 4645
+Bytes 4609
 
 Definitions 23
 
@@ -9405,117 +9405,117 @@ leaf flow 1
 
 Findings no anomalies
 
-judgement:8
+judgment:8
 **leaf** · `in 9` · `out 0`
 calls: none
-called by: [judgeAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgeAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgeAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgeAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts)
+called by: [judgeAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgeAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgeAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgeAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts)
 
-judgePresent:31
+judgePresent:26
 **relay** · `in 1` · `out 7`
-calls: [judgement](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgement](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgement](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgement](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgement](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [frozenFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-snapshot-factory-ts), [shortenedFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-snapshot-factory-ts)
-called by: [compared](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts)
+calls: [judgment](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgment](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgment](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgment](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgment](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [frozenFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-snapshot-factory-ts), [shortenedFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-snapshot-factory-ts)
+called by: [compared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts)
 
 judgeAbsent:12
 **relay** · `in 1` · `out 5`
-calls: [judgement](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgement](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgement](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgement](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [shortenedFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-snapshot-factory-ts)
-called by: [compared](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts)
+calls: [judgment](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgment](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgment](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgment](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [shortenedFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-snapshot-factory-ts)
+called by: [compared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts)
 
-compared:51
+compared:46
 **entry** · `in 0` · `out 2`
-calls: [judgeAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts)
+calls: [judgeAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts)
 called by: none
 
-carried:19
+carried:14
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-stranded:25
+stranded:20
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-held:36
+held:31
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-missing:37
+missing:32
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-priorHeld:39
+priorHeld:34
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-difference:40
+difference:35
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-now:53
+now:48
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-verdictsOf:60
+verdictsOf:55
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-baselineOf:72
+baselineOf:67
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-comparison:86
+comparison:81
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-extents:87
+extents:82
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-{ current }:88
+{ current }:83
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-retained:89
+retained:84
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-comparable:90
+comparable:85
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-judged:91
+judged:86
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-unseen:93
+unseen:88
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-verdicts:94
+verdicts:89
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-surfaces:95
+surfaces:90
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
 
-fresh:96
+fresh:91
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -9554,7 +9554,7 @@ undefined 1
 
 augmented_assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0afd61540703cdbe1a107cbe6380c0160b871602dd968b3f1e393ea7d5b6d2e8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1c7afeb98a179ebfa9c8e70dc4c92e8985f3283cce012951e4240dc3bf9fc65d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -9570,7 +9570,7 @@ Lines of code 384
 
 Blank lines 122
 
-Bytes 26338
+Bytes 26330
 
 Definitions 126
 
@@ -10032,7 +10032,7 @@ Lines of code 23
 
 Blank lines 20
 
-Bytes 1379
+Bytes 1376
 
 Definitions 20
 
@@ -10071,7 +10071,7 @@ GATE_FIELDS:11
 calls: none
 called by: none
 
-JUDGEMENT_KIND:13
+JUDGMENT_KIND:13
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -10180,7 +10180,7 @@ number 1
 
 type_annotation 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c034dd845ab9b6066e98807f46896dd23ada1b71229409771f8cad51ec6318a0.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.63bdbf3e9e9a5ec409b05164252e6fb71ae8190f413ccded4291f844bf9c810e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -10729,7 +10729,7 @@ Lines of code 28
 
 Blank lines 20
 
-Bytes 1801
+Bytes 1797
 
 Definitions 20
 
@@ -10768,7 +10768,7 @@ NO_FIX_FLAG:14
 calls: none
 called by: none
 
-BEHAVIOUR_DOCUMENT:16
+BEHAVIOR_DOCUMENT:16
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -10778,7 +10778,7 @@ BOOTSTRAP_DOCUMENT:18
 calls: none
 called by: none
 
-BEHAVIOUR_TREE_PLACEHOLDER:20
+BEHAVIOR_TREE_PLACEHOLDER:20
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -10877,7 +10877,7 @@ arrow_function 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fde20e21fcdadf13c7ae19d3b1c6f471b2dd0e937d857923bea92fa471077fc9.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.03c5b2544369cab445150bdce647dcf37997f0fc514d022ff23751876c7a9669.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -11166,7 +11166,7 @@ Lines of code 18
 
 Blank lines 15
 
-Bytes 1005
+Bytes 1004
 
 Definitions 15
 
@@ -11184,7 +11184,7 @@ Findings no anomalies
 
 within:3
 **entry** · `in 0` · `out 1`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 TEMPLATE_ROOT:7
@@ -11291,7 +11291,7 @@ function_expression 1
 
 formal_parameters 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8feb9e124542e74801718d0aea501153df52272462b467a6f8a0db4ad80ce84f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f01ee125f042884d151ed49ce96c44ad32c4a6c5bba22629e1404ba6ab884a66.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [constants](#folder-coordination-tools-core-constants)
 
@@ -11620,52 +11620,52 @@ Findings no anomalies
 
 deliverSince:146
 **relay** · `in 3` · `out 3`
-calls: [projectRoot](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [argumentValue](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [changesSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts)
-called by: [awaitChange](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+calls: [projectRoot](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [argumentValue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [changesSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts)
+called by: [awaitChange](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 release:150
 **relay** · `in 3` · `out 2`
-calls: [projectRoot](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [releaseWaiter](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts)
-called by: [poll](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+calls: [projectRoot](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [releaseWaiter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts)
+called by: [poll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 poll:154
 **relay** · `in 1` · `out 10`
-calls: [deliverSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [deliverSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [release](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [release](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [release](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [sleep](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [watchChanged](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [watchQuiet](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [watchRemoved](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [awaitChange](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+calls: [deliverSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [deliverSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [release](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [release](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [release](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [sleep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [watchChanged](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [watchQuiet](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [watchRemoved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [awaitChange](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 awaitChange:180
 **relay** · `in 1` · `out 4`
-calls: [deliverSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [watchAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+calls: [deliverSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [watchAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 runBarrier:83
 **relay** · `in 1` · `out 2`
-calls: [rosterOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [barrierState](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts)
-called by: [barrier](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+calls: [rosterOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [barrierState](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts)
+called by: [barrier](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 rosterOf:72
 **relay** · `in 1` · `out 1`
-calls: [writingSeats](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
-called by: [runBarrier](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+calls: [writingSeats](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
+called by: [runBarrier](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 writingSeats:45
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [rosterOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+called by: [rosterOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 sleep:140
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [poll](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+called by: [poll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 admitWaiter:100
 **entry** · `in 0` · `out 4`
-calls: [writeWaiters](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts), [waitAllParked](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [waitSolitary](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [watching](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
+calls: [writeWaiters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts), [waitAllParked](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [waitSolitary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [watching](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
 called by: none
 
 livenessWindow:38
 **entry** · `in 0` · `out 2`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [slotCount](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [slotCount](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 NO_WAIT_FLAG:23
@@ -11845,42 +11845,42 @@ Findings no anomalies
 
 contractBreaches:54
 **relay** · `in 1` · `out 1`
-calls: [taskBlocks](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
-called by: [inspectSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [taskBlocks](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [inspectSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 phaseBreaches:96
 **relay** · `in 1` · `out 1`
-calls: [emptyPhases](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
-called by: [inspectSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [emptyPhases](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [inspectSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 historyBreaches:75
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inspectSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+called by: [inspectSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 inspectSurface:106
 **entry** · `in 0` · `out 10`
-calls: [contractBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts), [historyBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts), [phaseBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts), [inspectProtocol](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts), [scaffoldLabels](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts), [agentBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts), [closureBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts), [idBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts), [declaresContract](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [taskBlocks](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+calls: [contractBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts), [historyBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts), [phaseBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts), [inspectProtocol](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts), [scaffoldLabels](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts), [agentBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts), [closureBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts), [idBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts), [declaresContract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [taskBlocks](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 called by: none
 
 activeSet:34
 **entry** · `in 0` · `out 2`
-calls: [boardRecords](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts), [peerSet](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+calls: [boardRecords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts), [peerSet](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 called by: none
 
 contractOf:25
 **entry** · `in 0` · `out 1`
-calls: [readTemplateContract](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts)
+calls: [readTemplateContract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts)
 called by: none
 
 rowMarkersOf:29
 **entry** · `in 0` · `out 1`
-calls: [readRowMarkers](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts)
+calls: [readRowMarkers](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts)
 called by: none
 
 countBreaches:44
 **entry** · `in 0` · `out 1`
-calls: [countLiterals](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts)
+calls: [countLiterals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts)
 called by: none
 
 template:30
@@ -11992,42 +11992,42 @@ Findings no anomalies
 
 removal:69
 **relay** · `in 2` · `out 2`
-calls: [emit](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [runCompression](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts)
-called by: [closure](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [compress](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+calls: [emit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [runCompression](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts)
+called by: [closure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [compress](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 alreadyGone:42
 **relay** · `in 2` · `out 1`
-calls: [isItemId](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
-called by: [closure](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [compress](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+calls: [isItemId](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
+called by: [closure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [compress](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 closure:80
 **relay** · `in 1` · `out 5`
-calls: [alreadyGone](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [removal](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [closureSettled](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [emptyExtractionCheck](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [readersOutstanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [tidyOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+calls: [alreadyGone](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [removal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [closureSettled](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [emptyExtractionCheck](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [readersOutstanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [tidyOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 refuseVenueRemoval:149
 **relay** · `in 1` · `out 3`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [twinAdmitted](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [venueNoRemoval](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [tidyOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [twinAdmitted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [venueNoRemoval](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [tidyOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 emit:31
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [removal](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+called by: [removal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 compress:120
 **entry** · `in 0` · `out 3`
-calls: [alreadyGone](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [removal](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [compressSettled](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
+calls: [alreadyGone](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [removal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [compressSettled](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
 called by: none
 
 tidyOf:169
 **entry** · `in 0` · `out 2`
-calls: [closure](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [refuseVenueRemoval](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+calls: [closure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [refuseVenueRemoval](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 called by: none
 
 heldReaders:54
 **entry** · `in 0` · `out 1`
-calls: [unmarkedReaders](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+calls: [unmarkedReaders](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 called by: none
 
 REPO_ROOT:27
@@ -12227,67 +12227,67 @@ Findings no anomalies
 
 halfOutcome:121
 **relay** · `in 1` · `out 3`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [argumentValue](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runHalf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-conduct-runner-ts)
-called by: [half](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [argumentValue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runHalf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-conduct-runner-ts)
+called by: [half](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 transition:154
 **entry** · `in 0` · `out 6`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [argumentValue](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [argumentValue](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [refuseFixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runTransition](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [argumentValue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [argumentValue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [refuseFixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runTransition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 called by: none
 
 role:86
 **entry** · `in 0` · `out 5`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [refuseFixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runRole](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-role-runner-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [refuseFixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runRole](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-role-runner-ts)
 called by: none
 
 surfaceRaise:101
 **entry** · `in 0` · `out 4`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [refuseFixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [healRequested](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts), [runSurfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [refuseFixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [healRequested](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts), [runSurfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts)
 called by: none
 
 index:170
 **entry** · `in 0` · `out 4`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [refuseFixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runIndex](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [refuseFixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runIndex](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 called by: none
 
 extract:60
 **entry** · `in 0` · `out 3`
-calls: [bodyOr](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [refuseFixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+calls: [bodyOr](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [refuseFixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 called by: none
 
 half:132
 **entry** · `in 0` · `out 3`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [halfOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [refuseFixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [halfOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [refuseFixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
 called by: none
 
 append:34
 **entry** · `in 0` · `out 2`
-calls: [refuseFixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runExtend](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+calls: [refuseFixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runExtend](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 called by: none
 
 repair:50
 **entry** · `in 0` · `out 2`
-calls: [refuseFixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+calls: [refuseFixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 called by: none
 
 fixture:70
 **entry** · `in 0` · `out 2`
-calls: [bodyOr](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runFixture](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+calls: [bodyOr](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runFixture](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 called by: none
 
 member:79
 **entry** · `in 0` · `out 2`
-calls: [bodyOr](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runMember](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-member-runner-ts)
+calls: [bodyOr](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runMember](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-member-runner-ts)
 called by: none
 
 task:142
 **entry** · `in 0` · `out 2`
-calls: [joinedValue](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runTask](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-task-runner-ts)
+calls: [joinedValue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runTask](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-task-runner-ts)
 called by: none
 
 mark:149
 **entry** · `in 0` · `out 1`
-calls: [runMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+calls: [runMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 called by: none
 
 REPO_ROOT:24
@@ -12446,26 +12446,26 @@ Findings no anomalies
 writeOrExit:75
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [postComposable](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts), [postComposable](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts), [postComposable](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+called by: [postComposable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts), [postComposable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts), [postComposable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 venueFiles:19
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [siblingSurfaces](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts), [siblingSurfaces](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+called by: [siblingSurfaces](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts), [siblingSurfaces](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 postItem:42
 **relay** · `in 1` · `out 4`
-calls: [ownClaimEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-claim-reporter-ts), [ownDischargeEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-claim-reporter-ts), [openVenueEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts), [unreadEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-snapshot-resolver-ts)
-called by: [postComposable](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+calls: [ownClaimEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-claim-reporter-ts), [ownDischargeEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-claim-reporter-ts), [openVenueEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts), [unreadEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-snapshot-resolver-ts)
+called by: [postComposable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 postComposable:82
 **entry** · `in 0` · `out 10`
-calls: [postItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts), [writeOrExit](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts), [writeOrExit](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts), [writeOrExit](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts), [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [writeFieldMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts), [runField](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [runReadMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts), [runSignature](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts), [operandsMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
+calls: [postItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts), [writeOrExit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts), [writeOrExit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts), [writeOrExit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts), [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [writeFieldMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts), [runField](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [runReadMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts), [runSignature](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts), [operandsMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
 called by: none
 
 siblingSurfaces:31
 **entry** · `in 0` · `out 4`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePrefix](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [venueFiles](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts), [venueFiles](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePrefix](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [venueFiles](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts), [venueFiles](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 called by: none
 
 REPO_ROOT:17
@@ -12608,16 +12608,16 @@ Findings no anomalies
 bypassedStage:11
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [walkRule](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-rule-coordinator-ts), [walkRule](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-rule-coordinator-ts)
+called by: [walkRule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-rule-coordinator-ts), [walkRule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-rule-coordinator-ts)
 
 checkRule:38
 **relay** · `in 1` · `out 1`
-calls: [writeRuleReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
-called by: [walkRule](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-rule-coordinator-ts)
+calls: [writeRuleReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
+called by: [walkRule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-rule-coordinator-ts)
 
 walkRule:85
 **entry** · `in 0` · `out 3`
-calls: [bypassedStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-rule-coordinator-ts), [bypassedStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-rule-coordinator-ts), [checkRule](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-rule-coordinator-ts)
+calls: [bypassedStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-rule-coordinator-ts), [bypassedStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-rule-coordinator-ts), [checkRule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-rule-coordinator-ts)
 called by: none
 
 SAT_OUT:9
@@ -12763,61 +12763,61 @@ Findings no anomalies
 citingArchive:40
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [retire](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+called by: [retire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 retire:52
 **entry** · `in 0` · `out 5`
-calls: [citingArchive](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts), [openVenues](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts), [surfaceEntries](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts), [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts), [healRequested](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+calls: [citingArchive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts), [openVenues](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts), [surfaceEntries](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts), [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts), [healRequested](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 called by: none
 
 agenda:80
 **entry** · `in 0` · `out 5`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [argumentValue](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [joinedValue](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [refuseFixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runAgendaRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-agenda-runner-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [argumentValue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [joinedValue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [refuseFixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runAgendaRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-agenda-runner-ts)
 called by: none
 
 raise:22
 **entry** · `in 0` · `out 2`
-calls: [argumentValue](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+calls: [argumentValue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 called by: none
 
 relocate:35
 **entry** · `in 0` · `out 1`
-calls: [runRelocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+calls: [runRelocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 called by: none
 
 roster:70
 **entry** · `in 0` · `out 1`
-calls: [runRoster](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+calls: [runRoster](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 called by: none
 
 inherit:75
 **entry** · `in 0` · `out 1`
-calls: [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+calls: [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 called by: none
 
 record:101
 **entry** · `in 0` · `out 1`
-calls: [runRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts)
+calls: [runRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts)
 called by: none
 
 retract:107
 **entry** · `in 0` · `out 1`
-calls: [runRetract](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+calls: [runRetract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 called by: none
 
 successor:112
 **entry** · `in 0` · `out 1`
-calls: [runSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+calls: [runSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 called by: none
 
 defer:117
 **entry** · `in 0` · `out 1`
-calls: [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+calls: [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 called by: none
 
 arrive:129
 **entry** · `in 0` · `out 1`
-calls: [runArrive](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+calls: [runArrive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 called by: none
 
 REPO_ROOT:20
@@ -13054,32 +13054,32 @@ Findings no anomalies
 
 refuseInvocation:118
 **relay** · `in 1` · `out 5`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [releaseAgent](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts), [argumentsUnknown](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [exclusiveCombined](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [releaseAgent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts), [argumentsUnknown](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [exclusiveCombined](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 help:107
 **relay** · `in 1` · `out 3`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [venueFieldLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts), [waitHelp](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-invocation-strings-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [venueFieldLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts), [waitHelp](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-invocation-strings-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 refuseAuthority:136
 **relay** · `in 1` · `out 1`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 act:137
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [bodyOr](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
+called by: [bodyOr](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
 
 main:144
 **entry** · `in 0` · `out 11`
-calls: [awaitChange](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [help](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [refuseAuthority](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [refuseInvocation](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [runExclusive](29-Anatomy.Coordination-tree#file-coordination-tools-core-orchestrators-invocation-orchestrator-ts), [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [runSweep](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts), [venueNoSweep](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [writesNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-entrypoint-validator-ts)
+calls: [awaitChange](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [help](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [refuseAuthority](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [refuseInvocation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [runExclusive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-orchestrators-invocation-orchestrator-ts), [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [runSweep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts), [venueNoSweep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [writesNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-entrypoint-validator-ts)
 called by: none
 
 barrier:112
 **entry** · `in 0` · `out 1`
-calls: [runBarrier](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+calls: [runBarrier](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 called by: none
 
 RESTATES:29
@@ -13254,22 +13254,22 @@ Findings no anomalies
 
 holdEdges:70
 **relay** · `in 1` · `out 2`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [orderingsBlock](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [orderingsBlock](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
 
 main:107
 **entry** · `in 0` · `out 7`
-calls: [slotText](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [holdEdges](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [converged](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [convergeHelp](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [convergePreview](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
+calls: [slotText](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [holdEdges](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [converged](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [convergeHelp](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [convergePreview](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
 called by: none
 
 venueOperand:56
 **entry** · `in 0` · `out 4`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [convergeAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [convergeNotVenue](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [convergeAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [convergeNotVenue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
 called by: none
 
 archiveDestination:93
 **entry** · `in 0` · `out 4`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [archiveNameTaken](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [archiveRootMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [archiveNameTaken](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [archiveRootMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
 called by: none
 
 REPO_ROOT:25
@@ -13432,46 +13432,46 @@ Findings no anomalies
 refused:54
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [resolveFile](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [resolveFile](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+called by: [resolveFile](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [resolveFile](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 
 rewriteRecorded:58
 **relay** · `in 1` · `out 4`
-calls: [hasFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts), [isCorpusMoveList](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts), [noMovesList](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-corpus-strings-ts), [rewroteLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-corpus-strings-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+calls: [hasFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts), [isCorpusMoveList](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts), [noMovesList](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-corpus-strings-ts), [rewroteLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-corpus-strings-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 
 resolveFile:96
 **relay** · `in 1` · `out 2`
-calls: [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
-called by: [resolveRoots](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+calls: [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+called by: [resolveRoots](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 
 removeEmptyOrigin:145
 **relay** · `in 1` · `out 1`
-calls: [hasErrorCode](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
-called by: [performMoves](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+calls: [hasErrorCode](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
+called by: [performMoves](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 
 closingLines:172
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 
 performMoves:155
 **entry** · `in 0` · `out 3`
-calls: [removeEmptyOrigin](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [join](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts), [rewriteReferences](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-reference-transformer-ts)
+calls: [removeEmptyOrigin](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [join](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts), [rewriteReferences](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-reference-transformer-ts)
 called by: none
 
 main:179
 **entry** · `in 0` · `out 3`
-calls: [closingLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [rewriteRecorded](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [corpusSummary](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-corpus-strings-ts)
+calls: [closingLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [rewriteRecorded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [corpusSummary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-corpus-strings-ts)
 called by: none
 
 keyOf:68
 **entry** · `in 0` · `out 1`
-calls: [keyFromSymbol](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-corpus-resolver-ts)
+calls: [keyFromSymbol](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-corpus-resolver-ts)
 called by: none
 
 resolveRoots:124
 **entry** · `in 0` · `out 1`
-calls: [resolveFile](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+calls: [resolveFile](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 called by: none
 
 REPO_ROOT:27
@@ -13742,7 +13742,7 @@ Findings no anomalies
 
 main:13
 **entry** · `in 0` · `out 4`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [generatorFailed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-document-strings-ts), [generatorRunning](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-document-strings-ts), [generatorsRan](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-document-strings-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [generatorFailed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-document-strings-ts), [generatorRunning](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-document-strings-ts), [generatorsRan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-document-strings-ts)
 called by: none
 
 REPO_ROOT:7
@@ -13850,7 +13850,7 @@ Findings no anomalies
 
 main:16
 **entry** · `in 0` · `out 4`
-calls: [contractContradicted](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [gateSummary](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [outcomeLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [unfixturedKind](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts)
+calls: [contractContradicted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts), [gateSummary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts), [outcomeLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts), [unfixturedKind](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts)
 called by: none
 
 REPO_ROOT:10
@@ -13975,42 +13975,42 @@ Findings no anomalies
 
 joinLive:70
 **relay** · `in 2` · `out 1`
-calls: [releaseStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
-called by: [settleStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [settleStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+calls: [releaseStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [settleStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [settleStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 noticesOf:128
 **relay** · `in 1` · `out 4`
-calls: [narrowedRun](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-pipeline-strings-ts), [notMeasured](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-pipeline-strings-ts), [repairedWhileReading](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-pipeline-strings-ts), [runContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-pipeline-strings-ts)
-called by: [summaryOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+calls: [narrowedRun](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-pipeline-strings-ts), [notMeasured](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-pipeline-strings-ts), [repairedWhileReading](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-pipeline-strings-ts), [runContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-pipeline-strings-ts)
+called by: [summaryOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 settleStanding:165
 **relay** · `in 1` · `out 4`
-calls: [joinLive](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [joinLive](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [covered](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-pipeline-strings-ts), [healingHeld](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-pipeline-strings-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+calls: [joinLive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [joinLive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [covered](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-pipeline-strings-ts), [healingHeld](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-pipeline-strings-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 closeRun:182
 **relay** · `in 1` · `out 3`
-calls: [summaryOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [releaseStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [scopeUnresolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-pipeline-strings-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+calls: [summaryOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [releaseStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [scopeUnresolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-pipeline-strings-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 writeWarnings:112
 **relay** · `in 1` · `out 2`
-calls: [claimedUnwritten](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-pipeline-strings-ts), [wroteOutsideScope](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-pipeline-strings-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+calls: [claimedUnwritten](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-pipeline-strings-ts), [wroteOutsideScope](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-pipeline-strings-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 summaryOf:139
 **relay** · `in 1` · `out 1`
-calls: [noticesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
-called by: [closeRun](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+calls: [noticesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+called by: [closeRun](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 announce:155
 **relay** · `in 1` · `out 1`
-calls: [otherRuns](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-pipeline-strings-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+calls: [otherRuns](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-pipeline-strings-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 main:201
 **entry** · `in 0` · `out 4`
-calls: [announce](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [closeRun](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [settleStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [writeWarnings](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+calls: [announce](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [closeRun](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [settleStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [writeWarnings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 called by: none
 
 REPO_ROOT:35
@@ -14238,31 +14238,31 @@ Findings no anomalies
 valueAfter:57
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [parseArgs](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [parseArgs](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [parseArgs](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
+called by: [parseArgs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [parseArgs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [parseArgs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
 
 renameEdits:71
 **relay** · `in 1` · `out 4`
-calls: [editsFromFieldPrefixes](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-segment-transformer-ts), [editsFromFieldValues](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-segment-transformer-ts), [editsFromInlinePrefixes](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-segment-transformer-ts), [editsFromInlines](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-segment-transformer-ts)
-called by: [scanFile](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
+calls: [editsFromFieldPrefixes](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-segment-transformer-ts), [editsFromFieldValues](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-segment-transformer-ts), [editsFromInlinePrefixes](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-segment-transformer-ts), [editsFromInlines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-segment-transformer-ts)
+called by: [scanFile](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
 
 parseArgs:62
 **entry** · `in 0` · `out 3`
-calls: [valueAfter](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [valueAfter](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [valueAfter](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
+calls: [valueAfter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [valueAfter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [valueAfter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
 called by: none
 
 scanFile:80
 **entry** · `in 0` · `out 2`
-calls: [renameEdits](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [matchAll](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
+calls: [renameEdits](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [matchAll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
 called by: none
 
 renameMapOf:127
 **entry** · `in 0` · `out 2`
-calls: [readSource](29-Anatomy.Coordination-tree#file-coordination-tools-core-iterators-file-iterator-ts), [readJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-json-reader-ts)
+calls: [readSource](31-Anatomy.Coordination-Surface#file-coordination-tools-core-iterators-file-iterator-ts), [readJson](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-json-reader-ts)
 called by: none
 
 main:141
 **entry** · `in 0` · `out 1`
-calls: [segmentSummary](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-segment-strings-ts)
+calls: [segmentSummary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-segment-strings-ts)
 called by: none
 
 REPO_ROOT:23
@@ -14485,7 +14485,7 @@ Findings no anomalies
 
 main:14
 **entry** · `in 0` · `out 1`
-calls: [sourceSummary](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-source-strings-ts)
+calls: [sourceSummary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-source-strings-ts)
 called by: none
 
 REPO_ROOT:9
@@ -14573,7 +14573,7 @@ Lines of code 1097
 
 Blank lines 60
 
-Bytes 56632
+Bytes 56621
 
 Definitions 65
 
@@ -14757,7 +14757,7 @@ Lines of code 90
 
 Blank lines 4
 
-Bytes 4579
+Bytes 4574
 
 Definitions 4
 
@@ -14776,17 +14776,17 @@ Findings no anomalies
 unresolvedSlot:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [undeclaredFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts)
+called by: [undeclaredFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts)
 
 misSectioned:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [undeclaredFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts)
+called by: [undeclaredFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts)
 
-unhonoured:47
+unhonored:47
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unstated](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts)
+called by: [unstated](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts)
 
 drifted:72
 **isolated** · `in 0` · `out 0`
@@ -14819,7 +14819,7 @@ program 1
 
 number 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8562a01a6702302a45dba0133bffe2809a2d743b81616b38584f6820833b74a8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.9f25d82b3f5e5a6172a70e9e0c03cf56111424cd4ed7e7709cc976d16d1c067b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -14854,7 +14854,7 @@ Findings no anomalies
 blockingFinding:3
 **leaf** · `in 12` · `out 0`
 calls: none
-called by: [discussionFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [exitFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [recordFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [recordFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [recordFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [rosterFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [routingFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [successorFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [concurrentFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-blocking-rule-ts), [distributionFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-blocking-rule-ts), [scheduleFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-blocking-rule-ts), [templateAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-rules-blocking-rule-ts)
+called by: [discussionFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [exitFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [recordFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [recordFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [recordFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [rosterFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [routingFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [successorFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [concurrentFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-blocking-rule-ts), [distributionFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-blocking-rule-ts), [scheduleFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-blocking-rule-ts), [templateAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-blocking-rule-ts)
 
 the file's walk 51 steps
 
@@ -14925,7 +14925,7 @@ Findings no anomalies
 boardFinding:4
 **leaf** · `in 20` · `out 0`
 calls: none
-called by: [checkDuplicateFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [checkItemAddressing](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [checkMarkers](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [checkReadable](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [drift](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [checkItemLetters](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-fence-inspector-ts), [delimiterFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-fence-inspector-ts), [delimiterFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-fence-inspector-ts), [checkProjection](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-projection-inspector-ts), [checkProjection](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-projection-inspector-ts), [falseFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-projection-inspector-ts), [phantomFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-projection-inspector-ts), [checkGateState](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-report-inspector-ts), [checkAddressees](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts), [checkAnswer](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts), [checkAnswer](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts), [checkRepetition](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts), [checkState](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts), [checkStateDrift](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts), [extraFieldFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+called by: [checkDuplicateFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [checkItemAddressing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [checkMarkers](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [checkReadable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [drift](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [checkItemLetters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-fence-inspector-ts), [delimiterFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-fence-inspector-ts), [delimiterFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-fence-inspector-ts), [checkProjection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-projection-inspector-ts), [checkProjection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-projection-inspector-ts), [falseFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-projection-inspector-ts), [phantomFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-projection-inspector-ts), [checkGateState](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-report-inspector-ts), [checkAddressees](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts), [checkAnswer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts), [checkAnswer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts), [checkRepetition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts), [checkState](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts), [checkStateDrift](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts), [extraFieldFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 
 the file's walk 51 steps
 
@@ -14998,21 +14998,21 @@ Findings no anomalies
 decideObserver:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unresolvedFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-conduct-factory-ts)
+called by: [unresolvedFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-conduct-factory-ts)
 
 decideUnstated:19
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unstatedFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-conduct-factory-ts)
+called by: [unstatedFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-conduct-factory-ts)
 
 unstatedFinding:33
 **entry** · `in 0` · `out 1`
-calls: [decideUnstated](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-conduct-factory-ts)
+calls: [decideUnstated](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-conduct-factory-ts)
 called by: none
 
 unresolvedFinding:57
 **entry** · `in 0` · `out 1`
-calls: [decideObserver](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-conduct-factory-ts)
+calls: [decideObserver](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-conduct-factory-ts)
 called by: none
 
 the file's walk 125 steps
@@ -15076,11 +15076,11 @@ Findings no anomalies
 coverageFinding:6
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [unbuiltFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-coverage-factory-ts), [duplicateFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-coverage-resolver-ts)
+called by: [unbuiltFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-coverage-factory-ts), [duplicateFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-coverage-resolver-ts)
 
 unbuiltFinding:30
 **entry** · `in 0` · `out 1`
-calls: [coverageFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-coverage-factory-ts)
+calls: [coverageFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-coverage-factory-ts)
 called by: none
 
 the file's walk 85 steps
@@ -15133,7 +15133,7 @@ Lines of code 130
 
 Blank lines 8
 
-Bytes 6057
+Bytes 6052
 
 Definitions 9
 
@@ -15156,31 +15156,31 @@ Findings no anomalies
 absentFinding:16
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [containerFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-declaration-rule-ts), [containerFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-declaration-rule-ts), [rootFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-declaration-rule-ts), [rootFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-declaration-rule-ts)
+called by: [containerFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-declaration-rule-ts), [containerFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-declaration-rule-ts), [rootFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-declaration-rule-ts), [rootFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-declaration-rule-ts)
 
 leftoverFinding:116
 **relay** · `in 1` · `out 1`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [placeholderFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-declaration-inspector-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [placeholderFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-declaration-inspector-ts)
 
 readsOf:12
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [axisFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-declaration-factory-ts)
+called by: [axisFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-declaration-factory-ts)
 
 foreignFinding:38
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [foreignFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-declaration-rule-ts)
+called by: [foreignFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-declaration-rule-ts)
 
 artifactFinding:63
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [artifactFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-declaration-rule-ts)
+called by: [artifactFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-declaration-rule-ts)
 
 axisFinding:90
 **entry** · `in 0` · `out 1`
-calls: [readsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-declaration-factory-ts)
+calls: [readsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-declaration-factory-ts)
 called by: none
 
 Consumer:8
@@ -15232,7 +15232,7 @@ type_arguments 1
 
 type_query 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.228714b6b60653f99bb728bfb382c4398bde2e432d06ee3c0c7e403e75eae301.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5aa61302b6e45d99124c4b55540338c32d423276a91a23f95055dae4e4a07ceb.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15269,22 +15269,22 @@ Findings no anomalies
 optInFinding:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [entrypointFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-entrypoint-rule-ts)
+called by: [entrypointFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-entrypoint-rule-ts)
 
 unpublishedOperand:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [entrypointFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-entrypoint-rule-ts)
+called by: [entrypointFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-entrypoint-rule-ts)
 
 unwitnessed:79
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [entrypointFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-entrypoint-rule-ts)
+called by: [entrypointFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-entrypoint-rule-ts)
 
 presenceBackedGuard:104
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [entrypointFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-entrypoint-rule-ts)
+called by: [entrypointFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-entrypoint-rule-ts)
 
 duplicateEntry:55
 **isolated** · `in 0` · `out 0`
@@ -15450,7 +15450,7 @@ Findings no anomalies
 enumerationFinding:51
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-literal-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-literal-rule-ts)
 
 DECIDE:5
 **isolated** · `in 0` · `out 0`
@@ -15519,7 +15519,7 @@ Lines of code 55
 
 Blank lines 3
 
-Bytes 2789
+Bytes 2788
 
 Definitions 3
 
@@ -15538,12 +15538,12 @@ Findings no anomalies
 manifestFinding:12
 **leaf** · `in 6` · `out 0`
 calls: none
-called by: [inspectOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [runtimeFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [subpathFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [targetFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [targetFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [workspaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [inspectOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [runtimeFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [subpathFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [targetFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [targetFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [workspaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 reachFinding:35
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inspectOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [inspectOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 HOST_CLAIM:3
 **isolated** · `in 0` · `out 0`
@@ -15582,7 +15582,7 @@ named_imports 1
 
 import_specifier 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.66d9a178def7d15cc546f371f883c12d616d07b9b9813a25c9749abda668e7c8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.07c1272c353e5a9ee72ca5fc6cb49d06c78167927454e1dd981814c2e6554a79.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [factories](#folder-coordination-tools-core-factories)
 
@@ -15621,11 +15621,11 @@ Findings no anomalies
 remediate:4
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unresolvedFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-reference-factory-ts)
+called by: [unresolvedFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-reference-factory-ts)
 
 unresolvedFinding:28
 **entry** · `in 0` · `out 1`
-calls: [remediate](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-reference-factory-ts)
+calls: [remediate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-reference-factory-ts)
 called by: none
 
 candidate:33
@@ -15820,12 +15820,12 @@ Findings no anomalies
 shortenedFinding:4
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [judgeAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts)
+called by: [judgeAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts), [judgePresent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts)
 
 frozenFinding:34
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [judgePresent](29-Anatomy.Coordination-tree#file-coordination-tools-core-comparators-snapshot-comparator-ts)
+called by: [judgePresent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-comparators-snapshot-comparator-ts)
 
 the file's walk 96 steps
 
@@ -15986,8 +15986,8 @@ Findings no anomalies
 
 venueRefusal:4
 **relay** · `in 60` · `out 1`
-calls: [raiseRefused](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [raisePlan](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts), [raisePlan](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts), [raisePlan](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts), [raisePlan](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts), [raisePlan](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts), [raiseRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts), [raiseRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts), [raiseRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts), [deferNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [deferNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [deferNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [deferRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [deferRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts), [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts), [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts), [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts), [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts), [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts), [arrivalOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [arrivalOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [arrivalOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [arrivalOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [arrivalOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [runArrive](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [rosterRewrite](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts), [rosterRewrite](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts), [runRoster](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts), [runRoster](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts), [runRoster](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts), [recordFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts), [recordFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts), [runRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts), [runRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts), [runRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts), [runRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts), [runRelocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts), [runRelocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts), [runRelocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts), [runRelocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts), [runRelocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts), [runSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts), [runSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts), [runSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts), [runSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+calls: [raiseRefused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [raisePlan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts), [raisePlan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts), [raisePlan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts), [raisePlan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts), [raisePlan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts), [raiseRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts), [raiseRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts), [raiseRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts), [deferNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [deferNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [deferNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [deferRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [deferRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts), [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts), [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts), [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts), [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts), [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts), [arrivalOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [arrivalOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [arrivalOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [arrivalOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [arrivalOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [runArrive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [rosterRewrite](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts), [rosterRewrite](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts), [runRoster](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts), [runRoster](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts), [runRoster](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts), [recordFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts), [recordFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts), [runRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts), [runRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts), [runRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts), [runRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts), [runRelocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts), [runRelocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts), [runRelocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts), [runRelocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts), [runRelocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts), [runSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts), [runSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts), [runSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts), [runSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 the file's walk 19 steps
 
@@ -16187,26 +16187,26 @@ Findings no anomalies
 directoryOf:9
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [planningSurfaces](29-Anatomy.Coordination-tree#file-coordination-tools-core-filters-checklist-filter-ts)
+called by: [planningSurfaces](31-Anatomy.Coordination-Surface#file-coordination-tools-core-filters-checklist-filter-ts)
 
 isUpstream:18
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [authoredSurfaces](29-Anatomy.Coordination-tree#file-coordination-tools-core-filters-checklist-filter-ts)
+called by: [authoredSurfaces](31-Anatomy.Coordination-Surface#file-coordination-tools-core-filters-checklist-filter-ts)
 
 isRewritable:14
 **entry** · `in 0` · `out 1`
-calls: [contentIsImmutable](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [contentIsImmutable](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 planningSurfaces:27
 **entry** · `in 0` · `out 1`
-calls: [directoryOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-filters-checklist-filter-ts)
+calls: [directoryOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-filters-checklist-filter-ts)
 called by: none
 
 authoredSurfaces:41
 **entry** · `in 0` · `out 1`
-calls: [isUpstream](29-Anatomy.Coordination-tree#file-coordination-tools-core-filters-checklist-filter-ts)
+calls: [isUpstream](31-Anatomy.Coordination-Surface#file-coordination-tools-core-filters-checklist-filter-ts)
 called by: none
 
 byName:5
@@ -16448,21 +16448,21 @@ Findings no anomalies
 oneLine:7
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [renderSchedule](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts), [renderSchedule](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts), [renderSchedule](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts), [renderSchedule](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts)
+called by: [renderSchedule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts), [renderSchedule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts), [renderSchedule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts), [renderSchedule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts)
 
 invariantCell:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renderSchedule](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts)
+called by: [renderSchedule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts)
 
 stateCell:32
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renderSchedule](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts)
+called by: [renderSchedule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts)
 
 renderSchedule:41
 **entry** · `in 0` · `out 6`
-calls: [invariantCell](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts), [oneLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts), [oneLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts), [oneLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts), [oneLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts), [stateCell](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-agenda-formatter-ts)
+calls: [invariantCell](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts), [oneLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts), [oneLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts), [oneLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts), [oneLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts), [stateCell](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-agenda-formatter-ts)
 called by: none
 
 CELL_BREAKS:5
@@ -16565,41 +16565,41 @@ Findings no anomalies
 join:178
 **leaf** · `in 7` · `out 0`
 calls: none
-called by: [performMoves](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [claimRoot](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [claimStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [releaseStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [writeClaim](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [joinedDirectory](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [nodeCliOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-process-runner-ts)
+called by: [performMoves](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [claimRoot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [claimStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [releaseStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [writeClaim](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [joinedDirectory](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [nodeCliOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-process-runner-ts)
 
 isItemId:44
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [alreadyGone](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [runCompression](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts), [permanentSpan](29-Anatomy.Coordination-tree#file-coordination-tools-rules-governance-rule-ts)
+called by: [alreadyGone](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [runCompression](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts), [permanentSpan](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-governance-rule-ts)
 
 wrapped:40
 **relay** · `in 1` · `out 1`
-calls: [wrappedSegment](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
-called by: [fencedItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
+calls: [wrappedSegment](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
+called by: [fencedItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
 
 wrappedSegment:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [wrapped](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
+called by: [wrapped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
 
 citedSurfaces:186
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [citedStamps](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts)
+called by: [citedStamps](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts)
 
 stampedCitations:205
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [contendedCitations](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-claim-validator-ts)
+called by: [contendedCitations](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-claim-validator-ts)
 
 nextOrdinal:92
 **entry** · `in 0` · `out 1`
-calls: [delimitersIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-fence-analyzer-ts)
+calls: [delimitersIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-fence-analyzer-ts)
 called by: none
 
 fencedItem:227
 **entry** · `in 0` · `out 1`
-calls: [wrapped](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
+calls: [wrapped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
 called by: none
 
 INDENT:3
@@ -16921,27 +16921,27 @@ Findings no anomalies
 
 safeKey:11
 **relay** · `in 2` · `out 1`
-calls: [isAlphanumeric](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-text-formatter-ts)
-called by: [keyOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [snapshotPath](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts)
+calls: [isAlphanumeric](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-text-formatter-ts)
+called by: [keyOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [snapshotPath](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts)
 
 capped:58
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [diffLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-text-formatter-ts), [diffLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-text-formatter-ts)
+called by: [diffLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-text-formatter-ts), [diffLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-text-formatter-ts)
 
 isAlphanumeric:7
 **relay** · `in 1` · `out 1`
-calls: [isWordCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
-called by: [safeKey](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-text-formatter-ts)
+calls: [isWordCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
+called by: [safeKey](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-text-formatter-ts)
 
 clipped:19
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [gatingLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts)
+called by: [gatingLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts)
 
 diffLines:62
 **entry** · `in 0` · `out 2`
-calls: [capped](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-text-formatter-ts), [capped](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-text-formatter-ts)
+calls: [capped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-text-formatter-ts), [capped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-text-formatter-ts)
 called by: none
 
 CONTEXT_CAP:3
@@ -17172,7 +17172,7 @@ Findings no anomalies
 
 writeAgendaIfUnmoved:7
 **entry** · `in 0` · `out 1`
-calls: [writeRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts)
+calls: [writeRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts)
 called by: none
 
 current:12
@@ -17254,22 +17254,22 @@ Findings no anomalies
 
 renderRow:33
 **relay** · `in 1` · `out 1`
-calls: [renderValue](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-binding-generator-ts)
-called by: [renderBinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-binding-generator-ts)
+calls: [renderValue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-binding-generator-ts)
+called by: [renderBinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-binding-generator-ts)
 
 writeBinding:112
 **relay** · `in 1` · `out 1`
-calls: [writeRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts)
-called by: [healBinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts)
+calls: [writeRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts)
+called by: [healBinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts)
 
 renderValue:17
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renderRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-binding-generator-ts)
+called by: [renderRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-binding-generator-ts)
 
 renderBinding:37
 **entry** · `in 0` · `out 1`
-calls: [renderRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-binding-generator-ts)
+calls: [renderRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-binding-generator-ts)
 called by: none
 
 SECTIONS:5
@@ -17405,16 +17405,16 @@ Findings no anomalies
 authorOf:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [closureText](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-board-generator-ts)
+called by: [closureText](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-board-generator-ts)
 
 writeBoardIfUnmoved:10
 **entry** · `in 0` · `out 1`
-calls: [writeRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts)
+calls: [writeRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts)
 called by: none
 
 closureText:28
 **entry** · `in 0` · `out 1`
-calls: [authorOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-board-generator-ts)
+calls: [authorOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-board-generator-ts)
 called by: none
 
 current:15
@@ -17608,31 +17608,31 @@ Findings no anomalies
 deferringLabel:46
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts), [runRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts), [runRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 inheritedBlock:30
 **relay** · `in 1` · `out 1`
-calls: [inheritedSection](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [blockFor](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-venue-generator-ts)
+calls: [inheritedSection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [blockFor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-venue-generator-ts)
 
 unclaimedBlock:36
 **relay** · `in 1` · `out 1`
-calls: [unclaimedSection](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [blockFor](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-venue-generator-ts)
+calls: [unclaimedSection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [blockFor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-venue-generator-ts)
 
 venueEntries:50
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [siblingVenues](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-venue-generator-ts)
+called by: [siblingVenues](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-venue-generator-ts)
 
 blockFor:40
 **entry** · `in 0` · `out 2`
-calls: [inheritedBlock](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-venue-generator-ts), [unclaimedBlock](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-venue-generator-ts)
+calls: [inheritedBlock](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-venue-generator-ts), [unclaimedBlock](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-venue-generator-ts)
 called by: none
 
 siblingVenues:78
 **entry** · `in 0` · `out 1`
-calls: [venueEntries](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-venue-generator-ts)
+calls: [venueEntries](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-venue-generator-ts)
 called by: none
 
 DEFERRED_HEADING:8
@@ -17790,7 +17790,7 @@ Lines of code 1667
 
 Blank lines 240
 
-Bytes 87855
+Bytes 87849
 
 Definitions 332
 
@@ -17987,62 +17987,62 @@ Findings no anomalies
 
 checkIdentity:155
 **relay** · `in 1` · `out 5`
-calls: [letterNotInName](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [protocolNotPreloaded](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [undeclaredParticipation](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [unindexedParticipation](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [unresolvedSkills](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
-called by: [agentFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
+calls: [letterNotInName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [protocolNotPreloaded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [undeclaredParticipation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [unindexedParticipation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [unresolvedSkills](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
+called by: [agentFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
 
 checkKeys:74
 **relay** · `in 1` · `out 2`
-calls: [frontmatterKeys](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [build](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
-called by: [agentFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
+calls: [frontmatterKeys](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [build](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
+called by: [agentFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
 
 unresolvedSkills:88
 **relay** · `in 1` · `out 2`
-calls: [preloadedSkills](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [build](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
-called by: [checkIdentity](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
+calls: [preloadedSkills](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [build](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
+called by: [checkIdentity](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
 
 preloadedSkills:60
 **relay** · `in 1` · `out 1`
-calls: [bodyOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
-called by: [unresolvedSkills](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
+calls: [bodyOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
+called by: [unresolvedSkills](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
 
 undeclaredParticipation:107
 **relay** · `in 1` · `out 1`
-calls: [build](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
-called by: [checkIdentity](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
+calls: [build](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
+called by: [checkIdentity](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
 
 unindexedParticipation:117
 **relay** · `in 1` · `out 1`
-calls: [build](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
-called by: [checkIdentity](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
+calls: [build](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
+called by: [checkIdentity](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
 
 protocolNotPreloaded:131
 **relay** · `in 1` · `out 1`
-calls: [build](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
-called by: [checkIdentity](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
+calls: [build](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
+called by: [checkIdentity](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
 
 letterNotInName:145
 **relay** · `in 1` · `out 1`
-calls: [build](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
-called by: [checkIdentity](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
+calls: [build](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
+called by: [checkIdentity](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
 
 bodyOf:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [preloadedSkills](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
+called by: [preloadedSkills](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
 
 isLetter:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [participationOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
+called by: [participationOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
 
 frontmatterKeys:48
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [checkKeys](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
+called by: [checkKeys](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
 
 participationOf:27
 **entry** · `in 0` · `out 1`
-calls: [isLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts)
+calls: [isLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts)
 called by: none
 
 closingFence:10
@@ -18142,7 +18142,7 @@ Lines of code 151
 
 Blank lines 8
 
-Bytes 12514
+Bytes 12513
 
 Definitions 12
 
@@ -18162,37 +18162,37 @@ Findings no anomalies
 
 recordFindings:58
 **relay** · `in 1` · `out 6`
-calls: [ungatedRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-blocking-analyzer-ts), [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts), [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts), [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts), [positionsOutsideRecords](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts), [venueSchemaGaps](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
-called by: [venueFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+calls: [ungatedRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-blocking-analyzer-ts), [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts), [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts), [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts), [positionsOutsideRecords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts), [venueSchemaGaps](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [venueFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
 
 routingFindings:126
 **relay** · `in 1` · `out 3`
-calls: [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts), [exitFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [successorFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
-called by: [venueFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+calls: [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts), [exitFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [successorFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+called by: [venueFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
 
 rosterFindings:28
 **relay** · `in 1` · `out 2`
-calls: [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts), [unreadAuthors](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
-called by: [venueFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+calls: [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts), [unreadAuthors](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
+called by: [venueFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
 
 discussionFinding:13
 **relay** · `in 1` · `out 1`
-calls: [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts)
-called by: [venueFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+calls: [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts)
+called by: [venueFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
 
 successorFindings:94
 **relay** · `in 1` · `out 1`
-calls: [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts)
-called by: [routingFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+calls: [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts)
+called by: [routingFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
 
 exitFindings:111
 **relay** · `in 1` · `out 1`
-calls: [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts)
-called by: [routingFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+calls: [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts)
+called by: [routingFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
 
 venueFindings:152
 **entry** · `in 0` · `out 4`
-calls: [discussionFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [recordFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [rosterFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts), [routingFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+calls: [discussionFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [recordFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [rosterFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts), [routingFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
 called by: none
 
 opened:14
@@ -18246,7 +18246,7 @@ program 1
 
 export_statement 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2eca3b237afcbc2d4dadeaf65f2af8e89393750d66cabcd8e59b0b06a2480b81.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.159360c8479fdcf2e986e1b7a71b0c62cf1ab6988411ad8985f7010619b0d053.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -18284,48 +18284,48 @@ Findings no anomalies
 
 drift:88
 **relay** · `in 2` · `out 1`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts)
-called by: [checkTemplateDrift](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [checkTemplateDrift](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts)
+called by: [checkTemplateDrift](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [checkTemplateDrift](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts)
 
 checkTemplateDrift:109
 **relay** · `in 1` · `out 2`
-calls: [drift](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [drift](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts)
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [drift](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [drift](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 checkItemAddressing:136
 **relay** · `in 1` · `out 2`
-calls: [unresolvedAddressing](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts), [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts)
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [unresolvedAddressing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts), [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 checkDuplicateFields:160
 **relay** · `in 1` · `out 2`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts), [fieldCounts](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts)
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts), [fieldCounts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 checkMarkers:191
 **relay** · `in 1` · `out 2`
-calls: [carriesMarker](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts), [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts)
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [carriesMarker](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts), [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 checkReadable:117
 **relay** · `in 1` · `out 1`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts)
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 readerSet:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [checkAddressees](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+called by: [checkAddressees](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 
 checkIndex:55
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 fieldCounts:149
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [checkDuplicateFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts)
+called by: [checkDuplicateFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts)
 
 ADDRESS_PREFIX:10
 **isolated** · `in 0` · `out 0`
@@ -18537,61 +18537,61 @@ Findings no anomalies
 opensWith:23
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [checkDocument](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts), [checkDocument](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+called by: [checkDocument](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts), [checkDocument](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
 
 isLetter:69
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [namesStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts), [namesStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+called by: [namesStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts), [namesStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
 
 inspectProtocol:179
 **relay** · `in 1` · `out 4`
-calls: [checkCheckboxes](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts), [checkDocument](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts), [checkPhases](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts), [putToWork](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
-called by: [inspectSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [checkCheckboxes](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts), [checkDocument](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts), [checkPhases](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts), [putToWork](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+called by: [inspectSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 checkDocument:27
 **relay** · `in 1` · `out 2`
-calls: [opensWith](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts), [opensWith](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
-called by: [inspectProtocol](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+calls: [opensWith](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts), [opensWith](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+called by: [inspectProtocol](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
 
 namesStage:73
 **relay** · `in 1` · `out 2`
-calls: [isLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts), [isLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
-called by: [declaredStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+calls: [isLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts), [isLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+called by: [declaredStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
 
 checkPhases:143
 **relay** · `in 1` · `out 1`
-calls: [phaseFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
-called by: [inspectProtocol](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+calls: [phaseFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+called by: [inspectProtocol](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
 
 scaffoldLabels:165
 **relay** · `in 1` · `out 1`
-calls: [axisLabels](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
-called by: [inspectSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [axisLabels](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+called by: [inspectSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 axisLabels:57
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [scaffoldLabels](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+called by: [scaffoldLabels](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
 
 phaseFindings:97
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [checkPhases](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+called by: [checkPhases](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
 
 checkCheckboxes:148
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inspectProtocol](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+called by: [inspectProtocol](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
 
 putToWork:173
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inspectProtocol](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+called by: [inspectProtocol](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
 
 declaredStage:88
 **entry** · `in 0` · `out 1`
-calls: [namesStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-checklist-inspector-ts)
+calls: [namesStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-checklist-inspector-ts)
 called by: none
 
 CHECKED:7
@@ -18756,7 +18756,7 @@ Lines of code 44
 
 Blank lines 4
 
-Bytes 2081
+Bytes 2077
 
 Definitions 10
 
@@ -18777,16 +18777,16 @@ Findings no anomalies
 inSurfaceRoot:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [placeholderFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-declaration-inspector-ts)
+called by: [placeholderFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-declaration-inspector-ts)
 
 placeholderSources:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [placeholderFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-declaration-inspector-ts)
+called by: [placeholderFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-declaration-inspector-ts)
 
 placeholderFindings:41
 **entry** · `in 0` · `out 3`
-calls: [leftoverFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-declaration-factory-ts), [inSurfaceRoot](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-declaration-inspector-ts), [placeholderSources](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-declaration-inspector-ts)
+calls: [leftoverFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-declaration-factory-ts), [inSurfaceRoot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-declaration-inspector-ts), [placeholderSources](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-declaration-inspector-ts)
 called by: none
 
 Scanned:15
@@ -18858,7 +18858,7 @@ template_string 1
 
 shorthand_property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.391729349bf0fb82f9dacefab6af2f9099d1fb2afe0cf845d2ecc6f05f5832df.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.63463fe3035712f24fbf71cbafb104b6d98d827e7a3a3085ec9fb60603c7d26d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -18898,42 +18898,42 @@ Findings no anomalies
 
 factsOf:89
 **relay** · `in 1` · `out 2`
-calls: [memberKey](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts), [branchingName](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
-called by: [scannedFacts](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
+calls: [memberKey](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts), [branchingName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
+called by: [scannedFacts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
 
 carrierIn:41
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reportCarrier](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
+called by: [reportCarrier](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
 
 branchingName:55
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [factsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
+called by: [factsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
 
 opened:64
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [scannedFacts](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
+called by: [scannedFacts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
 
 closed:76
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [scannedFacts](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
+called by: [scannedFacts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
 
 unpublishedBranchOperands:113
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [entrypointFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-entrypoint-rule-ts)
+called by: [entrypointFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-entrypoint-rule-ts)
 
 scannedFacts:99
 **entry** · `in 0` · `out 3`
-calls: [closed](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts), [factsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts), [opened](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
+calls: [closed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts), [factsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts), [opened](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
 called by: none
 
 reportCarrier:51
 **entry** · `in 0` · `out 1`
-calls: [carrierIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
+calls: [carrierIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts)
 called by: none
 
 DECLARE_CONST:4
@@ -19165,32 +19165,32 @@ Findings no anomalies
 
 checkItemLetters:49
 **relay** · `in 1` · `out 2`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts), [itemSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts)
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts), [itemSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 delimiterFindings:137
 **relay** · `in 1` · `out 2`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts), [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts)
-called by: [checkDelimiters](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-fence-inspector-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts), [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts)
+called by: [checkDelimiters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-fence-inspector-ts)
 
 checkDelimiters:169
 **relay** · `in 1` · `out 1`
-calls: [delimiterFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-fence-inspector-ts)
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [delimiterFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-fence-inspector-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 checkItemFences:86
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 recordSpans:27
 **entry** · `in 0` · `out 1`
-calls: [delimitersIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-fence-analyzer-ts)
+calls: [delimitersIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-fence-analyzer-ts)
 called by: none
 
 fenceCounts:72
 **entry** · `in 0` · `out 1`
-calls: [delimitersIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-fence-analyzer-ts)
+calls: [delimitersIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-fence-analyzer-ts)
 called by: none
 
 ORDINAL_SEPARATOR:8
@@ -19391,11 +19391,11 @@ Findings no anomalies
 rendered:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [judgeBranch](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-gate-inspector-ts)
+called by: [judgeBranch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-gate-inspector-ts)
 
 judgeBranch:44
 **entry** · `in 0` · `out 4`
-calls: [rendered](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-gate-inspector-ts), [branchDisagrees](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [branchExercised](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [branchThrew](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts)
+calls: [rendered](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-gate-inspector-ts), [branchDisagrees](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts), [branchExercised](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts), [branchThrew](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts)
 called by: none
 
 Exercise:6
@@ -19522,32 +19522,32 @@ Findings no anomalies
 
 isSeatLetter:26
 **relay** · `in 2` · `out 1`
-calls: [isCapital](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts)
-called by: [activeSeatLetters](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts), [indexedStates](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts)
+calls: [isCapital](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts)
+called by: [activeSeatLetters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts), [indexedStates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts)
 
 rowsOf:12
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [activeSeatLetters](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts), [indexedStates](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts)
+called by: [activeSeatLetters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts), [indexedStates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts)
 
 isCapital:22
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [isIndexedLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts), [isSeatLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts)
+called by: [isIndexedLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts), [isSeatLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts)
 
 activeSeatLetters:34
 **entry** · `in 0` · `out 2`
-calls: [isSeatLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts), [rowsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts)
+calls: [isSeatLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts), [rowsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts)
 called by: none
 
 indexedStates:40
 **entry** · `in 0` · `out 2`
-calls: [isSeatLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts), [rowsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts)
+calls: [isSeatLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts), [rowsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts)
 called by: none
 
 isIndexedLetter:30
 **entry** · `in 0` · `out 1`
-calls: [isCapital](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-index-inspector-ts)
+calls: [isCapital](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-index-inspector-ts)
 called by: none
 
 ROW:1
@@ -19637,7 +19637,7 @@ Lines of code 189
 
 Blank lines 26
 
-Bytes 8879
+Bytes 8878
 
 Definitions 31
 
@@ -19659,82 +19659,82 @@ Findings no anomalies
 
 entriesOf:42
 **relay** · `in 4` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
-called by: [runtimeFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [scriptFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [subpathFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [workspaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
+called by: [runtimeFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [scriptFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [subpathFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [workspaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 inspectOne:186
 **relay** · `in 1` · `out 7`
-calls: [manifestFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-manifest-factory-ts), [reachFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-manifest-factory-ts), [runtimeFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [scriptFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [subpathFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [workspaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [dependencyReach](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts)
-called by: [inspectManifests](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [manifestFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-manifest-factory-ts), [reachFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-manifest-factory-ts), [runtimeFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [scriptFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [subpathFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [workspaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [dependencyReach](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts)
+called by: [inspectManifests](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 scriptFindings:176
 **relay** · `in 1` · `out 5`
-calls: [endsWithAny](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [entriesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [isRepoRelative](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [targetFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [splitWords](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts)
-called by: [inspectOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [endsWithAny](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [entriesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [isRepoRelative](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [targetFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [splitWords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts)
+called by: [inspectOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 workspaceFindings:104
 **relay** · `in 1` · `out 3`
-calls: [manifestFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-manifest-factory-ts), [entriesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [resolvesToPackage](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
-called by: [inspectOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [manifestFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-manifest-factory-ts), [entriesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [resolvesToPackage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [inspectOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 subpathFindings:132
 **relay** · `in 1` · `out 3`
-calls: [manifestFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-manifest-factory-ts), [entriesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [isUnresolvedSubpath](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
-called by: [inspectOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [manifestFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-manifest-factory-ts), [entriesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [isUnresolvedSubpath](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [inspectOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 targetFinding:154
 **relay** · `in 1` · `out 3`
-calls: [manifestFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-manifest-factory-ts), [manifestFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-manifest-factory-ts), [climbsOut](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
-called by: [scriptFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [manifestFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-manifest-factory-ts), [manifestFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-manifest-factory-ts), [climbsOut](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [scriptFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 runtimeFindings:92
 **relay** · `in 1` · `out 2`
-calls: [manifestFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-manifest-factory-ts), [entriesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
-called by: [inspectOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [manifestFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-manifest-factory-ts), [entriesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [inspectOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 isRepoRelative:34
 **relay** · `in 1` · `out 1`
-calls: [isRooted](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
-called by: [scriptFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [isRooted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [scriptFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 holdsManifest:49
 **relay** · `in 1` · `out 1`
-calls: [isFilesystemRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
-called by: [resolvesToPackage](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [isFilesystemRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
+called by: [resolvesToPackage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 resolvesToPackage:62
 **relay** · `in 1` · `out 1`
-calls: [holdsManifest](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
-called by: [workspaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [holdsManifest](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [workspaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 endsWithAny:26
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [scriptFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [scriptFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 isRooted:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isRepoRelative](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [isRepoRelative](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 climbsOut:38
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [targetFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [targetFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 manifestPaths:69
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inspectManifests](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [inspectManifests](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 isUnresolvedSubpath:124
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [subpathFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+called by: [subpathFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 inspectManifests:213
 **entry** · `in 0` · `out 2`
-calls: [inspectOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [manifestPaths](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [inspectOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [manifestPaths](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 called by: none
 
 MANIFEST:13
@@ -19847,7 +19847,7 @@ throw_statement 1
 
 shorthand_property_identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.41bc9d79fd07945feb8474a006e681a2ce390ecb61b5b2254fb8f84004252076.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1e70e9305ce3c58dfbdd08602c4997a78fcbd238bb99a8a603b0ccdbb6f380cf.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [inspectors](#folder-coordination-tools-core-inspectors)
 
@@ -19885,22 +19885,22 @@ Findings no anomalies
 
 checkProjection:49
 **relay** · `in 1` · `out 4`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts), [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts), [falseFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-projection-inspector-ts), [phantomFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-projection-inspector-ts)
-called by: [projectionFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts), [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts), [falseFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-projection-inspector-ts), [phantomFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-projection-inspector-ts)
+called by: [projectionFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 phantomFinding:27
 **relay** · `in 1` · `out 1`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts)
-called by: [checkProjection](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-projection-inspector-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts)
+called by: [checkProjection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-projection-inspector-ts)
 
 falseFinding:38
 **relay** · `in 1` · `out 1`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts)
-called by: [checkProjection](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-projection-inspector-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts)
+called by: [checkProjection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-projection-inspector-ts)
 
 tokensOf:18
 **entry** · `in 0` · `out 1`
-calls: [accumulate](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
+calls: [accumulate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
 called by: none
 
 projectionLine:12
@@ -20013,32 +20013,32 @@ Findings no anomalies
 
 checkGateState:77
 **relay** · `in 1` · `out 2`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts), [statedGates](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-report-inspector-ts)
-called by: [recordFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts), [statedGates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-report-inspector-ts)
+called by: [recordFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 readReport:38
 **relay** · `in 1` · `out 1`
-calls: [tryParse](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-json-reader-ts)
-called by: [toolVerdicts](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-report-inspector-ts)
+calls: [tryParse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-json-reader-ts)
+called by: [toolVerdicts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-report-inspector-ts)
 
 statedGates:61
 **relay** · `in 1` · `out 1`
-calls: [holderAfter](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-report-inspector-ts)
-called by: [checkGateState](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-report-inspector-ts)
+calls: [holderAfter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-report-inspector-ts)
+called by: [checkGateState](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-report-inspector-ts)
 
 countedVerdict:25
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [toolVerdicts](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-report-inspector-ts)
+called by: [toolVerdicts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-report-inspector-ts)
 
 holderAfter:57
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [statedGates](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-report-inspector-ts)
+called by: [statedGates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-report-inspector-ts)
 
 toolVerdicts:42
 **entry** · `in 0` · `out 2`
-calls: [countedVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-report-inspector-ts), [readReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-report-inspector-ts)
+calls: [countedVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-report-inspector-ts), [readReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-report-inspector-ts)
 called by: none
 
 GATE_PREFIX:10
@@ -20200,42 +20200,42 @@ Findings no anomalies
 
 roleSubsectionsFrom:15
 **relay** · `in 2` · `out 1`
-calls: [trimmedLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-role-inspector-ts)
-called by: [unfilledMeasuredSections](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-role-inspector-ts), [runRole](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-role-runner-ts)
+calls: [trimmedLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-role-inspector-ts)
+called by: [unfilledMeasuredSections](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-role-inspector-ts), [runRole](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-role-runner-ts)
 
 trimmedLines:7
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [roleSectionsFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-role-inspector-ts), [roleSubsectionsFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-role-inspector-ts)
+called by: [roleSectionsFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-role-inspector-ts), [roleSubsectionsFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-role-inspector-ts)
 
 isPlaceholder:19
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [sectionBody](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-role-inspector-ts)
+called by: [sectionBody](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-role-inspector-ts)
 
 roleFieldsFrom:55
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRole](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-role-runner-ts)
+called by: [runRole](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-role-runner-ts)
 
 roleSectionsFrom:11
 **entry** · `in 0` · `out 1`
-calls: [trimmedLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-role-inspector-ts)
+calls: [trimmedLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-role-inspector-ts)
 called by: none
 
 sectionBody:23
 **entry** · `in 0` · `out 1`
-calls: [isPlaceholder](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-role-inspector-ts)
+calls: [isPlaceholder](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-role-inspector-ts)
 called by: none
 
 unfilledMeasuredSections:35
 **entry** · `in 0` · `out 1`
-calls: [roleSubsectionsFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-role-inspector-ts)
+calls: [roleSubsectionsFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-role-inspector-ts)
 called by: none
 
 checkRoleCoverage:79
 **entry** · `in 0` · `out 1`
-calls: [build](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
+calls: [build](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
 called by: none
 
 USAGE_HEADING:5
@@ -20407,27 +20407,27 @@ Findings no anomalies
 
 isGroupingFolder:30
 **relay** · `in 1` · `out 1`
-calls: [wraps](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-taxonomy-inspector-ts)
-called by: [markerOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-taxonomy-inspector-ts)
+calls: [wraps](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-taxonomy-inspector-ts)
+called by: [markerOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-taxonomy-inspector-ts)
 
 wraps:26
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isGroupingFolder](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-taxonomy-inspector-ts)
+called by: [isGroupingFolder](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-taxonomy-inspector-ts)
 
 isDirectory:15
 **entry** · `in 0` · `out 1`
-calls: [isFilesystemRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
+calls: [isFilesystemRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
 called by: none
 
 entriesOf:34
 **entry** · `in 0` · `out 1`
-calls: [isFilesystemRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
+calls: [isFilesystemRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
 called by: none
 
 markerOf:45
 **entry** · `in 0` · `out 1`
-calls: [isGroupingFolder](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-taxonomy-inspector-ts)
+calls: [isGroupingFolder](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-taxonomy-inspector-ts)
 called by: none
 
 ForeignScope:8
@@ -20550,12 +20550,12 @@ Findings no anomalies
 
 raisePlan:47
 **entry** · `in 0` · `out 7`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [raiseDestinationTaken](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [raiseOrdinalMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [raiseDestinationTaken](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [raiseOrdinalMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
 called by: none
 
 raiseRefusal:21
 **entry** · `in 0` · `out 5`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [raiseNotAdmissible](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [raiseSuccessorUndeclared](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [raiseNotAdmissible](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [raiseSuccessorUndeclared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
 called by: none
 
 { declared }:30
@@ -20750,41 +20750,41 @@ Findings no anomalies
 readSource:83
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [renameMapOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [sourceOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-reference-transformer-ts)
+called by: [renameMapOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts), [sourceOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-reference-transformer-ts)
 
 kept:23
 **relay** · `in 1` · `out 1`
-calls: [endsWithAny](29-Anatomy.Coordination-tree#file-coordination-tools-core-iterators-file-iterator-ts)
-called by: [listingOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-iterators-file-iterator-ts)
+calls: [endsWithAny](31-Anatomy.Coordination-Surface#file-coordination-tools-core-iterators-file-iterator-ts)
+called by: [listingOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-iterators-file-iterator-ts)
 
 endsWithAny:19
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [kept](29-Anatomy.Coordination-tree#file-coordination-tools-core-iterators-file-iterator-ts)
+called by: [kept](31-Anatomy.Coordination-Surface#file-coordination-tools-core-iterators-file-iterator-ts)
 
 forwardSlashed:87
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [toPosix](29-Anatomy.Coordination-tree#file-coordination-tools-core-iterators-file-iterator-ts)
+called by: [toPosix](31-Anatomy.Coordination-Surface#file-coordination-tools-core-iterators-file-iterator-ts)
 
 entriesOf:28
 **entry** · `in 0` · `out 1`
-calls: [isFilesystemRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
+calls: [isFilesystemRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
 called by: none
 
 kindOf:39
 **entry** · `in 0` · `out 1`
-calls: [isFilesystemRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
+calls: [isFilesystemRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
 called by: none
 
 listingOf:54
 **entry** · `in 0` · `out 1`
-calls: [kept](29-Anatomy.Coordination-tree#file-coordination-tools-core-iterators-file-iterator-ts)
+calls: [kept](31-Anatomy.Coordination-Surface#file-coordination-tools-core-iterators-file-iterator-ts)
 called by: none
 
 toPosix:91
 **entry** · `in 0` · `out 1`
-calls: [forwardSlashed](29-Anatomy.Coordination-tree#file-coordination-tools-core-iterators-file-iterator-ts)
+calls: [forwardSlashed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-iterators-file-iterator-ts)
 called by: none
 
 EntryKind:6
@@ -21011,26 +21011,26 @@ Findings no anomalies
 hasPrefix:12
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [consider](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts), [consider](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts), [isExternal](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts)
+called by: [consider](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts), [consider](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts), [isExternal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts)
 
 consider:89
 **relay** · `in 2` · `out 4`
-calls: [hasPrefix](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts), [hasPrefix](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts), [isExternal](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts), [isPattern](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts)
-called by: [referencesIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts), [referencesIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts)
+calls: [hasPrefix](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts), [hasPrefix](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts), [isExternal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts), [isPattern](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts)
+called by: [referencesIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts), [referencesIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts)
 
 isExternal:74
 **relay** · `in 1` · `out 1`
-calls: [hasPrefix](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts)
-called by: [consider](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts)
+calls: [hasPrefix](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts)
+called by: [consider](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts)
 
 isPattern:65
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [consider](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts)
+called by: [consider](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts)
 
 referencesIn:86
 **entry** · `in 0` · `out 2`
-calls: [consider](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts), [consider](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-reference-matcher-ts)
+calls: [consider](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts), [consider](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-reference-matcher-ts)
 called by: none
 
 REFERENCE_FIELDS:4
@@ -21221,57 +21221,57 @@ Findings no anomalies
 differs:4
 **leaf** · `in 5` · `out 0`
 calls: none
-called by: [inlineMatches](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [scalarsMatch](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [scalarsMatch](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [scalarsMatch](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [scalarsMatch](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
+called by: [inlineMatches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [scalarsMatch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [scalarsMatch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [scalarsMatch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [scalarsMatch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
 
 scalarsMatch:8
 **relay** · `in 1` · `out 4`
-calls: [differs](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [differs](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [differs](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [differs](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
-called by: [matchesOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
+calls: [differs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [differs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [differs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [differs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
+called by: [matchesOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
 
 matchesOne:36
 **relay** · `in 1` · `out 4`
-calls: [inlinesMatch](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [prefixMatches](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [scalarsMatch](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [textMatches](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
-called by: [matchesAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
+calls: [inlinesMatch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [prefixMatches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [scalarsMatch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [textMatches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
+called by: [matchesAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
 
 inlineMatches:26
 **relay** · `in 1` · `out 2`
-calls: [differs](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [contains](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts)
-called by: [inlinesMatch](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
+calls: [differs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [contains](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts)
+called by: [inlinesMatch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
 
 textMatches:22
 **relay** · `in 1` · `out 1`
-calls: [contains](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts)
-called by: [matchesOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
+calls: [contains](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts)
+called by: [matchesOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
 
 inlinesMatch:31
 **relay** · `in 1` · `out 1`
-calls: [inlineMatches](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
-called by: [matchesOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
+calls: [inlineMatches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
+called by: [matchesOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
 
 matchesAt:45
 **relay** · `in 1` · `out 1`
-calls: [matchesOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
-called by: [hitAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
+calls: [matchesOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
+called by: [hitAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
 
 hitAt:56
 **relay** · `in 1` · `out 1`
-calls: [matchesAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
-called by: [matchPattern](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
+calls: [matchesAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
+called by: [matchPattern](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
 
 matchPattern:80
 **relay** · `in 1` · `out 1`
-calls: [hitAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
-called by: [matchAll](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
+calls: [hitAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
+called by: [matchAll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
 
 matchAll:90
 **relay** · `in 1` · `out 1`
-calls: [matchPattern](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
-called by: [scanFile](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
+calls: [matchPattern](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
+called by: [scanFile](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
 
 prefixMatches:17
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [matchesOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts)
+called by: [matchesOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts)
 
 prefix:18
 **isolated** · `in 0` · `out 0`
@@ -21448,16 +21448,16 @@ Findings no anomalies
 sameRow:18
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [driftedRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-agenda-transformer-ts), [healSchedule](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-agenda-transformer-ts)
+called by: [driftedRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-agenda-transformer-ts), [healSchedule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-agenda-transformer-ts)
 
 cellsOf:10
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [canonicalLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-document-normalizer-ts)
+called by: [canonicalLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-document-normalizer-ts)
 
 canonicalLine:14
 **entry** · `in 0` · `out 1`
-calls: [cellsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-document-normalizer-ts)
+calls: [cellsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-document-normalizer-ts)
 called by: none
 
 ROW_MARKER:1
@@ -21561,67 +21561,67 @@ Findings no anomalies
 
 typescriptComments:62
 **relay** · `in 2` · `out 3`
-calls: [blockSpan](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts), [lineSpan](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts), [scanComments](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
-called by: [commentsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts), [commentsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+calls: [blockSpan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts), [lineSpan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts), [scanComments](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
+called by: [commentsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts), [commentsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 
 lineSpan:52
 **relay** · `in 2` · `out 1`
-calls: [takenBetween](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
-called by: [hashComments](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts), [typescriptComments](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+calls: [takenBetween](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
+called by: [hashComments](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts), [typescriptComments](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 
 scanComments:33
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [hashComments](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts), [typescriptComments](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+called by: [hashComments](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts), [typescriptComments](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 
 takenBetween:48
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [blockSpan](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts), [lineSpan](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+called by: [blockSpan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts), [lineSpan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 
 hashComments:111
 **relay** · `in 1` · `out 2`
-calls: [lineSpan](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts), [scanComments](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
-called by: [commentsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+calls: [lineSpan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts), [scanComments](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
+called by: [commentsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 
 blockSpan:57
 **relay** · `in 1` · `out 1`
-calls: [takenBetween](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
-called by: [typescriptComments](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+calls: [takenBetween](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
+called by: [typescriptComments](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 
 isBlank:76
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [indentStart](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+called by: [indentStart](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 
 withoutSpan:92
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [stripComments](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+called by: [stripComments](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 
 commentsOf:117
 **entry** · `in 0` · `out 3`
-calls: [hashComments](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts), [typescriptComments](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts), [typescriptComments](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+calls: [hashComments](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts), [typescriptComments](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts), [typescriptComments](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 called by: none
 
 scannedAt:21
 **entry** · `in 0` · `out 1`
-calls: [endOfQuoted](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-comment-predicate-ts)
+calls: [endOfQuoted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-comment-predicate-ts)
 called by: none
 
 isKept:80
 **entry** · `in 0` · `out 1`
-calls: [isAttribution](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-comment-predicate-ts)
+calls: [isAttribution](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-comment-predicate-ts)
 called by: none
 
 indentStart:84
 **entry** · `in 0` · `out 1`
-calls: [isBlank](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+calls: [isBlank](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 called by: none
 
 stripComments:99
 **entry** · `in 0` · `out 1`
-calls: [withoutSpan](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+calls: [withoutSpan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 called by: none
 
 Taken:7
@@ -21840,8 +21840,8 @@ Findings no anomalies
 
 runExclusive:57
 **relay** · `in 1` · `out 1`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 EXCLUSIVE_ACTS:31
 **isolated** · `in 0` · `out 0`
@@ -21931,36 +21931,36 @@ Findings no anomalies
 stampOf:38
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [createReader](29-Anatomy.Coordination-tree#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts), [read](29-Anatomy.Coordination-tree#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
+called by: [createReader](31-Anatomy.Coordination-Surface#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts), [read](31-Anatomy.Coordination-Surface#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
 
 withinDeclaredScope:18
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runPipeline](29-Anatomy.Coordination-tree#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
+called by: [runPipeline](31-Anatomy.Coordination-Surface#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
 
 unresolvedRun:91
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runPipeline](29-Anatomy.Coordination-tree#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
+called by: [runPipeline](31-Anatomy.Coordination-Surface#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
 
 runPipeline:115
 **entry** · `in 0` · `out 2`
-calls: [unresolvedRun](29-Anatomy.Coordination-tree#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts), [withinDeclaredScope](29-Anatomy.Coordination-tree#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
+calls: [unresolvedRun](31-Anatomy.Coordination-Surface#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts), [withinDeclaredScope](31-Anatomy.Coordination-Surface#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
 called by: none
 
 createReader:42
 **entry** · `in 0` · `out 1`
-calls: [stampOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
+calls: [stampOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
 called by: none
 
 read:49
 **entry** · `in 0` · `out 1`
-calls: [stampOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
+calls: [stampOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
 called by: none
 
 runSteps:69
 **entry** · `in 0` · `out 1`
-calls: [snapshotStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-snapshot-step-ts)
+calls: [snapshotStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-snapshot-step-ts)
 called by: none
 
 WHOLE_SCOPE:16
@@ -22296,12 +22296,12 @@ Findings no anomalies
 isAttribution:19
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [isKept](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts), [isVendored](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-source-step-ts)
+called by: [isKept](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts), [isVendored](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-source-step-ts)
 
 endOfQuoted:23
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [unboundedEnumerations](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-literal-analyzer-ts), [scannedAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-source-normalizer-ts)
+called by: [unboundedEnumerations](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-literal-analyzer-ts), [scannedAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-source-normalizer-ts)
 
 ATTRIBUTION_MARKERS:1
 **isolated** · `in 0` · `out 0`
@@ -22402,17 +22402,17 @@ Findings no anomalies
 
 closesFence:20
 **relay** · `in 1` · `out 1`
-calls: [isBlank](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-fence-predicate-ts)
-called by: [fencedFlags](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-fence-predicate-ts)
+calls: [isBlank](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-fence-predicate-ts)
+called by: [fencedFlags](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-fence-predicate-ts)
 
 isBlank:16
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [closesFence](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-fence-predicate-ts)
+called by: [closesFence](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-fence-predicate-ts)
 
 fencedFlags:25
 **entry** · `in 0` · `out 1`
-calls: [closesFence](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-fence-predicate-ts)
+calls: [closesFence](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-fence-predicate-ts)
 called by: none
 
 FENCE_MARK:1
@@ -22522,18 +22522,18 @@ Findings no anomalies
 
 isFilesystemRefusal:11
 **relay** · `in 9` · `out 1`
-calls: [hasErrorCode](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
-called by: [moduleSource](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-graph-analyzer-ts), [holdsManifest](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [entriesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-taxonomy-inspector-ts), [isDirectory](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-taxonomy-inspector-ts), [entriesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-iterators-file-iterator-ts), [kindOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-iterators-file-iterator-ts), [isUnreadableJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts), [isDirectory](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts), [sourceOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-reference-transformer-ts)
+calls: [hasErrorCode](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
+called by: [moduleSource](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-graph-analyzer-ts), [holdsManifest](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [entriesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-taxonomy-inspector-ts), [isDirectory](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-taxonomy-inspector-ts), [entriesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-iterators-file-iterator-ts), [kindOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-iterators-file-iterator-ts), [isUnreadableJson](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts), [isDirectory](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts), [sourceOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-reference-transformer-ts)
 
 isUnreadableJson:15
 **relay** · `in 4` · `out 1`
-calls: [isFilesystemRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
-called by: [parsedReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-snapshot-reader-ts), [parsedAggregate](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts), [parse](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts), [gateReportList](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
+calls: [isFilesystemRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
+called by: [parsedReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-snapshot-reader-ts), [parsedAggregate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts), [parse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts), [gateReportList](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts)
 
 hasErrorCode:3
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [removeEmptyOrigin](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [isFilesystemRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
+called by: [removeEmptyOrigin](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [isFilesystemRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
 
 code:7
 **isolated** · `in 0` · `out 0`
@@ -22612,13 +22612,13 @@ Findings no anomalies
 
 stringLiterals:10
 **relay** · `in 4` · `out 1`
-calls: [newlinesIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-literal-predicate-ts)
-called by: [corpusLiterals](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts), [declaresTier](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts), [entrypointFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-entrypoint-rule-ts), [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-verdict-rule-ts)
+calls: [newlinesIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-literal-predicate-ts)
+called by: [corpusLiterals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts), [declaresTier](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts), [entrypointFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-entrypoint-rule-ts), [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-verdict-rule-ts)
 
 newlinesIn:6
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [stringLiterals](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-literal-predicate-ts)
+called by: [stringLiterals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-literal-predicate-ts)
 
 QUOTES:4
 **isolated** · `in 0` · `out 0`
@@ -22723,21 +22723,21 @@ Findings no anomalies
 isClassHeading:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [headingEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-marker-validator-ts)
+called by: [headingEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-marker-validator-ts)
 
 opensAFence:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [forgedBoundaries](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-marker-predicate-ts)
+called by: [forgedBoundaries](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-marker-predicate-ts)
 
 opensASpan:36
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [forgedBoundaries](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-marker-predicate-ts)
+called by: [forgedBoundaries](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-marker-predicate-ts)
 
 forgedBoundaries:40
 **entry** · `in 0` · `out 2`
-calls: [opensAFence](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-marker-predicate-ts), [opensASpan](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-marker-predicate-ts)
+calls: [opensAFence](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-marker-predicate-ts), [opensASpan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-marker-predicate-ts)
 called by: none
 
 FENCE_MARK:3
@@ -22866,7 +22866,7 @@ Findings no anomalies
 isImmutable:3
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [earlyRoute](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts)
+called by: [earlyRoute](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts)
 
 declared:4
 **isolated** · `in 0` · `out 0`
@@ -22946,21 +22946,21 @@ Findings no anomalies
 isObject:3
 **leaf** · `in 16` · `out 0`
 calls: none
-called by: [entriesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [hasFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts), [isStringMap](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts), [priorKindVerdicts](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-gate-reader-ts), [extentOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-snapshot-reader-ts), [retainedFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-snapshot-reader-ts), [retainedFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-snapshot-reader-ts), [importSource](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-source-reader-ts), [parsedAggregate](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts), [readField](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts), [record](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts), [contradiction](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts), [publishesAPopulation](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts), [reachedSurfaces](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts), [scopeGap](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts), [candidateOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-repair-validator-ts)
+called by: [entriesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [hasFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts), [isStringMap](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts), [priorKindVerdicts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-gate-reader-ts), [extentOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-snapshot-reader-ts), [retainedFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-snapshot-reader-ts), [retainedFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-snapshot-reader-ts), [importSource](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-source-reader-ts), [parsedAggregate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts), [readField](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts), [record](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts), [contradiction](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts), [publishesAPopulation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts), [reachedSurfaces](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts), [scopeGap](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts), [candidateOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-repair-validator-ts)
 
 hasFields:19
 **relay** · `in 2` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
-called by: [rewriteRecorded](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [isCorpusMoveList](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
+called by: [rewriteRecorded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts), [isCorpusMoveList](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
 
 isCorpusMoveList:34
 **relay** · `in 1` · `out 1`
-calls: [hasFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
-called by: [rewriteRecorded](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+calls: [hasFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
+called by: [rewriteRecorded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 
 isStringMap:7
 **entry** · `in 0` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
 called by: none
 
 the file's walk 98 steps
@@ -23037,27 +23037,27 @@ Findings no anomalies
 
 bearsSecret:40
 **relay** · `in 1` · `out 2`
-calls: [matchesShape](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-secret-predicate-ts), [tokensOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-secret-predicate-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-secret-rule-ts)
+calls: [matchesShape](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-secret-predicate-ts), [tokensOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-secret-predicate-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-secret-rule-ts)
 
 tokensOf:22
 **relay** · `in 1` · `out 1`
-calls: [accumulate](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
-called by: [bearsSecret](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-secret-predicate-ts)
+calls: [accumulate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
+called by: [bearsSecret](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-secret-predicate-ts)
 
 matchesShape:32
 **relay** · `in 1` · `out 1`
-calls: [isPlaceholder](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-secret-predicate-ts)
-called by: [bearsSecret](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-secret-predicate-ts)
+calls: [isPlaceholder](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-secret-predicate-ts)
+called by: [bearsSecret](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-secret-predicate-ts)
 
 isPlaceholder:26
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [matchesShape](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-secret-predicate-ts)
+called by: [matchesShape](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-secret-predicate-ts)
 
 isTokenChar:18
 **entry** · `in 0` · `out 1`
-calls: [isWordCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
+calls: [isWordCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
 called by: none
 
 SHAPE_SEPARATOR:4
@@ -23170,66 +23170,66 @@ Findings no anomalies
 skipped:41
 **leaf** · `in 8` · `out 0`
 calls: none
-called by: [codeStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [codeStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [commentStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [commentStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [commentStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [quoteStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [quoteStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [quoteStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [codeStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [codeStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [commentStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [commentStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [commentStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [quoteStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [quoteStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [quoteStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
 
 containsInCode:121
 **relay** · `in 3` · `out 1`
-calls: [scanCode](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
-called by: [declaresProperty](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [findingShapeGaps](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts), [matchingFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-rule-validator-ts)
+calls: [scanCode](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [declaresProperty](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [findingShapeGaps](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts), [matchingFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-rule-validator-ts)
 
 isIdentifierChar:101
 **relay** · `in 2` · `out 1`
-calls: [isWordCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
-called by: [memberCallFollows](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [memberCallOpensHere](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
+calls: [isWordCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
+called by: [memberCallFollows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [memberCallOpensHere](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
 
 declaresProperty:137
 **relay** · `in 2` · `out 1`
-calls: [containsInCode](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
-called by: [missingFindingFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts), [declarationFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-rule-validator-ts)
+calls: [containsInCode](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [missingFindingFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts), [declarationFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-rule-validator-ts)
 
 scanCode:85
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [containsInCode](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [reachesRegexLiteral](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [containsInCode](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [reachesRegexLiteral](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
 
 commentStep:45
 **relay** · `in 1` · `out 3`
-calls: [skipped](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [skipped](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [skipped](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
-called by: [stepOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
+calls: [skipped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [skipped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [skipped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [stepOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
 
 quoteStep:55
 **relay** · `in 1` · `out 3`
-calls: [skipped](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [skipped](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [skipped](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
-called by: [stepOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
+calls: [skipped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [skipped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [skipped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [stepOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
 
 reachesRegexLiteral:125
 **relay** · `in 1` · `out 3`
-calls: [memberCallFollows](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [memberCallOpensHere](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [scanCode](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
-called by: [matchingFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-rule-validator-ts)
+calls: [memberCallFollows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [memberCallOpensHere](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [scanCode](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [matchingFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-rule-validator-ts)
 
 codeStep:68
 **relay** · `in 1` · `out 2`
-calls: [skipped](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [skipped](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
-called by: [stepOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
+calls: [skipped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [skipped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [stepOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
 
 memberCallOpensHere:105
 **relay** · `in 1` · `out 1`
-calls: [isIdentifierChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
-called by: [reachesRegexLiteral](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
+calls: [isIdentifierChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [reachesRegexLiteral](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
 
 memberCallFollows:113
 **relay** · `in 1` · `out 1`
-calls: [isIdentifierChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
-called by: [reachesRegexLiteral](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
+calls: [isIdentifierChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [reachesRegexLiteral](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
 
 filesystemImports:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [importsWriter](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-writer-validator-ts)
+called by: [importsWriter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-writer-validator-ts)
 
 stepOf:79
 **entry** · `in 0` · `out 3`
-calls: [codeStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [commentStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [quoteStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
+calls: [codeStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [commentStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [quoteStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
 called by: none
 
 QUOTES:3
@@ -23396,27 +23396,27 @@ Findings no anomalies
 
 splitWords:13
 **relay** · `in 3` · `out 2`
-calls: [flushed](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts), [flushed](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts)
-called by: [scriptFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts), [corpusLiterals](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts), [scriptTokens](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts)
+calls: [flushed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts), [flushed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts)
+called by: [scriptFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts), [corpusLiterals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts), [scriptTokens](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts)
 
 contains:5
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [inlineMatches](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [textMatches](29-Anatomy.Coordination-tree#file-coordination-tools-core-matchers-segment-matcher-ts), [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-governance-rule-ts)
+called by: [inlineMatches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [textMatches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-matchers-segment-matcher-ts), [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-governance-rule-ts)
 
 flushed:9
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [splitWords](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts), [splitWords](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts)
+called by: [splitWords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts), [splitWords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts)
 
 isDigitCharacter:39
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [leadingInteger](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts)
+called by: [leadingInteger](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts)
 
 leadingInteger:43
 **entry** · `in 0` · `out 1`
-calls: [isDigitCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts)
+calls: [isDigitCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts)
 called by: none
 
 QUOTE_MARKS:1
@@ -23528,12 +23528,12 @@ Findings no anomalies
 isWordCharacter:1
 **leaf** · `in 11` · `out 0`
 calls: none
-called by: [nameEndingAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-literal-analyzer-ts), [joinedToWord](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts), [standsAlone](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts), [standsAlone](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts), [terminatesClause](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts), [isWordChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-source-analyzer-ts), [isAlphanumeric](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-text-formatter-ts), [isTokenChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-secret-predicate-ts), [isIdentifierChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [declaredTiers](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts), [wordEnd](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts)
+called by: [nameEndingAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-literal-analyzer-ts), [joinedToWord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts), [standsAlone](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts), [standsAlone](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts), [terminatesClause](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts), [isWordChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-source-analyzer-ts), [isAlphanumeric](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-text-formatter-ts), [isTokenChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-secret-predicate-ts), [isIdentifierChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [declaredTiers](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts), [wordEnd](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts)
 
 accumulate:13
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [tokensOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-projection-inspector-ts), [tokensOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-secret-predicate-ts), [citedIds](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
+called by: [tokensOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-projection-inspector-ts), [tokensOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-secret-predicate-ts), [citedIds](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
 
 isUpper:6
 **isolated** · `in 0` · `out 0`
@@ -23808,46 +23808,46 @@ Findings no anomalies
 agendaRows:50
 **leaf** · `in 6` · `out 0`
 calls: none
-called by: [admissibleInvariants](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts), [agendaInvariants](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts), [agendaOrdinalOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts), [disorderedRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts), [plannedInvariants](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts), [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-blocking-rule-ts)
+called by: [admissibleInvariants](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts), [agendaInvariants](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts), [agendaOrdinalOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts), [disorderedRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts), [plannedInvariants](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts), [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-blocking-rule-ts)
 
 disorderedRows:85
 **relay** · `in 1` · `out 1`
-calls: [agendaRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts)
-called by: [scheduleFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-blocking-rule-ts)
+calls: [agendaRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts)
+called by: [scheduleFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-blocking-rule-ts)
 
 admissibleInvariants:117
 **relay** · `in 1` · `out 1`
-calls: [agendaRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts)
-called by: [nextUnraised](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts)
+calls: [agendaRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts)
+called by: [nextUnraised](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts)
 
 stateCellOf:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [agendaRowOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts)
+called by: [agendaRowOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts)
 
 agendaRowOf:36
 **entry** · `in 0` · `out 1`
-calls: [stateCellOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts)
+calls: [stateCellOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts)
 called by: none
 
 agendaOrdinalOf:103
 **entry** · `in 0` · `out 1`
-calls: [agendaRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts)
+calls: [agendaRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts)
 called by: none
 
 agendaInvariants:107
 **entry** · `in 0` · `out 1`
-calls: [agendaRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts)
+calls: [agendaRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts)
 called by: none
 
 plannedInvariants:111
 **entry** · `in 0` · `out 1`
-calls: [agendaRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts)
+calls: [agendaRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts)
 called by: none
 
 nextUnraised:123
 **entry** · `in 0` · `out 1`
-calls: [admissibleInvariants](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts)
+calls: [admissibleInvariants](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts)
 called by: none
 
 AGENDA_MARK:1
@@ -24034,27 +24034,27 @@ Findings no anomalies
 
 idAt:11
 **relay** · `in 2` · `out 1`
-calls: [isDigit](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-architecture-reader-ts)
-called by: [anchoredId](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-architecture-reader-ts), [idsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-architecture-reader-ts)
+calls: [isDigit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-architecture-reader-ts)
+called by: [anchoredId](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-architecture-reader-ts), [idsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-architecture-reader-ts)
 
 anchoredId:30
 **relay** · `in 1` · `out 1`
-calls: [idAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-architecture-reader-ts)
-called by: [idsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-architecture-reader-ts)
+calls: [idAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-architecture-reader-ts)
+called by: [idsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-architecture-reader-ts)
 
 isDigit:7
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [idAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-architecture-reader-ts)
+called by: [idAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-architecture-reader-ts)
 
 occurrences:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [idsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-architecture-reader-ts)
+called by: [idsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-architecture-reader-ts)
 
 idsIn:35
 **entry** · `in 0` · `out 3`
-calls: [anchoredId](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-architecture-reader-ts), [idAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-architecture-reader-ts), [occurrences](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-architecture-reader-ts)
+calls: [anchoredId](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-architecture-reader-ts), [idAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-architecture-reader-ts), [occurrences](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-architecture-reader-ts)
 called by: none
 
 RECORD_ANCHOR:3
@@ -24196,17 +24196,17 @@ Findings no anomalies
 
 firstFields:26
 **relay** · `in 2` · `out 1`
-calls: [fieldsAfter](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-board-reader-ts)
-called by: [readBoardContract](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-board-reader-ts), [readBoardContract](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-board-reader-ts)
+calls: [fieldsAfter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-board-reader-ts)
+called by: [readBoardContract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-board-reader-ts), [readBoardContract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-board-reader-ts)
 
 fieldsAfter:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [firstFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-board-reader-ts)
+called by: [firstFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-board-reader-ts)
 
 readBoardContract:34
 **entry** · `in 0` · `out 2`
-calls: [firstFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-board-reader-ts), [firstFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-board-reader-ts)
+calls: [firstFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-board-reader-ts), [firstFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-board-reader-ts)
 called by: none
 
 AGENT_ANCHOR:3
@@ -24349,66 +24349,66 @@ Findings no anomalies
 unfencedLines:28
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [readRecordDocument](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts), [readDeclaredRules](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts), [readExpandedSlugs](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+called by: [readRecordDocument](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts), [readDeclaredRules](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts), [readExpandedSlugs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 
 fieldShape:103
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [bodyShape](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts), [bodyShape](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+called by: [bodyShape](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts), [bodyShape](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 
 bodyShape:131
 **relay** · `in 1` · `out 4`
-calls: [fieldShape](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts), [fieldShape](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts), [isBlank](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts), [isListMarker](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
-called by: [classify](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+calls: [fieldShape](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts), [fieldShape](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts), [isBlank](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts), [isListMarker](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
+called by: [classify](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 
 isListMarker:84
 **relay** · `in 1` · `out 2`
-calls: [isBullet](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts), [isOrdinal](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
-called by: [bodyShape](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+calls: [isBullet](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts), [isOrdinal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
+called by: [bodyShape](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 
 indentOf:51
 **relay** · `in 1` · `out 1`
-calls: [isIndent](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
-called by: [isBlank](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+calls: [isIndent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
+called by: [isBlank](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 
 isBlank:59
 **relay** · `in 1` · `out 1`
-calls: [indentOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
-called by: [bodyShape](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+calls: [indentOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
+called by: [bodyShape](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 
 isOrdinal:76
 **relay** · `in 1` · `out 1`
-calls: [isDigit](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
-called by: [isListMarker](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+calls: [isDigit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
+called by: [isListMarker](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 
 isIndent:43
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [indentOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+called by: [indentOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 
 isDigit:47
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isOrdinal](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+called by: [isOrdinal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 
 isBullet:71
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isListMarker](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+called by: [isListMarker](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 
 fenceStep:108
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [classify](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+called by: [classify](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 
 frontmatterStep:119
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [classify](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+called by: [classify](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 
 classify:151
 **entry** · `in 0` · `out 3`
-calls: [bodyShape](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts), [fenceStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts), [frontmatterStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
+calls: [bodyShape](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts), [fenceStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts), [frontmatterStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
 called by: none
 
 ReadState:5
@@ -24613,12 +24613,12 @@ Findings no anomalies
 
 priorKindVerdicts:9
 **relay** · `in 1` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
-called by: [publishedKinds](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-gate-reader-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
+called by: [publishedKinds](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-gate-reader-ts)
 
 publishedKinds:21
 **entry** · `in 0` · `out 1`
-calls: [priorKindVerdicts](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-gate-reader-ts)
+calls: [priorKindVerdicts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-gate-reader-ts)
 called by: none
 
 GATE_REPORT:7
@@ -24716,46 +24716,46 @@ Findings no anomalies
 finish:14
 **leaf** · `in 23` · `out 0`
 calls: none
-called by: [awaitChange](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [refuseVenueRemoval](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [postComposable](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts), [help](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [refuseAuthority](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [refuseInvocation](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [refuseInvocation](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [archiveDestination](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [archiveDestination](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [holdEdges](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [venueOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [venueOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [runExclusive](29-Anatomy.Coordination-tree#file-coordination-tools-core-orchestrators-invocation-orchestrator-ts), [inlineOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [refuseFixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [refuseForgedBoundary](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [textOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
+called by: [awaitChange](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [poll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [refuseVenueRemoval](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [postComposable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts), [help](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [refuseAuthority](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [refuseInvocation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [refuseInvocation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts), [archiveDestination](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [archiveDestination](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [holdEdges](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [venueOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [venueOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts), [runExclusive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-orchestrators-invocation-orchestrator-ts), [inlineOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [refuseFixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [refuseForgedBoundary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [textOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
 
 refuseFixedTarget:41
 **relay** · `in 9` · `out 2`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [fixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [append](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [extract](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [half](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [index](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [repair](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [role](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [surfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [transition](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [agenda](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [fixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [append](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [extract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [half](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [index](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [repair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [role](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [surfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [transition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [agenda](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 argumentValue:19
 **leaf** · `in 6` · `out 0`
 calls: none
-called by: [deliverSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [halfOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [transition](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [transition](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [agenda](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts), [raise](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+called by: [deliverSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [halfOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [transition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [transition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [agenda](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts), [raise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 bodyOr:100
 **relay** · `in 3` · `out 1`
-calls: [act](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
-called by: [extract](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [fixture](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [member](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [act](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+called by: [extract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [fixture](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [member](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 refuseForgedBoundary:47
 **relay** · `in 2` · `out 2`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [forgedBoundary](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [inlineOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [textOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [forgedBoundary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [inlineOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [textOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
 
 joinedValue:36
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [task](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [agenda](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+called by: [task](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [agenda](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 inlineOperand:65
 **relay** · `in 1` · `out 5`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [operandsAfter](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [refuseForgedBoundary](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [bodyInline](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [stdinEmpty](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [textOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [operandsAfter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [refuseForgedBoundary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [bodyInline](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [stdinEmpty](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [textOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
 
 operandsAfter:25
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inlineOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
+called by: [inlineOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
 
 textOperand:84
 **entry** · `in 0` · `out 4`
-calls: [finish](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [inlineOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [refuseForgedBoundary](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts), [bodyFileMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
+calls: [finish](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [inlineOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [refuseForgedBoundary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts), [bodyFileMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
 called by: none
 
 FLAG_LEAD:8
@@ -24910,23 +24910,23 @@ Findings no anomalies
 
 readJson:40
 **relay** · `in 1` · `out 2`
-calls: [narrow](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-json-reader-ts), [parseJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-json-reader-ts)
-called by: [renameMapOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
+calls: [narrow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-json-reader-ts), [parseJson](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-json-reader-ts)
+called by: [renameMapOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
 
 parseJson:3
 **relay** · `in 1` · `out 1`
-calls: [unreadableJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-json-strings-ts)
-called by: [readJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-json-reader-ts)
+calls: [unreadableJson](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-json-strings-ts)
+called by: [readJson](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-json-reader-ts)
 
 narrow:28
 **relay** · `in 1` · `out 1`
-calls: [unsatisfiedShape](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-json-strings-ts)
-called by: [readJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-json-reader-ts)
+calls: [unsatisfiedShape](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-json-strings-ts)
+called by: [readJson](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-json-reader-ts)
 
 tryParse:12
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-report-inspector-ts)
+called by: [readReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-report-inspector-ts)
 
 detail:7
 **isolated** · `in 0` · `out 0`
@@ -25018,56 +25018,56 @@ Findings no anomalies
 closed:20
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [bodyLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts), [bodyLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts), [readRecordDocument](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
+called by: [bodyLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts), [bodyLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts), [readRecordDocument](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
 
 countOf:82
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [isCitedId](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts), [isCitedId](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
+called by: [isCitedId](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts), [isCitedId](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
 
 bodyLine:30
 **relay** · `in 1` · `out 2`
-calls: [closed](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts), [closed](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
-called by: [stepped](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
+calls: [closed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts), [closed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
+called by: [stepped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
 
 stepped:55
 **relay** · `in 1` · `out 2`
-calls: [bodyLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts), [frontmatterLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
-called by: [readRecordDocument](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
+calls: [bodyLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts), [frontmatterLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
+called by: [readRecordDocument](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
 
 frontmatterLine:51
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [stepped](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
+called by: [stepped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
 
 isCapital:70
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isIdChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
+called by: [isIdChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
 
 isDigit:74
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isIdChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
+called by: [isIdChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
 
 readRecordDocument:62
 **entry** · `in 0` · `out 3`
-calls: [unfencedLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts), [closed](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts), [stepped](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
+calls: [unfencedLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts), [closed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts), [stepped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
 called by: none
 
 isIdChar:78
 **entry** · `in 0` · `out 2`
-calls: [isCapital](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts), [isDigit](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
+calls: [isCapital](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts), [isDigit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
 called by: none
 
 isCitedId:90
 **entry** · `in 0` · `out 2`
-calls: [countOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts), [countOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-record-reader-ts)
+calls: [countOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts), [countOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-record-reader-ts)
 called by: none
 
 citedIds:94
 **entry** · `in 0` · `out 1`
-calls: [accumulate](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
+calls: [accumulate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
 called by: none
 
 RecordState:5
@@ -25197,18 +25197,18 @@ Findings no anomalies
 
 reportsIn:17
 **relay** · `in 4` · `out 1`
-calls: [reportEntries](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-report-reader-ts)
-called by: [orphanReports](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts), [unaccountedScopeGaps](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts), [unevaluableScopes](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts), [withdrawnStandings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
+calls: [reportEntries](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-report-reader-ts)
+called by: [orphanReports](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts), [unaccountedScopeGaps](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts), [unevaluableScopes](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts), [withdrawnStandings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
 
 reportIdOf:8
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [orphanReports](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts), [selfAuditedReports](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
+called by: [orphanReports](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts), [selfAuditedReports](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
 
 reportEntries:12
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [reportsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-report-reader-ts), [selfAuditedReports](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
+called by: [reportsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-report-reader-ts), [selfAuditedReports](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
 
 dir:18
 **isolated** · `in 0` · `out 0`
@@ -25299,62 +25299,62 @@ Findings no anomalies
 
 readExpandedSlugs:115
 **relay** · `in 2` · `out 1`
-calls: [unfencedLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts)
-called by: [digestOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-coverage-validator-ts), [expansionFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-coverage-validator-ts)
+calls: [unfencedLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts)
+called by: [digestOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-coverage-validator-ts), [expansionFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-coverage-validator-ts)
 
 headingSlug:77
 **relay** · `in 1` · `out 1`
-calls: [slugAfter](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
-called by: [readDeclaredRules](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+calls: [slugAfter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
+called by: [readDeclaredRules](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 
 declarationStart:124
 **relay** · `in 1` · `out 1`
-calls: [spacesBefore](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
-called by: [withoutGate](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+calls: [spacesBefore](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
+called by: [withoutGate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 
 isGateChar:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [gateRunEnd](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+called by: [gateRunEnd](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 
 spacesBefore:36
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [declarationStart](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+called by: [declarationStart](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 
 gateOf:52
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [withoutGate](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+called by: [withoutGate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 
 slugAfter:70
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [headingSlug](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+called by: [headingSlug](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 
 listedRule:83
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readDeclaredRules](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+called by: [readDeclaredRules](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 
 stripGateDeclarations:139
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [declarationOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-coverage-validator-ts)
+called by: [declarationOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-coverage-validator-ts)
 
 readDeclaredRules:96
 **entry** · `in 0` · `out 3`
-calls: [unfencedLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-document-reader-ts), [headingSlug](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts), [listedRule](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+calls: [unfencedLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-document-reader-ts), [headingSlug](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts), [listedRule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 called by: none
 
 withoutGate:130
 **entry** · `in 0` · `out 2`
-calls: [declarationStart](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts), [gateOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+calls: [declarationStart](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts), [gateOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 called by: none
 
 gateRunEnd:44
 **entry** · `in 0` · `out 1`
-calls: [isGateChar](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+calls: [isGateChar](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 called by: none
 
 HeadingState:4
@@ -25555,21 +25555,21 @@ Findings no anomalies
 strings:13
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [extentOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-snapshot-reader-ts), [retainedFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-snapshot-reader-ts)
+called by: [extentOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-snapshot-reader-ts), [retainedFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-snapshot-reader-ts)
 
 retainedFrom:40
 **entry** · `in 0` · `out 3`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts), [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts), [strings](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-snapshot-reader-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts), [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts), [strings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-snapshot-reader-ts)
 called by: none
 
 extentOf:17
 **entry** · `in 0` · `out 2`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts), [strings](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-snapshot-reader-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts), [strings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-snapshot-reader-ts)
 called by: none
 
 parsedReport:29
 **entry** · `in 0` · `out 1`
-calls: [isUnreadableJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
+calls: [isUnreadableJson](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
 called by: none
 
 SNAPSHOT_STEP:9
@@ -25692,7 +25692,7 @@ Findings no anomalies
 
 importSource:5
 **entry** · `in 0` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
 called by: none
 
 loaded:7
@@ -25778,42 +25778,42 @@ Findings no anomalies
 quotedItems:17
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [readTemplateContract](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts), [readTemplateContract](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts)
+called by: [readTemplateContract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts), [readTemplateContract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts)
 
 readTemplateContract:108
 **relay** · `in 1` · `out 4`
-calls: [leadingNumber](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts), [objectKeys](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts), [quotedItems](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts), [quotedItems](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts)
-called by: [contractOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [leadingNumber](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts), [objectKeys](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts), [quotedItems](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts), [quotedItems](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts)
+called by: [contractOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 readRowMarkers:92
 **relay** · `in 1` · `out 2`
-calls: [cellsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts), [unticked](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts)
-called by: [rowMarkersOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [cellsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts), [unticked](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts)
+called by: [rowMarkersOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 leadingNumber:28
 **relay** · `in 1` · `out 1`
-calls: [isNumeric](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts)
-called by: [readTemplateContract](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts)
+calls: [isNumeric](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts)
+called by: [readTemplateContract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts)
 
 isNumeric:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [leadingNumber](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts)
+called by: [leadingNumber](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts)
 
 objectKeys:57
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readTemplateContract](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts)
+called by: [readTemplateContract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts)
 
 cellsOf:72
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readRowMarkers](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts)
+called by: [readRowMarkers](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts)
 
 unticked:76
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [readRowMarkers](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-template-reader-ts)
+called by: [readRowMarkers](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-template-reader-ts)
 
 GRAPH_MARKER:3
 **isolated** · `in 0` · `out 0`
@@ -26023,16 +26023,16 @@ Findings no anomalies
 enclosedStep:26
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [stepAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-token-reader-ts), [stepAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-token-reader-ts)
+called by: [stepAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-token-reader-ts), [stepAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-token-reader-ts)
 
 importStep:41
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [stepAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-token-reader-ts)
+called by: [stepAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-token-reader-ts)
 
 stepAt:50
 **entry** · `in 0` · `out 3`
-calls: [enclosedStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-token-reader-ts), [enclosedStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-token-reader-ts), [importStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-token-reader-ts)
+calls: [enclosedStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-token-reader-ts), [enclosedStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-token-reader-ts), [importStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-token-reader-ts)
 called by: none
 
 LineContext:3
@@ -26178,26 +26178,26 @@ Findings no anomalies
 textIfPresent:13
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [surfaceText](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-venue-reader-ts)
+called by: [surfaceText](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-venue-reader-ts)
 
 isSignOffLetter:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [signOffEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-venue-reader-ts)
+called by: [signOffEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-venue-reader-ts)
 
 surfaceText:17
 **entry** · `in 0` · `out 1`
-calls: [textIfPresent](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-venue-reader-ts)
+calls: [textIfPresent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-venue-reader-ts)
 called by: none
 
 signOffEntry:32
 **entry** · `in 0` · `out 1`
-calls: [isSignOffLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-venue-reader-ts)
+calls: [isSignOffLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-venue-reader-ts)
 called by: none
 
 venueRecords:45
 **entry** · `in 0` · `out 1`
-calls: [boardRecords](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts)
+calls: [boardRecords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts)
 called by: none
 
 AGENT_LABEL:5
@@ -26310,7 +26310,7 @@ Lines of code 736
 
 Blank lines 105
 
-Bytes 40834
+Bytes 40832
 
 Definitions 127
 
@@ -26433,33 +26433,33 @@ Findings no anomalies
 
 writeWaiters:39
 **relay** · `in 3` · `out 1`
-calls: [waitersPath](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts)
-called by: [admitWaiter](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts), [releaseAgent](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts), [releaseWaiter](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts)
+calls: [waitersPath](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts)
+called by: [admitWaiter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts), [releaseAgent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts), [releaseWaiter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts)
 
 currentWaiters:31
 **relay** · `in 2` · `out 1`
-calls: [readWaiters](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts)
-called by: [releaseAgent](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts), [releaseWaiter](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts)
+calls: [readWaiters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts)
+called by: [releaseAgent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts), [releaseWaiter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts)
 
 releaseWaiter:44
 **relay** · `in 1` · `out 2`
-calls: [currentWaiters](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts), [writeWaiters](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts)
-called by: [release](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+calls: [currentWaiters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts), [writeWaiters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts)
+called by: [release](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 releaseAgent:51
 **relay** · `in 1` · `out 2`
-calls: [currentWaiters](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts), [writeWaiters](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts)
-called by: [refuseInvocation](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+calls: [currentWaiters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts), [writeWaiters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts)
+called by: [refuseInvocation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 readWaiters:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [currentWaiters](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts)
+called by: [currentWaiters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts)
 
 waitersPath:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [writeWaiters](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-board-registry-ts)
+called by: [writeWaiters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-board-registry-ts)
 
 WAITERS:8
 **isolated** · `in 0` · `out 0`
@@ -26561,86 +26561,86 @@ Findings no anomalies
 textOf:38
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [claimOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [claimOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [claimOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [codeOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [claimOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [claimOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [claimOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [codeOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 releaseStanding:173
 **relay** · `in 2` · `out 2`
-calls: [join](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts), [keyOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
-called by: [closeRun](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [joinLive](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+calls: [join](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts), [keyOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [closeRun](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts), [joinLive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 countOf:42
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [claimOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [claimOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [claimOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [claimOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 described:120
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [claimStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [claimStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [claimStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [claimStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 claimOf:46
 **relay** · `in 1` · `out 5`
-calls: [countOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [countOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [textOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [textOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [textOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
-called by: [heldClaims](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+calls: [countOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [countOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [textOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [textOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [textOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [heldClaims](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 witnessedGone:98
 **relay** · `in 1` · `out 2`
-calls: [codeOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [onThisHost](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
-called by: [stillRunning](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+calls: [codeOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [onThisHost](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [stillRunning](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 keyOf:30
 **relay** · `in 1` · `out 1`
-calls: [safeKey](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-text-formatter-ts)
-called by: [releaseStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+calls: [safeKey](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-text-formatter-ts)
+called by: [releaseStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 codeOf:87
 **relay** · `in 1` · `out 1`
-calls: [textOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
-called by: [witnessedGone](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+calls: [textOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [witnessedGone](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 writeClaim:130
 **relay** · `in 1` · `out 1`
-calls: [join](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
-called by: [claimStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+calls: [join](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
+called by: [claimStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 covers:79
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [claimStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [claimStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 writeSetsOverlap:83
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [claimStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [claimStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 onThisHost:94
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [witnessedGone](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+called by: [witnessedGone](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 
 claimStanding:135
 **entry** · `in 0` · `out 6`
-calls: [join](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts), [covers](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [described](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [described](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [writeClaim](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts), [writeSetsOverlap](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+calls: [join](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts), [covers](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [described](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [described](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [writeClaim](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts), [writeSetsOverlap](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 called by: none
 
 liveWindow:34
 **entry** · `in 0` · `out 2`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [slotCount](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [slotCount](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 claimRoot:26
 **entry** · `in 0` · `out 1`
-calls: [join](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
+calls: [join](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
 called by: none
 
 heldClaims:69
 **entry** · `in 0` · `out 1`
-calls: [claimOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+calls: [claimOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 called by: none
 
 stillRunning:115
 **entry** · `in 0` · `out 1`
-calls: [witnessedGone](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-claim-registry-ts)
+calls: [witnessedGone](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-claim-registry-ts)
 called by: none
 
 CLAIMS:12
@@ -26833,21 +26833,21 @@ Findings no anomalies
 isRecord:11
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [isBranch](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts), [isBranch](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts), [isGate](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts)
+called by: [isBranch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts), [isBranch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts), [isGate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts)
 
 isBranch:15
 **relay** · `in 2` · `out 2`
-calls: [isRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts), [isRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts)
-called by: [discoverFixtures](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts), [isGate](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts)
+calls: [isRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts), [isRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts)
+called by: [discoverFixtures](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts), [isGate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts)
 
 isGate:19
 **relay** · `in 1` · `out 2`
-calls: [isBranch](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts), [isRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts)
-called by: [discoverFixtures](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts)
+calls: [isBranch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts), [isRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts)
+called by: [discoverFixtures](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts)
 
 discoverFixtures:29
 **entry** · `in 0` · `out 2`
-calls: [isBranch](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts), [isGate](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-fixture-registry-ts)
+calls: [isBranch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts), [isGate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-fixture-registry-ts)
 called by: none
 
 FIXTURE_DIR:9
@@ -27023,46 +27023,46 @@ Findings no anomalies
 contractFinding:34
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [brokenContracts](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts), [collisionOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts), [declaredId](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts), [missingKeys](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts)
+called by: [brokenContracts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts), [collisionOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts), [declaredId](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts), [missingKeys](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts)
 
 identityOf:27
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [registered](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts), [idsDeclaredIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-emission-validator-ts)
+called by: [registered](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts), [idsDeclaredIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-emission-validator-ts)
 
 isDeclaration:120
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [validated](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts)
+called by: [validated](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts)
 
 missingKeys:58
 **entry** · `in 0` · `out 1`
-calls: [contractFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts)
+calls: [contractFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts)
 called by: none
 
 declaredId:63
 **entry** · `in 0` · `out 1`
-calls: [contractFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts)
+calls: [contractFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts)
 called by: none
 
 brokenContracts:113
 **entry** · `in 0` · `out 1`
-calls: [contractFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts)
+calls: [contractFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts)
 called by: none
 
 validated:124
 **entry** · `in 0` · `out 1`
-calls: [isDeclaration](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts)
+calls: [isDeclaration](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts)
 called by: none
 
 registered:155
 **entry** · `in 0` · `out 1`
-calls: [identityOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts)
+calls: [identityOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts)
 called by: none
 
 collisionOf:161
 **entry** · `in 0` · `out 1`
-calls: [contractFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts)
+calls: [contractFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts)
 called by: none
 
 RULES_DIR:17
@@ -27260,56 +27260,56 @@ Findings no anomalies
 writeText:33
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [writeFieldMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts), [writeSnapshot](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts)
+called by: [writeFieldMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts), [writeSnapshot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts)
 
 writeSnapshot:43
 **relay** · `in 1` · `out 2`
-calls: [snapshotPath](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts), [writeText](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts)
-called by: [changesSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts)
+calls: [snapshotPath](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts), [writeText](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts)
+called by: [changesSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts)
 
 writeFieldMark:62
 **relay** · `in 1` · `out 2`
-calls: [fieldMarkPath](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts), [writeText](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts)
-called by: [postComposable](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+calls: [fieldMarkPath](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts), [writeText](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts)
+called by: [postComposable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 snapshotPath:24
 **relay** · `in 1` · `out 1`
-calls: [safeKey](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-text-formatter-ts)
-called by: [writeSnapshot](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts)
+calls: [safeKey](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-text-formatter-ts)
+called by: [writeSnapshot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts)
 
 entriesIn:28
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unkeyedSnapshots](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts)
+called by: [unkeyedSnapshots](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts)
 
 fieldMarkPath:52
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [writeFieldMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts)
+called by: [writeFieldMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts)
 
 pruneUnkeyedSnapshots:72
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [changesSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts)
+called by: [changesSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts)
 
 readDelivered:92
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [wasDelivered](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts)
+called by: [wasDelivered](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts)
 
 recordDelivered:105
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [changesSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts)
+called by: [changesSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts)
 
 unkeyedSnapshots:66
 **entry** · `in 0` · `out 1`
-calls: [entriesIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts)
+calls: [entriesIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts)
 called by: none
 
 wasDelivered:121
 **entry** · `in 0` · `out 1`
-calls: [readDelivered](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts)
+calls: [readDelivered](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts)
 called by: none
 
 SNAPSHOT_ROOT:16
@@ -27439,7 +27439,7 @@ Lines of code 183
 
 Blank lines 5
 
-Bytes 14416
+Bytes 14414
 
 Definitions 5
 
@@ -27512,7 +27512,7 @@ type_predicate 1
 
 binary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.944e38a5bd547ddcd2aec24c1e86380e84bca856d40cbe66d02a4e07dba16124.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b11a78b8e33256a0c3e244670a6ce3fae2b21d08fa5e1c20c30a31cb9049de1d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core)
 
@@ -27633,23 +27633,23 @@ Findings no anomalies
 
 changesSince:74
 **relay** · `in 1` · `out 8`
-calls: [pruneUnkeyedSnapshots](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts), [recordDelivered](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts), [writeSnapshot](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-snapshot-registry-ts), [degradedDelivery](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts), [fencedTexts](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts), [keysAddressing](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts), [firstSnapshot](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [surfaceUnchanged](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [deliverSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+calls: [pruneUnkeyedSnapshots](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts), [recordDelivered](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts), [writeSnapshot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-snapshot-registry-ts), [degradedDelivery](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts), [fencedTexts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts), [keysAddressing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts), [firstSnapshot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [surfaceUnchanged](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [deliverSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 keysAddressing:21
 **relay** · `in 1` · `out 1`
-calls: [itemSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts)
-called by: [changesSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts)
+calls: [itemSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts)
+called by: [changesSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts)
 
 degradedDelivery:52
 **relay** · `in 1` · `out 1`
-calls: [degradedInsideRecords](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [changesSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts)
+calls: [degradedInsideRecords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [changesSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts)
 
 fencedTexts:34
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [changesSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts)
+called by: [changesSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts)
 
 OPEN_MARKER:32
 **isolated** · `in 0` · `out 0`
@@ -27793,22 +27793,22 @@ Findings no anomalies
 
 ownClaimEcho:40
 **relay** · `in 1` · `out 3`
-calls: [workMovedPast](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-claim-reporter-ts), [claimEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [claimNoRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [postItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+calls: [workMovedPast](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-claim-reporter-ts), [claimEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [claimNoRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [postItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 workMovedPast:27
 **relay** · `in 1` · `out 1`
-calls: [itemSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts)
-called by: [ownClaimEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-claim-reporter-ts)
+calls: [itemSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts)
+called by: [ownClaimEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-claim-reporter-ts)
 
 ownDischargeEcho:71
 **relay** · `in 1` · `out 1`
-calls: [dischargeEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [postItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+calls: [dischargeEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [postItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 heldOn:62
 **entry** · `in 0` · `out 1`
-calls: [unmarkedReaders](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+calls: [unmarkedReaders](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 called by: none
 
 ECHOED_FIELDS:21
@@ -27963,62 +27963,62 @@ Findings no anomalies
 
 writeRuleReport:22
 **relay** · `in 6` · `out 2`
-calls: [ruleReportName](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts), [write](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
-called by: [checkRule](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-rule-coordinator-ts), [gateStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts), [qualityStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts), [snapshotStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-snapshot-step-ts), [cleanStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-source-step-ts), [typecheckStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts)
+calls: [ruleReportName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts), [write](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
+called by: [checkRule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-rule-coordinator-ts), [gateStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts), [qualityStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-quality-step-ts), [snapshotStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-snapshot-step-ts), [cleanStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-source-step-ts), [typecheckStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-typecheck-step-ts)
 
 write:11
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [writePipelineReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts), [writeRuleReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+called by: [writePipelineReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts), [writeRuleReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 
 awaitPublished:104
 **relay** · `in 1` · `out 2`
-calls: [joinedOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts), [pause](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
-called by: [joinLiveRun](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+calls: [joinedOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts), [pause](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
+called by: [joinLiveRun](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 
 joinedOutcome:85
 **relay** · `in 1` · `out 1`
-calls: [joinedResult](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-pipeline-strings-ts)
-called by: [awaitPublished](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+calls: [joinedResult](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-pipeline-strings-ts)
+called by: [awaitPublished](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 
 ruleReportName:18
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [writeRuleReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+called by: [writeRuleReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 
 supersedingRun:66
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [writePipelineReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+called by: [writePipelineReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 
 pause:98
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [awaitPublished](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+called by: [awaitPublished](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 
 parsedAggregate:49
 **entry** · `in 0` · `out 2`
-calls: [isUnreadableJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts), [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
+calls: [isUnreadableJson](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts), [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
 called by: none
 
 writePipelineReport:129
 **entry** · `in 0` · `out 2`
-calls: [supersedingRun](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts), [write](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+calls: [supersedingRun](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts), [write](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 called by: none
 
 channelReportName:32
 **entry** · `in 0` · `out 1`
-calls: [encodeScope](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-scope-transformer-ts)
+calls: [encodeScope](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-scope-transformer-ts)
 called by: none
 
 channelScopeOf:36
 **entry** · `in 0` · `out 1`
-calls: [decodeScope](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-scope-transformer-ts)
+calls: [decodeScope](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-scope-transformer-ts)
 called by: none
 
 joinLiveRun:122
 **entry** · `in 0` · `out 1`
-calls: [awaitPublished](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+calls: [awaitPublished](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 called by: none
 
 AGGREGATE_REPORT:26
@@ -28275,22 +28275,22 @@ Findings no anomalies
 
 gatingLine:45
 **relay** · `in 1` · `out 3`
-calls: [clipped](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-text-formatter-ts), [venueFieldAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [venueFieldEmpty](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [ownVenueEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts)
+calls: [clipped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-text-formatter-ts), [venueFieldAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [venueFieldEmpty](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [ownVenueEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts)
 
 venueFieldLine:70
 **relay** · `in 1` · `out 3`
-calls: [venueFieldList](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [venueTemplateFieldless](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [venueTemplateUnreadable](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [help](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+calls: [venueFieldList](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [venueTemplateFieldless](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [venueTemplateUnreadable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [help](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 openVenueEcho:24
 **relay** · `in 1` · `out 1`
-calls: [openVenuesEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [postItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+calls: [openVenuesEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [postItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 ownVenueEcho:52
 **entry** · `in 0` · `out 3`
-calls: [gatingLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts), [venueNoRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [venueRecordEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
+calls: [gatingLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts), [venueNoRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [venueRecordEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
 called by: none
 
 GATING_FIELDS:22
@@ -28384,7 +28384,7 @@ Lines of code 1785
 
 Blank lines 320
 
-Bytes 72515
+Bytes 72513
 
 Definitions 419
 
@@ -28609,26 +28609,26 @@ Findings no anomalies
 unresolved:35
 **leaf** · `in 5` · `out 0`
 calls: none
-called by: [boundRoot](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts), [boundRoot](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts), [boundRoot](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts), [boundRoot](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts), [resolveArtifactRoots](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts)
+called by: [boundRoot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts), [boundRoot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts), [boundRoot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts), [boundRoot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts), [resolveArtifactRoots](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts)
 
 resolveArtifactRoots:79
 **relay** · `in 2` · `out 2`
-calls: [isDirectory](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts), [unresolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts)
-called by: [codeFiles](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-source-step-ts), [artifactFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-declaration-rule-ts)
+calls: [isDirectory](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts), [unresolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts)
+called by: [codeFiles](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-source-step-ts), [artifactFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-declaration-rule-ts)
 
 isDirectory:21
 **relay** · `in 1` · `out 1`
-calls: [isFilesystemRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
-called by: [resolveArtifactRoots](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts)
+calls: [isFilesystemRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
+called by: [resolveArtifactRoots](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts)
 
 boundRoot:47
 **entry** · `in 0` · `out 4`
-calls: [unresolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts), [unresolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts), [unresolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts), [unresolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts)
+calls: [unresolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts), [unresolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts), [unresolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts), [unresolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts)
 called by: none
 
 readField:13
 **entry** · `in 0` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
 called by: none
 
 toPosix:9
@@ -28918,47 +28918,47 @@ Findings no anomalies
 resolves:97
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [citationRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [staleChannels](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
+called by: [citationRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [staleChannels](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
 
 danglingBreaches:169
 **relay** · `in 1` · `out 2`
-calls: [citedIds](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts), [declaredId](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts)
-called by: [idBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts)
+calls: [citedIds](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts), [declaredId](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts)
+called by: [idBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts)
 
 idAt:8
 **relay** · `in 1` · `out 1`
-calls: [isDigit](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts)
-called by: [declaredId](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts)
+calls: [isDigit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts)
+called by: [declaredId](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts)
 
 declaredId:28
 **relay** · `in 1` · `out 1`
-calls: [idAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts)
-called by: [danglingBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts)
+calls: [idAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts)
+called by: [danglingBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts)
 
 idBreaches:188
 **relay** · `in 1` · `out 1`
-calls: [danglingBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts)
-called by: [inspectSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [danglingBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts)
+called by: [inspectSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 isDigit:4
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [idAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts)
+called by: [idAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts)
 
 citedIds:42
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [danglingBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts)
+called by: [danglingBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts)
 
 agentBreaches:84
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inspectSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+called by: [inspectSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 closureBreaches:118
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inspectSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+called by: [inspectSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 parts:10
 **isolated** · `in 0` · `out 0`
@@ -29186,11 +29186,11 @@ Findings no anomalies
 named:28
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [corpusOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-conduct-resolver-ts)
+called by: [corpusOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-conduct-resolver-ts)
 
 corpusOf:10
 **entry** · `in 0` · `out 1`
-calls: [named](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-conduct-resolver-ts)
+calls: [named](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-conduct-resolver-ts)
 called by: none
 
 keyedCorpora:18
@@ -29288,27 +29288,27 @@ Findings no anomalies
 
 absorptionDetail:97
 **relay** · `in 1` · `out 5`
-calls: [absorptionDuplicated](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [absorptionHolds](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [absorptionNoCloses](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [absorptionOpen](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [absorptionUndistributed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [absorptionEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts)
+calls: [absorptionDuplicated](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [absorptionHolds](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [absorptionNoCloses](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [absorptionOpen](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [absorptionUndistributed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [absorptionEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts)
 
 absorptionEdge:112
 **relay** · `in 1` · `out 2`
-calls: [absorbed](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts), [absorptionDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts)
-called by: [convergenceEdges](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [absorbed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts), [absorptionDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts)
+called by: [convergenceEdges](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 isAllDigits:37
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isTaskId](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts)
+called by: [isTaskId](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts)
 
 absorbed:93
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [absorptionEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts)
+called by: [absorptionEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts)
 
 isTaskId:46
 **entry** · `in 0` · `out 1`
-calls: [isAllDigits](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts)
+calls: [isAllDigits](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts)
 called by: none
 
 DISTRIBUTES_FIELD:16
@@ -29478,7 +29478,7 @@ Findings no anomalies
 keyFromSymbol:47
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [keyOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+called by: [keyOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 
 SEPARATOR:4
 **isolated** · `in 0` · `out 0`
@@ -29604,21 +29604,21 @@ Findings no anomalies
 gatedOutcome:56
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [declarationOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-coverage-resolver-ts)
+called by: [declarationOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-coverage-resolver-ts)
 
 parseConditional:19
 **entry** · `in 0` · `out 1`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 duplicateFindings:37
 **entry** · `in 0` · `out 1`
-calls: [coverageFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-coverage-factory-ts)
+calls: [coverageFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-coverage-factory-ts)
 called by: none
 
 declarationOutcome:91
 **entry** · `in 0` · `out 1`
-calls: [gatedOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-coverage-resolver-ts)
+calls: [gatedOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-coverage-resolver-ts)
 called by: none
 
 UNGATED:7
@@ -29791,46 +29791,46 @@ Findings no anomalies
 named:164
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [dependencyReach](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts), [dependencyReach](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts), [dependencyReach](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts)
+called by: [dependencyReach](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts), [dependencyReach](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts), [dependencyReach](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts)
 
 dependencyReach:151
 **relay** · `in 1` · `out 4`
-calls: [named](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts), [named](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts), [named](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts), [scriptTokens](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts)
-called by: [inspectOne](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-manifest-inspector-ts)
+calls: [named](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts), [named](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts), [named](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts), [scriptTokens](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts)
+called by: [inspectOne](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-manifest-inspector-ts)
 
 record:22
 **relay** · `in 1` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
-called by: [parse](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
+called by: [parse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts)
 
 scriptTokens:69
 **relay** · `in 1` · `out 1`
-calls: [splitWords](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts)
-called by: [dependencyReach](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts)
+calls: [splitWords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts)
+called by: [dependencyReach](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts)
 
 reachedBySpecifier:112
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reachOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts)
+called by: [reachOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts)
 
 reachedAsTypePackage:125
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reachOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts)
+called by: [reachOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts)
 
 parse:26
 **entry** · `in 0` · `out 2`
-calls: [isUnreadableJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts), [record](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts)
+calls: [isUnreadableJson](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts), [record](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts)
 called by: none
 
 corpusLiterals:87
 **entry** · `in 0` · `out 2`
-calls: [stringLiterals](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-literal-predicate-ts), [splitWords](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts)
+calls: [stringLiterals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-literal-predicate-ts), [splitWords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts)
 called by: none
 
 reachOf:134
 **entry** · `in 0` · `out 2`
-calls: [reachedAsTypePackage](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts), [reachedBySpecifier](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-dependency-resolver-ts)
+calls: [reachedAsTypePackage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts), [reachedBySpecifier](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-dependency-resolver-ts)
 called by: none
 
 declaredDependencies:37
@@ -30006,21 +30006,21 @@ Findings no anomalies
 functionBody:18
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [functionEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-entrypoint-resolver-ts)
+called by: [functionEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-entrypoint-resolver-ts)
 
 mutationRoots:45
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [presenceBackedMutationGuards](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-entrypoint-resolver-ts)
+called by: [presenceBackedMutationGuards](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-entrypoint-resolver-ts)
 
 functionEntry:24
 **entry** · `in 0` · `out 1`
-calls: [functionBody](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-entrypoint-resolver-ts)
+calls: [functionBody](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-entrypoint-resolver-ts)
 called by: none
 
 presenceBackedMutationGuards:90
 **entry** · `in 0` · `out 1`
-calls: [mutationRoots](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-entrypoint-resolver-ts)
+calls: [mutationRoots](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-entrypoint-resolver-ts)
 called by: none
 
 DECLARE_CONST:4
@@ -30243,12 +30243,12 @@ Findings no anomalies
 
 contextOf:9
 **entry** · `in 0` · `out 1`
-calls: [loadTaxonomy](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
+calls: [loadTaxonomy](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
 called by: none
 
 fromDisk:59
 **entry** · `in 0` · `out 1`
-calls: [loadTaxonomy](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
+calls: [loadTaxonomy](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
 called by: none
 
 held:15
@@ -30364,21 +30364,21 @@ Findings no anomalies
 preamble:24
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [classBoundLeads](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-marker-resolver-ts), [declaredLeads](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-marker-resolver-ts)
+called by: [classBoundLeads](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-marker-resolver-ts), [declaredLeads](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-marker-resolver-ts)
 
 leadsIn:35
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [classBoundLeads](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-marker-resolver-ts), [declaredLeads](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-marker-resolver-ts)
+called by: [classBoundLeads](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-marker-resolver-ts), [declaredLeads](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-marker-resolver-ts)
 
 classBoundLeads:39
 **entry** · `in 0` · `out 2`
-calls: [leadsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-marker-resolver-ts), [preamble](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-marker-resolver-ts)
+calls: [leadsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-marker-resolver-ts), [preamble](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-marker-resolver-ts)
 called by: none
 
 declaredLeads:43
 **entry** · `in 0` · `out 2`
-calls: [leadsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-marker-resolver-ts), [preamble](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-marker-resolver-ts)
+calls: [leadsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-marker-resolver-ts), [preamble](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-marker-resolver-ts)
 called by: none
 
 HEADING_LEAD:1
@@ -30473,7 +30473,7 @@ Lines of code 129
 
 Blank lines 35
 
-Bytes 5013
+Bytes 5011
 
 Definitions 36
 
@@ -30493,48 +30493,48 @@ Findings no anomalies
 
 resolvesCitation:92
 **relay** · `in 2` · `out 5`
-calls: [beforeSlash](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [joinedDirectory](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [joinedDirectory](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [offeredForms](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [registeredGates](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts)
-called by: [extractionCitationRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts), [extractionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+calls: [beforeSlash](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [joinedDirectory](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [joinedDirectory](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [offeredForms](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [registeredGates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts)
+called by: [extractionCitationRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts), [extractionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 citationRefusal:145
 **relay** · `in 2` · `out 5`
-calls: [resolves](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts), [unknownKind](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [citationKindUnknown](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-reference-strings-ts), [citationUnresolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-reference-strings-ts), [citationUntyped](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-reference-strings-ts)
-called by: [extractionCitationRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts), [extractionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+calls: [resolves](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts), [unknownKind](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [citationKindUnknown](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-reference-strings-ts), [citationUnresolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-reference-strings-ts), [citationUntyped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-reference-strings-ts)
+called by: [extractionCitationRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts), [extractionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 joinedDirectory:20
 **relay** · `in 2` · `out 1`
-calls: [join](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
-called by: [resolvesCitation](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [resolvesCitation](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts)
+calls: [join](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
+called by: [resolvesCitation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [resolvesCitation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts)
 
 offeredForms:66
 **relay** · `in 1` · `out 1`
-calls: [isFlagCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts)
-called by: [resolvesCitation](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts)
+calls: [isFlagCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts)
+called by: [resolvesCitation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts)
 
 registeredGates:36
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [resolvesCitation](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts)
+called by: [resolvesCitation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts)
 
 beforeSlash:52
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [resolvesCitation](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts)
+called by: [resolvesCitation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts)
 
 isFlagCharacter:61
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [offeredForms](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts)
+called by: [offeredForms](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts)
 
 parseCitation:126
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [extractionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+called by: [extractionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 unknownKind:141
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [citationRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts)
+called by: [citationRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts)
 
 RULES_DIR:10
 **isolated** · `in 0` · `out 0`
@@ -30701,7 +30701,7 @@ false 1
 
 function_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.4aa0ae05a6d81cd90b88c3c414192dace5b8df4a22a1f3a5f74df957283dd807.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.14d309039a5b144af33178bf5bc038f0504b53a7221aa369ca82d4ee27dcddb7.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [resolvers](#folder-coordination-tools-core-resolvers)
 
@@ -30740,11 +30740,11 @@ Findings no anomalies
 narrow:63
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [once](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-scope-resolver-ts)
+called by: [once](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-scope-resolver-ts)
 
 once:66
 **entry** · `in 0` · `out 1`
-calls: [narrow](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-scope-resolver-ts)
+calls: [narrow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-scope-resolver-ts)
 called by: none
 
 collect:11
@@ -30909,12 +30909,12 @@ Findings no anomalies
 
 unreadEcho:44
 **relay** · `in 1` · `out 1`
-calls: [unreadItems](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-snapshot-strings-ts)
-called by: [postItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+calls: [unreadItems](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-snapshot-strings-ts)
+called by: [postItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 unreadSince:5
 **entry** · `in 0` · `out 1`
-calls: [itemSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts)
+calls: [itemSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts)
 called by: none
 
 held:14
@@ -31027,76 +31027,76 @@ Findings no anomalies
 at:43
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [pairsFor](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [pairsFor](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [pairsFor](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [pairsFor](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+called by: [pairsFor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [pairsFor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [pairsFor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [pairsFor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 
 pairsFor:41
 **relay** · `in 1` · `out 6`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [at](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [at](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [at](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [at](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
-called by: [toolWritable](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [at](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [at](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [at](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [at](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
+called by: [toolWritable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 
 reachedByTool:105
 **relay** · `in 1` · `out 1`
-calls: [bothVenues](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
-called by: [mandateRoute](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+calls: [bothVenues](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
+called by: [mandateRoute](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 
 isDeclaredSlot:118
 **relay** · `in 1` · `out 1`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [slotMandates](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [slotMandates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 
 suffixTargets:34
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [suffixMandates](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+called by: [suffixMandates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 
 isFlagCharacter:68
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [flagsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+called by: [flagsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 
 inScope:101
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [mandateRoute](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+called by: [mandateRoute](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 
 bothVenues:111
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reachedByTool](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+called by: [reachedByTool](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 
 immutableRoot:30
 **entry** · `in 0` · `out 2`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 slotMandates:122
 **entry** · `in 0` · `out 2`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [isDeclaredSlot](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [isDeclaredSlot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 called by: none
 
 mandateRoute:156
 **entry** · `in 0` · `out 2`
-calls: [inScope](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts), [reachedByTool](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+calls: [inScope](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts), [reachedByTool](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 called by: none
 
 venueMandates:22
 **entry** · `in 0` · `out 1`
-calls: [venueFieldsFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+calls: [venueFieldsFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 called by: none
 
 toolWritable:62
 **entry** · `in 0` · `out 1`
-calls: [pairsFor](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+calls: [pairsFor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 called by: none
 
 flagsIn:75
 **entry** · `in 0` · `out 1`
-calls: [isFlagCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+calls: [isFlagCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 called by: none
 
 suffixMandates:133
 **entry** · `in 0` · `out 1`
-calls: [suffixTargets](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+calls: [suffixTargets](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 called by: none
 
 FLAG_OPEN:18
@@ -31251,28 +31251,28 @@ Findings no anomalies
 
 itemSpans:92
 **relay** · `in 6` · `out 1`
-calls: [openSpan](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts)
-called by: [checkItemLetters](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-fence-inspector-ts), [keysAddressing](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts), [workMovedPast](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-claim-reporter-ts), [unreadSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-snapshot-resolver-ts), [unreadWhilePositionsStand](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts), [selfCorrections](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+calls: [openSpan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts)
+called by: [checkItemLetters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-fence-inspector-ts), [keysAddressing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts), [workMovedPast](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-claim-reporter-ts), [unreadSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-snapshot-resolver-ts), [unreadWhilePositionsStand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts), [selfCorrections](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 
 openVenues:25
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [retire](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts), [liveVenues](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-agenda-runner-ts)
+called by: [retire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts), [liveVenues](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-agenda-runner-ts)
 
 surfaceEntries:13
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [retire](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+called by: [retire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 openSpan:66
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [itemSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts)
+called by: [itemSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts)
 
 withoutSpans:136
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSweep](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts)
+called by: [runSweep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts)
 
 SEPARATOR:9
 **isolated** · `in 0` · `out 0`
@@ -31529,26 +31529,26 @@ Findings no anomalies
 withinSurface:36
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [loadTaxonomy](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts), [loadTaxonomy](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts), [loadTaxonomy](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
+called by: [loadTaxonomy](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts), [loadTaxonomy](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts), [loadTaxonomy](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
 
 loadTaxonomy:53
 **relay** · `in 2` · `out 4`
-calls: [derivedLetters](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts), [withinSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts), [withinSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts), [withinSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
-called by: [contextOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-gate-resolver-ts), [fromDisk](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-gate-resolver-ts)
+calls: [derivedLetters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts), [withinSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts), [withinSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts), [withinSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
+called by: [contextOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-gate-resolver-ts), [fromDisk](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-gate-resolver-ts)
 
 isLetter:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [lettersOnly](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
+called by: [lettersOnly](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
 
 derivedLetters:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [loadTaxonomy](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
+called by: [loadTaxonomy](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
 
 lettersOnly:12
 **entry** · `in 0` · `out 1`
-calls: [isLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
+calls: [isLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-taxonomy-resolver-ts)
 called by: none
 
 source:22
@@ -31705,62 +31705,62 @@ Findings no anomalies
 
 receiverResolves:108
 **relay** · `in 2` · `out 2`
-calls: [activeSeats](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts), [venueInvariant](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
-called by: [strandedDeferrals](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts), [receiverKnown](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+calls: [activeSeats](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts), [venueInvariant](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
+called by: [strandedDeferrals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts), [receiverKnown](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 addressesSuccessor:84
 **relay** · `in 2` · `out 1`
-calls: [venueInvariant](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
-called by: [successorView](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts), [unarrivedDeferrals](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
+calls: [venueInvariant](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
+called by: [successorView](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts), [unarrivedDeferrals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
 
 venueInvariant:77
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [addressesSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts), [receiverResolves](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
+called by: [addressesSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts), [receiverResolves](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
 
 unarrivedDeferrals:88
 **relay** · `in 1` · `out 2`
-calls: [clauseLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [addressesSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
-called by: [successorView](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
+calls: [clauseLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [addressesSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
+called by: [successorView](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
 
 matches:148
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [successorName](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
+called by: [successorName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
 
 successorView:153
 **entry** · `in 0` · `out 4`
-calls: [clauseLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [deferredClauses](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [addressesSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts), [unarrivedDeferrals](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
+calls: [clauseLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [deferredClauses](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [addressesSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts), [unarrivedDeferrals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
 called by: none
 
 strandedDeferrals:124
 **entry** · `in 0` · `out 2`
-calls: [clauseLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [receiverResolves](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
+calls: [clauseLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [receiverResolves](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
 called by: none
 
 boundAuthority:16
 **entry** · `in 0` · `out 1`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 seatedLetters:36
 **entry** · `in 0` · `out 1`
-calls: [activeSeats](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts)
+calls: [activeSeats](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts)
 called by: none
 
 authorityRefusal:56
 **entry** · `in 0` · `out 1`
-calls: [authorityHeld](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
+calls: [authorityHeld](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
 called by: none
 
 unoriginatedInheritance:98
 **entry** · `in 0` · `out 1`
-calls: [clauseLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts)
+calls: [clauseLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts)
 called by: none
 
 successorName:146
 **entry** · `in 0` · `out 1`
-calls: [matches](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
+calls: [matches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
 called by: none
 
 INHERITED_HEADING:12
@@ -31928,7 +31928,7 @@ Lines of code 2413
 
 Blank lines 513
 
-Bytes 101531
+Bytes 101515
 
 Definitions 537
 
@@ -32177,12 +32177,12 @@ Findings no anomalies
 
 runAgendaRow:132
 **relay** · `in 1` · `out 5`
-calls: [agendaRowAdded](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-agenda-strings-ts), [invariantTaken](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-agenda-strings-ts), [planContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-agenda-strings-ts), [planFileMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-agenda-strings-ts), [planTerminatorMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-agenda-strings-ts)
-called by: [agenda](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [agendaRowAdded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-agenda-strings-ts), [invariantTaken](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-agenda-strings-ts), [planContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-agenda-strings-ts), [planFileMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-agenda-strings-ts), [planTerminatorMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-agenda-strings-ts)
+called by: [agenda](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 liveVenues:35
 **entry** · `in 0` · `out 1`
-calls: [openVenues](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts)
+calls: [openVenues](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts)
 called by: none
 
 MARKED_FIELD:18
@@ -32377,7 +32377,7 @@ Lines of code 149
 
 Blank lines 32
 
-Bytes 6064
+Bytes 6062
 
 Definitions 25
 
@@ -32397,22 +32397,22 @@ Findings no anomalies
 
 runEntry:70
 **relay** · `in 1` · `out 7`
-calls: [filedNotice](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-archive-analyzer-ts), [filedNotice](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-archive-analyzer-ts), [entryAdded](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [entryExists](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [historyContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [historyMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [leadsMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts)
-called by: [extract](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [filedNotice](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-archive-analyzer-ts), [filedNotice](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-archive-analyzer-ts), [entryAdded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [entryExists](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [historyContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [historyMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [leadsMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts)
+called by: [extract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 runExtend:134
 **relay** · `in 1` · `out 7`
-calls: [filedNotice](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-archive-analyzer-ts), [clauseExtended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [clauseMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [extendContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [extendMissingHistory](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [extendNotFound](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [leadUndeclared](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts)
-called by: [append](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [filedNotice](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-archive-analyzer-ts), [clauseExtended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [clauseMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [extendContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [extendMissingHistory](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [extendNotFound](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [leadUndeclared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts)
+called by: [append](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 runRepair:98
 **relay** · `in 1` · `out 6`
-calls: [filedNotice](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-archive-analyzer-ts), [entryNotFound](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [leadsInPlace](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [leadsRepaired](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [repairContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [repairMissingHistory](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts)
-called by: [repair](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [filedNotice](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-archive-analyzer-ts), [entryNotFound](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [leadsInPlace](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [leadsRepaired](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [repairContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [repairMissingHistory](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts)
+called by: [repair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 runClosure:168
 **entry** · `in 0` · `out 2`
-calls: [handledBy](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [closureRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+calls: [handledBy](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [closureRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 called by: none
 
 ClosureRequest:36
@@ -32546,7 +32546,7 @@ program 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8a3e34642a717fb9c9da4eb775a4a8fc01babef33f2899305fecb091e3cec706.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.38ed5b819d4cfe1143d50029c0a1ce37a1046cdda409479c846396702b3fe908.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -32584,27 +32584,27 @@ Findings no anomalies
 
 runDefer:87
 **relay** · `in 1` · `out 13`
-calls: [clauseLines](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [deferNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [receiverKnown](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [clauseDeferred](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [clauseTaken](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [deferredSectionMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [markerContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [receiverUnknown](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [defer](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [clauseLines](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [deferNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [receiverKnown](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [clauseDeferred](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [clauseTaken](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [deferredSectionMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [markerContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [receiverUnknown](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [defer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 runRetract:147
 **relay** · `in 1` · `out 10`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [clauseRetracted](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [markerContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [retractClauseMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [retractSectionMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [retractVenueMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [retract](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [clauseRetracted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [markerContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [retractClauseMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [retractSectionMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [retractVenueMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [retract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 deferNothing:37
 **relay** · `in 1` · `out 7`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [deferredSectionMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [defersAlready](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [defersNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [markerContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [deferredSectionMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [defersAlready](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [defersNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [markerContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 receiverKnown:64
 **relay** · `in 1` · `out 1`
-calls: [receiverResolves](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
-called by: [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+calls: [receiverResolves](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
+called by: [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 deferRefusal:75
 **entry** · `in 0` · `out 3`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [deferVenueMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [deferVenueMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
 called by: none
 
 DeferRequest:29
@@ -32769,7 +32769,7 @@ Lines of code 162
 
 Blank lines 30
 
-Bytes 7008
+Bytes 7006
 
 Definitions 37
 
@@ -32789,32 +32789,32 @@ Findings no anomalies
 
 runField:152
 **relay** · `in 1` · `out 8`
-calls: [fieldUnchanged](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [fieldUndeclared](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [noOwnRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [surfaceAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [landWitnessed](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts)
-called by: [postComposable](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+calls: [fieldUnchanged](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [fieldUndeclared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [noOwnRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [surfaceAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [landWitnessed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts)
+called by: [postComposable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 barrierState:58
 **relay** · `in 1` · `out 2`
-calls: [barrierHeld](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [barrierOpen](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
-called by: [runBarrier](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+calls: [barrierHeld](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [barrierOpen](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
+called by: [runBarrier](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 itemFieldLine:90
 **entry** · `in 0` · `out 4`
-calls: [itemFieldMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [noOwnRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts)
+calls: [itemFieldMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [noOwnRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts)
 called by: none
 
 positionRefusal:105
 **entry** · `in 0` · `out 4`
-calls: [positionOnBoard](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [positionUnsigned](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts)
+calls: [positionOnBoard](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [positionUnsigned](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts)
 called by: none
 
 runItem:121
 **entry** · `in 0` · `out 3`
-calls: [surfaceAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [landWitnessed](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts)
+calls: [surfaceAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [landWitnessed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts)
 called by: none
 
 citedStamps:114
 **entry** · `in 0` · `out 1`
-calls: [citedSurfaces](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
+calls: [citedSurfaces](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
 called by: none
 
 ItemRequest:28
@@ -33006,7 +33006,7 @@ object_pattern 1
 
 shorthand_property_identifier_pattern 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.277ac0a128cf078cedcba5ce784d41627ebbe0bd7938efe76ad4406eff0ce7c7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fa1be1eda84793c04d2322aaa07f1e77a36802eda8181563c2916af205ca8410.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -33042,8 +33042,8 @@ Findings no anomalies
 
 runRetire:20
 **relay** · `in 1` · `out 14`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [retireContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [retired](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [retireLineMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [retireMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [retireNothingDistributed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [retireNotPlanning](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [retirePreview](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [retireVenueOpen](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [retire](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [retireContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [retired](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [retireLineMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [retireMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [retireNothingDistributed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [retireNotPlanning](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [retirePreview](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [retireVenueOpen](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [retire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 planning:28
 **isolated** · `in 0` · `out 0`
@@ -33165,18 +33165,18 @@ Findings no anomalies
 
 runCompression:91
 **relay** · `in 1` · `out 7`
-calls: [isItemId](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts), [compressFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts), [dropItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts), [nothingToCompress](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts)
-called by: [removal](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+calls: [isItemId](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts), [compressFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts), [dropItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts), [nothingToCompress](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts)
+called by: [removal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 dropItem:32
 **relay** · `in 1` · `out 5`
-calls: [itemDropped](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [itemFenceMalformed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [surfaceContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts)
-called by: [runCompression](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts)
+calls: [itemDropped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [itemFenceMalformed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [surfaceContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts)
+called by: [runCompression](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts)
 
 compressFields:53
 **relay** · `in 1` · `out 5`
-calls: [compressionNoRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [noMarkedField](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [landWitnessed](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts), [refuse](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts)
-called by: [runCompression](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts)
+calls: [compressionNoRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [noMarkedField](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [landWitnessed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts), [refuse](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts)
+called by: [runCompression](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts)
 
 CompressRequest:21
 **isolated** · `in 0` · `out 0`
@@ -33315,13 +33315,13 @@ Findings no anomalies
 
 runHalf:53
 **relay** · `in 1` · `out 6`
-calls: [isDeclaredHalf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-conduct-runner-ts), [halfStated](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-conduct-strings-ts), [rosterMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-conduct-strings-ts), [rowMalformed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-conduct-strings-ts), [rowMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-conduct-strings-ts), [undeclaredHalf](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-conduct-strings-ts)
-called by: [halfOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [isDeclaredHalf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-conduct-runner-ts), [halfStated](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-conduct-strings-ts), [rosterMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-conduct-strings-ts), [rowMalformed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-conduct-strings-ts), [rowMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-conduct-strings-ts), [undeclaredHalf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-conduct-strings-ts)
+called by: [halfOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 isDeclaredHalf:39
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runHalf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-conduct-runner-ts)
+called by: [runHalf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-conduct-runner-ts)
 
 ROW:8
 **isolated** · `in 0` · `out 0`
@@ -33483,26 +33483,26 @@ Findings no anomalies
 rosterLine:140
 **leaf** · `in 6` · `out 0`
 calls: none
-called by: [runReadMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts), [runReadMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts), [rosterRewrite](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts), [rosterRewrite](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts), [rosterStart](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts), [rosterStart](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runReadMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts), [runReadMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts), [rosterRewrite](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts), [rosterRewrite](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts), [rosterStart](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts), [rosterStart](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 runSignature:197
 **relay** · `in 1` · `out 9`
-calls: [holdsRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts), [alreadySigned](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [needOutstanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [notConvened](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [signatureContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [signOffBlockMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [signOffContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [signOffRowAdded](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [venueMissingForSign](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [postComposable](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+calls: [holdsRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts), [alreadySigned](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [needOutstanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [notConvened](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [signatureContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [signOffBlockMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [signOffContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [signOffRowAdded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [venueMissingForSign](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [postComposable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 runReadMark:161
 **relay** · `in 1` · `out 5`
-calls: [rosterLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts), [rosterLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts), [alreadyRead](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [readMarked](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [venueMissingForRead](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [postComposable](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+calls: [rosterLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts), [rosterLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts), [alreadyRead](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [readMarked](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [venueMissingForRead](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [postComposable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 holdsRecord:58
 **relay** · `in 1` · `out 1`
-calls: [boardRecords](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-board-analyzer-ts)
-called by: [runSignature](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+calls: [boardRecords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-board-analyzer-ts)
+called by: [runSignature](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 runArchiveMove:145
 **entry** · `in 0` · `out 1`
-calls: [moveFailed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
+calls: [moveFailed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
 called by: none
 
 NEEDS_FIELD:27
@@ -33787,17 +33787,17 @@ Findings no anomalies
 
 runInherit:141
 **relay** · `in 1` · `out 13`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [deferringLabel](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-venue-generator-ts), [inheritContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [inheritNotVenue](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [inheritSectionMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [inheritSectionUnbounded](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [inheritUnchanged](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [inheritUpdated](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [inheritVenueElsewhere](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [inherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [deferringLabel](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-venue-generator-ts), [inheritContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [inheritNotVenue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [inheritSectionMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [inheritSectionUnbounded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [inheritUnchanged](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [inheritUpdated](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [inheritVenueElsewhere](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [inherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 runArrive:86
 **relay** · `in 1` · `out 6`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [arrivalContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [arrivalHeld](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [arrivalSettled](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [arrived](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [arriveSectionEmpty](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [arrive](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [arrivalContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [arrivalHeld](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [arrivalSettled](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [arrived](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [arriveSectionEmpty](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [arrive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 arrivalOf:57
 **entry** · `in 0` · `out 8`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [arriveNoInheritedSection](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [arrivePredecessorMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [arriveSuccessorUnraised](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [arriveNoInheritedSection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [arrivePredecessorMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [arriveSuccessorUnraised](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
 called by: none
 
 Arrival:31
@@ -34010,36 +34010,36 @@ Findings no anomalies
 quoted:92
 **leaf** · `in 6` · `out 0`
 calls: none
-called by: [fixtureEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [fixtureEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [fixtureEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [fixtureEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [fixtureEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [fixtureEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+called by: [fixtureEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [fixtureEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [fixtureEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [fixtureEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [fixtureEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [fixtureEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 
 close:62
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [parseSamples](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [parseSamples](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+called by: [parseSamples](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [parseSamples](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 
 runFixture:135
 **relay** · `in 1` · `out 3`
-calls: [fixtureAdded](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-fixture-strings-ts), [fixtureContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-fixture-strings-ts), [setMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-fixture-strings-ts)
-called by: [fixture](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [fixtureAdded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-fixture-strings-ts), [fixtureContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-fixture-strings-ts), [setMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-fixture-strings-ts)
+called by: [fixture](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 accepts:56
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runEnd](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-fence-analyzer-ts)
+called by: [runEnd](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-fence-analyzer-ts)
 
 fixtureEntry:100
 **entry** · `in 0` · `out 6`
-calls: [quoted](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [quoted](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [quoted](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [quoted](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [quoted](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [quoted](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+calls: [quoted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [quoted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [quoted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [quoted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [quoted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [quoted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 called by: none
 
 pairRefusal:118
 **entry** · `in 0` · `out 3`
-calls: [fixtureModuleMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-fixture-strings-ts), [halfMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-fixture-strings-ts), [notAPair](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-fixture-strings-ts)
+calls: [fixtureModuleMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-fixture-strings-ts), [halfMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-fixture-strings-ts), [notAPair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-fixture-strings-ts)
 called by: none
 
 parseSamples:54
 **entry** · `in 0` · `out 2`
-calls: [close](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts), [close](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+calls: [close](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts), [close](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 called by: none
 
 CLOSER:12
@@ -34230,7 +34230,7 @@ Lines of code 145
 
 Blank lines 13
 
-Bytes 8747
+Bytes 8735
 
 Definitions 27
 
@@ -34254,7 +34254,7 @@ Registered:27
 calls: none
 called by: none
 
-RuleJudgement:29
+RuleJudgment:29
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -34309,7 +34309,7 @@ declared:70
 calls: none
 called by: none
 
-judgements:72
+judgments:72
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -34413,7 +34413,7 @@ spread_element 1
 
 ternary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.cbb0eb551907f6285efd8d193056f05d2b2de0cf8ca06da343606820d51fa23b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f7d4ba0226635719f822a6fec0a442bfa4954ecb0ab970a73675f295513f7986.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [runners](#folder-coordination-tools-core-runners)
 
@@ -34454,36 +34454,36 @@ Findings no anomalies
 refused:40
 **leaf** · `in 8` · `out 0`
 calls: none
-called by: [runIndex](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [runIndex](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [runIndex](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [runIndex](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [runTransition](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [runTransition](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [runTransition](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [runTransition](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+called by: [runIndex](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [runIndex](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [runIndex](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [runIndex](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [runTransition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [runTransition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [runTransition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [runTransition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 
 runTransition:62
 **relay** · `in 1` · `out 9`
-calls: [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [warrantLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [alreadyInState](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-index-strings-ts), [malformedRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-index-strings-ts), [stateChanged](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-index-strings-ts), [unboundLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-index-strings-ts)
-called by: [transition](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [warrantLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [alreadyInState](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-index-strings-ts), [malformedRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-index-strings-ts), [stateChanged](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-index-strings-ts), [unboundLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-index-strings-ts)
+called by: [transition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 runIndex:158
 **relay** · `in 1` · `out 5`
-calls: [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts), [rowAdded](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-index-strings-ts)
-called by: [index](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts), [rowAdded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-index-strings-ts)
+called by: [index](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 warrantLine:58
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runTransition](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+called by: [runTransition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 
 candidates:111
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [shortestFree](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+called by: [shortestFree](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 
 transitionRefusal:49
 **entry** · `in 0` · `out 2`
-calls: [foreignWithoutReason](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-index-strings-ts), [unknownState](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-index-strings-ts)
+calls: [foreignWithoutReason](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-index-strings-ts), [unknownState](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-index-strings-ts)
 called by: none
 
 shortestFree:133
 **entry** · `in 0` · `out 1`
-calls: [candidates](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+calls: [candidates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 called by: none
 
 ROW:18
@@ -34707,36 +34707,36 @@ Findings no anomalies
 healRequested:100
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [surfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [retire](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+called by: [surfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts), [retire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 unmarkedReaders:109
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [heldReaders](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [heldOn](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-claim-reporter-ts)
+called by: [heldReaders](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts), [heldOn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-claim-reporter-ts)
 
 runRoster:163
 **relay** · `in 1` · `out 7`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [rosterNotVenue](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [rosterResolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [rosterUnchanged](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [rosterVenueElsewhere](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [roster](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [rosterNotVenue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [rosterResolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [rosterUnchanged](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [rosterVenueElsewhere](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [roster](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 runMark:75
 **relay** · `in 1` · `out 5`
-calls: [markedReaders](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts), [withReader](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts), [alreadyMarked](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-mark-strings-ts), [itemNotFound](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-mark-strings-ts), [notAddressed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-mark-strings-ts)
-called by: [mark](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [markedReaders](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts), [withReader](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts), [alreadyMarked](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-mark-strings-ts), [itemNotFound](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-mark-strings-ts), [notAddressed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-mark-strings-ts)
+called by: [mark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 markedReaders:35
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+called by: [runMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 
 withReader:53
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+called by: [runMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 
 rosterRewrite:137
 **entry** · `in 0` · `out 5`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [rosterLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts), [rosterLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts), [rosterRegression](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [rosterLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts), [rosterLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts), [rosterRegression](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
 called by: none
 
 MarkRequest:23
@@ -34986,13 +34986,13 @@ Findings no anomalies
 
 runMember:40
 **relay** · `in 1` · `out 6`
-calls: [regionAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-member-runner-ts), [headingTaken](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-member-strings-ts), [memberAdded](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-member-strings-ts), [memberContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-member-strings-ts), [regionMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-member-strings-ts), [surfaceMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-member-strings-ts)
-called by: [member](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [regionAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-member-runner-ts), [headingTaken](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-member-strings-ts), [memberAdded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-member-strings-ts), [memberContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-member-strings-ts), [regionMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-member-strings-ts), [surfaceMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-member-strings-ts)
+called by: [member](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 regionAt:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runMember](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-member-runner-ts)
+called by: [runMember](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-member-runner-ts)
 
 MemberRequest:12
 **isolated** · `in 0` · `out 0`
@@ -35119,7 +35119,7 @@ Findings no anomalies
 
 nodeCliOf:7
 **entry** · `in 0` · `out 1`
-calls: [join](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
+calls: [join](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
 called by: none
 
 binDir:12
@@ -35246,22 +35246,22 @@ Findings no anomalies
 
 runRecord:77
 **relay** · `in 1` · `out 6`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [recordAdded](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [recordAnchorMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [recordExists](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [recordSurfaceMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [record](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [recordAdded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [recordAnchorMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [recordExists](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [recordSurfaceMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [record](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 afterSpecimen:31
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [afterLastRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts)
+called by: [afterLastRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts)
 
 recordFields:51
 **entry** · `in 0` · `out 4`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [recordTemplateEmpty](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [recordTemplateMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [recordTemplateEmpty](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [recordTemplateMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
 called by: none
 
 afterLastRecord:36
 **entry** · `in 0` · `out 1`
-calls: [afterSpecimen](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts)
+calls: [afterSpecimen](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts)
 called by: none
 
 GATE_HEADING:20
@@ -35441,13 +35441,13 @@ Findings no anomalies
 
 runRole:39
 **relay** · `in 1` · `out 4`
-calls: [roleFieldsFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-role-inspector-ts), [roleSubsectionsFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-role-inspector-ts), [filled](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-role-runner-ts), [roleRaised](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-role-strings-ts)
-called by: [role](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [roleFieldsFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-role-inspector-ts), [roleSubsectionsFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-role-inspector-ts), [filled](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-role-runner-ts), [roleRaised](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-role-strings-ts)
+called by: [role](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 filled:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRole](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-role-runner-ts)
+called by: [runRole](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-role-runner-ts)
 
 PLACEHOLDER_OPEN:6
 **isolated** · `in 0` · `out 0`
@@ -35567,12 +35567,12 @@ Findings no anomalies
 declaredSubjects:36
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [runSurfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts), [runSurfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts)
+called by: [runSurfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts), [runSurfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts)
 
 runSurfaceRaise:50
 **relay** · `in 1` · `out 10`
-calls: [seededLifetimeOf](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [declaredSubjects](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts), [declaredSubjects](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts), [contractBlockMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-surface-strings-ts), [subjectUndeclared](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-surface-strings-ts), [surfaceExists](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-surface-strings-ts), [surfaceRaised](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-surface-strings-ts), [surfaceRehearsed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-surface-strings-ts), [templateFileMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-surface-strings-ts), [templateSeedsNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-surface-strings-ts)
-called by: [surfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [seededLifetimeOf](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [declaredSubjects](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts), [declaredSubjects](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts), [contractBlockMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-surface-strings-ts), [subjectUndeclared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-surface-strings-ts), [surfaceExists](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-surface-strings-ts), [surfaceRaised](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-surface-strings-ts), [surfaceRehearsed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-surface-strings-ts), [templateFileMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-surface-strings-ts), [templateSeedsNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-surface-strings-ts)
+called by: [surfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 BANNER:18
 **isolated** · `in 0` · `out 0`
@@ -35726,27 +35726,27 @@ Findings no anomalies
 
 runSweep:44
 **relay** · `in 1` · `out 2`
-calls: [withoutSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts), [swept](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-sweep-strings-ts)
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+calls: [withoutSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts), [swept](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-sweep-strings-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 dischargeLine:98
 **relay** · `in 1` · `out 1`
-calls: [isBoundaryLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts)
-called by: [runDischarge](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts)
+calls: [isBoundaryLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts)
+called by: [runDischarge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts)
 
 isBoundaryLine:94
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [dischargeLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts)
+called by: [dischargeLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts)
 
 dischargeRefusal:113
 **entry** · `in 0` · `out 3`
-calls: [dischargeNotVenue](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [dischargeRefUnresolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [dischargeRefUntyped](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
+calls: [dischargeNotVenue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [dischargeRefUnresolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [dischargeRefUntyped](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
 called by: none
 
 runDischarge:134
 **entry** · `in 0` · `out 3`
-calls: [dischargeLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts), [dischargeContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts), [dischargeSettled](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-board-strings-ts)
+calls: [dischargeLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts), [dischargeContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts), [dischargeSettled](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-board-strings-ts)
 called by: none
 
 HEADING:18
@@ -35961,13 +35961,13 @@ Findings no anomalies
 
 runTask:62
 **relay** · `in 1` · `out 6`
-calls: [isDeclared](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-task-runner-ts), [contractMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-task-strings-ts), [idTaken](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-task-strings-ts), [noTaskRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-task-strings-ts), [planMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-task-strings-ts), [rowAppended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-task-strings-ts)
-called by: [task](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
+calls: [isDeclared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-task-runner-ts), [contractMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-task-strings-ts), [idTaken](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-task-strings-ts), [noTaskRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-task-strings-ts), [planMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-task-strings-ts), [rowAppended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-task-strings-ts)
+called by: [task](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-invocation-coordinator-ts)
 
 isDeclared:37
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runTask](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-task-runner-ts)
+called by: [runTask](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-task-runner-ts)
 
 TASK_MARKER:16
 **isolated** · `in 0` · `out 0`
@@ -36131,22 +36131,22 @@ Findings no anomalies
 
 runRelocate:81
 **relay** · `in 1` · `out 10`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [relocated](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [relocateDestinationTaken](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [relocateMismatch](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [relocateNotVenue](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [relocateSourceMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [relocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [relocated](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [relocateDestinationTaken](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [relocateMismatch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [relocateNotVenue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [relocateSourceMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [relocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 runSuccessor:46
 **relay** · `in 1` · `out 9`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [successorContended](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [successorDeclared](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [successorNotPlanned](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [successorSectionMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts), [successorVenueMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [successor](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [successorContended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [successorDeclared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [successorNotPlanned](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [successorSectionMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts), [successorVenueMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [successor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 runRaise:125
 **relay** · `in 1` · `out 4`
-calls: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts), [deferringLabel](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-venue-generator-ts), [raiseUnbound](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-venue-strings-ts)
-called by: [raise](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-venue-coordinator-ts)
+calls: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts), [deferringLabel](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-venue-generator-ts), [raiseUnbound](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-venue-strings-ts)
+called by: [raise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-venue-coordinator-ts)
 
 rosterStart:118
 **entry** · `in 0` · `out 2`
-calls: [rosterLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts), [rosterLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+calls: [rosterLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts), [rosterLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 called by: none
 
 agenda:59
@@ -36400,32 +36400,32 @@ Findings no anomalies
 
 gateReportList:34
 **relay** · `in 2` · `out 1`
-calls: [isUnreadableJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
-called by: [outcomesFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts), [unfixturedFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
+calls: [isUnreadableJson](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
+called by: [outcomesFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts), [unfixturedFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts)
 
 unfixturedFrom:52
 **relay** · `in 1` · `out 1`
-calls: [gateReportList](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
-called by: [gateStage](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
+calls: [gateReportList](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts)
+called by: [gateStage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts)
 
 unfixturedFinding:56
 **entry** · `in 0` · `out 2`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 gateFinding:103
 **entry** · `in 0` · `out 2`
-calls: [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [surfacePath](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [surfacePath](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 gateStage:129
 **entry** · `in 0` · `out 2`
-calls: [writeRuleReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts), [unfixturedFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
+calls: [writeRuleReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts), [unfixturedFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts)
 called by: none
 
 outcomesFrom:99
 **entry** · `in 0` · `out 1`
-calls: [gateReportList](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-gate-step-ts)
+calls: [gateReportList](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-gate-step-ts)
 called by: none
 
 COMMAND:14
@@ -36580,27 +36580,27 @@ Findings no anomalies
 
 absenceFinding:26
 **relay** · `in 3` · `out 1`
-calls: [slotList](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
-called by: [concernFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts), [qualityFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts), [qualityFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts)
+calls: [slotList](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
+called by: [concernFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-quality-step-ts), [qualityFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-quality-step-ts), [qualityFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-quality-step-ts)
 
 qualityFindings:103
 **entry** · `in 0` · `out 3`
-calls: [isResolved](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [absenceFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts), [absenceFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts)
+calls: [isResolved](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [absenceFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-quality-step-ts), [absenceFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-quality-step-ts)
 called by: none
 
 declaredKinds:16
 **entry** · `in 0` · `out 1`
-calls: [slotList](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [slotList](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 concernFindings:85
 **entry** · `in 0` · `out 1`
-calls: [absenceFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-quality-step-ts)
+calls: [absenceFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-quality-step-ts)
 called by: none
 
 qualityStage:117
 **entry** · `in 0` · `out 1`
-calls: [writeRuleReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+calls: [writeRuleReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 called by: none
 
 INVARIANT:9
@@ -36763,8 +36763,8 @@ Findings no anomalies
 
 snapshotStage:14
 **relay** · `in 1` · `out 1`
-calls: [writeRuleReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
-called by: [runSteps](29-Anatomy.Coordination-tree#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
+calls: [writeRuleReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
+called by: [runSteps](31-Anatomy.Coordination-Surface#file-coordination-tools-core-orchestrators-pipeline-orchestrator-ts)
 
 STEP:7
 **isolated** · `in 0` · `out 0`
@@ -36858,22 +36858,22 @@ Findings no anomalies
 
 isVendored:20
 **relay** · `in 1` · `out 1`
-calls: [isAttribution](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-comment-predicate-ts)
-called by: [cleanedFile](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-source-step-ts)
+calls: [isAttribution](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-comment-predicate-ts)
+called by: [cleanedFile](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-source-step-ts)
 
 cleanedFile:108
 **entry** · `in 0` · `out 2`
-calls: [isVendored](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-source-step-ts), [writeRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts)
+calls: [isVendored](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-source-step-ts), [writeRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts)
 called by: none
 
 codeFiles:25
 **entry** · `in 0` · `out 1`
-calls: [resolveArtifactRoots](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts)
+calls: [resolveArtifactRoots](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts)
 called by: none
 
 cleanStage:63
 **entry** · `in 0` · `out 1`
-calls: [writeRuleReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+calls: [writeRuleReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 called by: none
 
 CODE_EXTENSIONS:16
@@ -37060,16 +37060,16 @@ Findings no anomalies
 within:14
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [parseDiagnostic](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts), [parseDiagnostic](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts)
+called by: [parseDiagnostic](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-typecheck-step-ts), [parseDiagnostic](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-typecheck-step-ts)
 
 parseDiagnostic:19
 **entry** · `in 0` · `out 2`
-calls: [within](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts), [within](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-typecheck-step-ts)
+calls: [within](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-typecheck-step-ts), [within](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-typecheck-step-ts)
 called by: none
 
 typecheckStage:74
 **entry** · `in 0` · `out 1`
-calls: [writeRuleReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+calls: [writeRuleReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 called by: none
 
 KINDS:8
@@ -37237,7 +37237,7 @@ Lines of code 1880
 
 Blank lines 353
 
-Bytes 104805
+Bytes 104793
 
 Definitions 388
 
@@ -37528,27 +37528,27 @@ Findings no anomalies
 planFileMissing:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runAgendaRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-agenda-runner-ts)
+called by: [runAgendaRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-agenda-runner-ts)
 
 invariantTaken:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runAgendaRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-agenda-runner-ts)
+called by: [runAgendaRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-agenda-runner-ts)
 
 planTerminatorMissing:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runAgendaRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-agenda-runner-ts)
+called by: [runAgendaRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-agenda-runner-ts)
 
 planContended:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runAgendaRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-agenda-runner-ts)
+called by: [runAgendaRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-agenda-runner-ts)
 
 agendaRowAdded:29
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runAgendaRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-agenda-runner-ts)
+called by: [runAgendaRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-agenda-runner-ts)
 
 the file's walk 48 steps
 
@@ -37592,7 +37592,7 @@ Lines of code 130
 
 Blank lines 25
 
-Bytes 6955
+Bytes 6951
 
 Definitions 26
 
@@ -37611,127 +37611,127 @@ Findings no anomalies
 handledBy:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runClosure](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runClosure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 classesFiled:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [filedNotice](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-archive-analyzer-ts)
+called by: [filedNotice](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-archive-analyzer-ts)
 
 historyMissing:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 entryExists:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 leadsMissing:29
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 historyContended:37
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 entryAdded:44
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 repairMissingHistory:51
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 entryNotFound:55
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 leadsInPlace:59
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 repairContended:66
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 leadsRepaired:70
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 extendMissingHistory:77
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runExtend](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runExtend](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 leadUndeclared:81
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runExtend](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runExtend](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 extendNotFound:85
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runExtend](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runExtend](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 clauseMissing:92
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runExtend](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runExtend](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 extendContended:96
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runExtend](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runExtend](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
-judgementWithRef:102
+judgmentWithRef:102
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [shapeRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+called by: [shapeRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 artifactNeedsRef:109
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [shapeRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+called by: [shapeRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 refKindWrong:118
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [extractionCitationRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+called by: [extractionCitationRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 fenceMalformed:131
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [textRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+called by: [textRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 notReader:135
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [textRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+called by: [textRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 compressNeedsExtracted:139
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [extractionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+called by: [extractionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 extractedUnresolved:146
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [extractionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+called by: [extractionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 clauseExtended:150
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runExtend](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+called by: [runExtend](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 CLOSES_NEEDS_AGENT:100
 **isolated** · `in 0` · `out 0`
@@ -37762,7 +37762,7 @@ template_string 29
 
 program 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.8ebabb47b5c3dd81bff5e01c1ec59c06339501ae1195f8aff7fd61e181e62b3b.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.5e4aa29b8fad983b02941b5f378ce9fdb6c0cdd7f65a44fd32a68a68b76c3bbf.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -37780,7 +37780,7 @@ Lines of code 403
 
 Blank lines 82
 
-Bytes 21709
+Bytes 21707
 
 Definitions 84
 
@@ -37799,282 +37799,282 @@ Findings no anomalies
 surfaceAbsent:39
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [runField](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [runItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts)
+called by: [runField](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [runItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts)
 
 noOwnRecord:43
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [itemFieldLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [runField](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts)
+called by: [itemFieldLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [runField](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts)
 
 barrierHeld:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [barrierState](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts)
+called by: [barrierState](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts)
 
 barrierOpen:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [barrierState](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts)
+called by: [barrierState](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts)
 
 itemFieldMissing:50
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [itemFieldLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts)
+called by: [itemFieldLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts)
 
 positionOnBoard:58
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [positionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts)
+called by: [positionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts)
 
 positionUnsigned:66
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [positionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts)
+called by: [positionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts)
 
 fieldUndeclared:79
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runField](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts)
+called by: [runField](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts)
 
 fieldUnchanged:92
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runField](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts)
+called by: [runField](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts)
 
 nothingToCompress:100
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runCompression](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts)
+called by: [runCompression](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts)
 
 itemFenceMalformed:108
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [dropItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts)
+called by: [dropItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts)
 
 surfaceContended:115
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [dropItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts)
+called by: [dropItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts)
 
 itemDropped:119
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [dropItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts)
+called by: [dropItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts)
 
 compressionNoRecord:125
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [compressFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts)
+called by: [compressFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts)
 
 noMarkedField:132
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [compressFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts)
+called by: [compressFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts)
 
 closureSettled:153
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [closure](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+called by: [closure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 readersOutstanding:160
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [closure](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+called by: [closure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 emptyExtractionCheck:168
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [closure](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+called by: [closure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 dischargeNotVenue:175
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [dischargeRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts)
+called by: [dischargeRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts)
 
 dischargeRefUntyped:186
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [dischargeRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts)
+called by: [dischargeRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts)
 
 dischargeRefUnresolved:193
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [dischargeRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts)
+called by: [dischargeRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts)
 
 dischargeSettled:200
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runDischarge](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts)
+called by: [runDischarge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts)
 
 dischargeContended:204
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runDischarge](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts)
+called by: [runDischarge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts)
 
 compressSettled:218
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [compress](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+called by: [compress](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 claimNoRecord:222
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [ownClaimEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-claim-reporter-ts)
+called by: [ownClaimEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-claim-reporter-ts)
 
 claimEcho:233
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [ownClaimEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-claim-reporter-ts)
+called by: [ownClaimEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-claim-reporter-ts)
 
 dischargeEcho:248
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [ownDischargeEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-claim-reporter-ts)
+called by: [ownDischargeEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-claim-reporter-ts)
 
 openVenuesEcho:264
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [openVenueEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts)
+called by: [openVenueEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts)
 
 venueNoRecord:272
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [ownVenueEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts)
+called by: [ownVenueEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts)
 
 venueFieldAbsent:279
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [gatingLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts)
+called by: [gatingLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts)
 
 venueFieldEmpty:283
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [gatingLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts)
+called by: [gatingLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts)
 
 venueRecordEcho:287
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [ownVenueEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts)
+called by: [ownVenueEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts)
 
 venueTemplateUnreadable:294
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [venueFieldLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts)
+called by: [venueFieldLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts)
 
 venueTemplateFieldless:298
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [venueFieldLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts)
+called by: [venueFieldLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts)
 
 venueFieldList:302
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [venueFieldLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-venue-reporter-ts)
+called by: [venueFieldLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-venue-reporter-ts)
 
 fixedTarget:306
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [refuseFixedTarget](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
+called by: [refuseFixedTarget](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
 
 forgedBoundary:313
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [refuseForgedBoundary](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
+called by: [refuseForgedBoundary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
 
 stdinEmpty:321
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inlineOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
+called by: [inlineOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
 
 bodyInline:325
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inlineOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
+called by: [inlineOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
 
 bodyFileMissing:339
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [textOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-invocation-reader-ts)
+called by: [textOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-invocation-reader-ts)
 
 argumentsUnknown:343
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [refuseInvocation](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+called by: [refuseInvocation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 exclusiveCombined:353
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [refuseInvocation](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+called by: [refuseInvocation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 operandsMissing:401
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [postComposable](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-record-coordinator-ts)
+called by: [postComposable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-record-coordinator-ts)
 
 twinAdmitted:408
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [refuseVenueRemoval](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+called by: [refuseVenueRemoval](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 venueNoRemoval:412
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [refuseVenueRemoval](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
+called by: [refuseVenueRemoval](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-collapse-coordinator-ts)
 
 venueNoSweep:419
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 watchAbsent:426
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [awaitChange](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+called by: [awaitChange](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 watchRemoved:430
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [poll](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+called by: [poll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 watchChanged:434
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [poll](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+called by: [poll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 firstSnapshot:438
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [changesSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts)
+called by: [changesSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts)
 
 surfaceUnchanged:442
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [changesSince](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts)
+called by: [changesSince](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts)
 
 degradedInsideRecords:457
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [degradedDelivery](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-board-reporter-ts)
+called by: [degradedDelivery](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-board-reporter-ts)
 
 waitSolitary:461
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [admitWaiter](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+called by: [admitWaiter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 waitAllParked:468
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [admitWaiter](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+called by: [admitWaiter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 watching:476
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [admitWaiter](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+called by: [admitWaiter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 watchQuiet:483
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [poll](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-board-coordinator-ts)
+called by: [poll](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-board-coordinator-ts)
 
 recordContended:1
 **isolated** · `in 0` · `out 0`
@@ -38242,7 +38242,7 @@ program 1
 
 number 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.d45f09e025c9efc6904121406c6404a4101d52728ed9a138ca21268b3cb86da4.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.1e702e000f4d43c3663d9470ffc92b0b07f951d57dede60334805a9a2e7c5b5b.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -38352,27 +38352,27 @@ Findings no anomalies
 rosterMissing:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runHalf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-conduct-runner-ts)
+called by: [runHalf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-conduct-runner-ts)
 
 undeclaredHalf:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runHalf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-conduct-runner-ts)
+called by: [runHalf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-conduct-runner-ts)
 
 rowMissing:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runHalf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-conduct-runner-ts)
+called by: [runHalf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-conduct-runner-ts)
 
 rowMalformed:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runHalf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-conduct-runner-ts)
+called by: [runHalf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-conduct-runner-ts)
 
 halfStated:37
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runHalf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-conduct-runner-ts)
+called by: [runHalf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-conduct-runner-ts)
 
 CERTIFIED_KIND_LABEL:1
 **isolated** · `in 0` · `out 0`
@@ -38474,201 +38474,201 @@ Findings no anomalies
 listed:157
 **leaf** · `in 10` · `out 0`
 calls: none
-called by: [absorptionDuplicated](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [absorptionOpen](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [durableHold](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [durableUndeclared](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [durableUnresolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [needsMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [unarrivedClauses](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [undischarged](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [unoriginated](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [unsigned](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [absorptionDuplicated](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [absorptionOpen](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [durableHold](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [durableUndeclared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [durableUnresolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [needsMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [unarrivedClauses](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [undischarged](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [unoriginated](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [unsigned](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
 
 durableHold:204
 **relay** · `in 1` · `out 1`
-calls: [listed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [durableEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [listed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [durableEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 durableUndeclared:208
 **relay** · `in 1` · `out 1`
-calls: [listed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [durableFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [listed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [durableFailure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 durableUnresolved:215
 **relay** · `in 1` · `out 1`
-calls: [listed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [durableFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [listed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [durableFailure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 unarrivedClauses:256
 **relay** · `in 1` · `out 1`
-calls: [listed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [successorDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [listed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [successorDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 undischarged:262
 **relay** · `in 1` · `out 1`
-calls: [listed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [directivesEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [listed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [directivesEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 absorptionDuplicated:276
 **relay** · `in 1` · `out 1`
-calls: [listed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [absorptionDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts)
+calls: [listed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [absorptionDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts)
 
 absorptionOpen:294
 **relay** · `in 1` · `out 1`
-calls: [listed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [absorptionDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts)
+calls: [listed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [absorptionDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts)
 
 moveFailed:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runArchiveMove](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runArchiveMove](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 venueMissingForRead:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runReadMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runReadMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 alreadyRead:33
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runReadMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runReadMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 readMarked:44
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runReadMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runReadMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 venueMissingForSign:51
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSignature](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runSignature](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 notConvened:55
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSignature](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runSignature](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 signOffBlockMissing:62
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSignature](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runSignature](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 signOffContended:69
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSignature](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runSignature](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 signOffRowAdded:73
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSignature](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runSignature](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 needOutstanding:80
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSignature](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runSignature](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 alreadySigned:87
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSignature](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runSignature](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 signatureContended:91
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSignature](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-converge-runner-ts)
+called by: [runSignature](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-converge-runner-ts)
 
 convergeHelp:98
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
 
 convergeNotVenue:117
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [venueOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
+called by: [venueOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
 
 convergeAbsent:121
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [venueOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
+called by: [venueOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
 
 orderingsBlock:125
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [holdEdges](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
+called by: [holdEdges](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
 
 archiveRootMissing:132
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [archiveDestination](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
+called by: [archiveDestination](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
 
 archiveNameTaken:139
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [archiveDestination](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
+called by: [archiveDestination](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
 
 convergePreview:146
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
 
 converged:150
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-converge-entrypoint-ts)
 
 needsHold:179
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [needsEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [needsEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 successorScheduled:219
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [successorDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [successorDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 successorArrived:226
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [successorDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [successorDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 deferredUndeclared:236
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [successorDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [successorDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 deferredUnanswered:243
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [successorDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [successorDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 successorMissing:250
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [successorDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [successorDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 absorptionUndistributed:269
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [absorptionDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts)
+called by: [absorptionDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts)
 
 absorptionNoCloses:283
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [absorptionDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts)
+called by: [absorptionDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts)
 
 absorptionHolds:290
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [absorptionDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts)
+called by: [absorptionDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts)
 
 needsMissing:191
 **entry** · `in 0` · `out 1`
-calls: [listed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
+calls: [listed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
 called by: none
 
 unsigned:197
 **entry** · `in 0` · `out 1`
-calls: [listed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
+calls: [listed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
 called by: none
 
 unoriginated:305
 **entry** · `in 0` · `out 1`
-calls: [listed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
+calls: [listed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
 called by: none
 
 NEEDS_FIELD_MISSING:1
@@ -38864,17 +38864,17 @@ Findings no anomalies
 rewroteLine:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [rewriteRecorded](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+called by: [rewriteRecorded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 
 noMovesList:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [rewriteRecorded](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+called by: [rewriteRecorded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 
 corpusSummary:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 
 appliedOutcome:9
 **isolated** · `in 0` · `out 0`
@@ -38954,17 +38954,17 @@ Findings no anomalies
 generatorRunning:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-document-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-document-entrypoint-ts)
 
 generatorFailed:9
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-document-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-document-entrypoint-ts)
 
 generatorsRan:16
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-document-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-document-entrypoint-ts)
 
 NO_GENERATOR:1
 **isolated** · `in 0` · `out 0`
@@ -39038,32 +39038,32 @@ Findings no anomalies
 fixtureModuleMissing:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [pairRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+called by: [pairRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 
 notAPair:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [pairRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+called by: [pairRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 
 halfMissing:12
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [pairRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+called by: [pairRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 
 fixtureContended:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runFixture](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+called by: [runFixture](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 
 setMissing:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runFixture](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+called by: [runFixture](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 
 fixtureAdded:34
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runFixture](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-fixture-runner-ts)
+called by: [runFixture](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-fixture-runner-ts)
 
 the file's walk 57 steps
 
@@ -39109,7 +39109,7 @@ Lines of code 104
 
 Blank lines 19
 
-Bytes 5394
+Bytes 5390
 
 Definitions 20
 
@@ -39128,77 +39128,77 @@ Findings no anomalies
 contractContradicted:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-gate-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-gate-entrypoint-ts)
 
 branchThrew:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [judgeBranch](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-gate-inspector-ts)
+called by: [judgeBranch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-gate-inspector-ts)
 
 branchExercised:18
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [judgeBranch](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-gate-inspector-ts)
+called by: [judgeBranch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-gate-inspector-ts)
 
 healerThrew:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [healingOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [healingOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 ruleThrew:26
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [sampledFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [sampledFailure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 branchDisagrees:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [judgeBranch](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-gate-inspector-ts)
+called by: [judgeBranch](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-gate-inspector-ts)
 
 healedNothing:45
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [healingOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [healingOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 healSurvived:53
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [healingOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [healingOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 healOnlyProven:60
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [healOnlyOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [healOnlyOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 violatingSilent:68
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [sampledFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [sampledFailure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 cleanNoisy:72
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [sampledFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [sampledFailure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
-judgementAstray:79
+judgmentAstray:79
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [astrayOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [astrayOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 gateSummary:95
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-gate-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-gate-entrypoint-ts)
 
 outcomeLine:117
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-gate-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-gate-entrypoint-ts)
 
 unfixturedKind:121
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-gate-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-gate-entrypoint-ts)
 
 NO_FIXTURE_PAIR:9
 **isolated** · `in 0` · `out 0`
@@ -39255,7 +39255,7 @@ array_type 1
 
 object_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0ef6eaad0638b65a11aaac02aa235c2f09d225518b932e0e7e80067da45eabf8.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.003794035deb6e702b93ddcde647327fc80fbdf79a23a5d7c87d5cc697bcc96e.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39292,37 +39292,37 @@ Findings no anomalies
 foreignWithoutReason:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [transitionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+called by: [transitionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 
 unknownState:10
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [transitionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+called by: [transitionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 
 unboundLetter:17
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runTransition](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+called by: [runTransition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 
 malformedRow:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runTransition](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+called by: [runTransition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 
 alreadyInState:31
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runTransition](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+called by: [runTransition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 
 stateChanged:35
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runTransition](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+called by: [runTransition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 
 rowAdded:55
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runIndex](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-index-runner-ts)
+called by: [runIndex](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-index-runner-ts)
 
 recorded:36
 **isolated** · `in 0` · `out 0`
@@ -39401,7 +39401,7 @@ Lines of code 83
 
 Blank lines 1
 
-Bytes 6031
+Bytes 6029
 
 Definitions 2
 
@@ -39420,7 +39420,7 @@ Findings no anomalies
 waitHelp:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [help](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+called by: [help](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 AGENT_REQUIRED:1
 **isolated** · `in 0` · `out 0`
@@ -39461,7 +39461,7 @@ required_parameter 1
 
 statement_block 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.c6b79b2d76defc198dfb7dd6360b74601f6ba0a4b54893ae6f3bb7b2ab951518.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.318a3c9f3960cd3c9c64e0183916b493e5ca668b07d154bb911255339dd9c49d.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [strings](#folder-coordination-tools-core-strings)
 
@@ -39496,12 +39496,12 @@ Findings no anomalies
 unreadableJson:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [parseJson](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-json-reader-ts)
+called by: [parseJson](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-json-reader-ts)
 
 unsatisfiedShape:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [narrow](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-json-reader-ts)
+called by: [narrow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-json-reader-ts)
 
 the file's walk 24 steps
 
@@ -39564,17 +39564,17 @@ Findings no anomalies
 itemNotFound:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+called by: [runMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 
 notAddressed:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+called by: [runMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 
 alreadyMarked:15
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runMark](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+called by: [runMark](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 
 marked:19
 **isolated** · `in 0` · `out 0`
@@ -39640,27 +39640,27 @@ Findings no anomalies
 surfaceMissing:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runMember](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-member-runner-ts)
+called by: [runMember](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-member-runner-ts)
 
 regionMissing:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runMember](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-member-runner-ts)
+called by: [runMember](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-member-runner-ts)
 
 headingTaken:13
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runMember](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-member-runner-ts)
+called by: [runMember](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-member-runner-ts)
 
 memberContended:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runMember](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-member-runner-ts)
+called by: [runMember](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-member-runner-ts)
 
 memberAdded:28
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runMember](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-member-runner-ts)
+called by: [runMember](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-member-runner-ts)
 
 the file's walk 51 steps
 
@@ -39723,57 +39723,57 @@ Findings no anomalies
 otherRuns:3
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [announce](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+called by: [announce](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 healingHeld:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [settleStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+called by: [settleStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 covered:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [settleStanding](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+called by: [settleStanding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 wroteOutsideScope:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [writeWarnings](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+called by: [writeWarnings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 claimedUnwritten:37
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [writeWarnings](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+called by: [writeWarnings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 scopeUnresolved:44
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [closeRun](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+called by: [closeRun](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 repairedWhileReading:53
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [noticesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+called by: [noticesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 runContended:61
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [noticesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+called by: [noticesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 narrowedRun:68
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [noticesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+called by: [noticesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 notMeasured:75
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [noticesOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
+called by: [noticesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-pipeline-entrypoint-ts)
 
 joinedResult:86
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [joinedOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+called by: [joinedOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 
 UNATTRIBUTED:7
 **isolated** · `in 0` · `out 0`
@@ -39874,17 +39874,17 @@ Findings no anomalies
 citationUntyped:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [citationRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts)
+called by: [citationRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts)
 
 citationKindUnknown:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [citationRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts)
+called by: [citationRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts)
 
 citationUnresolved:12
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [citationRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts)
+called by: [citationRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts)
 
 the file's walk 40 steps
 
@@ -39949,12 +39949,12 @@ Findings no anomalies
 unclaimedRegion:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [writeRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts)
+called by: [writeRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts)
 
 outsideScope:8
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [writeRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts)
+called by: [writeRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts)
 
 the file's walk 21 steps
 
@@ -40017,7 +40017,7 @@ Findings no anomalies
 roleRaised:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRole](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-role-runner-ts)
+called by: [runRole](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-role-runner-ts)
 
 CONCERN_MISSING:1
 **isolated** · `in 0` · `out 0`
@@ -40105,7 +40105,7 @@ Findings no anomalies
 segmentSummary:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
 
 segmentCounts:1
 **isolated** · `in 0` · `out 0`
@@ -40176,7 +40176,7 @@ Findings no anomalies
 unreadItems:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unreadEcho](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-snapshot-resolver-ts)
+called by: [unreadEcho](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-snapshot-resolver-ts)
 
 the file's walk 28 steps
 
@@ -40247,7 +40247,7 @@ Findings no anomalies
 sourceSummary:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-source-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-source-entrypoint-ts)
 
 the file's walk 35 steps
 
@@ -40320,37 +40320,37 @@ Findings no anomalies
 subjectUndeclared:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSurfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts)
+called by: [runSurfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts)
 
 templateSeedsNothing:13
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSurfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts)
+called by: [runSurfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts)
 
 templateFileMissing:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSurfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts)
+called by: [runSurfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts)
 
 surfaceExists:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSurfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts)
+called by: [runSurfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts)
 
 contractBlockMissing:31
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSurfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts)
+called by: [runSurfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts)
 
 surfaceRehearsed:38
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSurfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts)
+called by: [runSurfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts)
 
 surfaceRaised:46
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSurfaceRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-surface-runner-ts)
+called by: [runSurfaceRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-surface-runner-ts)
 
 SUBJECT_MISSING:1
 **isolated** · `in 0` · `out 0`
@@ -40428,7 +40428,7 @@ Findings no anomalies
 swept:11
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSweep](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-sweep-runner-ts)
+called by: [runSweep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-sweep-runner-ts)
 
 sweepHeld:1
 **isolated** · `in 0` · `out 0`
@@ -40501,27 +40501,27 @@ Findings no anomalies
 planMissing:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runTask](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-task-runner-ts)
+called by: [runTask](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-task-runner-ts)
 
 idTaken:9
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runTask](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-task-runner-ts)
+called by: [runTask](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-task-runner-ts)
 
 noTaskRows:16
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runTask](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-task-runner-ts)
+called by: [runTask](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-task-runner-ts)
 
 contractMissing:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runTask](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-task-runner-ts)
+called by: [runTask](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-task-runner-ts)
 
 rowAppended:30
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runTask](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-task-runner-ts)
+called by: [runTask](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-task-runner-ts)
 
 ROW_INCOMPLETE:5
 **isolated** · `in 0` · `out 0`
@@ -40589,327 +40589,327 @@ Findings no anomalies
 markerContended:109
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [deferNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [deferNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runRetract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 deferredSectionMissing:98
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [deferNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [deferNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts), [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 raiseRefused:1
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [venueRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-venue-factory-ts)
+called by: [venueRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-venue-factory-ts)
 
 authorityHeld:5
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [authorityRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-venue-resolver-ts)
+called by: [authorityRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-venue-resolver-ts)
 
 recordSurfaceMissing:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts)
+called by: [runRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts)
 
 recordExists:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts)
+called by: [runRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts)
 
 recordTemplateMissing:31
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [recordFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts)
+called by: [recordFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts)
 
 recordTemplateEmpty:35
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [recordFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts)
+called by: [recordFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts)
 
 recordAnchorMissing:39
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts)
+called by: [runRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts)
 
 recordAdded:50
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-record-runner-ts)
+called by: [runRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-record-runner-ts)
 
 successorVenueMissing:60
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 successorNotPlanned:64
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 successorSectionMissing:71
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 successorContended:78
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 successorDeclared:85
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 deferVenueMissing:94
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [deferRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [deferRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 defersAlready:102
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [deferNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [deferNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 defersNothing:113
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [deferNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [deferNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 receiverUnknown:124
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 clauseTaken:132
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 clauseDeferred:139
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runDefer](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [runDefer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 retractVenueMissing:148
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetract](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [runRetract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 retractSectionMissing:152
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetract](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [runRetract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 retractClauseMissing:156
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetract](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [runRetract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 clauseRetracted:160
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetract](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-blocking-runner-ts)
+called by: [runRetract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-blocking-runner-ts)
 
 arrivePredecessorMissing:170
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [arrivalOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [arrivalOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 arriveSuccessorUnraised:178
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [arrivalOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [arrivalOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 arriveNoInheritedSection:182
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [arrivalOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [arrivalOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 arrivalHeld:186
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runArrive](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runArrive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 arrivalSettled:194
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runArrive](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runArrive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 arriveSectionEmpty:198
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runArrive](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runArrive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 arrivalContended:205
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runArrive](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runArrive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 arrived:209
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runArrive](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runArrive](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 rosterNotVenue:221
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRoster](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+called by: [runRoster](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 
 rosterVenueElsewhere:225
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRoster](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+called by: [runRoster](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 
 rosterRegression:233
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [rosterRewrite](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+called by: [rosterRewrite](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 
 rosterUnchanged:241
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRoster](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+called by: [runRoster](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 
 rosterResolved:249
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRoster](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-mark-runner-ts)
+called by: [runRoster](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-mark-runner-ts)
 
 inheritNotVenue:256
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 inheritVenueElsewhere:260
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 inheritSectionMissing:264
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 inheritSectionUnbounded:268
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 inheritUnchanged:275
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 inheritContended:279
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 inheritUpdated:283
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runInherit](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-delivery-runner-ts)
+called by: [runInherit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-delivery-runner-ts)
 
 retireNotPlanning:290
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts)
+called by: [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts)
 
 retireMissing:294
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts)
+called by: [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts)
 
 retireNothingDistributed:298
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts)
+called by: [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts)
 
 retireVenueOpen:302
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts)
+called by: [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts)
 
 retireLineMissing:309
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts)
+called by: [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts)
 
 retirePreview:313
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts)
+called by: [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts)
 
 retireContended:320
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts)
+called by: [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts)
 
 retired:324
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRetire](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-checklist-runner-ts)
+called by: [runRetire](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-checklist-runner-ts)
 
 relocateNotVenue:331
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRelocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runRelocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 relocateDestinationTaken:338
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRelocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runRelocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 relocateSourceMissing:342
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRelocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runRelocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 relocateMismatch:346
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRelocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runRelocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 relocated:350
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRelocate](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runRelocate](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 raiseNotAdmissible:363
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [raiseRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts)
+called by: [raiseRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts)
 
 raiseSuccessorUndeclared:370
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [raiseRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts)
+called by: [raiseRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts)
 
 raiseOrdinalMissing:379
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [raisePlan](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts)
+called by: [raisePlan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts)
 
 raiseDestinationTaken:386
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [raisePlan](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-venue-inspector-ts)
+called by: [raisePlan](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-venue-inspector-ts)
 
 raiseUnbound:393
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [runRaise](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-venue-runner-ts)
+called by: [runRaise](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-venue-runner-ts)
 
 inheritedSection:419
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inheritedBlock](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-venue-generator-ts)
+called by: [inheritedBlock](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-venue-generator-ts)
 
 unclaimedSection:430
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unclaimedBlock](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-venue-generator-ts)
+called by: [unclaimedBlock](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-venue-generator-ts)
 
 succession:11
 **isolated** · `in 0` · `out 0`
@@ -41178,12 +41178,12 @@ Findings no anomalies
 
 healSchedule:27
 **entry** · `in 0` · `out 1`
-calls: [sameRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-document-normalizer-ts)
+calls: [sameRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-document-normalizer-ts)
 called by: none
 
 driftedRows:42
 **entry** · `in 0` · `out 1`
-calls: [sameRow](29-Anatomy.Coordination-tree#file-coordination-tools-core-normalizers-document-normalizer-ts)
+calls: [sameRow](31-Anatomy.Coordination-Surface#file-coordination-tools-core-normalizers-document-normalizer-ts)
 called by: none
 
 ROW_MARKER:6
@@ -41304,11 +41304,11 @@ Findings no anomalies
 isBlank:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [compressBoard](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-board-transformer-ts)
+called by: [compressBoard](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-board-transformer-ts)
 
 compressBoard:56
 **entry** · `in 0` · `out 1`
-calls: [isBlank](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-board-transformer-ts)
+calls: [isBlank](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-board-transformer-ts)
 called by: none
 
 blockOf:4
@@ -41603,17 +41603,17 @@ Findings no anomalies
 
 rewriteReferences:65
 **relay** · `in 1` · `out 1`
-calls: [rewriteFile](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-reference-transformer-ts)
-called by: [performMoves](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
+calls: [rewriteFile](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-reference-transformer-ts)
+called by: [performMoves](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-corpus-entrypoint-ts)
 
 rewriteFile:43
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [rewriteReferences](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-reference-transformer-ts)
+called by: [rewriteReferences](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-reference-transformer-ts)
 
 sourceOf:32
 **entry** · `in 0` · `out 2`
-calls: [readSource](29-Anatomy.Coordination-tree#file-coordination-tools-core-iterators-file-iterator-ts), [isFilesystemRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-file-predicate-ts)
+calls: [readSource](31-Anatomy.Coordination-Surface#file-coordination-tools-core-iterators-file-iterator-ts), [isFilesystemRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-file-predicate-ts)
 called by: none
 
 SCAN_ROOTS:19
@@ -41734,22 +41734,22 @@ Findings no anomalies
 isSafe:7
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [decodeScope](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-scope-transformer-ts), [encodeScope](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-scope-transformer-ts)
+called by: [decodeScope](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-scope-transformer-ts), [encodeScope](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-scope-transformer-ts)
 
 encodeScope:46
 **relay** · `in 1` · `out 2`
-calls: [hexOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-scope-transformer-ts), [isSafe](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-scope-transformer-ts)
-called by: [channelReportName](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+calls: [hexOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-scope-transformer-ts), [isSafe](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-scope-transformer-ts)
+called by: [channelReportName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 
 decodeScope:63
 **relay** · `in 1` · `out 1`
-calls: [isSafe](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-scope-transformer-ts)
-called by: [channelScopeOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-reporters-rule-reporter-ts)
+calls: [isSafe](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-scope-transformer-ts)
+called by: [channelScopeOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-reporters-rule-reporter-ts)
 
 hexOf:20
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [encodeScope](29-Anatomy.Coordination-tree#file-coordination-tools-core-transformers-scope-transformer-ts)
+called by: [encodeScope](31-Anatomy.Coordination-Surface#file-coordination-tools-core-transformers-scope-transformer-ts)
 
 ESCAPE:1
 **isolated** · `in 0` · `out 0`
@@ -41878,22 +41878,22 @@ Findings no anomalies
 editsFromInlines:21
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renameEdits](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
+called by: [renameEdits](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
 
 editsFromFieldValues:46
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renameEdits](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
+called by: [renameEdits](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
 
 editsFromFieldPrefixes:70
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renameEdits](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
+called by: [renameEdits](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
 
 editsFromInlinePrefixes:99
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [renameEdits](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
+called by: [renameEdits](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-segment-entrypoint-ts)
 
 FIELD_KINDS:3
 **isolated** · `in 0` · `out 0`
@@ -42180,7 +42180,7 @@ Lines of code 922
 
 Blank lines 131
 
-Bytes 27338
+Bytes 27337
 
 Definitions 164
 
@@ -45223,7 +45223,7 @@ Lines of code 40
 
 Blank lines 7
 
-Bytes 1313
+Bytes 1312
 
 Definitions 7
 
@@ -45262,7 +45262,7 @@ Measured:24
 calls: none
 called by: none
 
-Judgement:30
+Judgment:30
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -45306,7 +45306,7 @@ import_specifier 1
 
 identifier 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e3ccc7a7ea2cc2f4c20113718e38c05dcc2d584509dbab1aae2832a23306f5b7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.f050cb84925c3f3d6437296e3f07910989462b5658f783a9e3efc790038402dd.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [types](#folder-coordination-tools-core-types)
 
@@ -45894,7 +45894,7 @@ Lines of code 2555
 
 Blank lines 436
 
-Bytes 105024
+Bytes 105015
 
 Definitions 583
 
@@ -46141,7 +46141,7 @@ Lines of code 78
 
 Blank lines 14
 
-Bytes 2844
+Bytes 2837
 
 Definitions 12
 
@@ -46161,27 +46161,27 @@ Findings no anomalies
 
 shapeRefusal:21
 **relay** · `in 1` · `out 2`
-calls: [artifactNeedsRef](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [judgementWithRef](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts)
-called by: [closureRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+calls: [artifactNeedsRef](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [judgmentWithRef](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts)
+called by: [closureRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 textRefusal:41
 **relay** · `in 1` · `out 2`
-calls: [fenceMalformed](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [notReader](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts)
-called by: [closureRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
+calls: [fenceMalformed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [notReader](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts)
+called by: [closureRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
 
 closureRefusal:48
 **relay** · `in 1` · `out 2`
-calls: [shapeRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts), [textRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-archive-validator-ts)
-called by: [runClosure](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-archive-runner-ts)
+calls: [shapeRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts), [textRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-archive-validator-ts)
+called by: [runClosure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-archive-runner-ts)
 
 extractionRefusal:66
 **entry** · `in 0` · `out 6`
-calls: [projectRoot](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [citationRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [parseCitation](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [resolvesCitation](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [compressNeedsExtracted](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts), [extractedUnresolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts)
+calls: [projectRoot](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [citationRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [parseCitation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [resolvesCitation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [compressNeedsExtracted](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts), [extractedUnresolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts)
 called by: none
 
 extractionCitationRefusal:29
 **entry** · `in 0` · `out 4`
-calls: [projectRoot](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [citationRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [resolvesCitation](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-reference-resolver-ts), [refKindWrong](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-archive-strings-ts)
+calls: [projectRoot](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [citationRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [resolvesCitation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-reference-resolver-ts), [refKindWrong](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-archive-strings-ts)
 called by: none
 
 EMPTY_EXTRACTION:15
@@ -46199,7 +46199,7 @@ NOT_READER:19
 calls: none
 called by: none
 
-judgement:22
+judgment:22
 **isolated** · `in 0` · `out 0`
 calls: none
 called by: none
@@ -46245,7 +46245,7 @@ program 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.377b8988b79524ec539ee0e3e81747976ab6584f0376d204a6733239e64d86eb.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.55ae510b6717fe255b0897f5e4b1c98fb98722450b1b33ad7c4a2acfab73c3cc.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -46285,52 +46285,52 @@ Findings no anomalies
 
 isAddress:13
 **relay** · `in 3` · `out 1`
-calls: [isDigit](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
-called by: [addressAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts), [startsAddress](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts), [startsAddress](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
+calls: [isDigit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
+called by: [addressAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts), [startsAddress](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts), [startsAddress](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
 
 positionAuthors:37
 **relay** · `in 2` · `out 2`
-calls: [addressAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts), [headOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
-called by: [unreadAuthors](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts), [unreadWhilePositionsStand](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
+calls: [addressAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts), [headOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
+called by: [unreadAuthors](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts), [unreadWhilePositionsStand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
 
 addressAt:21
 **relay** · `in 2` · `out 1`
-calls: [isAddress](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
-called by: [addressesIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts), [positionAuthors](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
+calls: [isAddress](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
+called by: [addressesIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts), [positionAuthors](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
 
 isDigit:9
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [headOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts), [isAddress](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
+called by: [headOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts), [isAddress](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
 
 startsAddress:46
 **relay** · `in 1` · `out 2`
-calls: [isAddress](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts), [isAddress](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
-called by: [addressesIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
+calls: [isAddress](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts), [isAddress](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
+called by: [addressesIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
 
 addressesIn:50
 **relay** · `in 1` · `out 2`
-calls: [addressAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts), [startsAddress](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
-called by: [unreadRoster](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
+calls: [addressAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts), [startsAddress](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
+called by: [unreadRoster](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
 
 headOf:29
 **relay** · `in 1` · `out 1`
-calls: [isDigit](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
-called by: [positionAuthors](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
+calls: [isDigit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
+called by: [positionAuthors](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
 
 unreadRoster:64
 **relay** · `in 1` · `out 1`
-calls: [addressesIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
-called by: [unreadWhilePositionsStand](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
+calls: [addressesIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
+called by: [unreadWhilePositionsStand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
 
 unreadAuthors:80
 **relay** · `in 1` · `out 1`
-calls: [positionAuthors](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
-called by: [rosterFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+calls: [positionAuthors](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
+called by: [rosterFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
 
 unreadWhilePositionsStand:72
 **entry** · `in 0` · `out 3`
-calls: [itemSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts), [positionAuthors](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts), [unreadRoster](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-blocking-validator-ts)
+calls: [itemSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts), [positionAuthors](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts), [unreadRoster](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-blocking-validator-ts)
 called by: none
 
 MENTION_STATE:4
@@ -46449,66 +46449,66 @@ Findings no anomalies
 addressee:18
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [checkAnswer](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts), [peerSet](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+called by: [checkAnswer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts), [peerSet](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 
 checkAnswer:32
 **relay** · `in 1` · `out 3`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts), [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts), [addressee](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
-called by: [extraFieldFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts), [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts), [addressee](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
+called by: [extraFieldFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 
 checkRecord:146
 **relay** · `in 1` · `out 3`
-calls: [checkFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts), [checkRepetition](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts), [checkState](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
-called by: [recordFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [checkFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts), [checkRepetition](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts), [checkState](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
+called by: [recordFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 peerSet:23
 **relay** · `in 1` · `out 2`
-calls: [addressee](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts), [stateOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
-called by: [activeSet](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [addressee](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts), [stateOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
+called by: [activeSet](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 checkAddressees:194
 **relay** · `in 1` · `out 2`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts), [readerSet](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts)
-called by: [recordFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts), [readerSet](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts)
+called by: [recordFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 checkRepetition:66
 **relay** · `in 1` · `out 1`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts)
-called by: [checkRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts)
+called by: [checkRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 
 checkState:128
 **relay** · `in 1` · `out 1`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts)
-called by: [checkRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts)
+called by: [checkRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 
 checkStateDrift:181
 **relay** · `in 1` · `out 1`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts)
-called by: [driftOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts)
+called by: [driftOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 stateOf:24
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [peerSet](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+called by: [peerSet](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 
 checkFields:105
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [checkRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+called by: [checkRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 
 healedLine:165
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [healStateDrift](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+called by: [healStateDrift](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 
 extraFieldFindings:84
 **entry** · `in 0` · `out 2`
-calls: [boardFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-board-factory-ts), [checkAnswer](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+calls: [boardFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-board-factory-ts), [checkAnswer](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 called by: none
 
 healStateDrift:170
 **entry** · `in 0` · `out 1`
-calls: [healedLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+calls: [healedLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 called by: none
 
 space:19
@@ -46660,42 +46660,42 @@ Findings no anomalies
 
 channelsIn:36
 **relay** · `in 3` · `out 1`
-calls: [channelOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
-called by: [collidingScopes](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts), [misnamedChannels](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts), [staleChannels](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
+calls: [channelOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
+called by: [collidingScopes](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts), [misnamedChannels](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts), [staleChannels](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
 
 channelOf:30
 **relay** · `in 1` · `out 2`
-calls: [declaredScope](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts), [isChannelBody](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
-called by: [channelsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
+calls: [declaredScope](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts), [isChannelBody](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
+called by: [channelsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
 
 misnamedChannels:61
 **relay** · `in 1` · `out 1`
-calls: [channelsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-channel-rule-ts)
+calls: [channelsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-channel-rule-ts)
 
 collidingScopes:74
 **relay** · `in 1` · `out 1`
-calls: [channelsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-channel-rule-ts)
+calls: [channelsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-channel-rule-ts)
 
 isChannelBody:18
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [channelOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
+called by: [channelOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
 
 declaredScope:25
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [channelOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
+called by: [channelOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
 
 removeChannel:98
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [healChannels](29-Anatomy.Coordination-tree#file-coordination-tools-rules-governance-rule-ts)
+called by: [healChannels](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-governance-rule-ts)
 
 staleChannels:41
 **entry** · `in 0` · `out 2`
-calls: [resolves](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-checklist-resolver-ts), [channelsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
+calls: [resolves](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-checklist-resolver-ts), [channelsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
 called by: none
 
 Channel:8
@@ -46828,71 +46828,71 @@ Findings no anomalies
 isTask:8
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [blockStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [count](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [phaseStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [blockStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [count](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [phaseStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 
 blocksOf:23
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [blockStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [blockStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [taskBlocks](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [blockStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [blockStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [taskBlocks](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 
 closedOut:108
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [emptyPhases](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [phaseStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [phaseStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [emptyPhases](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [phaseStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [phaseStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 
 taskBlocks:46
 **relay** · `in 2` · `out 2`
-calls: [blocksOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [blockStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
-called by: [contractBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts), [inspectSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [blocksOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [blockStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [contractBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts), [inspectSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 blockStep:36
 **relay** · `in 1` · `out 4`
-calls: [blocksOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [blocksOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [continuesBlock](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [isTask](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
-called by: [taskBlocks](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+calls: [blocksOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [blocksOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [continuesBlock](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [isTask](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [taskBlocks](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 
 declaresContract:54
 **relay** · `in 1` · `out 1`
-calls: [missingFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
-called by: [inspectSurface](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [missingFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [inspectSurface](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 argues:112
 **relay** · `in 1` · `out 1`
-calls: [scaffolding](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
-called by: [phaseStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+calls: [scaffolding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [phaseStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 
 emptyPhases:138
 **relay** · `in 1` · `out 1`
-calls: [closedOut](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
-called by: [phaseBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [closedOut](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [phaseBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 missingFields:12
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [declaresContract](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [declaresContract](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 
 continuesBlock:27
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [blockStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [blockStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 
 scaffolding:103
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [argues](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+called by: [argues](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 
 phaseStep:116
 **entry** · `in 0` · `out 4`
-calls: [argues](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [closedOut](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [closedOut](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts), [isTask](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+calls: [argues](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [closedOut](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [closedOut](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts), [isTask](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 called by: none
 
 count:64
 **entry** · `in 0` · `out 1`
-calls: [isTask](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-checklist-validator-ts)
+calls: [isTask](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-checklist-validator-ts)
 called by: none
 
 historyIn:84
 **entry** · `in 0` · `out 1`
-calls: [carriesMarker](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-marker-analyzer-ts)
+calls: [carriesMarker](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-marker-analyzer-ts)
 called by: none
 
 HISTORY_MARKERS:6
@@ -47047,12 +47047,12 @@ Findings no anomalies
 
 citedAbsolute:8
 **entry** · `in 0` · `out 1`
-calls: [surfacePrefix](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts)
+calls: [surfacePrefix](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts)
 called by: none
 
 contendedCitations:40
 **entry** · `in 0` · `out 1`
-calls: [stampedCitations](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
+calls: [stampedCitations](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
 called by: none
 
 absolute:10
@@ -47200,81 +47200,81 @@ Findings no anomalies
 fieldOf:65
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [durableDeclared](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts), [headingOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [durableDeclared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts), [headingOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 successorDetail:129
 **relay** · `in 1` · `out 6`
-calls: [deferredUnanswered](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [deferredUndeclared](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [successorArrived](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [successorMissing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [successorScheduled](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [unarrivedClauses](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [successorEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [deferredUnanswered](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [deferredUndeclared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [successorArrived](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [successorMissing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [successorScheduled](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [unarrivedClauses](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [successorEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 needsEdge:69
 **relay** · `in 1` · `out 1`
-calls: [needsHold](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [convergenceEdges](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [needsHold](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [convergenceEdges](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 durableEdge:102
 **relay** · `in 1` · `out 1`
-calls: [durableHold](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [convergenceEdges](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [durableHold](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [convergenceEdges](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 successorEdge:146
 **relay** · `in 1` · `out 1`
-calls: [successorDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
-called by: [convergenceEdges](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [successorDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [convergenceEdges](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 directivesEdge:151
 **relay** · `in 1` · `out 1`
-calls: [undischarged](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
-called by: [convergenceEdges](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [undischarged](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
+called by: [convergenceEdges](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 inheritanceDetail:157
 **relay** · `in 1` · `out 1`
-calls: [unoriginated](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
-called by: [inheritanceEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [unoriginated](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [inheritanceEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 inheritanceEdge:164
 **relay** · `in 1` · `out 1`
-calls: [inheritanceDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
-called by: [convergenceEdges](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [inheritanceDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [convergenceEdges](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 signaturesEdge:77
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [convergenceEdges](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [convergenceEdges](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 inheritsIntoSuccessor:121
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [successorHolds](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [successorHolds](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 unoriginated:165
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [inheritanceDetail](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+called by: [inheritanceDetail](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 
 convergenceEdges:174
 **entry** · `in 0` · `out 7`
-calls: [absorptionEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-converge-resolver-ts), [directivesEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts), [durableEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts), [inheritanceEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts), [needsEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts), [signaturesEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts), [successorEdge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [absorptionEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-converge-resolver-ts), [directivesEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts), [durableEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts), [inheritanceEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts), [needsEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts), [signaturesEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts), [successorEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 called by: none
 
 durableFailure:93
 **entry** · `in 0` · `out 2`
-calls: [durableUndeclared](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts), [durableUnresolved](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-converge-strings-ts)
+calls: [durableUndeclared](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts), [durableUnresolved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-converge-strings-ts)
 called by: none
 
 headingOf:105
 **entry** · `in 0` · `out 2`
-calls: [declaredHeading](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-converge-analyzer-ts), [fieldOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [declaredHeading](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-converge-analyzer-ts), [fieldOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 called by: none
 
 durableDeclared:89
 **entry** · `in 0` · `out 1`
-calls: [fieldOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [fieldOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 called by: none
 
 successorHolds:125
 **entry** · `in 0` · `out 1`
-calls: [inheritsIntoSuccessor](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-converge-validator-ts)
+calls: [inheritsIntoSuccessor](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-converge-validator-ts)
 called by: none
 
 NEEDS_FIELD:41
@@ -47479,42 +47479,42 @@ Findings no anomalies
 
 expansionFindings:134
 **relay** · `in 1` · `out 2`
-calls: [readExpandedSlugs](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts), [finding](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-coverage-validator-ts)
-called by: [digestOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-coverage-validator-ts)
+calls: [readExpandedSlugs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts), [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-coverage-validator-ts)
+called by: [digestOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-coverage-validator-ts)
 
 lastValue:42
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [rosterRowAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-coverage-validator-ts)
+called by: [rosterRowAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-coverage-validator-ts)
 
 rosterRows:60
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [checkableHalves](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-coverage-validator-ts)
+called by: [checkableHalves](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-coverage-validator-ts)
 
 finding:79
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [expansionFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-coverage-validator-ts)
+called by: [expansionFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-coverage-validator-ts)
 
 digestOutcome:154
 **entry** · `in 0` · `out 2`
-calls: [readExpandedSlugs](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts), [expansionFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-coverage-validator-ts)
+calls: [readExpandedSlugs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts), [expansionFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-coverage-validator-ts)
 called by: none
 
 rosterRowAt:51
 **entry** · `in 0` · `out 1`
-calls: [lastValue](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-coverage-validator-ts)
+calls: [lastValue](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-coverage-validator-ts)
 called by: none
 
 checkableHalves:64
 **entry** · `in 0` · `out 1`
-calls: [rosterRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-coverage-validator-ts)
+calls: [rosterRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-coverage-validator-ts)
 called by: none
 
 declarationOutcome:106
 **entry** · `in 0` · `out 1`
-calls: [stripGateDeclarations](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-rule-reader-ts)
+calls: [stripGateDeclarations](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-rule-reader-ts)
 called by: none
 
 Expansion:8
@@ -47677,41 +47677,41 @@ Findings no anomalies
 axisNames:19
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [assertedAxis](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts), [consumerAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts)
+called by: [assertedAxis](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts), [consumerAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts)
 
 quotedAt:71
 **relay** · `in 1` · `out 1`
-calls: [nextOpen](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts)
-called by: [declaredNameAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts)
+calls: [nextOpen](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts)
+called by: [declaredNameAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts)
 
 consumerAt:125
 **relay** · `in 1` · `out 1`
-calls: [axisNames](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts)
-called by: [axisConsumers](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts)
+calls: [axisNames](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts)
+called by: [axisConsumers](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts)
 
 axisValues:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [assertedAxis](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts)
+called by: [assertedAxis](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts)
 
 nextOpen:61
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [quotedAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts)
+called by: [quotedAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts)
 
 assertedAxis:39
 **entry** · `in 0` · `out 2`
-calls: [axisNames](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts), [axisValues](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts)
+calls: [axisNames](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts), [axisValues](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts)
 called by: none
 
 declaredNameAt:79
 **entry** · `in 0` · `out 1`
-calls: [quotedAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts)
+calls: [quotedAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts)
 called by: none
 
 axisConsumers:144
 **entry** · `in 0` · `out 1`
-calls: [consumerAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-declaration-validator-ts)
+calls: [consumerAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-declaration-validator-ts)
 called by: none
 
 DECLARE:4
@@ -47928,22 +47928,22 @@ Findings no anomalies
 
 idsDeclaredIn:40
 **relay** · `in 2` · `out 2`
-calls: [identityOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-registries-rule-registry-ts), [emittedIds](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-emission-validator-ts)
-called by: [claimedReportIds](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-emission-validator-ts), [stepEmittedIds](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-emission-validator-ts)
+calls: [identityOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-registries-rule-registry-ts), [emittedIds](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-emission-validator-ts)
+called by: [claimedReportIds](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-emission-validator-ts), [stepEmittedIds](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-emission-validator-ts)
 
 stepEmittedIds:50
 **relay** · `in 1` · `out 1`
-calls: [idsDeclaredIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-emission-validator-ts)
-called by: [claimedReportIds](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-emission-validator-ts)
+calls: [idsDeclaredIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-emission-validator-ts)
+called by: [claimedReportIds](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-emission-validator-ts)
 
 emittedIds:25
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [idsDeclaredIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-emission-validator-ts)
+called by: [idsDeclaredIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-emission-validator-ts)
 
 claimedReportIds:54
 **entry** · `in 0` · `out 2`
-calls: [idsDeclaredIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-emission-validator-ts), [stepEmittedIds](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-emission-validator-ts)
+calls: [idsDeclaredIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-emission-validator-ts), [stepEmittedIds](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-emission-validator-ts)
 called by: none
 
 SOURCE_EXTENSION:6
@@ -48074,21 +48074,21 @@ Findings no anomalies
 writesNothing:23
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [main](29-Anatomy.Coordination-tree#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
+called by: [main](31-Anatomy.Coordination-Surface#file-coordination-tools-core-entrypoints-board-entrypoint-ts)
 
 comparedBetween:86
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [witnessedWrite](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-entrypoint-validator-ts)
+called by: [witnessedWrite](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-entrypoint-validator-ts)
 
 unwitnessedWrites:98
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [entrypointFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-entrypoint-rule-ts)
+called by: [entrypointFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-entrypoint-rule-ts)
 
 witnessedWrite:93
 **entry** · `in 0` · `out 1`
-calls: [comparedBetween](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-entrypoint-validator-ts)
+calls: [comparedBetween](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-entrypoint-validator-ts)
 called by: none
 
 FLAG_LEAD:4
@@ -48288,7 +48288,7 @@ Lines of code 171
 
 Blank lines 20
 
-Bytes 6410
+Bytes 6408
 
 Definitions 28
 
@@ -48310,52 +48310,52 @@ Findings no anomalies
 
 healingOutcome:45
 **relay** · `in 2` · `out 3`
-calls: [healedNothing](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [healerThrew](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [healSurvived](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts)
-called by: [healing](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [healOnlyOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+calls: [healedNothing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts), [healerThrew](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts), [healSurvived](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts)
+called by: [healing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts), [healOnlyOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 pathsOf:82
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [healOnlyOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [sampledFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [healOnlyOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts), [sampledFailure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 sampledFailure:107
 **relay** · `in 1` · `out 4`
-calls: [cleanNoisy](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [ruleThrew](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [violatingSilent](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [pathsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
-called by: [sampledOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+calls: [cleanNoisy](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts), [ruleThrew](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts), [violatingSilent](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts), [pathsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [sampledOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 sampledOutcome:157
 **relay** · `in 1` · `out 4`
-calls: [astrayOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [healing](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [provenOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [sampledFailure](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
-called by: [judge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+calls: [astrayOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts), [healing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts), [provenOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts), [sampledFailure](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [judge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 healOnlyOutcome:92
 **relay** · `in 1` · `out 3`
-calls: [healOnlyProven](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts), [healingOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [pathsOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
-called by: [judge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+calls: [healOnlyProven](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts), [healingOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts), [pathsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [judge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 astrayOutcome:139
 **relay** · `in 1` · `out 1`
-calls: [judgementAstray](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-gate-strings-ts)
-called by: [sampledOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+calls: [judgmentAstray](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-gate-strings-ts)
+called by: [sampledOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 healing:165
 **relay** · `in 1` · `out 1`
-calls: [healingOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
-called by: [sampledOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+calls: [healingOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [sampledOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 exemptOutcome:86
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [judge](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [judge](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 provenOutcome:146
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [sampledOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+called by: [sampledOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 
 judge:176
 **entry** · `in 0` · `out 3`
-calls: [exemptOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [healOnlyOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts), [sampledOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-gate-validator-ts)
+calls: [exemptOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts), [healOnlyOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts), [sampledOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-gate-validator-ts)
 called by: none
 
 unsuppliedReads:21
@@ -48483,7 +48483,7 @@ try_statement 1
 
 false 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2f5e197e1691ca9e166152ef09032e8f4b629f2bb7220398a9cede815c950f4a.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.fff1bd1ebbdddd1722e1cebed4668e0834f97a1ba645c95aada4ed2f096313aa.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -48523,77 +48523,77 @@ Findings no anomalies
 
 selfAuditedReports:118
 **relay** · `in 1` · `out 2`
-calls: [reportEntries](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-report-reader-ts), [reportIdOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-report-reader-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-governance-rule-ts)
+calls: [reportEntries](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-report-reader-ts), [reportIdOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-report-reader-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-governance-rule-ts)
 
 findingShapeGaps:194
 **relay** · `in 1` · `out 2`
-calls: [containsInCode](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [missingFindingFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
-called by: [shapeFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-rule-validator-ts)
+calls: [containsInCode](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [missingFindingFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
+called by: [shapeFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-rule-validator-ts)
 
 contradiction:141
 **relay** · `in 1` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
-called by: [contradictedContracts](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
+called by: [contradictedContracts](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
 
 withdrawnStandings:169
 **relay** · `in 1` · `out 1`
-calls: [reportsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-report-reader-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-governance-rule-ts)
+calls: [reportsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-report-reader-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-governance-rule-ts)
 
 missingFindingFields:179
 **relay** · `in 1` · `out 1`
-calls: [declaresProperty](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
-called by: [findingShapeGaps](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
+calls: [declaresProperty](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [findingShapeGaps](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
 
 missingReportIdentity:37
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [reportFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-rule-validator-ts)
+called by: [reportFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-rule-validator-ts)
 
 deleteReport:57
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [healOrphans](29-Anatomy.Coordination-tree#file-coordination-tools-rules-governance-rule-ts)
+called by: [healOrphans](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-governance-rule-ts)
 
 isVerdictBearing:100
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unevaluableScopes](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
+called by: [unevaluableScopes](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
 
 orphanReports:50
 **entry** · `in 0` · `out 2`
-calls: [reportIdOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-report-reader-ts), [reportsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-report-reader-ts)
+calls: [reportIdOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-report-reader-ts), [reportsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-report-reader-ts)
 called by: none
 
 unevaluableScopes:108
 **entry** · `in 0` · `out 2`
-calls: [reportsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-report-reader-ts), [isVerdictBearing](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
+calls: [reportsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-report-reader-ts), [isVerdictBearing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
 called by: none
 
 scopeGap:74
 **entry** · `in 0` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
 called by: none
 
 unaccountedScopeGaps:91
 **entry** · `in 0` · `out 1`
-calls: [reportsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-report-reader-ts)
+calls: [reportsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-report-reader-ts)
 called by: none
 
 publishesAPopulation:104
 **entry** · `in 0` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
 called by: none
 
 reachedSurfaces:131
 **entry** · `in 0` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
 called by: none
 
 contradictedContracts:165
 **entry** · `in 0` · `out 1`
-calls: [contradiction](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
+calls: [contradiction](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
 called by: none
 
 SOURCE_EXTENSION:12
@@ -48808,38 +48808,38 @@ Findings no anomalies
 
 countsIn:78
 **relay** · `in 1` · `out 2`
-calls: [isDerivedNoun](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts), [isNumeral](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts)
-called by: [countLiterals](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts)
+calls: [isDerivedNoun](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts), [isNumeral](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts)
+called by: [countLiterals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts)
 
 countLiterals:85
 **relay** · `in 1` · `out 2`
-calls: [countsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts), [wordsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts)
-called by: [countBreaches](29-Anatomy.Coordination-tree#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
+calls: [countsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts), [wordsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts)
+called by: [countBreaches](31-Anatomy.Coordination-Surface#file-coordination-tools-core-coordinators-checklist-coordinator-ts)
 
 wordishAt:40
 **relay** · `in 1` · `out 1`
-calls: [isLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts)
-called by: [wordsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts)
+calls: [isLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts)
+called by: [wordsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts)
 
 wordsIn:48
 **relay** · `in 1` · `out 1`
-calls: [wordishAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts)
-called by: [countLiterals](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts)
+calls: [wordishAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts)
+called by: [countLiterals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts)
 
 isLetter:36
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [wordishAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts)
+called by: [wordishAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts)
 
 isNumeral:65
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [countsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts)
+called by: [countsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts)
 
 isDerivedNoun:74
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [countsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-literal-validator-ts)
+called by: [countsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-literal-validator-ts)
 
 CountLiteral:4
 **isolated** · `in 0` · `out 0`
@@ -48989,22 +48989,22 @@ Findings no anomalies
 closedEntry:24
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [unboundedEntries](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-marker-validator-ts), [unboundedEntries](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-marker-validator-ts)
+called by: [unboundedEntries](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-marker-validator-ts), [unboundedEntries](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-marker-validator-ts)
 
 unboundedEntries:42
 **relay** · `in 1` · `out 4`
-calls: [closedEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-marker-validator-ts), [closedEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-marker-validator-ts), [headingEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-marker-validator-ts), [observedEntry](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-marker-validator-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-accumulator-rule-ts)
+calls: [closedEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-marker-validator-ts), [closedEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-marker-validator-ts), [headingEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-marker-validator-ts), [observedEntry](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-marker-validator-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-accumulator-rule-ts)
 
 headingEntry:29
 **relay** · `in 1` · `out 1`
-calls: [isClassHeading](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-marker-predicate-ts)
-called by: [unboundedEntries](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-marker-validator-ts)
+calls: [isClassHeading](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-marker-predicate-ts)
+called by: [unboundedEntries](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-marker-validator-ts)
 
 observedEntry:34
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [unboundedEntries](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-marker-validator-ts)
+called by: [unboundedEntries](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-marker-validator-ts)
 
 HEADING_LEAD:4
 **isolated** · `in 0` · `out 0`
@@ -49154,52 +49154,52 @@ Findings no anomalies
 recordFinding:26
 **leaf** · `in 8` · `out 0`
 calls: none
-called by: [contradictionFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [contradictionFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [derivationFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [disputedFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [kindFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [missingKeys](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [tierFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [citationFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-record-rule-ts)
+called by: [contradictionFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [contradictionFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [derivationFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [disputedFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [kindFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [missingKeys](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [tierFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [citationFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-record-rule-ts)
 
 outsideVocabulary:52
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [derivationFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [kindFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [tierFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
+called by: [derivationFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [kindFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [tierFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
 
 missingKeys:59
 **relay** · `in 2` · `out 1`
-calls: [recordFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
-called by: [checkSchema](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [checkTension](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
+calls: [recordFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
+called by: [checkSchema](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [checkTension](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
 
 checkSchema:122
 **relay** · `in 1` · `out 4`
-calls: [derivationFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [disputedFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [missingKeys](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [tierFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
-called by: [typedFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-record-rule-ts)
+calls: [derivationFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [disputedFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [missingKeys](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [tierFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
+called by: [typedFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-record-rule-ts)
 
 checkTension:181
 **relay** · `in 1` · `out 3`
-calls: [contradictionFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [kindFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [missingKeys](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
-called by: [typedFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-record-rule-ts)
+calls: [contradictionFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [kindFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [missingKeys](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
+called by: [typedFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-record-rule-ts)
 
 tierFindings:74
 **relay** · `in 1` · `out 2`
-calls: [outsideVocabulary](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [recordFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
-called by: [checkSchema](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
+calls: [outsideVocabulary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [recordFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
+called by: [checkSchema](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
 
 derivationFindings:90
 **relay** · `in 1` · `out 2`
-calls: [outsideVocabulary](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [recordFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
-called by: [checkSchema](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
+calls: [outsideVocabulary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [recordFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
+called by: [checkSchema](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
 
 kindFindings:134
 **relay** · `in 1` · `out 2`
-calls: [outsideVocabulary](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [recordFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
-called by: [checkTension](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
+calls: [outsideVocabulary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [recordFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
+called by: [checkTension](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
 
 contradictionFindings:150
 **relay** · `in 1` · `out 2`
-calls: [recordFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [recordFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
-called by: [checkTension](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
+calls: [recordFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [recordFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
+called by: [checkTension](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
 
 disputedFindings:106
 **relay** · `in 1` · `out 1`
-calls: [recordFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
-called by: [checkSchema](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
+calls: [recordFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
+called by: [checkSchema](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
 
 REQUIRED:4
 **isolated** · `in 0` · `out 0`
@@ -49342,7 +49342,7 @@ Findings no anomalies
 
 candidateOf:38
 **entry** · `in 0` · `out 1`
-calls: [isObject](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-schema-predicate-ts)
+calls: [isObject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-schema-predicate-ts)
 called by: none
 
 UnrepairableLocus:5
@@ -49497,27 +49497,27 @@ Findings no anomalies
 
 matchingFindings:13
 **relay** · `in 1` · `out 2`
-calls: [containsInCode](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [reachesRegexLiteral](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
-called by: [sourceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-rule-validator-ts)
+calls: [containsInCode](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [reachesRegexLiteral](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
+called by: [sourceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-rule-validator-ts)
 
 reportFindings:31
 **relay** · `in 1` · `out 1`
-calls: [missingReportIdentity](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
-called by: [declarationFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-rule-validator-ts)
+calls: [missingReportIdentity](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
+called by: [declarationFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-rule-validator-ts)
 
 declarationFindings:71
 **entry** · `in 0` · `out 2`
-calls: [declaresProperty](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts), [reportFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-rule-validator-ts)
+calls: [declaresProperty](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts), [reportFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-rule-validator-ts)
 called by: none
 
 sourceFindings:96
 **entry** · `in 0` · `out 1`
-calls: [matchingFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-rule-validator-ts)
+calls: [matchingFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-rule-validator-ts)
 called by: none
 
 shapeFindings:112
 **entry** · `in 0` · `out 1`
-calls: [findingShapeGaps](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
+calls: [findingShapeGaps](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
 called by: none
 
 REQUIRED_FINDING_FIELDS:11
@@ -49604,7 +49604,7 @@ pair 1
 
 null 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.b48fae0c763be2772bb07d4c4b5bb61fc1692fc32041f0f14b006ed6d75d5e9c.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.a5e3db5eb912a4f7926539250c09083f9e2137e337e81a3f7c88d3e0f0ee54a6.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [core](#folder-coordination-tools-core) [validators](#folder-coordination-tools-core-validators)
 
@@ -49741,76 +49741,76 @@ Findings no anomalies
 failed:120
 **leaf** · `in 9` · `out 0`
 calls: none
-called by: [checkPlacement](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [checkPlacement](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [containerVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [containerVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [containerVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [containerVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [roleVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [roleVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [roleVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [checkPlacement](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [checkPlacement](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [containerVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [containerVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [containerVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [containerVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [roleVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [roleVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [roleVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 slot:16
 **leaf** · `in 4` · `out 0`
 calls: none
-called by: [containerVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [markedName](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [markedName](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [parseFilename](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [containerVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [markedName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [markedName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [parseFilename](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 refused:20
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [markedName](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [parseFilename](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [parseFilename](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [markedName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [parseFilename](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [parseFilename](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 parsedAs:24
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [markedName](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [parseFilename](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [markedName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [parseFilename](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 placed:124
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [containerVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [roleVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [containerVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [roleVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 foreignTo:128
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [checkPlacement](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [checkPlacement](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [checkPlacement](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [checkPlacement](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 containerVerdict:161
 **relay** · `in 1` · `out 7`
-calls: [failed](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [placed](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [roleVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [slot](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
-called by: [checkPlacement](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+calls: [failed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [placed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [roleVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [slot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [checkPlacement](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 markedName:28
 **relay** · `in 1` · `out 4`
-calls: [parsedAs](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [slot](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [slot](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
-called by: [parseFilename](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+calls: [parsedAs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [slot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [slot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [parseFilename](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 roleVerdict:143
 **relay** · `in 1` · `out 4`
-calls: [failed](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [placed](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
-called by: [containerVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+calls: [failed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [placed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [containerVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 isLegalSubject:61
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [undeclaredSlot](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [undeclaredSlot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 isLegalVariant:64
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [undeclaredSlot](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [undeclaredSlot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 isRootSpine:132
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [checkPlacement](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+called by: [checkPlacement](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 
 checkPlacement:181
 **entry** · `in 0` · `out 6`
-calls: [containerVerdict](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [foreignTo](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [foreignTo](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [isRootSpine](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+calls: [containerVerdict](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [failed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [foreignTo](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [foreignTo](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [isRootSpine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 called by: none
 
 parseFilename:41
 **entry** · `in 0` · `out 5`
-calls: [markedName](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [parsedAs](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [refused](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [slot](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+calls: [markedName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [parsedAs](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [refused](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [slot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 called by: none
 
 undeclaredSlot:73
 **entry** · `in 0` · `out 2`
-calls: [isLegalSubject](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts), [isLegalVariant](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-taxonomy-validator-ts)
+calls: [isLegalSubject](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts), [isLegalVariant](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-taxonomy-validator-ts)
 called by: none
 
 ACCUMULATOR_PREFIX:3
@@ -50023,76 +50023,76 @@ Findings no anomalies
 absentFields:61
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [recordStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts), [recordStep](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts), [venueSchemaGaps](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [recordStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts), [recordStep](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts), [venueSchemaGaps](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 
 isLetter:133
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [citesAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts), [labelWord](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [citesAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts), [labelWord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 
 citesAt:171
 **relay** · `in 1` · `out 2`
-calls: [isDigit](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts), [isLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
-called by: [citesOwnLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+calls: [isDigit](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts), [isLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [citesOwnLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 
 selfCorrections:199
 **relay** · `in 1` · `out 2`
-calls: [itemSpans](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-sweep-resolver-ts), [citesOwnLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
-called by: [correctionsIn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-venue-rule-ts)
+calls: [itemSpans](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-sweep-resolver-ts), [citesOwnLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [correctionsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-venue-rule-ts)
 
 venueSchemaGaps:110
 **relay** · `in 1` · `out 1`
-calls: [absentFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
-called by: [recordFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+calls: [absentFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [recordFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
 
 citesOwnLetter:178
 **relay** · `in 1` · `out 1`
-calls: [citesAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
-called by: [selfCorrections](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+calls: [citesAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [selfCorrections](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 
 positionsOutsideRecords:229
 **relay** · `in 1` · `out 1`
-calls: [claimKeyOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
-called by: [recordFindings](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-blocking-inspector-ts)
+calls: [claimKeyOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [recordFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-blocking-inspector-ts)
 
 fieldNameOf:22
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [venueFieldAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [venueFieldAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 
 venueFieldsFrom:46
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [venueMandates](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-surface-resolver-ts)
+called by: [venueMandates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-surface-resolver-ts)
 
 isDigit:167
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [citesAt](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [citesAt](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 
 claimKeyOf:214
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [positionsOutsideRecords](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+called by: [positionsOutsideRecords](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 
 recordStep:89
 **entry** · `in 0` · `out 2`
-calls: [absentFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts), [absentFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+calls: [absentFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts), [absentFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 called by: none
 
 venueFieldAt:84
 **entry** · `in 0` · `out 1`
-calls: [fieldNameOf](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+calls: [fieldNameOf](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 called by: none
 
 labelWord:137
 **entry** · `in 0` · `out 1`
-calls: [isLetter](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts)
+calls: [isLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts)
 called by: none
 
 depthChanges:221
 **entry** · `in 0` · `out 1`
-calls: [delimitersIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-fence-analyzer-ts)
+calls: [delimitersIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-fence-analyzer-ts)
 called by: none
 
 POSITION_OPENER:5
@@ -50422,37 +50422,37 @@ Findings no anomalies
 
 escapedVocabulary:40
 **relay** · `in 1` · `out 2`
-calls: [claimedByRule](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts), [declaresTier](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-verdict-rule-ts)
+calls: [claimedByRule](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts), [declaresTier](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-verdict-rule-ts)
 
 declaredTiers:60
 **relay** · `in 1` · `out 2`
-calls: [isWordCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts), [isAllUpper](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-verdict-rule-ts)
+calls: [isWordCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts), [isAllUpper](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-verdict-rule-ts)
 
 isAllUpper:16
 **relay** · `in 1` · `out 1`
-calls: [isUpper](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts)
-called by: [declaredTiers](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts)
+calls: [isUpper](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts)
+called by: [declaredTiers](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts)
 
 declaresTier:25
 **relay** · `in 1` · `out 1`
-calls: [stringLiterals](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-literal-predicate-ts)
-called by: [escapedVocabulary](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts)
+calls: [stringLiterals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-literal-predicate-ts)
+called by: [escapedVocabulary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts)
 
 claimedByRule:29
 **relay** · `in 1` · `out 1`
-calls: [localImports](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-graph-analyzer-ts)
-called by: [escapedVocabulary](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts)
+calls: [localImports](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-graph-analyzer-ts)
+called by: [escapedVocabulary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts)
 
 isUpper:12
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [isAllUpper](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts)
+called by: [isAllUpper](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts)
 
 wordEnd:52
 **entry** · `in 0` · `out 1`
-calls: [isWordCharacter](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-token-predicate-ts)
+calls: [isWordCharacter](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-token-predicate-ts)
 called by: none
 
 Tier:7
@@ -50567,17 +50567,17 @@ Findings no anomalies
 
 reachableFrom:19
 **relay** · `in 1` · `out 1`
-calls: [localImports](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-graph-analyzer-ts)
-called by: [unsanctionedWriters](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-writer-validator-ts)
+calls: [localImports](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-graph-analyzer-ts)
+called by: [unsanctionedWriters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-writer-validator-ts)
 
 unsanctionedWriters:38
 **relay** · `in 1` · `out 1`
-calls: [reachableFrom](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-writer-validator-ts)
-called by: [writerFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-governance-rule-ts)
+calls: [reachableFrom](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-writer-validator-ts)
+called by: [writerFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-governance-rule-ts)
 
 importsWriter:11
 **entry** · `in 0` · `out 1`
-calls: [filesystemImports](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-source-predicate-ts)
+calls: [filesystemImports](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-source-predicate-ts)
 called by: none
 
 WRITE_MEMBERS:4
@@ -50737,17 +50737,17 @@ Findings no anomalies
 refuse:6
 **leaf** · `in 15` · `out 0`
 calls: none
-called by: [itemFieldLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [itemFieldLine](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [positionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [positionRefusal](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [runField](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [runField](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [runField](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [runItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [compressFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts), [compressFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts), [dropItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts), [dropItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts), [runCompression](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts), [runCompression](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts), [runCompression](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts)
+called by: [itemFieldLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [itemFieldLine](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [positionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [positionRefusal](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [runField](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [runField](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [runField](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [runItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [compressFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts), [compressFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts), [dropItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts), [dropItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts), [runCompression](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts), [runCompression](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts), [runCompression](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts)
 
 landWitnessed:19
 **relay** · `in 3` · `out 1`
-calls: [contended](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts)
-called by: [runField](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [runItem](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-board-runner-ts), [compressFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-runners-collapse-runner-ts)
+calls: [contended](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts)
+called by: [runField](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [runItem](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-board-runner-ts), [compressFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-runners-collapse-runner-ts)
 
 contended:10
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [landWitnessed](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-board-writer-ts)
+called by: [landWitnessed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-board-writer-ts)
 
 changes:11
 **isolated** · `in 0` · `out 0`
@@ -50836,18 +50836,18 @@ Findings no anomalies
 
 writeRepair:25
 **relay** · `in 4` · `out 4`
-calls: [outsideScope](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-repair-strings-ts), [unclaimedRegion](29-Anatomy.Coordination-tree#file-coordination-tools-core-strings-repair-strings-ts), [containedBy](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts), [isEnumerable](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts)
-called by: [writeAgendaIfUnmoved](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-agenda-generator-ts), [writeBinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-binding-generator-ts), [writeBoardIfUnmoved](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-board-generator-ts), [cleanedFile](29-Anatomy.Coordination-tree#file-coordination-tools-core-steps-source-step-ts)
+calls: [outsideScope](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-repair-strings-ts), [unclaimedRegion](31-Anatomy.Coordination-Surface#file-coordination-tools-core-strings-repair-strings-ts), [containedBy](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts), [isEnumerable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts)
+called by: [writeAgendaIfUnmoved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-agenda-generator-ts), [writeBinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-binding-generator-ts), [writeBoardIfUnmoved](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-board-generator-ts), [cleanedFile](31-Anatomy.Coordination-Surface#file-coordination-tools-core-steps-source-step-ts)
 
 containedBy:12
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [isEnumerable](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts), [writeRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts)
+called by: [isEnumerable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts), [writeRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts)
 
 isEnumerable:21
 **relay** · `in 1` · `out 1`
-calls: [containedBy](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts)
-called by: [writeRepair](29-Anatomy.Coordination-tree#file-coordination-tools-core-writers-repair-writer-ts)
+calls: [containedBy](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts)
+called by: [writeRepair](31-Anatomy.Coordination-Surface#file-coordination-tools-core-writers-repair-writer-ts)
 
 WHOLE:8
 **isolated** · `in 0` · `out 0`
@@ -50922,7 +50922,7 @@ Lines of code 3461
 
 Blank lines 404
 
-Bytes 187896
+Bytes 187890
 
 Definitions 564
 
@@ -51223,7 +51223,7 @@ Lines of code 78
 
 Blank lines 10
 
-Bytes 4500
+Bytes 4499
 
 Definitions 8
 
@@ -51241,7 +51241,7 @@ Findings no anomalies
 
 check:10
 **entry** · `in 0` · `out 1`
-calls: [unboundedEntries](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-marker-validator-ts)
+calls: [unboundedEntries](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-marker-validator-ts)
 called by: none
 
 ACCUMULATOR:7
@@ -51313,7 +51313,7 @@ required_parameter 1
 
 unary_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.06365ca041ec501cc605489b02510890478152d60944949abd461ea034206a51.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.da14c5f763e81e6da06e56f04c815df6799cd746ad1ebfcdbc39e62ad5d35700.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -51331,7 +51331,7 @@ Lines of code 130
 
 Blank lines 12
 
-Bytes 6573
+Bytes 6572
 
 Definitions 16
 
@@ -51352,11 +51352,11 @@ Findings no anomalies
 finding:17
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-agenda-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-agenda-rule-ts)
 
 check:43
 **entry** · `in 0` · `out 1`
-calls: [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-agenda-rule-ts)
+calls: [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-agenda-rule-ts)
 called by: none
 
 DECIDE:10
@@ -51463,7 +51463,7 @@ escape_sequence 1
 
 else_clause 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.e6b402d11908c05cc5bf43fa57eed59629c89dc12724f000da6305f30109bf0f.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.492b807167990bba2d2dab346114ededbb4a9b4ef6c0f339a7113c0c6e82e4c1.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -51481,7 +51481,7 @@ Lines of code 131
 
 Blank lines 22
 
-Bytes 5974
+Bytes 5971
 
 Definitions 36
 
@@ -51503,37 +51503,37 @@ Findings no anomalies
 
 undeclaredFinding:78
 **relay** · `in 1` · `out 2`
-calls: [misSectioned](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-binding-factory-ts), [unresolvedSlot](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-binding-factory-ts)
-called by: [consumerFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts)
+calls: [misSectioned](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-binding-factory-ts), [unresolvedSlot](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-binding-factory-ts)
+called by: [consumerFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts)
 
 unstated:99
 **relay** · `in 1` · `out 1`
-calls: [unhonoured](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-binding-factory-ts)
-called by: [consumerFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts)
+calls: [unhonored](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-binding-factory-ts)
+called by: [consumerFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts)
 
 blocksOf:43
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [honoredIn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts)
+called by: [honoredIn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts)
 
 honoredIn:59
 **entry** · `in 0` · `out 2`
-calls: [slotsIn](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-binding-analyzer-ts), [blocksOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts)
+calls: [slotsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-binding-analyzer-ts), [blocksOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts)
 called by: none
 
 consumerFindings:92
 **entry** · `in 0` · `out 2`
-calls: [undeclaredFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts), [unstated](29-Anatomy.Coordination-tree#file-coordination-tools-rules-binding-rule-ts)
+calls: [undeclaredFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts), [unstated](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-binding-rule-ts)
 called by: none
 
 declaredIn:29
 **entry** · `in 0` · `out 1`
-calls: [slotStates](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-binding-analyzer-ts)
+calls: [slotStates](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-binding-analyzer-ts)
 called by: none
 
 healBinding:111
 **entry** · `in 0` · `out 1`
-calls: [writeBinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-generators-binding-generator-ts)
+calls: [writeBinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-generators-binding-generator-ts)
 called by: none
 
 SlotKey:11
@@ -51715,7 +51715,7 @@ else_clause 1
 
 assignment_expression 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.0c20be53e0d2e8333673a2331168c39f9241284d1199cd5001e02c2660bfe8d7.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.dd9725eabfb5a43607481d381b204633b1bd498f38235cb74757d8763e510d2f.generated.txt)
 
 [root](#folder-coordination) [tools](#folder-coordination-tools) [rules](#folder-coordination-tools-rules)
 
@@ -51755,37 +51755,37 @@ Findings no anomalies
 
 templateAbsent:90
 **relay** · `in 1` · `out 1`
-calls: [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-blocking-rule-ts)
+calls: [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-blocking-rule-ts)
 
 basenameOf:13
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [venueFiles](29-Anatomy.Coordination-tree#file-coordination-tools-rules-blocking-rule-ts)
+called by: [venueFiles](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-blocking-rule-ts)
 
 scheduleFindings:77
 **entry** · `in 0` · `out 2`
-calls: [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts), [disorderedRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts)
+calls: [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts), [disorderedRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts)
 called by: none
 
 check:105
 **entry** · `in 0` · `out 2`
-calls: [agendaRows](29-Anatomy.Coordination-tree#file-coordination-tools-core-readers-agenda-reader-ts), [templateAbsent](29-Anatomy.Coordination-tree#file-coordination-tools-rules-blocking-rule-ts)
+calls: [agendaRows](31-Anatomy.Coordination-Surface#file-coordination-tools-core-readers-agenda-reader-ts), [templateAbsent](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-blocking-rule-ts)
 called by: none
 
 venueFiles:18
 **entry** · `in 0` · `out 1`
-calls: [basenameOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-blocking-rule-ts)
+calls: [basenameOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-blocking-rule-ts)
 called by: none
 
 concurrentFindings:29
 **entry** · `in 0` · `out 1`
-calls: [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts)
+calls: [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts)
 called by: none
 
 distributionFindings:44
 **entry** · `in 0` · `out 1`
-calls: [blockingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-blocking-factory-ts)
+calls: [blockingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-blocking-factory-ts)
 called by: none
 
 cut:14
@@ -51935,27 +51935,27 @@ Findings no anomalies
 
 surfaceFindings:95
 **relay** · `in 1` · `out 9`
-calls: [checkDuplicateFields](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [checkIndex](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [checkItemAddressing](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [checkMarkers](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [checkReadable](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [checkTemplateDrift](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-board-inspector-ts), [checkDelimiters](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-fence-inspector-ts), [checkItemFences](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-fence-inspector-ts), [checkItemLetters](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-fence-inspector-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [checkDuplicateFields](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [checkIndex](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [checkItemAddressing](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [checkMarkers](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [checkReadable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [checkTemplateDrift](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-board-inspector-ts), [checkDelimiters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-fence-inspector-ts), [checkItemFences](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-fence-inspector-ts), [checkItemLetters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-fence-inspector-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 recordFindings:81
 **relay** · `in 1` · `out 3`
-calls: [checkGateState](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-report-inspector-ts), [checkAddressees](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts), [checkRecord](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [checkGateState](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-report-inspector-ts), [checkAddressees](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts), [checkRecord](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 
 check:114
 **entry** · `in 0` · `out 2`
-calls: [recordFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts), [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-board-rule-ts)
+calls: [recordFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts), [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-board-rule-ts)
 called by: none
 
 driftOutcome:54
 **entry** · `in 0` · `out 1`
-calls: [checkStateDrift](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-board-validator-ts)
+calls: [checkStateDrift](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-board-validator-ts)
 called by: none
 
 projectionFindings:73
 **entry** · `in 0` · `out 1`
-calls: [checkProjection](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-projection-inspector-ts)
+calls: [checkProjection](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-projection-inspector-ts)
 called by: none
 
 NO_DRIFT:28
@@ -52113,7 +52113,7 @@ Findings no anomalies
 
 check:7
 **entry** · `in 0` · `out 2`
-calls: [collidingScopes](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts), [misnamedChannels](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
+calls: [collidingScopes](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts), [misnamedChannels](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
 called by: none
 
 rule:6
@@ -52210,37 +52210,37 @@ Findings no anomalies
 
 checklistFinding:22
 **relay** · `in 3` · `out 1`
-calls: [basenameOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts)
-called by: [breachFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts), [spentFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts), [undeclaredFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts)
+calls: [basenameOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts)
+called by: [breachFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts), [spentFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts), [undeclaredFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts)
 
 basenameOf:17
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [checklistFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts), [undeclaredFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts)
+called by: [checklistFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts), [undeclaredFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts)
 
 breachFinding:55
 **relay** · `in 1` · `out 1`
-calls: [checklistFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts)
-called by: [countScan](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts)
+calls: [checklistFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts)
+called by: [countScan](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts)
 
 isSealed:74
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [countScan](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts)
+called by: [countScan](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts)
 
 countScan:71
 **entry** · `in 0` · `out 2`
-calls: [breachFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts), [isSealed](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts)
+calls: [breachFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts), [isSealed](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts)
 called by: none
 
 undeclaredFinding:84
 **entry** · `in 0` · `out 2`
-calls: [basenameOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts), [checklistFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts)
+calls: [basenameOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts), [checklistFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts)
 called by: none
 
 spentFinding:97
 **entry** · `in 0` · `out 1`
-calls: [checklistFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-checklist-rule-ts)
+calls: [checklistFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-checklist-rule-ts)
 called by: none
 
 slash:18
@@ -52436,11 +52436,11 @@ Findings no anomalies
 finding:12
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-claim-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-claim-rule-ts)
 
 check:43
 **entry** · `in 0` · `out 1`
-calls: [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-claim-rule-ts)
+calls: [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-claim-rule-ts)
 called by: none
 
 BOARD:10
@@ -52868,16 +52868,16 @@ Findings no anomalies
 principleWalkOf:14
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-coverage-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-coverage-rule-ts)
 
 countByGate:46
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-coverage-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-coverage-rule-ts)
 
 check:55
 **entry** · `in 0` · `out 2`
-calls: [countByGate](29-Anatomy.Coordination-tree#file-coordination-tools-rules-coverage-rule-ts), [principleWalkOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-coverage-rule-ts)
+calls: [countByGate](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-coverage-rule-ts), [principleWalkOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-coverage-rule-ts)
 called by: none
 
 walk:25
@@ -53050,22 +53050,22 @@ Findings no anomalies
 
 rootFindings:37
 **entry** · `in 0` · `out 2`
-calls: [absentFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-declaration-factory-ts), [absentFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-declaration-factory-ts)
+calls: [absentFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-declaration-factory-ts), [absentFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-declaration-factory-ts)
 called by: none
 
 containerFindings:66
 **entry** · `in 0` · `out 2`
-calls: [absentFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-declaration-factory-ts), [absentFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-declaration-factory-ts)
+calls: [absentFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-declaration-factory-ts), [absentFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-declaration-factory-ts)
 called by: none
 
 artifactFindings:110
 **entry** · `in 0` · `out 2`
-calls: [artifactFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-declaration-factory-ts), [resolveArtifactRoots](29-Anatomy.Coordination-tree#file-coordination-tools-core-resolvers-artifact-resolver-ts)
+calls: [artifactFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-declaration-factory-ts), [resolveArtifactRoots](31-Anatomy.Coordination-Surface#file-coordination-tools-core-resolvers-artifact-resolver-ts)
 called by: none
 
 foreignFindings:99
 **entry** · `in 0` · `out 1`
-calls: [foreignFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-declaration-factory-ts)
+calls: [foreignFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-declaration-factory-ts)
 called by: none
 
 AXIS_ADAPTER:19
@@ -53237,22 +53237,22 @@ Findings no anomalies
 
 quotedWithin:44
 **relay** · `in 1` · `out 1`
-calls: [closingQuote](29-Anatomy.Coordination-tree#file-coordination-tools-rules-emission-rule-ts)
-called by: [declaredRestatements](29-Anatomy.Coordination-tree#file-coordination-tools-rules-emission-rule-ts)
+calls: [closingQuote](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-emission-rule-ts)
+called by: [declaredRestatements](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-emission-rule-ts)
 
 lineOf:28
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [declaredRestatements](29-Anatomy.Coordination-tree#file-coordination-tools-rules-emission-rule-ts)
+called by: [declaredRestatements](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-emission-rule-ts)
 
 closingQuote:40
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [quotedWithin](29-Anatomy.Coordination-tree#file-coordination-tools-rules-emission-rule-ts)
+called by: [quotedWithin](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-emission-rule-ts)
 
 declaredRestatements:58
 **entry** · `in 0` · `out 2`
-calls: [lineOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-emission-rule-ts), [quotedWithin](29-Anatomy.Coordination-tree#file-coordination-tools-rules-emission-rule-ts)
+calls: [lineOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-emission-rule-ts), [quotedWithin](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-emission-rule-ts)
 called by: none
 
 MECHANISM_ROOT:11
@@ -53450,7 +53450,7 @@ Findings no anomalies
 
 entrypointFindings:25
 **entry** · `in 0` · `out 7`
-calls: [optInFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-entrypoint-factory-ts), [presenceBackedGuard](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-entrypoint-factory-ts), [unpublishedOperand](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-entrypoint-factory-ts), [unwitnessed](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-entrypoint-factory-ts), [unpublishedBranchOperands](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-entrypoint-inspector-ts), [stringLiterals](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-literal-predicate-ts), [unwitnessedWrites](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-entrypoint-validator-ts)
+calls: [optInFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-entrypoint-factory-ts), [presenceBackedGuard](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-entrypoint-factory-ts), [unpublishedOperand](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-entrypoint-factory-ts), [unwitnessed](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-entrypoint-factory-ts), [unpublishedBranchOperands](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-entrypoint-inspector-ts), [stringLiterals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-literal-predicate-ts), [unwitnessedWrites](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-entrypoint-validator-ts)
 called by: none
 
 guards:26
@@ -53553,27 +53553,27 @@ Findings no anomalies
 
 check:94
 **entry** · `in 0` · `out 3`
-calls: [contains](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-text-predicate-ts), [selfAuditedReports](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts), [withdrawnStandings](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
+calls: [contains](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-text-predicate-ts), [selfAuditedReports](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts), [withdrawnStandings](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
 called by: none
 
 permanentSpan:49
 **entry** · `in 0` · `out 2`
-calls: [lifetimeOf](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [isItemId](29-Anatomy.Coordination-tree#file-coordination-tools-core-formatters-board-formatter-ts)
+calls: [lifetimeOf](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [isItemId](31-Anatomy.Coordination-Surface#file-coordination-tools-core-formatters-board-formatter-ts)
 called by: none
 
 healOrphans:72
 **entry** · `in 0` · `out 1`
-calls: [deleteReport](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-governance-validator-ts)
+calls: [deleteReport](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-governance-validator-ts)
 called by: none
 
 writerFindings:80
 **entry** · `in 0` · `out 1`
-calls: [unsanctionedWriters](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-writer-validator-ts)
+calls: [unsanctionedWriters](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-writer-validator-ts)
 called by: none
 
 healChannels:85
 **entry** · `in 0` · `out 1`
-calls: [removeChannel](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-channel-validator-ts)
+calls: [removeChannel](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-channel-validator-ts)
 called by: none
 
 CORE:26
@@ -53731,7 +53731,7 @@ Findings no anomalies
 
 check:41
 **entry** · `in 0` · `out 2`
-calls: [unboundedEnumerations](29-Anatomy.Coordination-tree#file-coordination-tools-core-analyzers-literal-analyzer-ts), [enumerationFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-factories-literal-factory-ts)
+calls: [unboundedEnumerations](31-Anatomy.Coordination-Surface#file-coordination-tools-core-analyzers-literal-analyzer-ts), [enumerationFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-factories-literal-factory-ts)
 called by: none
 
 COMPOSERS:8
@@ -53872,26 +53872,26 @@ Findings no anomalies
 pathsOn:136
 **leaf** · `in 5` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts), [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts), [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts), [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts), [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts), [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts), [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts), [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts), [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts)
 
 placementFinding:83
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [placementOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts)
+called by: [placementOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts)
 
 check:133
 **entry** · `in 0` · `out 5`
-calls: [pathsOn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts), [pathsOn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts), [pathsOn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts), [pathsOn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts), [pathsOn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts)
+calls: [pathsOn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts), [pathsOn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts), [pathsOn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts), [pathsOn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts), [pathsOn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts)
 called by: none
 
 earlyRoute:73
 **entry** · `in 0` · `out 1`
-calls: [isImmutable](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-placement-predicate-ts)
+calls: [isImmutable](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-placement-predicate-ts)
 called by: none
 
 placementOutcome:113
 **entry** · `in 0` · `out 1`
-calls: [placementFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-placement-rule-ts)
+calls: [placementFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-placement-rule-ts)
 called by: none
 
 folderForTag:14
@@ -54047,16 +54047,16 @@ Findings no anomalies
 inLeafTier:19
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-purity-rule-ts), [climbsOut](29-Anatomy.Coordination-tree#file-coordination-tools-rules-purity-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-purity-rule-ts), [climbsOut](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-purity-rule-ts)
 
 climbsOut:23
 **entry** · `in 0` · `out 1`
-calls: [inLeafTier](29-Anatomy.Coordination-tree#file-coordination-tools-rules-purity-rule-ts)
+calls: [inLeafTier](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-purity-rule-ts)
 called by: none
 
 check:45
 **entry** · `in 0` · `out 1`
-calls: [inLeafTier](29-Anatomy.Coordination-tree#file-coordination-tools-rules-purity-rule-ts)
+calls: [inLeafTier](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-purity-rule-ts)
 called by: none
 
 CONFIG_ROOT:7
@@ -54171,17 +54171,17 @@ Findings no anomalies
 
 typedFindings:36
 **relay** · `in 1` · `out 2`
-calls: [checkSchema](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts), [checkTension](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
-called by: [documentFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-record-rule-ts)
+calls: [checkSchema](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts), [checkTension](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
+called by: [documentFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-record-rule-ts)
 
 citationFindings:13
 **relay** · `in 1` · `out 1`
-calls: [recordFinding](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-record-validator-ts)
-called by: [documentFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-record-rule-ts)
+calls: [recordFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-record-validator-ts)
+called by: [documentFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-record-rule-ts)
 
 documentFindings:43
 **entry** · `in 0` · `out 2`
-calls: [citationFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-record-rule-ts), [typedFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-record-rule-ts)
+calls: [citationFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-record-rule-ts), [typedFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-record-rule-ts)
 called by: none
 
 CITATION_KEYS:7
@@ -54322,21 +54322,21 @@ Findings no anomalies
 directoriesIn:16
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [rootsOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-reference-rule-ts), [rootsOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-reference-rule-ts)
+called by: [rootsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-reference-rule-ts), [rootsOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-reference-rule-ts)
 
 recordEdge:80
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-reference-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-reference-rule-ts)
 
 rootsOf:22
 **entry** · `in 0` · `out 3`
-calls: [surfaceRoot](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [directoriesIn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-reference-rule-ts), [directoriesIn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-reference-rule-ts)
+calls: [surfaceRoot](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [directoriesIn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-reference-rule-ts), [directoriesIn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-reference-rule-ts)
 called by: none
 
 check:145
 **entry** · `in 0` · `out 1`
-calls: [recordEdge](29-Anatomy.Coordination-tree#file-coordination-tools-rules-reference-rule-ts)
+calls: [recordEdge](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-reference-rule-ts)
 called by: none
 
 namesInTree:32
@@ -54577,11 +54577,11 @@ Findings no anomalies
 finding:9
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-role-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-role-rule-ts)
 
 check:34
 **entry** · `in 0` · `out 1`
-calls: [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-role-rule-ts)
+calls: [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-role-rule-ts)
 called by: none
 
 rule:33
@@ -54689,16 +54689,16 @@ Findings no anomalies
 basenameOf:14
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-secret-rule-ts), [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-secret-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-secret-rule-ts), [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-secret-rule-ts)
 
 finding:19
 **relay** · `in 1` · `out 1`
-calls: [basenameOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-secret-rule-ts)
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-secret-rule-ts)
+calls: [basenameOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-secret-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-secret-rule-ts)
 
 check:51
 **entry** · `in 0` · `out 3`
-calls: [bearsSecret](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-secret-predicate-ts), [basenameOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-secret-rule-ts), [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-secret-rule-ts)
+calls: [bearsSecret](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-secret-predicate-ts), [basenameOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-secret-rule-ts), [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-secret-rule-ts)
 called by: none
 
 BEARER:6
@@ -54814,21 +54814,21 @@ Findings no anomalies
 pathsOn:107
 **leaf** · `in 3` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-slot-rule-ts), [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-slot-rule-ts), [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-slot-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-slot-rule-ts), [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-slot-rule-ts), [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-slot-rule-ts)
 
 namingFinding:60
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [slotOutcome](29-Anatomy.Coordination-tree#file-coordination-tools-rules-slot-rule-ts)
+called by: [slotOutcome](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-slot-rule-ts)
 
 check:105
 **entry** · `in 0` · `out 3`
-calls: [pathsOn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-slot-rule-ts), [pathsOn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-slot-rule-ts), [pathsOn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-slot-rule-ts)
+calls: [pathsOn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-slot-rule-ts), [pathsOn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-slot-rule-ts), [pathsOn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-slot-rule-ts)
 called by: none
 
 slotOutcome:90
 **entry** · `in 0` · `out 1`
-calls: [namingFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-slot-rule-ts)
+calls: [namingFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-slot-rule-ts)
 called by: none
 
 remediate:10
@@ -55146,47 +55146,47 @@ Findings no anomalies
 
 build:101
 **relay** · `in 7` · `out 1`
-calls: [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
-called by: [checkKeys](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [letterNotInName](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [protocolNotPreloaded](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [undeclaredParticipation](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [unindexedParticipation](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [unresolvedSkills](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [checkRoleCoverage](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-role-inspector-ts)
+calls: [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
+called by: [checkKeys](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [letterNotInName](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [protocolNotPreloaded](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [undeclaredParticipation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [unindexedParticipation](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [unresolvedSkills](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [checkRoleCoverage](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-role-inspector-ts)
 
 basenameOf:16
 **leaf** · `in 5` · `out 0`
 calls: none
-called by: [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [gateFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [templateFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [templateFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [templateFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
+called by: [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [gateFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [templateFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [templateFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [templateFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
 
 finding:26
 **relay** · `in 3` · `out 1`
-calls: [basenameOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
-called by: [build](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [gateFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [templateFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
+calls: [basenameOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
+called by: [build](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [gateFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [templateFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
 
 gateFindings:81
 **relay** · `in 2` · `out 2`
-calls: [basenameOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
-called by: [agentFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [templateFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
+calls: [basenameOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
+called by: [agentFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [templateFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
 
 entriesOf:55
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [agentArtifacts](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [skillNames](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
+called by: [agentArtifacts](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [skillNames](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
 
 templateFindings:110
 **entry** · `in 0` · `out 5`
-calls: [basenameOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [basenameOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [basenameOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts), [gateFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
+calls: [basenameOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [basenameOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [basenameOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts), [gateFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
 called by: none
 
 agentFindings:99
 **entry** · `in 0` · `out 3`
-calls: [checkIdentity](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [checkKeys](29-Anatomy.Coordination-tree#file-coordination-tools-core-inspectors-agent-inspector-ts), [gateFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
+calls: [checkIdentity](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [checkKeys](31-Anatomy.Coordination-Surface#file-coordination-tools-core-inspectors-agent-inspector-ts), [gateFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
 called by: none
 
 agentArtifacts:59
 **entry** · `in 0` · `out 1`
-calls: [entriesOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
+calls: [entriesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
 called by: none
 
 skillNames:66
 **entry** · `in 0` · `out 1`
-calls: [entriesOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-template-rule-ts)
+calls: [entriesOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-template-rule-ts)
 called by: none
 
 slash:17
@@ -55344,46 +55344,46 @@ Findings no anomalies
 isLetter:50
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [containsPhrase](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts), [containsPhrase](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
+called by: [containsPhrase](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts), [containsPhrase](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
 
 finding:122
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts), [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts), [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
 
 containsPhrase:54
 **relay** · `in 1` · `out 2`
-calls: [isLetter](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts), [isLetter](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
-called by: [hitsIn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
+calls: [isLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts), [isLetter](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
+called by: [hitsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
 
 hitsIn:71
 **relay** · `in 1` · `out 1`
-calls: [containsPhrase](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
-called by: [scan](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
+calls: [containsPhrase](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
+called by: [scan](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
 
 isAccumulator:16
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [tenseRoute](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
+called by: [tenseRoute](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
 
 anchorOf:167
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [surfaceFindings](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
+called by: [surfaceFindings](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
 
 surfaceFindings:160
 **entry** · `in 0` · `out 4`
-calls: [contentDivides](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [anchorOf](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts), [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts), [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
+calls: [contentDivides](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [anchorOf](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts), [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts), [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
 called by: none
 
 tenseRoute:147
 **entry** · `in 0` · `out 2`
-calls: [contentIsImmutable](29-Anatomy.Coordination-tree#file-coordination-config-surface-config-ts), [isAccumulator](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
+calls: [contentIsImmutable](31-Anatomy.Coordination-Surface#file-coordination-config-surface-config-ts), [isAccumulator](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
 called by: none
 
 scan:96
 **entry** · `in 0` · `out 1`
-calls: [hitsIn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-tense-rule-ts)
+calls: [hitsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-tense-rule-ts)
 called by: none
 
 FENCE:14
@@ -55644,21 +55644,21 @@ Findings no anomalies
 live:47
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [scanVenue](29-Anatomy.Coordination-tree#file-coordination-tools-rules-venue-rule-ts)
+called by: [scanVenue](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-venue-rule-ts)
 
 read:69
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [correctionsIn](29-Anatomy.Coordination-tree#file-coordination-tools-rules-venue-rule-ts)
+called by: [correctionsIn](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-venue-rule-ts)
 
 correctionsIn:62
 **entry** · `in 0` · `out 2`
-calls: [selfCorrections](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-venue-validator-ts), [read](29-Anatomy.Coordination-tree#file-coordination-tools-rules-venue-rule-ts)
+calls: [selfCorrections](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-venue-validator-ts), [read](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-venue-rule-ts)
 called by: none
 
 scanVenue:51
 **entry** · `in 0` · `out 1`
-calls: [live](29-Anatomy.Coordination-tree#file-coordination-tools-rules-venue-rule-ts)
+calls: [live](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-venue-rule-ts)
 called by: none
 
 SUCCESSOR_FIELD:8
@@ -55850,16 +55850,16 @@ Findings no anomalies
 finding:16
 **leaf** · `in 2` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-verdict-rule-ts), [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-verdict-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-verdict-rule-ts), [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-verdict-rule-ts)
 
 escapeFinding:40
 **leaf** · `in 1` · `out 0`
 calls: none
-called by: [check](29-Anatomy.Coordination-tree#file-coordination-tools-rules-verdict-rule-ts)
+called by: [check](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-verdict-rule-ts)
 
 check:70
 **entry** · `in 0` · `out 6`
-calls: [stringLiterals](29-Anatomy.Coordination-tree#file-coordination-tools-core-predicates-literal-predicate-ts), [declaredTiers](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts), [escapedVocabulary](29-Anatomy.Coordination-tree#file-coordination-tools-core-validators-verdict-validator-ts), [escapeFinding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-verdict-rule-ts), [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-verdict-rule-ts), [finding](29-Anatomy.Coordination-tree#file-coordination-tools-rules-verdict-rule-ts)
+calls: [stringLiterals](31-Anatomy.Coordination-Surface#file-coordination-tools-core-predicates-literal-predicate-ts), [declaredTiers](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts), [escapedVocabulary](31-Anatomy.Coordination-Surface#file-coordination-tools-core-validators-verdict-validator-ts), [escapeFinding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-verdict-rule-ts), [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-verdict-rule-ts), [finding](31-Anatomy.Coordination-Surface#file-coordination-tools-rules-verdict-rule-ts)
 called by: none
 
 GOVERNED:10
@@ -55954,7 +55954,7 @@ Lines of code 48
 
 Blank lines 5
 
-Bytes 5239
+Bytes 5238
 
 Definitions 8
 
@@ -56042,8 +56042,8 @@ number 1
 
 array_type 1
 
-The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.2b8b1e0e2c570ef3db4246e94a2fa25ed132fdfd099047c43f2575b147221786.generated.txt)
+The source is served as text at [the source](https://banes-lab.com/static/source/generated/source.14c09109cec91032a475c9fa02d07e86f92cb2679df53845d6171c2e78c3ac6f.generated.txt)
 
 ---
 
-[Build tree](28-Anatomy.Build-tree) · [Configs](30-Anatomy.Configs)
+[Bane's Lab Content](30-Anatomy.Bane's-Lab-Content) · [Bane's Lab Deploy](32-Anatomy.Bane's-Lab-Deploy)

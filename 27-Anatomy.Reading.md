@@ -1,6 +1,6 @@
 # Anatomy — Bane's Lab
 
-> The anatomy page publishes the client source of this site as it is on disk, parsed on every build, with every folder and file, its statistics, its syntax tree, its definitions and their calls, and the problems the parser found.
+> The anatomy page publishes the source of this site as it is on disk, every workspace member parsed on every build. It shows every folder and file, its statistics, its syntax tree, its definitions and their calls, and the problems the parser found.
 
 Canonical: https://banes-lab.com/anatomy
 
@@ -20,7 +20,7 @@ A page that describes a codebase is prose about the codebase, and prose has no m
 
 For this reason a page about a system is derived from the system in the same build that renders it, since otherwise it is only a claim. The derivation is published rather than a description of it, so the page can only be as wrong as the build that produced it. In practice, every number on this page is a measurement taken at build time. The tree tab shows the source as it sits on disk, and each file there shows its walk, its definitions and its source. Where a number here disagrees with the tree on disk, the tree is right and this page is stale.
 
-To check this, pick any file on the tree tab and open the same file on disk. The definitions, the line count and the imports on the page match the file, or the page was not derived from it. The page describes the client source the reader is looking at and nothing behind it. The tooling that produced it, the documents that govern it and the checks that gate it are not on this tree, so they are not on this page.
+To check this, pick any file on the tree tab and open the same file on disk. The definitions, the line count and the imports on the page match the file, or the page was not derived from it. The page describes the source on its trees and nothing beyond them. Vendor rule text, backups, binaries and rendered media are listed by name and not shown.
 
 The measurements are the same ones the quality tooling reads, namely how many definitions the parser found, how many call edges it resolved between them, how many calls it could not resolve, and the diagnoses it ran. A call the parser cannot resolve is counted and never guessed, so the resolution rate is a measured fraction and not a hope.
 
@@ -28,33 +28,33 @@ The import graph folds every import a file makes to the container that owns the 
 
 A1·a the measurements
 
-Files 522
+Files 553
 
-Lines of code 106798
+Lines of code 257299
 
-Definitions 5074
+Definitions 5204
 
-Exported 3082
+Exported 3179
 
-Callable 1140
+Callable 1178
 
-Call edges 1511
+Call edges 1551
 
-Unresolved calls 100
+Unresolved calls 103
 
 Resolution rate 0.94
 
-Highest in-degree 203
+Highest in-degree 210
 
 Highest out-degree 15
 
-isolated flow 4162
+isolated flow 4260
 
-relay flow 357
+relay flow 369
 
-leaf flow 280
+leaf flow 291
 
-entry flow 275
+entry flow 284
 
 Findings no anomalies
 
@@ -62,29 +62,29 @@ A1·b the import graph
 
 ```mermaid
 flowchart LR
-n_configuration["configuration"]
-n_core["core"]
-n_domain["domain"]
-n_presentation["presentation"]
-n_runtime["runtime"]
-n_types["types"]
-n_configuration -- 194 imports --> n_core
-n_configuration -- 28 imports --> n_domain
-n_configuration -- 111 imports --> n_types
-n_core -- 60 imports --> n_configuration
-n_core -- 91 imports --> n_types
-n_domain -- 106 imports --> n_configuration
-n_domain -- 56 imports --> n_core
-n_domain -- 92 imports --> n_types
-n_presentation -- 244 imports --> n_configuration
-n_presentation -- 201 imports --> n_core
-n_presentation -- 34 imports --> n_domain
-n_presentation -- 119 imports --> n_types
-n_runtime -- 1 import --> n_configuration
-n_runtime -- 8 imports --> n_core
-n_runtime -- 1 import --> n_domain
-n_runtime -- 7 imports --> n_presentation
-n_runtime -- 2 imports --> n_types
+    n_configuration["configuration"]
+    n_core["core"]
+    n_domain["domain"]
+    n_presentation["presentation"]
+    n_runtime["runtime"]
+    n_types["types"]
+    n_configuration -- 194 imports --> n_core
+    n_configuration -- 28 imports --> n_domain
+    n_configuration -- 111 imports --> n_types
+    n_core -- 65 imports --> n_configuration
+    n_core -- 120 imports --> n_types
+    n_domain -- 109 imports --> n_configuration
+    n_domain -- 58 imports --> n_core
+    n_domain -- 94 imports --> n_types
+    n_presentation -- 246 imports --> n_configuration
+    n_presentation -- 205 imports --> n_core
+    n_presentation -- 37 imports --> n_domain
+    n_presentation -- 122 imports --> n_types
+    n_runtime -- 1 import --> n_configuration
+    n_runtime -- 8 imports --> n_core
+    n_runtime -- 1 import --> n_domain
+    n_runtime -- 7 imports --> n_presentation
+    n_runtime -- 2 imports --> n_types
 ```
 
 ## The four parts, measured
@@ -101,85 +101,87 @@ B1·a structure
 
 ```mermaid
 flowchart LR
-n_root["root · 522 files"]
-n_configuration["configuration · 167 files"]
-n_core["core · 127 files"]
-n_domain["domain · 41 files"]
-n_presentation["presentation · 139 files"]
-n_runtime["runtime · 2 files"]
-n_types["types · 39 files"]
-n_root --> n_configuration
-n_root --> n_core
-n_root --> n_domain
-n_root --> n_presentation
-n_root --> n_runtime
-n_root --> n_types
-n_configuration_constants["constants · 37 files · infrastructure"]
-n_configuration_icons["icons · 28 files · infrastructure"]
-n_configuration_strings["strings · 102 files · product"]
-n_configuration --> n_configuration_constants
-n_configuration --> n_configuration_icons
-n_configuration --> n_configuration_strings
-n_core_analyzers["analyzers · 4 files · processing"]
-n_core_assets["assets · 5 files · infrastructure"]
-n_core_buses["buses · 1 file · infrastructure"]
-n_core_converters["converters · 11 files · processing"]
-n_core_factories["factories · 2 files · infrastructure"]
-n_core_generated["generated · 48 files"]
-n_core_ids["ids · 33 files · infrastructure"]
-n_core_loaders["loaders · 4 files · infrastructure"]
-n_core_matchers["matchers · 3 files · processing"]
-n_core_normalizers["normalizers · 3 files · processing"]
-n_core_observers["observers · 5 files · application"]
-n_core_predicates["predicates · 3 files · infrastructure"]
-n_core_registries["registries · 3 files · infrastructure"]
-n_core_reporters["reporters · 1 file · operations"]
-n_core_stores["stores · 1 file · application"]
-n_core --> n_core_analyzers
-n_core --> n_core_assets
-n_core --> n_core_buses
-n_core --> n_core_converters
-n_core --> n_core_factories
-n_core --> n_core_generated
-n_core --> n_core_ids
-n_core --> n_core_loaders
-n_core --> n_core_matchers
-n_core --> n_core_normalizers
-n_core --> n_core_observers
-n_core --> n_core_predicates
-n_core --> n_core_registries
-n_core --> n_core_reporters
-n_core --> n_core_stores
-n_domain_converters["converters · 35 files · processing"]
-n_domain_loaders["loaders · 4 files · infrastructure"]
-n_domain_registries["registries · 2 files · infrastructure"]
-n_domain --> n_domain_converters
-n_domain --> n_domain_loaders
-n_domain --> n_domain_registries
-n_presentation_components["components · 21 files · product"]
-n_presentation_effects["effects · 5 files · product"]
-n_presentation_generated["generated · 1 file"]
-n_presentation_records["records · 13 files · domain"]
-n_presentation_renderers["renderers · 33 files · product"]
-n_presentation_styles["styles · 36 files · product"]
-n_presentation_timers["timers · 1 file · runtime"]
-n_presentation_tokens["tokens · 9 files · product"]
-n_presentation_views["views · 12 files · product"]
-n_presentation_widgets["widgets · 8 files · product"]
-n_presentation --> n_presentation_components
-n_presentation --> n_presentation_effects
-n_presentation --> n_presentation_generated
-n_presentation --> n_presentation_records
-n_presentation --> n_presentation_renderers
-n_presentation --> n_presentation_styles
-n_presentation --> n_presentation_timers
-n_presentation --> n_presentation_tokens
-n_presentation --> n_presentation_views
-n_presentation --> n_presentation_widgets
-n_runtime_coordinators["coordinators · 1 file · application"]
-n_runtime_entrypoints["entrypoints · 1 file · runtime"]
-n_runtime --> n_runtime_coordinators
-n_runtime --> n_runtime_entrypoints
+    n_root["root · 553 files"]
+    n_configuration["configuration · 167 files"]
+    n_core["core · 155 files"]
+    n_domain["domain · 43 files"]
+    n_presentation["presentation · 139 files"]
+    n_runtime["runtime · 2 files"]
+    n_types["types · 40 files"]
+    n_root --> n_configuration
+    n_root --> n_core
+    n_root --> n_domain
+    n_root --> n_presentation
+    n_root --> n_runtime
+    n_root --> n_types
+    n_configuration_constants["constants · 38 files · infrastructure"]
+    n_configuration_icons["icons · 28 files · infrastructure"]
+    n_configuration_strings["strings · 101 files · product"]
+    n_configuration --> n_configuration_constants
+    n_configuration --> n_configuration_icons
+    n_configuration --> n_configuration_strings
+    n_core_analyzers["analyzers · 4 files · processing"]
+    n_core_assets["assets · 5 files · infrastructure"]
+    n_core_buses["buses · 1 file · infrastructure"]
+    n_core_converters["converters · 11 files · processing"]
+    n_core_factories["factories · 2 files · infrastructure"]
+    n_core_generated["generated · 73 files"]
+    n_core_ids["ids · 33 files · infrastructure"]
+    n_core_loaders["loaders · 5 files · infrastructure"]
+    n_core_matchers["matchers · 3 files · processing"]
+    n_core_normalizers["normalizers · 3 files · processing"]
+    n_core_observers["observers · 5 files · application"]
+    n_core_predicates["predicates · 4 files · infrastructure"]
+    n_core_registries["registries · 3 files · infrastructure"]
+    n_core_reporters["reporters · 1 file · operations"]
+    n_core_resolvers["resolvers · 1 file · infrastructure"]
+    n_core_stores["stores · 1 file · application"]
+    n_core --> n_core_analyzers
+    n_core --> n_core_assets
+    n_core --> n_core_buses
+    n_core --> n_core_converters
+    n_core --> n_core_factories
+    n_core --> n_core_generated
+    n_core --> n_core_ids
+    n_core --> n_core_loaders
+    n_core --> n_core_matchers
+    n_core --> n_core_normalizers
+    n_core --> n_core_observers
+    n_core --> n_core_predicates
+    n_core --> n_core_registries
+    n_core --> n_core_reporters
+    n_core --> n_core_resolvers
+    n_core --> n_core_stores
+    n_domain_converters["converters · 37 files · processing"]
+    n_domain_loaders["loaders · 4 files · infrastructure"]
+    n_domain_registries["registries · 2 files · infrastructure"]
+    n_domain --> n_domain_converters
+    n_domain --> n_domain_loaders
+    n_domain --> n_domain_registries
+    n_presentation_components["components · 21 files · product"]
+    n_presentation_effects["effects · 5 files · product"]
+    n_presentation_generated["generated · 1 file"]
+    n_presentation_records["records · 13 files · domain"]
+    n_presentation_renderers["renderers · 33 files · product"]
+    n_presentation_styles["styles · 36 files · product"]
+    n_presentation_timers["timers · 1 file · runtime"]
+    n_presentation_tokens["tokens · 9 files · product"]
+    n_presentation_views["views · 12 files · product"]
+    n_presentation_widgets["widgets · 8 files · product"]
+    n_presentation --> n_presentation_components
+    n_presentation --> n_presentation_effects
+    n_presentation --> n_presentation_generated
+    n_presentation --> n_presentation_records
+    n_presentation --> n_presentation_renderers
+    n_presentation --> n_presentation_styles
+    n_presentation --> n_presentation_timers
+    n_presentation --> n_presentation_tokens
+    n_presentation --> n_presentation_views
+    n_presentation --> n_presentation_widgets
+    n_runtime_coordinators["coordinators · 1 file · application"]
+    n_runtime_entrypoints["entrypoints · 1 file · runtime"]
+    n_runtime --> n_runtime_coordinators
+    n_runtime --> n_runtime_entrypoints
 ```
 
 B1·b logical flow
@@ -187,610 +189,610 @@ B1·b logical flow
 ```mermaid
 ---
 config:
-layout: elk
+  layout: elk
 ---
 flowchart TD
-accTitle: anatomy flow: anatomy
-accDescr: entry to exit call flow with branches, hooks, and teardown
-aimOf_4be6db["aimOf"]
-anatomyRecord_724ae1["anatomyRecord"]
-anchor_3f2242[["anchor"]]
-appendChildren_7f34c9["appendChildren"]
-applyAttributes_7c55d7["applyAttributes"]
-attachHome_5fcce9["attachHome"]
-attachLearningMap_25461e["attachLearningMap"]
-attachPrerequisites_660330["attachPrerequisites"]
-attachSearchToggle_54e8cc["attachSearchToggle"]
-backdrop_147b1f[["backdrop"]]
-bar_5663b1[["bar"]]
-bindRail_30ee6d["bindRail"]
-bracketedAt_6343f3["bracketedAt"]
-button_41ff9c[["button"]]
-cameraFit_239396["cameraFit"]
-cancel_484380["cancel"]
-cellOf_6d59ed["cellOf"]
-centredTop_60d94d["centredTop"]
-chapterOf_6db30a["chapterOf"]
-chunkKeyOf_748597["chunkKeyOf"]
-citedPanelOf_313592["citedPanelOf"]
-clearChildren_5ce3d4["clearChildren"]
-close_611acf["close"]
-closeButton_7f249e[["closeButton"]]
-container_6778f7[["container"]]
-copyrightText_22cf41["copyrightText"]
-countUp_795530["countUp"]
-createAnchorLink_55275a["createAnchorLink"]
-createBackdrop_6b20f7["createBackdrop"]
-createChapterPanel_1dc11d["createChapterPanel"]
-createCloseButton_515871["createCloseButton"]
-createDialog_3183a9["createDialog"]
-createElement_5ef66e["createElement"]
-createFilterBox_66b414["createFilterBox"]
-createLink_7ca168["createLink"]
-declarationOf_3e2244["declarationOf"]
-declarations_1e73ce[["declarations"]]
-declareStyle_6e01c9["declareStyle"]
-details_768a94[["details"]]
-document_2367c9[["document"]]
-ease_35c89b["ease"]
-easeOut_3f0cc5["easeOut"]
-edgeNode_46861f["edgeNode"]
-element_52d001[["element"]]
-emitEvent_539fa0["emitEvent"]
-entryY_a5e721["entryY"]
-event_7e559a[["event"]]
-existing_52546b[["existing"]]
-expand_4c2cd1["expand"]
-fetchPayload_3fae44["fetchPayload"]
-field_7e6091[["field"]]
-fragmentOf_70201e["fragmentOf"]
-framedOf_29a045["framedOf"]
-geometry_1cfe8f[["geometry"]]
-glideBack_2dd69c["glideBack"]
-graphRelations_38d0d0["graphRelations"]
-held_22dd2c[["held"]]
-hide_10fa9a["hide"]
-iconButton_50185e["iconButton"]
-input_7e99c8[["input"]]
-isBox_323ab4["isBox"]
-isDashed_5a1718["isDashed"]
-isGeometry_211381["isGeometry"]
-isNamed_249cae["isNamed"]
-isRecord_722f49["isRecord"]
-isStaticRender_22789d["isStaticRender"]
-item_22ddf7[["item"]]
-jumpTo_3fd97e["jumpTo"]
-labelledRow_5ca586["labelledRow"]
-layoutLearning_3b6601["layoutLearning"]
-light_39cc87["light"]
-lightRequired_62cd83["lightRequired"]
-link_22df6e[["link"]]
-listeners_777c1d[["listeners"]]
-listPages_264794["listPages"]
-loadContent_619503["loadContent"]
-LOADERS_817ff1[["LOADERS"]]
-loadPayload_73f79d["loadPayload"]
-loadReference_2c282c["loadReference"]
-loadReferences_70047d["loadReferences"]
-main_22dfd8[["main"]]
-markActive_23c92a["markActive"]
-MARKS_7c85e8[["MARKS"]]
-marksOf_6e58ff["marksOf"]
-measurable_755652["measurable"]
-metaRow_5d7e64["metaRow"]
-meter_7edd4a[["meter"]]
-midpoint_32db74["midpoint"]
-missingElement_e9dc54["missingElement"]
-mountCite_fa7d63["mountCite"]
-mountCopyright_3c42b4["mountCopyright"]
-mountHome_42af45["mountHome"]
-mountMenu_77e4c6["mountMenu"]
-mountOverlay_5d48cd["mountOverlay"]
-n1038_d5b55f["hook mouseover"]
-n1042_6e952d{"ternary"}
-n1054_24c337["hook addEventListener"]
-n1058_42443c{"if"}
-n1091_d5b56b["hook mouseout"]
-n1143_d5b5a5["hook focusin"]
-n1155_3a4bae[["targetOf"]]
-n1194_d5b5af["hook focusout"]
-n1203_6f83af["open"]
-n1207_3a4bb2[["loadRecords"]]
-n1301_3b66d0["hook click"]
-n1365_746769[["unsubscribe"]]
-n1441_33e7a6[["dispose"]]
-n1442_106743[["search"]]
-n1577_6e9542[["remove"]]
-n1666_5123f2[["load"]]
-n2038_5d46c6[["overlay"]]
-n217_6990b7["textContent"]
-n2351_3a4c43[["loadGraph"]]
-n2425_5d47d4["hook keydown"]
-n2621_94bc2f["value"]
-n3147_458209[["disarm"]]
-n3383_67616c["lit"]
-n3721_424572["hook scroll"]
-n3787_424573["hook resize"]
-n4620_676204["hook visibilitychange"]
-n504_3be5d3[["onQuery"]]
-n6407_145fe7[["detach"]]
-n649_4f9ca1[["listener"]]
-n687_557238["className"]
-n7150_45843b[["panel"]]
-n847_b886cf["nonce"]
-node_22e09f[["node"]]
-nodes_7ef49a[["nodes"]]
-nonceOf_72d8b3["nonceOf"]
-numberAt_35093e["numberAt"]
-observeCounts_3c13e2["observeCounts"]
-observer_5badff[["observer"]]
-observeRail_63d4a9["observeRail"]
-onSearchPage_1c4d08["onSearchPage"]
-open_13f6d8["open"]
-open_22e130[["open"]]
-openButton_17f1f3[["openButton"]]
-openSheet_5162db["openSheet"]
-paceAt_1f3479["paceAt"]
-pageFromPath_73300d["pageFromPath"]
-pagePath_236be6["pagePath"]
-pages_7f112a[["pages"]]
-panelsOf_5bc5f6["panelsOf"]
-parent_613c92[["parent"]]
-pathOnly_afc730["pathOnly"]
-pause_5afd29["pause"]
-payloadOfHref_6026fe["payloadOfHref"]
-payloadPath_16ef68["payloadPath"]
-performance_77d011[["performance"]]
-pixelsOfLength_7cf108["pixelsOfLength"]
-placedOf_62bb5c["placedOf"]
-placeStops_4e6d30["placeStops"]
-plainMarkdown_c18cd0["plainMarkdown"]
-play_5ec90d["play"]
-principleOf_2b83ef["principleOf"]
-progress_63b4fd["progress"]
-queryPath_136232["queryPath"]
-queryValue_2788ba["queryValue"]
-rail_22e296[["rail"]]
-railMeter_116d21["railMeter"]
-reportFailure_5fe141["reportFailure"]
-requestResults_484b7a["requestResults"]
-response_32345c[["response"]]
-reveal_1a0d43["reveal"]
-root_22e2d2[["root"]]
-routeMap_376555["routeMap"]
-samplesOf_e17031["samplesOf"]
-scroller_77110a["scroller"]
-scrollToId_3aa3dd["scrollToId"]
-sectionsOf_253fcc["sectionsOf"]
-segmentsOf_42779e["segmentsOf"]
-settle_269d67["settle"]
-settleAfter_64e46e["settleAfter"]
-shell_7f4b43[["shell"]]
-shiftBlock_3502f1["shiftBlock"]
-shortestOf_753f4b["shortestOf"]
-showButtons_5884b1["showButtons"]
-showField_535bfa["showField"]
-sideFor_3fed89["sideFor"]
-sizes_7f4c28[["sizes"]]
-spansOf_2c2271["spansOf"]
-specOf_3a45c5["specOf"]
-style_7f522d[["style"]]
-subscribeEvent_6a3796["subscribeEvent"]
-tabFromPath_668596["tabFromPath"]
-target_6a913c[["target"]]
-teardown_7b66f2["teardown"]
-TOOLTIPRELATIONS_51898b[["TOOLTIP_RELATIONS"]]
-touchTargetOf_1d62db["touchTargetOf"]
-travel_6bd7d7["travel"]
-ts_27efcb["anatomy"]
-viewOf_64e7af["viewOf"]
-widestOf_780616["widestOf"]
-window_721f3d[["window"]]
-wire_7d3cba["wire"]
-z_more["plus 150 more"]
-aimOf_4be6db --> n1042_6e952d
-anatomyRecord_724ae1 --> n1042_6e952d
-anatomyRecord_724ae1 --> n1058_42443c
-anatomyRecord_724ae1 --> n1155_3a4bae
-anatomyRecord_724ae1 --> n1207_3a4bb2
-appendChildren_7f34c9 -->|append| parent_613c92
-applyAttributes_7c55d7 -->|setAttribute| element_52d001
-attachHome_5fcce9 --> n1441_33e7a6
-attachHome_5fcce9 --> observeCounts_3c13e2
-attachHome_5fcce9 --> observeRail_63d4a9
-attachLearningMap_25461e --> aimOf_4be6db
-attachLearningMap_25461e --> cameraFit_239396
-attachLearningMap_25461e -->|addEventListener| document_2367c9
-attachLearningMap_25461e -->|removeEventListener| document_2367c9
-attachLearningMap_25461e --> ease_35c89b
-attachLearningMap_25461e --> framedOf_29a045
-attachLearningMap_25461e -->|getPointAtLength| geometry_1cfe8f
-attachLearningMap_25461e -->|getTotalLength| geometry_1cfe8f
-attachLearningMap_25461e --> glideBack_2dd69c
-attachLearningMap_25461e --> light_39cc87
-attachLearningMap_25461e --> marksOf_6e58ff
-attachLearningMap_25461e --> n1058_42443c
-attachLearningMap_25461e -.->|writes| n3383_67616c
-attachLearningMap_25461e ==>|visibilitychange| n4620_676204
-attachLearningMap_25461e --> numberAt_35093e
-attachLearningMap_25461e -->|disconnect| observer_5badff
-attachLearningMap_25461e -->|observe| observer_5badff
-attachLearningMap_25461e --> paceAt_1f3479
-attachLearningMap_25461e --> pause_5afd29
-attachLearningMap_25461e -->|now| performance_77d011
-attachLearningMap_25461e --> play_5ec90d
-attachLearningMap_25461e --> settle_269d67
-attachLearningMap_25461e --> spansOf_2c2271
-attachLearningMap_25461e --> touchTargetOf_1d62db
-attachLearningMap_25461e --> widestOf_780616
-attachPrerequisites_660330 --> hide_10fa9a
-attachPrerequisites_660330 --> lightRequired_62cd83
-attachPrerequisites_660330 ==>|addEventListener| n1054_24c337
-attachPrerequisites_660330 --> n6407_145fe7
-attachPrerequisites_660330 -->|addEventListener| target_6a913c
-attachPrerequisites_660330 -->|removeEventListener| target_6a913c
-attachSearchToggle_54e8cc -->|replaceChildren| bar_5663b1
-attachSearchToggle_54e8cc --> cancel_484380
-attachSearchToggle_54e8cc -->|addEventListener| closeButton_7f249e
-attachSearchToggle_54e8cc --> createFilterBox_66b414
-attachSearchToggle_54e8cc -->|addEventListener| field_7e6091
-attachSearchToggle_54e8cc -->|focus| field_7e6091
-attachSearchToggle_54e8cc --> iconButton_50185e
-attachSearchToggle_54e8cc ==>|addEventListener| n1054_24c337
-attachSearchToggle_54e8cc --> n1058_42443c
-attachSearchToggle_54e8cc ==>|click| n1301_3b66d0
-attachSearchToggle_54e8cc --> n1365_746769
-attachSearchToggle_54e8cc -.->|writes| n2621_94bc2f
-attachSearchToggle_54e8cc -->|addEventListener| openButton_17f1f3
-attachSearchToggle_54e8cc --> queryValue_2788ba
-attachSearchToggle_54e8cc --> requestResults_484b7a
-attachSearchToggle_54e8cc --> showButtons_5884b1
-attachSearchToggle_54e8cc --> showField_535bfa
-attachSearchToggle_54e8cc --> subscribeEvent_6a3796
-bindRail_30ee6d -->|addEventListener| main_22dfd8
-bindRail_30ee6d -->|removeEventListener| main_22dfd8
-bindRail_30ee6d -->|progress| meter_7edd4a
-bindRail_30ee6d -->|refresh| meter_7edd4a
-bindRail_30ee6d --> n1042_6e952d
-bindRail_30ee6d --> n1058_42443c
-bindRail_30ee6d ==>|scroll| n3721_424572
-bindRail_30ee6d ==>|resize| n3787_424573
-bindRail_30ee6d -->|disconnect| sizes_7f4c28
-bindRail_30ee6d -->|observe| sizes_7f4c28
-bindRail_30ee6d -->|addEventListener| window_721f3d
-bindRail_30ee6d -->|removeEventListener| window_721f3d
-bracketedAt_6343f3 --> n1042_6e952d
-bracketedAt_6343f3 --> n1058_42443c
-cameraFit_239396 --> n1042_6e952d
-cameraFit_239396 --> n1058_42443c
-cameraFit_239396 --> shortestOf_753f4b
-cameraFit_239396 --> widestOf_780616
-cancel_484380 --> n1058_42443c
-cancel_484380 --> n3147_458209
-cellOf_6d59ed --> n1058_42443c
-centredTop_60d94d -->|getBoundingClientRect| main_22dfd8
-centredTop_60d94d -->|getBoundingClientRect| target_6a913c
-chapterOf_6db30a --> n1042_6e952d
-chapterOf_6db30a --> n1058_42443c
-chapterOf_6db30a --> plainMarkdown_c18cd0
-chapterOf_6db30a --> principleOf_2b83ef
-chapterOf_6db30a --> sectionsOf_253fcc
-chunkKeyOf_748597 --> n1042_6e952d
-chunkKeyOf_748597 --> n1058_42443c
-citedPanelOf_313592 -->|getElementById| document_2367c9
-citedPanelOf_313592 -->|getAttribute| link_22df6e
-citedPanelOf_313592 --> n1042_6e952d
-citedPanelOf_313592 -->|closest| node_22e09f
-clearChildren_5ce3d4 -->|replaceChildren| parent_613c92
-close_611acf -->|removeEventListener| document_2367c9
-close_611acf -.->|remove| n1577_6e9542
-close_611acf --> teardown_7b66f2
-countUp_795530 --> easeOut_3f0cc5
-countUp_795530 --> n1058_42443c
-countUp_795530 -.->|writes| n217_6990b7
-countUp_795530 -->|now| performance_77d011
-createAnchorLink_55275a --> createElement_5ef66e
-createAnchorLink_55275a -->|preventDefault| event_7e559a
-createAnchorLink_55275a --> jumpTo_3fd97e
-createAnchorLink_55275a -->|addEventListener| link_22df6e
-createAnchorLink_55275a ==>|click| n1301_3b66d0
-createAnchorLink_55275a --> specOf_3a45c5
-createBackdrop_6b20f7 -->|addEventListener| backdrop_147b1f
-createBackdrop_6b20f7 --> createElement_5ef66e
-createBackdrop_6b20f7 --> emitEvent_539fa0
-createBackdrop_6b20f7 --> n1058_42443c
-createBackdrop_6b20f7 ==>|click| n1301_3b66d0
-createChapterPanel_1dc11d --> labelledRow_5ca586
-createChapterPanel_1dc11d --> metaRow_5d7e64
-createChapterPanel_1dc11d --> n1042_6e952d
-createCloseButton_515871 -->|addEventListener| button_41ff9c
-createCloseButton_515871 --> createElement_5ef66e
-createCloseButton_515871 --> emitEvent_539fa0
-createCloseButton_515871 ==>|click| n1301_3b66d0
-createDialog_3183a9 --> createCloseButton_515871
-createDialog_3183a9 --> createElement_5ef66e
-createElement_5ef66e --> appendChildren_7f34c9
-createElement_5ef66e --> applyAttributes_7c55d7
-createElement_5ef66e -->|createElement| document_2367c9
-createElement_5ef66e --> n1058_42443c
-createElement_5ef66e -.->|writes| n217_6990b7
-createElement_5ef66e -.->|writes| n687_557238
-createFilterBox_66b414 --> createElement_5ef66e
-createFilterBox_66b414 -->|addEventListener| input_7e99c8
-createFilterBox_66b414 ==>|addEventListener| n1054_24c337
-createFilterBox_66b414 --> n504_3be5d3
-createLink_7ca168 --> createAnchorLink_55275a
-createLink_7ca168 --> n1058_42443c
-createLink_7ca168 --> pageFromPath_73300d
-declarationOf_3e2244 -->|get| declarations_1e73ce
-declarationOf_3e2244 -->|set| declarations_1e73ce
-declarationOf_3e2244 --> n1058_42443c
-declarationOf_3e2244 -->|insertRule| open_22e130
-declarationOf_3e2244 --> openSheet_5162db
-declareStyle_6e01c9 --> declarationOf_3e2244
-edgeNode_46861f --> createLink_7ca168
-edgeNode_46861f --> n1042_6e952d
-emitEvent_539fa0 -->|get| listeners_777c1d
-emitEvent_539fa0 --> n649_4f9ca1
-entryY_a5e721 --> n1042_6e952d
-entryY_a5e721 --> n1058_42443c
-expand_4c2cd1 -->|dispatchEvent| details_768a94
-expand_4c2cd1 --> n1058_42443c
-expand_4c2cd1 -.->|writes| n1203_6f83af
-fetchPayload_3fae44 --> n1058_42443c
-fetchPayload_3fae44 --> reportFailure_5fe141
-fetchPayload_3fae44 -->|json| response_32345c
-fragmentOf_70201e --> n1042_6e952d
-framedOf_29a045 --> isGeometry_211381
-framedOf_29a045 --> isRecord_722f49
-framedOf_29a045 --> measurable_755652
-framedOf_29a045 --> n1042_6e952d
-framedOf_29a045 --> n1058_42443c
-glideBack_2dd69c --> ease_35c89b
-glideBack_2dd69c --> n1058_42443c
-graphRelations_38d0d0 --> chunkKeyOf_748597
-graphRelations_38d0d0 --> n1042_6e952d
-graphRelations_38d0d0 --> n2351_3a4c43
-graphRelations_38d0d0 -->|has| TOOLTIPRELATIONS_51898b
-hide_10fa9a --> cancel_484380
-hide_10fa9a --> clearChildren_5ce3d4
-hide_10fa9a --> lightRequired_62cd83
-hide_10fa9a -.->|remove| n1577_6e9542
-iconButton_50185e --> createElement_5ef66e
-isBox_323ab4 --> isRecord_722f49
-isDashed_5a1718 --> isRecord_722f49
-isGeometry_211381 --> isRecord_722f49
-jumpTo_3fd97e --> scrollToId_3aa3dd
-labelledRow_5ca586 --> createElement_5ef66e
-layoutLearning_3b6601 --> cellOf_6d59ed
-layoutLearning_3b6601 --> entryY_a5e721
-layoutLearning_3b6601 --> placeStops_4e6d30
-layoutLearning_3b6601 --> shiftBlock_3502f1
-layoutLearning_3b6601 --> sideFor_3fed89
-light_39cc87 --> n1058_42443c
-light_39cc87 -.->|writes| n3383_67616c
-lightRequired_62cd83 -->|get| nodes_7ef49a
-listPages_264794 -->|all| pages_7f112a
-loadContent_619503 --> anatomyRecord_724ae1
-loadContent_619503 --> chapterOf_6db30a
-loadContent_619503 --> fragmentOf_70201e
-loadContent_619503 --> loadPayload_73f79d
-loadContent_619503 --> loadReferences_70047d
-loadContent_619503 --> n1042_6e952d
-loadContent_619503 --> n1058_42443c
-loadContent_619503 --> payloadOfHref_6026fe
-loadPayload_73f79d --> fetchPayload_3fae44
-loadPayload_73f79d -->|delete| held_22dd2c
-loadPayload_73f79d -->|get| held_22dd2c
-loadPayload_73f79d -->|set| held_22dd2c
-loadPayload_73f79d --> n1058_42443c
-loadReference_2c282c --> graphRelations_38d0d0
-loadReference_2c282c --> loadContent_619503
-loadReference_2c282c --> n1058_42443c
-loadReferences_70047d -->|get| LOADERS_817ff1
-loadReferences_70047d --> n1042_6e952d
-loadReferences_70047d --> n1666_5123f2
-markActive_23c92a -->|getAttribute| item_22ddf7
-markActive_23c92a -->|setAttribute| item_22ddf7
-markActive_23c92a --> n1042_6e952d
-marksOf_6e58ff --> n1058_42443c
-marksOf_6e58ff --> samplesOf_e17031
-measurable_755652 --> isBox_323ab4
-measurable_755652 --> isDashed_5a1718
-metaRow_5d7e64 --> createElement_5ef66e
-metaRow_5d7e64 --> edgeNode_46861f
-metaRow_5d7e64 --> n1058_42443c
-midpoint_32db74 -->|getBoundingClientRect| element_52d001
-mountCite_fa7d63 --> citedPanelOf_313592
-mountCite_fa7d63 -->|addEventListener| document_2367c9
-mountCite_fa7d63 -->|removeEventListener| document_2367c9
-mountCite_fa7d63 ==>|mouseover| n1038_d5b55f
-mountCite_fa7d63 ==>|mouseout| n1091_d5b56b
-mountCite_fa7d63 ==>|focusin| n1143_d5b5a5
-mountCite_fa7d63 ==>|focusout| n1194_d5b5af
-mountCite_fa7d63 -.->|remove| n1577_6e9542
-mountCopyright_3c42b4 -->|replaceChildren| container_6778f7
-mountCopyright_3c42b4 --> copyrightText_22cf41
-mountCopyright_3c42b4 -.->|writes| n217_6990b7
-mountHome_42af45 --> n1042_6e952d
-mountHome_42af45 --> n1365_746769
-mountHome_42af45 --> n1441_33e7a6
-mountHome_42af45 --> subscribeEvent_6a3796
-mountHome_42af45 --> wire_7d3cba
-mountMenu_77e4c6 --> attachSearchToggle_54e8cc
-mountMenu_77e4c6 -->|replaceChildren| container_6778f7
-mountMenu_77e4c6 --> createElement_5ef66e
-mountMenu_77e4c6 --> listPages_264794
-mountMenu_77e4c6 --> markActive_23c92a
-mountMenu_77e4c6 --> n1365_746769
-mountMenu_77e4c6 -->|dispose| n1442_106743
-mountMenu_77e4c6 -.->|dispose| n1442_106743
-mountMenu_77e4c6 --> subscribeEvent_6a3796
-mountOverlay_5d48cd --> close_611acf
-mountOverlay_5d48cd --> n1058_42443c
-mountOverlay_5d48cd --> n1441_33e7a6
-mountOverlay_5d48cd --> open_13f6d8
-mountOverlay_5d48cd --> subscribeEvent_6a3796
-nonceOf_72d8b3 -->|querySelector| document_2367c9
-nonceOf_72d8b3 --> n1042_6e952d
-numberAt_35093e --> n1042_6e952d
-observeCounts_3c13e2 --> countUp_795530
-observeCounts_3c13e2 -->|unobserve| held_22dd2c
-observeCounts_3c13e2 --> n1058_42443c
-observeCounts_3c13e2 -->|disconnect| observer_5badff
-observeCounts_3c13e2 -->|observe| observer_5badff
-observeCounts_3c13e2 -->|querySelectorAll| root_22e2d2
-observeRail_63d4a9 --> bindRail_30ee6d
-observeRail_63d4a9 -->|getElementById| document_2367c9
-observeRail_63d4a9 --> n1058_42443c
-observeRail_63d4a9 --> railMeter_116d21
-observeRail_63d4a9 -->|querySelector| root_22e2d2
-observeRail_63d4a9 -->|querySelectorAll| root_22e2d2
-onSearchPage_1c4d08 --> pageFromPath_73300d
-open_13f6d8 --> createBackdrop_6b20f7
-open_13f6d8 --> createDialog_3183a9
-open_13f6d8 --> createElement_5ef66e
-open_13f6d8 -->|addEventListener| document_2367c9
-open_13f6d8 ==>|keydown| n2425_5d47d4
-open_13f6d8 --> reveal_1a0d43
-openSheet_5162db --> createElement_5ef66e
-openSheet_5162db --> isStaticRender_22789d
-openSheet_5162db --> n1058_42443c
-openSheet_5162db -.->|writes| n847_b886cf
-openSheet_5162db --> nonceOf_72d8b3
-paceAt_1f3479 --> n1042_6e952d
-pageFromPath_73300d --> segmentsOf_42779e
-pagePath_236be6 --> n1042_6e952d
-panelsOf_5bc5f6 --> createChapterPanel_1dc11d
-panelsOf_5bc5f6 --> n1042_6e952d
-pathOnly_afc730 --> n1042_6e952d
-payloadOfHref_6026fe --> pageFromPath_73300d
-payloadOfHref_6026fe --> payloadPath_16ef68
-payloadOfHref_6026fe --> tabFromPath_668596
-payloadPath_16ef68 --> n1042_6e952d
-pixelsOfLength_7cf108 --> n1042_6e952d
-pixelsOfLength_7cf108 --> n1058_42443c
-placedOf_62bb5c --> n1042_6e952d
-placedOf_62bb5c -->|querySelector| shell_7f4b43
-placeStops_4e6d30 --> n1042_6e952d
-plainMarkdown_c18cd0 --> bracketedAt_6343f3
-plainMarkdown_c18cd0 -->|has| MARKS_7c85e8
-plainMarkdown_c18cd0 --> n1042_6e952d
-plainMarkdown_c18cd0 --> n1058_42443c
-play_5ec90d --> n1058_42443c
-play_5ec90d -->|now| performance_77d011
-principleOf_2b83ef --> n1058_42443c
-principleOf_2b83ef --> plainMarkdown_c18cd0
-progress_63b4fd --> declareStyle_6e01c9
-progress_63b4fd -->|getBoundingClientRect| main_22dfd8
-progress_63b4fd --> n1058_42443c
-progress_63b4fd -->|getBoundingClientRect| rail_22e296
-queryPath_136232 --> pagePath_236be6
-railMeter_116d21 -->|getBoundingClientRect| anchor_3f2242
-railMeter_116d21 --> declareStyle_6e01c9
-railMeter_116d21 -->|getBoundingClientRect| main_22dfd8
-railMeter_116d21 --> midpoint_32db74
-railMeter_116d21 --> n1058_42443c
-railMeter_116d21 --> progress_63b4fd
-railMeter_116d21 -->|getBoundingClientRect| rail_22e296
-requestResults_484b7a --> emitEvent_539fa0
-requestResults_484b7a --> n1058_42443c
-requestResults_484b7a --> onSearchPage_1c4d08
-requestResults_484b7a --> queryPath_136232
-reveal_1a0d43 --> cancel_484380
-reveal_1a0d43 --> clearChildren_5ce3d4
-reveal_1a0d43 --> expand_4c2cd1
-reveal_1a0d43 --> hide_10fa9a
-reveal_1a0d43 --> loadReference_2c282c
-reveal_1a0d43 --> n1058_42443c
-reveal_1a0d43 -->|append| n7150_45843b
-reveal_1a0d43 --> panelsOf_5bc5f6
-reveal_1a0d43 -->|closest| target_6a913c
-reveal_1a0d43 -->|querySelectorAll| target_6a913c
-routeMap_376555 ==>|click| n1301_3b66d0
-routeMap_376555 -->|addEventListener| shell_7f4b43
-routeMap_376555 -->|removeEventListener| shell_7f4b43
-samplesOf_e17031 -->|getPointAtLength| geometry_1cfe8f
-scroller_77110a -->|getElementById| document_2367c9
-scrollToId_3aa3dd -->|getElementById| document_2367c9
-scrollToId_3aa3dd --> n1058_42443c
-scrollToId_3aa3dd --> reveal_1a0d43
-scrollToId_3aa3dd --> scroller_77110a
-scrollToId_3aa3dd --> settleAfter_64e46e
-scrollToId_3aa3dd --> travel_6bd7d7
-sectionsOf_253fcc --> n1042_6e952d
-sectionsOf_253fcc --> n1058_42443c
-segmentsOf_42779e --> pathOnly_afc730
-settle_269d67 --> cancel_484380
-settle_269d67 --> glideBack_2dd69c
-settle_269d67 --> n1058_42443c
-settle_269d67 --> paceAt_1f3479
-settleAfter_64e46e -->|addEventListener| main_22dfd8
-settleAfter_64e46e -->|removeEventListener| main_22dfd8
-settleAfter_64e46e ==>|addEventListener| n1054_24c337
-settleAfter_64e46e --> n1058_42443c
-settleAfter_64e46e --> travel_6bd7d7
-settleAfter_64e46e -->|setTimeout| window_721f3d
-shortestOf_753f4b --> n1042_6e952d
-showButtons_5884b1 -->|replaceChildren| bar_5663b1
-showButtons_5884b1 --> cancel_484380
-showField_535bfa -->|replaceChildren| bar_5663b1
-showField_535bfa -->|focus| field_7e6091
-showField_535bfa -.->|writes| n2621_94bc2f
-spansOf_2c2271 --> n1058_42443c
-specOf_3a45c5 --> n1042_6e952d
-subscribeEvent_6a3796 -->|add| existing_52546b
-subscribeEvent_6a3796 -->|delete| existing_52546b
-subscribeEvent_6a3796 --> isNamed_249cae
-subscribeEvent_6a3796 -->|get| listeners_777c1d
-subscribeEvent_6a3796 -->|set| listeners_777c1d
-subscribeEvent_6a3796 --> n1058_42443c
-subscribeEvent_6a3796 --> n649_4f9ca1
-tabFromPath_668596 --> segmentsOf_42779e
-teardown_7b66f2 -.->|remove| n1577_6e9542
-teardown_7b66f2 -->|remove| n2038_5d46c6
-teardown_7b66f2 -.->|remove| n2038_5d46c6
-touchTargetOf_1d62db --> n1042_6e952d
-touchTargetOf_1d62db --> pixelsOfLength_7cf108
-touchTargetOf_1d62db -->|getPropertyValue| style_7f522d
-travel_6bd7d7 --> centredTop_60d94d
-travel_6bd7d7 -->|scrollTo| main_22dfd8
-travel_6bd7d7 --> n1058_42443c
-ts_27efcb -->|getElementById| document_2367c9
-ts_27efcb --> missingElement_e9dc54
-ts_27efcb --> mountCite_fa7d63
-ts_27efcb --> mountCopyright_3c42b4
-ts_27efcb --> mountHome_42af45
-ts_27efcb --> mountMenu_77e4c6
-ts_27efcb --> mountOverlay_5d48cd
-ts_27efcb --> n1058_42443c
-ts_27efcb --> n1441_33e7a6
-viewOf_64e7af --> layoutLearning_3b6601
-viewOf_64e7af --> n1042_6e952d
-viewOf_64e7af --> n1058_42443c
-viewOf_64e7af --> placedOf_62bb5c
-viewOf_64e7af -->|querySelector| shell_7f4b43
-wire_7d3cba --> attachHome_5fcce9
-wire_7d3cba --> attachLearningMap_25461e
-wire_7d3cba --> attachPrerequisites_660330
-wire_7d3cba -->|querySelector| main_22dfd8
-wire_7d3cba --> n1042_6e952d
-wire_7d3cba --> n1058_42443c
-wire_7d3cba --> n1441_33e7a6
-wire_7d3cba --> routeMap_376555
-wire_7d3cba --> viewOf_64e7af
-classDef kCollab stroke:#7a5c1e,stroke-width:2px;
-classDef kEntry stroke:#2f6f4f,stroke-width:2px;
-classDef kGate stroke:#8a3324,stroke-width:2px;
-classDef kHook stroke:#3a5a8a,stroke-width:2px;
-classDef kMethod stroke:#555555,stroke-width:2px;
-classDef kState stroke:#5a3a8a,stroke-width:2px;
-class anchor_3f2242,backdrop_147b1f,bar_5663b1,button_41ff9c,closeButton_7f249e,container_6778f7,declarations_1e73ce,details_768a94,document_2367c9,element_52d001,event_7e559a,existing_52546b,field_7e6091,geometry_1cfe8f,held_22dd2c,input_7e99c8,item_22ddf7,link_22df6e,listeners_777c1d,LOADERS_817ff1,main_22dfd8,MARKS_7c85e8,meter_7edd4a,n1155_3a4bae,n1207_3a4bb2,n1365_746769,n1441_33e7a6,n1442_106743,n1577_6e9542,n1666_5123f2,n2038_5d46c6,n2351_3a4c43,n3147_458209,n504_3be5d3,n6407_145fe7,n649_4f9ca1,n7150_45843b,node_22e09f,nodes_7ef49a,observer_5badff,open_22e130,openButton_17f1f3,pages_7f112a,parent_613c92,performance_77d011,rail_22e296,response_32345c,root_22e2d2,shell_7f4b43,sizes_7f4c28,style_7f522d,target_6a913c,TOOLTIPRELATIONS_51898b,window_721f3d kCollab;
-class ts_27efcb kEntry;
-class n1042_6e952d,n1058_42443c kGate;
-class n1038_d5b55f,n1054_24c337,n1091_d5b56b,n1143_d5b5a5,n1194_d5b5af,n1301_3b66d0,n2425_5d47d4,n3721_424572,n3787_424573,n4620_676204 kHook;
-class aimOf_4be6db,anatomyRecord_724ae1,appendChildren_7f34c9,applyAttributes_7c55d7,attachHome_5fcce9,attachLearningMap_25461e,attachPrerequisites_660330,attachSearchToggle_54e8cc,bindRail_30ee6d,bracketedAt_6343f3,cameraFit_239396,cancel_484380,cellOf_6d59ed,centredTop_60d94d,chapterOf_6db30a,chunkKeyOf_748597,citedPanelOf_313592,clearChildren_5ce3d4,close_611acf,copyrightText_22cf41,countUp_795530,createAnchorLink_55275a,createBackdrop_6b20f7,createChapterPanel_1dc11d,createCloseButton_515871,createDialog_3183a9,createElement_5ef66e,createFilterBox_66b414,createLink_7ca168,declarationOf_3e2244,declareStyle_6e01c9,ease_35c89b,easeOut_3f0cc5,edgeNode_46861f,emitEvent_539fa0,entryY_a5e721,expand_4c2cd1,fetchPayload_3fae44,fragmentOf_70201e,framedOf_29a045,glideBack_2dd69c,graphRelations_38d0d0,hide_10fa9a,iconButton_50185e,isBox_323ab4,isDashed_5a1718,isGeometry_211381,isNamed_249cae,isRecord_722f49,isStaticRender_22789d,jumpTo_3fd97e,labelledRow_5ca586,layoutLearning_3b6601,light_39cc87,lightRequired_62cd83,listPages_264794,loadContent_619503,loadPayload_73f79d,loadReference_2c282c,loadReferences_70047d,markActive_23c92a,marksOf_6e58ff,measurable_755652,metaRow_5d7e64,midpoint_32db74,missingElement_e9dc54,mountCite_fa7d63,mountCopyright_3c42b4,mountHome_42af45,mountMenu_77e4c6,mountOverlay_5d48cd,nonceOf_72d8b3,numberAt_35093e,observeCounts_3c13e2,observeRail_63d4a9,onSearchPage_1c4d08,open_13f6d8,openSheet_5162db,paceAt_1f3479,pageFromPath_73300d,pagePath_236be6,panelsOf_5bc5f6,pathOnly_afc730,pause_5afd29,payloadOfHref_6026fe,payloadPath_16ef68,pixelsOfLength_7cf108,placedOf_62bb5c,placeStops_4e6d30,plainMarkdown_c18cd0,play_5ec90d,principleOf_2b83ef,progress_63b4fd,queryPath_136232,queryValue_2788ba,railMeter_116d21,reportFailure_5fe141,requestResults_484b7a,reveal_1a0d43,routeMap_376555,samplesOf_e17031,scroller_77110a,scrollToId_3aa3dd,sectionsOf_253fcc,segmentsOf_42779e,settle_269d67,settleAfter_64e46e,shiftBlock_3502f1,shortestOf_753f4b,showButtons_5884b1,showField_535bfa,sideFor_3fed89,spansOf_2c2271,specOf_3a45c5,subscribeEvent_6a3796,tabFromPath_668596,teardown_7b66f2,touchTargetOf_1d62db,travel_6bd7d7,viewOf_64e7af,widestOf_780616,wire_7d3cba kMethod;
-class n1203_6f83af,n217_6990b7,n2621_94bc2f,n3383_67616c,n687_557238,n847_b886cf kState;
+    accTitle: anatomy flow: anatomy
+    accDescr: entry to exit call flow with branches, hooks, and teardown
+    aimOf_4f14c0["aimOf"]
+    anatomyRecord_777bfa["anatomyRecord"]
+    anchor_3f2242[["anchor"]]
+    appendChildren_465e2c["appendChildren"]
+    applyAttributes_186f0e["applyAttributes"]
+    attachHome_74edef["attachHome"]
+    attachLearningMap_2b8293["attachLearningMap"]
+    attachPrerequisites_3c28b3["attachPrerequisites"]
+    attachSearchToggle_5b2542["attachSearchToggle"]
+    backdrop_147b1f[["backdrop"]]
+    bar_5663b1[["bar"]]
+    bindRail_22b93d["bindRail"]
+    bracketedAt_7864f9["bracketedAt"]
+    button_41ff9c[["button"]]
+    cameraFit_2ac18b["cameraFit"]
+    cancel_1980a6["cancel"]
+    cellOf_754424["cellOf"]
+    centredTop_59bb46["centredTop"]
+    chapterOf_3ef030["chapterOf"]
+    chunkKeyOf_19a898["chunkKeyOf"]
+    citedPanelOf_2a178b["citedPanelOf"]
+    clearChildren_6214ed["clearChildren"]
+    close_6094d4["close"]
+    closeButton_7f249e[["closeButton"]]
+    container_6778f7[["container"]]
+    copyrightText_5c1111["copyrightText"]
+    countUp_24a966["countUp"]
+    createAnchorLink_1dad9f["createAnchorLink"]
+    createBackdrop_2462c7["createBackdrop"]
+    createChapterPanel_5a10f3["createChapterPanel"]
+    createCloseButton_3a4300["createCloseButton"]
+    createDialog_2c0d08["createDialog"]
+    createElement_66e0a5["createElement"]
+    createFilterBox_2f3a5a["createFilterBox"]
+    createLink_1ceb1c["createLink"]
+    declarationOf_460c7b["declarationOf"]
+    declarations_1e73ce[["declarations"]]
+    declareStyle_eca53a["declareStyle"]
+    details_768a94[["details"]]
+    document_2367c9[["document"]]
+    ease_4ba3ac["ease"]
+    easeOut_6a60fc["easeOut"]
+    edgeNode_577cb7["edgeNode"]
+    element_52d001[["element"]]
+    emitEvent_5872bb["emitEvent"]
+    entryY_1248a9["entryY"]
+    event_7e559a[["event"]]
+    existing_52546b[["existing"]]
+    expand_515dea["expand"]
+    fetchPayload_25514b["fetchPayload"]
+    field_7e6091[["field"]]
+    fragmentOf_4aa345["fragmentOf"]
+    framedOf_776b5b["framedOf"]
+    geometry_1cfe8f[["geometry"]]
+    glideBack_3ecd34["glideBack"]
+    graphRelations_4eabe1["graphRelations"]
+    held_22dd2c[["held"]]
+    hide_3be2ab["hide"]
+    iconButton_95a2eb["iconButton"]
+    input_7e99c8[["input"]]
+    isBox_b89abf["isBox"]
+    isDashed_536c88["isDashed"]
+    isGeometry_284176["isGeometry"]
+    isNamed_1abe41["isNamed"]
+    isRecord_786bbe["isRecord"]
+    isStaticRender_1b5a95["isStaticRender"]
+    item_22ddf7[["item"]]
+    jumpTo_450a97["jumpTo"]
+    labeledRow_1bc7a4["labeledRow"]
+    layoutLearning_1ce1d7["layoutLearning"]
+    light_32ae7f["light"]
+    lightRequired_677481["lightRequired"]
+    link_22df6e[["link"]]
+    listeners_777c1d[["listeners"]]
+    listPages_404b8d["listPages"]
+    loadContent_697f3a["loadContent"]
+    LOADERS_817ff1[["LOADERS"]]
+    loadPayload_48806f["loadPayload"]
+    loadReference_577c63["loadReference"]
+    loadReferences_525842["loadReferences"]
+    main_22dfd8[["main"]]
+    markActive_4eb13b["markActive"]
+    MARKS_7c85e8[["MARKS"]]
+    marksOf_749574["marksOf"]
+    measurable_6242e0["measurable"]
+    metaRow_6184e7["metaRow"]
+    meter_7edd4a[["meter"]]
+    midpoint_4189b3["midpoint"]
+    missingElement_37255f["missingElement"]
+    mountCite_3afc0d["mountCite"]
+    mountCopyright_521dc4["mountCopyright"]
+    mountHome_6d9756["mountHome"]
+    mountMenu_5267ed["mountMenu"]
+    mountOverlay_7eb685["mountOverlay"]
+    n1038_18d5ef["hook mouseover"]
+    n1042_354d15{"ternary"}
+    n1054_43f9b0["hook addEventListener"]
+    n1058_16cd0d{"if"}
+    n1091_18d5f0["hook mouseout"]
+    n1143_18d5f4["hook focusin"]
+    n1155_103975[["targetOf"]]
+    n1194_18d5f4["hook focusout"]
+    n1203_6a5187["open"]
+    n1207_1039af[["loadRecords"]]
+    n1301_ba0a41["hook click"]
+    n1419_2e1c3d[["unsubscribe"]]
+    n1441_6e6f3e[["dispose"]]
+    n1442_2e1c3e[["search"]]
+    n1577_354d2b[["remove"]]
+    n1666_300144[["load"]]
+    n2038_405c04[["overlay"]]
+    n217_30489f["textContent"]
+    n2351_1042c3[["loadGraph"]]
+    n2425_405c15["hook keydown"]
+    n2621_234fbc["value"]
+    n3147_404fe1[["disarm"]]
+    n3383_12497d["lit"]
+    n3721_16ce43["hook scroll"]
+    n3787_16ce44["hook resize"]
+    n4620_124a15["hook visibilitychange"]
+    n504_2188db[["onQuery"]]
+    n6407_75dbbd[["detach"]]
+    n649_615175[["listener"]]
+    n687_5a4974["className"]
+    n7150_405213[["panel"]]
+    n847_2abee5["nonce"]
+    node_22e09f[["node"]]
+    nodes_7ef49a[["nodes"]]
+    nonceOf_6da68b["nonceOf"]
+    numberAt_6e4b0e["numberAt"]
+    observeCounts_4d0a7a["observeCounts"]
+    observer_5badff[["observer"]]
+    observeRail_1d1679["observeRail"]
+    onSearchPage_4c169e["onSearchPage"]
+    open_22e130[["open"]]
+    open_2dfad1["open"]
+    openButton_17f1f3[["openButton"]]
+    openSheet_3705e2["openSheet"]
+    paceAt_81f08c["paceAt"]
+    pageFromPath_2db7a5["pageFromPath"]
+    pagePath_6a23cf["pagePath"]
+    pages_7f112a[["pages"]]
+    panelsOf_71a107["panelsOf"]
+    parent_613c92[["parent"]]
+    pathOnly_51b45b["pathOnly"]
+    pause_53df21["pause"]
+    payloadOfHref_41a2d4["payloadOfHref"]
+    payloadPath_24424e["payloadPath"]
+    performance_77d011[["performance"]]
+    pixelsOfLength_15d356["pixelsOfLength"]
+    placedOf_7cbf55["placedOf"]
+    placeStops_1faa57["placeStops"]
+    plainMarkdown_6d94a3["plainMarkdown"]
+    play_300633["play"]
+    principleOf_40a4f5["principleOf"]
+    progress_34f224["progress"]
+    queryPath_1faaaf["queryPath"]
+    queryValue_fa617a["queryValue"]
+    rail_22e296[["rail"]]
+    railMeter_a4f1a1["railMeter"]
+    reportFailure_67cb78["reportFailure"]
+    requestResults_10d1bf["requestResults"]
+    response_32345c[["response"]]
+    reveal_162fc2["reveal"]
+    root_22e2d2[["root"]]
+    routeMap_11e87d["routeMap"]
+    samplesOf_1544f7["samplesOf"]
+    scroller_226541["scroller"]
+    scrollToId_3385d5["scrollToId"]
+    sectionsOf_1e21c4["sectionsOf"]
+    segmentsOf_16cbe6["segmentsOf"]
+    settle_2bce80["settle"]
+    settleAfter_7a0574["settleAfter"]
+    shell_7f4b43[["shell"]]
+    shiftBlock_640182["shiftBlock"]
+    shortestOf_622bda["shortestOf"]
+    showButtons_697b49["showButtons"]
+    showField_c9dcae["showField"]
+    sideFor_451ea2["sideFor"]
+    sizes_7f4c28[["sizes"]]
+    spansOf_325ee6["spansOf"]
+    specOf_3f76de["specOf"]
+    style_7f522d[["style"]]
+    subscribeEvent_3e8bde["subscribeEvent"]
+    tabFromPath_4562e8["tabFromPath"]
+    target_6a913c[["target"]]
+    teardown_980b37["teardown"]
+    TOOLTIPRELATIONS_51898b[["TOOLTIP_RELATIONS"]]
+    touchTargetOf_410c9f["touchTargetOf"]
+    travel_7108f0["travel"]
+    ts_423ccd["anatomy"]
+    viewOf_4a8ab7["viewOf"]
+    widestOf_45d12d["widestOf"]
+    window_721f3d[["window"]]
+    wire_780a91["wire"]
+    z_more["plus 152 more"]
+    aimOf_4f14c0 --> n1042_354d15
+    anatomyRecord_777bfa --> n1042_354d15
+    anatomyRecord_777bfa --> n1058_16cd0d
+    anatomyRecord_777bfa --> n1155_103975
+    anatomyRecord_777bfa --> n1207_1039af
+    appendChildren_465e2c -->|append| parent_613c92
+    applyAttributes_186f0e -->|setAttribute| element_52d001
+    attachHome_74edef --> n1441_6e6f3e
+    attachHome_74edef --> observeCounts_4d0a7a
+    attachHome_74edef --> observeRail_1d1679
+    attachLearningMap_2b8293 --> aimOf_4f14c0
+    attachLearningMap_2b8293 --> cameraFit_2ac18b
+    attachLearningMap_2b8293 -->|addEventListener| document_2367c9
+    attachLearningMap_2b8293 -->|removeEventListener| document_2367c9
+    attachLearningMap_2b8293 --> ease_4ba3ac
+    attachLearningMap_2b8293 --> framedOf_776b5b
+    attachLearningMap_2b8293 -->|getPointAtLength| geometry_1cfe8f
+    attachLearningMap_2b8293 -->|getTotalLength| geometry_1cfe8f
+    attachLearningMap_2b8293 --> glideBack_3ecd34
+    attachLearningMap_2b8293 --> light_32ae7f
+    attachLearningMap_2b8293 --> marksOf_749574
+    attachLearningMap_2b8293 --> n1058_16cd0d
+    attachLearningMap_2b8293 -.->|writes| n3383_12497d
+    attachLearningMap_2b8293 ==>|visibilitychange| n4620_124a15
+    attachLearningMap_2b8293 --> numberAt_6e4b0e
+    attachLearningMap_2b8293 -->|disconnect| observer_5badff
+    attachLearningMap_2b8293 -->|observe| observer_5badff
+    attachLearningMap_2b8293 --> paceAt_81f08c
+    attachLearningMap_2b8293 --> pause_53df21
+    attachLearningMap_2b8293 -->|now| performance_77d011
+    attachLearningMap_2b8293 --> play_300633
+    attachLearningMap_2b8293 --> settle_2bce80
+    attachLearningMap_2b8293 --> spansOf_325ee6
+    attachLearningMap_2b8293 --> touchTargetOf_410c9f
+    attachLearningMap_2b8293 --> widestOf_45d12d
+    attachPrerequisites_3c28b3 --> hide_3be2ab
+    attachPrerequisites_3c28b3 --> lightRequired_677481
+    attachPrerequisites_3c28b3 ==>|addEventListener| n1054_43f9b0
+    attachPrerequisites_3c28b3 --> n6407_75dbbd
+    attachPrerequisites_3c28b3 -->|addEventListener| target_6a913c
+    attachPrerequisites_3c28b3 -->|removeEventListener| target_6a913c
+    attachSearchToggle_5b2542 -->|replaceChildren| bar_5663b1
+    attachSearchToggle_5b2542 --> cancel_1980a6
+    attachSearchToggle_5b2542 -->|addEventListener| closeButton_7f249e
+    attachSearchToggle_5b2542 --> createFilterBox_2f3a5a
+    attachSearchToggle_5b2542 -->|addEventListener| field_7e6091
+    attachSearchToggle_5b2542 -->|focus| field_7e6091
+    attachSearchToggle_5b2542 --> iconButton_95a2eb
+    attachSearchToggle_5b2542 ==>|addEventListener| n1054_43f9b0
+    attachSearchToggle_5b2542 --> n1058_16cd0d
+    attachSearchToggle_5b2542 ==>|click| n1301_ba0a41
+    attachSearchToggle_5b2542 --> n1419_2e1c3d
+    attachSearchToggle_5b2542 -.->|writes| n2621_234fbc
+    attachSearchToggle_5b2542 -->|addEventListener| openButton_17f1f3
+    attachSearchToggle_5b2542 --> queryValue_fa617a
+    attachSearchToggle_5b2542 --> requestResults_10d1bf
+    attachSearchToggle_5b2542 --> showButtons_697b49
+    attachSearchToggle_5b2542 --> showField_c9dcae
+    attachSearchToggle_5b2542 --> subscribeEvent_3e8bde
+    bindRail_22b93d -->|addEventListener| main_22dfd8
+    bindRail_22b93d -->|removeEventListener| main_22dfd8
+    bindRail_22b93d -->|progress| meter_7edd4a
+    bindRail_22b93d -->|refresh| meter_7edd4a
+    bindRail_22b93d --> n1042_354d15
+    bindRail_22b93d --> n1058_16cd0d
+    bindRail_22b93d ==>|scroll| n3721_16ce43
+    bindRail_22b93d ==>|resize| n3787_16ce44
+    bindRail_22b93d -->|disconnect| sizes_7f4c28
+    bindRail_22b93d -->|observe| sizes_7f4c28
+    bindRail_22b93d -->|addEventListener| window_721f3d
+    bindRail_22b93d -->|removeEventListener| window_721f3d
+    bracketedAt_7864f9 --> n1042_354d15
+    bracketedAt_7864f9 --> n1058_16cd0d
+    cameraFit_2ac18b --> n1042_354d15
+    cameraFit_2ac18b --> n1058_16cd0d
+    cameraFit_2ac18b --> shortestOf_622bda
+    cameraFit_2ac18b --> widestOf_45d12d
+    cancel_1980a6 --> n1058_16cd0d
+    cancel_1980a6 --> n3147_404fe1
+    cellOf_754424 --> n1058_16cd0d
+    centredTop_59bb46 -->|getBoundingClientRect| main_22dfd8
+    centredTop_59bb46 -->|getBoundingClientRect| target_6a913c
+    chapterOf_3ef030 --> n1042_354d15
+    chapterOf_3ef030 --> n1058_16cd0d
+    chapterOf_3ef030 --> plainMarkdown_6d94a3
+    chapterOf_3ef030 --> principleOf_40a4f5
+    chapterOf_3ef030 --> sectionsOf_1e21c4
+    chunkKeyOf_19a898 --> n1042_354d15
+    chunkKeyOf_19a898 --> n1058_16cd0d
+    citedPanelOf_2a178b -->|getElementById| document_2367c9
+    citedPanelOf_2a178b -->|getAttribute| link_22df6e
+    citedPanelOf_2a178b --> n1042_354d15
+    citedPanelOf_2a178b -->|closest| node_22e09f
+    clearChildren_6214ed -->|replaceChildren| parent_613c92
+    close_6094d4 -->|removeEventListener| document_2367c9
+    close_6094d4 -.->|remove| n1577_354d2b
+    close_6094d4 --> teardown_980b37
+    countUp_24a966 --> easeOut_6a60fc
+    countUp_24a966 --> n1058_16cd0d
+    countUp_24a966 -.->|writes| n217_30489f
+    countUp_24a966 -->|now| performance_77d011
+    createAnchorLink_1dad9f --> createElement_66e0a5
+    createAnchorLink_1dad9f -->|preventDefault| event_7e559a
+    createAnchorLink_1dad9f --> jumpTo_450a97
+    createAnchorLink_1dad9f -->|addEventListener| link_22df6e
+    createAnchorLink_1dad9f ==>|click| n1301_ba0a41
+    createAnchorLink_1dad9f --> specOf_3f76de
+    createBackdrop_2462c7 -->|addEventListener| backdrop_147b1f
+    createBackdrop_2462c7 --> createElement_66e0a5
+    createBackdrop_2462c7 --> emitEvent_5872bb
+    createBackdrop_2462c7 --> n1058_16cd0d
+    createBackdrop_2462c7 ==>|click| n1301_ba0a41
+    createChapterPanel_5a10f3 --> labeledRow_1bc7a4
+    createChapterPanel_5a10f3 --> metaRow_6184e7
+    createChapterPanel_5a10f3 --> n1042_354d15
+    createCloseButton_3a4300 -->|addEventListener| button_41ff9c
+    createCloseButton_3a4300 --> createElement_66e0a5
+    createCloseButton_3a4300 --> emitEvent_5872bb
+    createCloseButton_3a4300 ==>|click| n1301_ba0a41
+    createDialog_2c0d08 --> createCloseButton_3a4300
+    createDialog_2c0d08 --> createElement_66e0a5
+    createElement_66e0a5 --> appendChildren_465e2c
+    createElement_66e0a5 --> applyAttributes_186f0e
+    createElement_66e0a5 -->|createElement| document_2367c9
+    createElement_66e0a5 --> n1058_16cd0d
+    createElement_66e0a5 -.->|writes| n217_30489f
+    createElement_66e0a5 -.->|writes| n687_5a4974
+    createFilterBox_2f3a5a --> createElement_66e0a5
+    createFilterBox_2f3a5a -->|addEventListener| input_7e99c8
+    createFilterBox_2f3a5a ==>|addEventListener| n1054_43f9b0
+    createFilterBox_2f3a5a --> n504_2188db
+    createLink_1ceb1c --> createAnchorLink_1dad9f
+    createLink_1ceb1c --> n1058_16cd0d
+    createLink_1ceb1c --> pageFromPath_2db7a5
+    declarationOf_460c7b -->|get| declarations_1e73ce
+    declarationOf_460c7b -->|set| declarations_1e73ce
+    declarationOf_460c7b --> n1058_16cd0d
+    declarationOf_460c7b -->|insertRule| open_22e130
+    declarationOf_460c7b --> openSheet_3705e2
+    declareStyle_eca53a --> declarationOf_460c7b
+    edgeNode_577cb7 --> createLink_1ceb1c
+    edgeNode_577cb7 --> n1042_354d15
+    emitEvent_5872bb -->|get| listeners_777c1d
+    emitEvent_5872bb --> n649_615175
+    entryY_1248a9 --> n1042_354d15
+    entryY_1248a9 --> n1058_16cd0d
+    expand_515dea -->|dispatchEvent| details_768a94
+    expand_515dea --> n1058_16cd0d
+    expand_515dea -.->|writes| n1203_6a5187
+    fetchPayload_25514b --> n1058_16cd0d
+    fetchPayload_25514b --> reportFailure_67cb78
+    fetchPayload_25514b -->|json| response_32345c
+    fragmentOf_4aa345 --> n1042_354d15
+    framedOf_776b5b --> isGeometry_284176
+    framedOf_776b5b --> isRecord_786bbe
+    framedOf_776b5b --> measurable_6242e0
+    framedOf_776b5b --> n1042_354d15
+    framedOf_776b5b --> n1058_16cd0d
+    glideBack_3ecd34 --> ease_4ba3ac
+    glideBack_3ecd34 --> n1058_16cd0d
+    graphRelations_4eabe1 --> chunkKeyOf_19a898
+    graphRelations_4eabe1 --> n1042_354d15
+    graphRelations_4eabe1 --> n2351_1042c3
+    graphRelations_4eabe1 -->|has| TOOLTIPRELATIONS_51898b
+    hide_3be2ab --> cancel_1980a6
+    hide_3be2ab --> clearChildren_6214ed
+    hide_3be2ab --> lightRequired_677481
+    hide_3be2ab -.->|remove| n1577_354d2b
+    iconButton_95a2eb --> createElement_66e0a5
+    isBox_b89abf --> isRecord_786bbe
+    isDashed_536c88 --> isRecord_786bbe
+    isGeometry_284176 --> isRecord_786bbe
+    jumpTo_450a97 --> scrollToId_3385d5
+    labeledRow_1bc7a4 --> createElement_66e0a5
+    layoutLearning_1ce1d7 --> cellOf_754424
+    layoutLearning_1ce1d7 --> entryY_1248a9
+    layoutLearning_1ce1d7 --> placeStops_1faa57
+    layoutLearning_1ce1d7 --> shiftBlock_640182
+    layoutLearning_1ce1d7 --> sideFor_451ea2
+    light_32ae7f --> n1058_16cd0d
+    light_32ae7f -.->|writes| n3383_12497d
+    lightRequired_677481 -->|get| nodes_7ef49a
+    listPages_404b8d -->|all| pages_7f112a
+    loadContent_697f3a --> anatomyRecord_777bfa
+    loadContent_697f3a --> chapterOf_3ef030
+    loadContent_697f3a --> fragmentOf_4aa345
+    loadContent_697f3a --> loadPayload_48806f
+    loadContent_697f3a --> loadReferences_525842
+    loadContent_697f3a --> n1042_354d15
+    loadContent_697f3a --> n1058_16cd0d
+    loadContent_697f3a --> payloadOfHref_41a2d4
+    loadPayload_48806f --> fetchPayload_25514b
+    loadPayload_48806f -->|delete| held_22dd2c
+    loadPayload_48806f -->|get| held_22dd2c
+    loadPayload_48806f -->|set| held_22dd2c
+    loadPayload_48806f --> n1058_16cd0d
+    loadReference_577c63 --> graphRelations_4eabe1
+    loadReference_577c63 --> loadContent_697f3a
+    loadReference_577c63 --> n1058_16cd0d
+    loadReferences_525842 -->|get| LOADERS_817ff1
+    loadReferences_525842 --> n1042_354d15
+    loadReferences_525842 --> n1666_300144
+    markActive_4eb13b -->|getAttribute| item_22ddf7
+    markActive_4eb13b -->|setAttribute| item_22ddf7
+    markActive_4eb13b --> n1042_354d15
+    marksOf_749574 --> n1058_16cd0d
+    marksOf_749574 --> samplesOf_1544f7
+    measurable_6242e0 --> isBox_b89abf
+    measurable_6242e0 --> isDashed_536c88
+    metaRow_6184e7 --> createElement_66e0a5
+    metaRow_6184e7 --> edgeNode_577cb7
+    metaRow_6184e7 --> n1058_16cd0d
+    midpoint_4189b3 -->|getBoundingClientRect| element_52d001
+    mountCite_3afc0d --> citedPanelOf_2a178b
+    mountCite_3afc0d -->|addEventListener| document_2367c9
+    mountCite_3afc0d -->|removeEventListener| document_2367c9
+    mountCite_3afc0d ==>|mouseover| n1038_18d5ef
+    mountCite_3afc0d ==>|mouseout| n1091_18d5f0
+    mountCite_3afc0d ==>|focusin| n1143_18d5f4
+    mountCite_3afc0d ==>|focusout| n1194_18d5f4
+    mountCite_3afc0d -.->|remove| n1577_354d2b
+    mountCopyright_521dc4 -->|replaceChildren| container_6778f7
+    mountCopyright_521dc4 --> copyrightText_5c1111
+    mountCopyright_521dc4 -.->|writes| n217_30489f
+    mountHome_6d9756 --> n1042_354d15
+    mountHome_6d9756 --> n1419_2e1c3d
+    mountHome_6d9756 --> n1441_6e6f3e
+    mountHome_6d9756 --> subscribeEvent_3e8bde
+    mountHome_6d9756 --> wire_780a91
+    mountMenu_5267ed --> attachSearchToggle_5b2542
+    mountMenu_5267ed -->|replaceChildren| container_6778f7
+    mountMenu_5267ed --> createElement_66e0a5
+    mountMenu_5267ed --> listPages_404b8d
+    mountMenu_5267ed --> markActive_4eb13b
+    mountMenu_5267ed --> n1419_2e1c3d
+    mountMenu_5267ed -->|dispose| n1442_2e1c3e
+    mountMenu_5267ed -.->|dispose| n1442_2e1c3e
+    mountMenu_5267ed --> subscribeEvent_3e8bde
+    mountOverlay_7eb685 --> close_6094d4
+    mountOverlay_7eb685 --> n1058_16cd0d
+    mountOverlay_7eb685 --> n1441_6e6f3e
+    mountOverlay_7eb685 --> open_2dfad1
+    mountOverlay_7eb685 --> subscribeEvent_3e8bde
+    nonceOf_6da68b -->|querySelector| document_2367c9
+    nonceOf_6da68b --> n1042_354d15
+    numberAt_6e4b0e --> n1042_354d15
+    observeCounts_4d0a7a --> countUp_24a966
+    observeCounts_4d0a7a -->|unobserve| held_22dd2c
+    observeCounts_4d0a7a --> n1058_16cd0d
+    observeCounts_4d0a7a -->|disconnect| observer_5badff
+    observeCounts_4d0a7a -->|observe| observer_5badff
+    observeCounts_4d0a7a -->|querySelectorAll| root_22e2d2
+    observeRail_1d1679 --> bindRail_22b93d
+    observeRail_1d1679 -->|getElementById| document_2367c9
+    observeRail_1d1679 --> n1058_16cd0d
+    observeRail_1d1679 --> railMeter_a4f1a1
+    observeRail_1d1679 -->|querySelector| root_22e2d2
+    observeRail_1d1679 -->|querySelectorAll| root_22e2d2
+    onSearchPage_4c169e --> pageFromPath_2db7a5
+    open_2dfad1 --> createBackdrop_2462c7
+    open_2dfad1 --> createDialog_2c0d08
+    open_2dfad1 --> createElement_66e0a5
+    open_2dfad1 -->|addEventListener| document_2367c9
+    open_2dfad1 ==>|keydown| n2425_405c15
+    open_2dfad1 --> reveal_162fc2
+    openSheet_3705e2 --> createElement_66e0a5
+    openSheet_3705e2 --> isStaticRender_1b5a95
+    openSheet_3705e2 --> n1058_16cd0d
+    openSheet_3705e2 -.->|writes| n847_2abee5
+    openSheet_3705e2 --> nonceOf_6da68b
+    paceAt_81f08c --> n1042_354d15
+    pageFromPath_2db7a5 --> segmentsOf_16cbe6
+    pagePath_6a23cf --> n1042_354d15
+    panelsOf_71a107 --> createChapterPanel_5a10f3
+    panelsOf_71a107 --> n1042_354d15
+    pathOnly_51b45b --> n1042_354d15
+    payloadOfHref_41a2d4 --> pageFromPath_2db7a5
+    payloadOfHref_41a2d4 --> payloadPath_24424e
+    payloadOfHref_41a2d4 --> tabFromPath_4562e8
+    payloadPath_24424e --> n1042_354d15
+    pixelsOfLength_15d356 --> n1042_354d15
+    pixelsOfLength_15d356 --> n1058_16cd0d
+    placedOf_7cbf55 --> n1042_354d15
+    placedOf_7cbf55 -->|querySelector| shell_7f4b43
+    placeStops_1faa57 --> n1042_354d15
+    plainMarkdown_6d94a3 --> bracketedAt_7864f9
+    plainMarkdown_6d94a3 -->|has| MARKS_7c85e8
+    plainMarkdown_6d94a3 --> n1042_354d15
+    plainMarkdown_6d94a3 --> n1058_16cd0d
+    play_300633 --> n1058_16cd0d
+    play_300633 -->|now| performance_77d011
+    principleOf_40a4f5 --> n1058_16cd0d
+    principleOf_40a4f5 --> plainMarkdown_6d94a3
+    progress_34f224 --> declareStyle_eca53a
+    progress_34f224 -->|getBoundingClientRect| main_22dfd8
+    progress_34f224 --> n1058_16cd0d
+    progress_34f224 -->|getBoundingClientRect| rail_22e296
+    queryPath_1faaaf --> pagePath_6a23cf
+    railMeter_a4f1a1 -->|getBoundingClientRect| anchor_3f2242
+    railMeter_a4f1a1 --> declareStyle_eca53a
+    railMeter_a4f1a1 -->|getBoundingClientRect| main_22dfd8
+    railMeter_a4f1a1 --> midpoint_4189b3
+    railMeter_a4f1a1 --> n1058_16cd0d
+    railMeter_a4f1a1 --> progress_34f224
+    railMeter_a4f1a1 -->|getBoundingClientRect| rail_22e296
+    requestResults_10d1bf --> emitEvent_5872bb
+    requestResults_10d1bf --> n1058_16cd0d
+    requestResults_10d1bf --> onSearchPage_4c169e
+    requestResults_10d1bf --> queryPath_1faaaf
+    reveal_162fc2 --> cancel_1980a6
+    reveal_162fc2 --> clearChildren_6214ed
+    reveal_162fc2 --> expand_515dea
+    reveal_162fc2 --> hide_3be2ab
+    reveal_162fc2 --> loadReference_577c63
+    reveal_162fc2 --> n1058_16cd0d
+    reveal_162fc2 -->|append| n7150_405213
+    reveal_162fc2 --> panelsOf_71a107
+    reveal_162fc2 -->|closest| target_6a913c
+    reveal_162fc2 -->|querySelectorAll| target_6a913c
+    routeMap_11e87d ==>|click| n1301_ba0a41
+    routeMap_11e87d -->|addEventListener| shell_7f4b43
+    routeMap_11e87d -->|removeEventListener| shell_7f4b43
+    samplesOf_1544f7 -->|getPointAtLength| geometry_1cfe8f
+    scroller_226541 -->|getElementById| document_2367c9
+    scrollToId_3385d5 -->|getElementById| document_2367c9
+    scrollToId_3385d5 --> n1058_16cd0d
+    scrollToId_3385d5 --> reveal_162fc2
+    scrollToId_3385d5 --> scroller_226541
+    scrollToId_3385d5 --> settleAfter_7a0574
+    scrollToId_3385d5 --> travel_7108f0
+    sectionsOf_1e21c4 --> n1042_354d15
+    sectionsOf_1e21c4 --> n1058_16cd0d
+    segmentsOf_16cbe6 --> pathOnly_51b45b
+    settle_2bce80 --> cancel_1980a6
+    settle_2bce80 --> glideBack_3ecd34
+    settle_2bce80 --> n1058_16cd0d
+    settle_2bce80 --> paceAt_81f08c
+    settleAfter_7a0574 -->|addEventListener| main_22dfd8
+    settleAfter_7a0574 -->|removeEventListener| main_22dfd8
+    settleAfter_7a0574 ==>|addEventListener| n1054_43f9b0
+    settleAfter_7a0574 --> n1058_16cd0d
+    settleAfter_7a0574 --> travel_7108f0
+    settleAfter_7a0574 -->|setTimeout| window_721f3d
+    shortestOf_622bda --> n1042_354d15
+    showButtons_697b49 -->|replaceChildren| bar_5663b1
+    showButtons_697b49 --> cancel_1980a6
+    showField_c9dcae -->|replaceChildren| bar_5663b1
+    showField_c9dcae -->|focus| field_7e6091
+    showField_c9dcae -.->|writes| n2621_234fbc
+    spansOf_325ee6 --> n1058_16cd0d
+    specOf_3f76de --> n1042_354d15
+    subscribeEvent_3e8bde -->|add| existing_52546b
+    subscribeEvent_3e8bde -->|delete| existing_52546b
+    subscribeEvent_3e8bde --> isNamed_1abe41
+    subscribeEvent_3e8bde -->|get| listeners_777c1d
+    subscribeEvent_3e8bde -->|set| listeners_777c1d
+    subscribeEvent_3e8bde --> n1058_16cd0d
+    subscribeEvent_3e8bde --> n649_615175
+    tabFromPath_4562e8 --> segmentsOf_16cbe6
+    teardown_980b37 -.->|remove| n1577_354d2b
+    teardown_980b37 -->|remove| n2038_405c04
+    teardown_980b37 -.->|remove| n2038_405c04
+    touchTargetOf_410c9f --> n1042_354d15
+    touchTargetOf_410c9f --> pixelsOfLength_15d356
+    touchTargetOf_410c9f -->|getPropertyValue| style_7f522d
+    travel_7108f0 --> centredTop_59bb46
+    travel_7108f0 -->|scrollTo| main_22dfd8
+    travel_7108f0 --> n1058_16cd0d
+    ts_423ccd -->|getElementById| document_2367c9
+    ts_423ccd --> missingElement_37255f
+    ts_423ccd --> mountCite_3afc0d
+    ts_423ccd --> mountCopyright_521dc4
+    ts_423ccd --> mountHome_6d9756
+    ts_423ccd --> mountMenu_5267ed
+    ts_423ccd --> mountOverlay_7eb685
+    ts_423ccd --> n1058_16cd0d
+    ts_423ccd --> n1441_6e6f3e
+    viewOf_4a8ab7 --> layoutLearning_1ce1d7
+    viewOf_4a8ab7 --> n1042_354d15
+    viewOf_4a8ab7 --> n1058_16cd0d
+    viewOf_4a8ab7 --> placedOf_7cbf55
+    viewOf_4a8ab7 -->|querySelector| shell_7f4b43
+    wire_780a91 --> attachHome_74edef
+    wire_780a91 --> attachLearningMap_2b8293
+    wire_780a91 --> attachPrerequisites_3c28b3
+    wire_780a91 -->|querySelector| main_22dfd8
+    wire_780a91 --> n1042_354d15
+    wire_780a91 --> n1058_16cd0d
+    wire_780a91 --> n1441_6e6f3e
+    wire_780a91 --> routeMap_11e87d
+    wire_780a91 --> viewOf_4a8ab7
+    classDef kCollab stroke:#7a5c1e,stroke-width:2px;
+    classDef kEntry stroke:#2f6f4f,stroke-width:2px;
+    classDef kGate stroke:#8a3324,stroke-width:2px;
+    classDef kHook stroke:#3a5a8a,stroke-width:2px;
+    classDef kMethod stroke:#555555,stroke-width:2px;
+    classDef kState stroke:#5a3a8a,stroke-width:2px;
+    class anchor_3f2242,backdrop_147b1f,bar_5663b1,button_41ff9c,closeButton_7f249e,container_6778f7,declarations_1e73ce,details_768a94,document_2367c9,element_52d001,event_7e559a,existing_52546b,field_7e6091,geometry_1cfe8f,held_22dd2c,input_7e99c8,item_22ddf7,link_22df6e,listeners_777c1d,LOADERS_817ff1,main_22dfd8,MARKS_7c85e8,meter_7edd4a,n1155_103975,n1207_1039af,n1419_2e1c3d,n1441_6e6f3e,n1442_2e1c3e,n1577_354d2b,n1666_300144,n2038_405c04,n2351_1042c3,n3147_404fe1,n504_2188db,n6407_75dbbd,n649_615175,n7150_405213,node_22e09f,nodes_7ef49a,observer_5badff,open_22e130,openButton_17f1f3,pages_7f112a,parent_613c92,performance_77d011,rail_22e296,response_32345c,root_22e2d2,shell_7f4b43,sizes_7f4c28,style_7f522d,target_6a913c,TOOLTIPRELATIONS_51898b,window_721f3d kCollab;
+    class ts_423ccd kEntry;
+    class n1042_354d15,n1058_16cd0d kGate;
+    class n1038_18d5ef,n1054_43f9b0,n1091_18d5f0,n1143_18d5f4,n1194_18d5f4,n1301_ba0a41,n2425_405c15,n3721_16ce43,n3787_16ce44,n4620_124a15 kHook;
+    class aimOf_4f14c0,anatomyRecord_777bfa,appendChildren_465e2c,applyAttributes_186f0e,attachHome_74edef,attachLearningMap_2b8293,attachPrerequisites_3c28b3,attachSearchToggle_5b2542,bindRail_22b93d,bracketedAt_7864f9,cameraFit_2ac18b,cancel_1980a6,cellOf_754424,centredTop_59bb46,chapterOf_3ef030,chunkKeyOf_19a898,citedPanelOf_2a178b,clearChildren_6214ed,close_6094d4,copyrightText_5c1111,countUp_24a966,createAnchorLink_1dad9f,createBackdrop_2462c7,createChapterPanel_5a10f3,createCloseButton_3a4300,createDialog_2c0d08,createElement_66e0a5,createFilterBox_2f3a5a,createLink_1ceb1c,declarationOf_460c7b,declareStyle_eca53a,ease_4ba3ac,easeOut_6a60fc,edgeNode_577cb7,emitEvent_5872bb,entryY_1248a9,expand_515dea,fetchPayload_25514b,fragmentOf_4aa345,framedOf_776b5b,glideBack_3ecd34,graphRelations_4eabe1,hide_3be2ab,iconButton_95a2eb,isBox_b89abf,isDashed_536c88,isGeometry_284176,isNamed_1abe41,isRecord_786bbe,isStaticRender_1b5a95,jumpTo_450a97,labeledRow_1bc7a4,layoutLearning_1ce1d7,light_32ae7f,lightRequired_677481,listPages_404b8d,loadContent_697f3a,loadPayload_48806f,loadReference_577c63,loadReferences_525842,markActive_4eb13b,marksOf_749574,measurable_6242e0,metaRow_6184e7,midpoint_4189b3,missingElement_37255f,mountCite_3afc0d,mountCopyright_521dc4,mountHome_6d9756,mountMenu_5267ed,mountOverlay_7eb685,nonceOf_6da68b,numberAt_6e4b0e,observeCounts_4d0a7a,observeRail_1d1679,onSearchPage_4c169e,open_2dfad1,openSheet_3705e2,paceAt_81f08c,pageFromPath_2db7a5,pagePath_6a23cf,panelsOf_71a107,pathOnly_51b45b,pause_53df21,payloadOfHref_41a2d4,payloadPath_24424e,pixelsOfLength_15d356,placedOf_7cbf55,placeStops_1faa57,plainMarkdown_6d94a3,play_300633,principleOf_40a4f5,progress_34f224,queryPath_1faaaf,queryValue_fa617a,railMeter_a4f1a1,reportFailure_67cb78,requestResults_10d1bf,reveal_162fc2,routeMap_11e87d,samplesOf_1544f7,scroller_226541,scrollToId_3385d5,sectionsOf_1e21c4,segmentsOf_16cbe6,settle_2bce80,settleAfter_7a0574,shiftBlock_640182,shortestOf_622bda,showButtons_697b49,showField_c9dcae,sideFor_451ea2,spansOf_325ee6,specOf_3f76de,subscribeEvent_3e8bde,tabFromPath_4562e8,teardown_980b37,touchTargetOf_410c9f,travel_7108f0,viewOf_4a8ab7,widestOf_45d12d,wire_780a91 kMethod;
+    class n1203_6a5187,n217_30489f,n2621_234fbc,n3383_12497d,n687_5a4974,n847_2abee5 kState;
 ```
 
 ## Containers on the spine
@@ -807,45 +809,46 @@ C1·a the layers
 
 ```text
 configuration
-constants: infrastructure
-icons: infrastructure
-strings: product
+  constants: infrastructure
+  icons: infrastructure
+  strings: product
 core
-analyzers: processing
-assets: infrastructure
-buses: infrastructure
-converters: processing
-factories: infrastructure
-generated
-ids: infrastructure
-listeners: application
-loaders: infrastructure
-matchers: processing
-normalizers: processing
-observers: application
-predicates: infrastructure
-registries: infrastructure
-reporters: operations
-stores: application
+  analyzers: processing
+  assets: infrastructure
+  buses: infrastructure
+  converters: processing
+  factories: infrastructure
+  generated
+  ids: infrastructure
+  listeners: application
+  loaders: infrastructure
+  matchers: processing
+  normalizers: processing
+  observers: application
+  predicates: infrastructure
+  registries: infrastructure
+  reporters: operations
+  resolvers: infrastructure
+  stores: application
 domain
-converters: processing
-loaders: infrastructure
-models: domain
-registries: infrastructure
+  converters: processing
+  loaders: infrastructure
+  models: domain
+  registries: infrastructure
 presentation
-components: product
-effects: product
-generated
-records: domain
-renderers: product
-styles: product
-timers: runtime
-tokens: product
-views: product
-widgets: product
+  components: product
+  effects: product
+  generated
+  records: domain
+  renderers: product
+  styles: product
+  timers: runtime
+  tokens: product
+  views: product
+  widgets: product
 runtime
-coordinators: application
-entrypoints: runtime
+  coordinators: application
+  entrypoints: runtime
 types
 ```
 
@@ -854,52 +857,52 @@ C1·b data flow
 ```mermaid
 ---
 config:
-layout: elk
+  layout: elk
 ---
 flowchart TD
-accTitle: anatomy data flow
-accDescr: construction and data-flow dependency wiring resolved from source
-applyHead_27955c["applyHead"]
-attachLearningMap_25461e["attachLearningMap"]
-attachSearchToggle_54e8cc["attachSearchToggle"]
-countUp_795530["countUp"]
-createElement_5ef66e["createElement"]
-expand_4c2cd1["expand"]
-flash_b5a2f4["flash"]
-light_39cc87["light"]
-mountCopyright_3c42b4["mountCopyright"]
-n1203_6f83af["open"]
-n217_6990b7["textContent"]
-n2621_94bc2f["value"]
-n3383_67616c["lit"]
-n6499_494542["title"]
-n687_557238["className"]
-n847_b886cf["nonce"]
-nodeText_782d80["nodeText"]
-openSheet_5162db["openSheet"]
-showField_535bfa["showField"]
-applyHead_27955c -.->|writes| n217_6990b7
-applyHead_27955c -.->|writes| n6499_494542
-attachLearningMap_25461e -.->|writes| n3383_67616c
-attachSearchToggle_54e8cc -.->|writes| n2621_94bc2f
-countUp_795530 -.->|writes| n217_6990b7
-createElement_5ef66e -.->|writes| n217_6990b7
-createElement_5ef66e -.->|writes| n687_557238
-expand_4c2cd1 -.->|writes| n1203_6f83af
-flash_b5a2f4 -.->|writes| n687_557238
-light_39cc87 -.->|writes| n3383_67616c
-mountCopyright_3c42b4 -.->|writes| n217_6990b7
-nodeText_782d80 -.->|writes| n217_6990b7
-openSheet_5162db -.->|writes| n847_b886cf
-showField_535bfa -.->|writes| n2621_94bc2f
-classDef kCollab stroke:#7a5c1e,stroke-width:2px;
-classDef kEntry stroke:#2f6f4f,stroke-width:2px;
-classDef kGate stroke:#8a3324,stroke-width:2px;
-classDef kHook stroke:#3a5a8a,stroke-width:2px;
-classDef kMethod stroke:#555555,stroke-width:2px;
-classDef kState stroke:#5a3a8a,stroke-width:2px;
-class applyHead_27955c,attachLearningMap_25461e,attachSearchToggle_54e8cc,countUp_795530,createElement_5ef66e,expand_4c2cd1,flash_b5a2f4,light_39cc87,mountCopyright_3c42b4,nodeText_782d80,openSheet_5162db,showField_535bfa kMethod;
-class n1203_6f83af,n217_6990b7,n2621_94bc2f,n3383_67616c,n6499_494542,n687_557238,n847_b886cf kState;
+    accTitle: anatomy data flow
+    accDescr: construction and data-flow dependency wiring resolved from source
+    applyHead_289635["applyHead"]
+    attachLearningMap_2b8293["attachLearningMap"]
+    attachSearchToggle_5b2542["attachSearchToggle"]
+    countUp_24a966["countUp"]
+    createElement_66e0a5["createElement"]
+    expand_515dea["expand"]
+    flash_43c27b["flash"]
+    light_32ae7f["light"]
+    mountCopyright_521dc4["mountCopyright"]
+    n1203_6a5187["open"]
+    n217_30489f["textContent"]
+    n2621_234fbc["value"]
+    n3383_12497d["lit"]
+    n687_5a4974["className"]
+    n6934_54bff0["title"]
+    n847_2abee5["nonce"]
+    nodeText_5dd087["nodeText"]
+    openSheet_3705e2["openSheet"]
+    showField_c9dcae["showField"]
+    applyHead_289635 -.->|writes| n217_30489f
+    applyHead_289635 -.->|writes| n6934_54bff0
+    attachLearningMap_2b8293 -.->|writes| n3383_12497d
+    attachSearchToggle_5b2542 -.->|writes| n2621_234fbc
+    countUp_24a966 -.->|writes| n217_30489f
+    createElement_66e0a5 -.->|writes| n217_30489f
+    createElement_66e0a5 -.->|writes| n687_5a4974
+    expand_515dea -.->|writes| n1203_6a5187
+    flash_43c27b -.->|writes| n687_5a4974
+    light_32ae7f -.->|writes| n3383_12497d
+    mountCopyright_521dc4 -.->|writes| n217_30489f
+    nodeText_5dd087 -.->|writes| n217_30489f
+    openSheet_3705e2 -.->|writes| n847_2abee5
+    showField_c9dcae -.->|writes| n2621_234fbc
+    classDef kCollab stroke:#7a5c1e,stroke-width:2px;
+    classDef kEntry stroke:#2f6f4f,stroke-width:2px;
+    classDef kGate stroke:#8a3324,stroke-width:2px;
+    classDef kHook stroke:#3a5a8a,stroke-width:2px;
+    classDef kMethod stroke:#555555,stroke-width:2px;
+    classDef kState stroke:#5a3a8a,stroke-width:2px;
+    class applyHead_289635,attachLearningMap_2b8293,attachSearchToggle_5b2542,countUp_24a966,createElement_66e0a5,expand_515dea,flash_43c27b,light_32ae7f,mountCopyright_521dc4,nodeText_5dd087,openSheet_3705e2,showField_c9dcae kMethod;
+    class n1203_6a5187,n217_30489f,n2621_234fbc,n3383_12497d,n687_5a4974,n6934_54bff0,n847_2abee5 kState;
 ```
 
 ## What the diagnoses found
@@ -943,4 +946,4 @@ structure: structure
 
 ---
 
-[Schema](26-Ontology.Schema) · [Build tree](28-Anatomy.Build-tree)
+[Schema](26-Ontology.Schema) · [GovLab Extension Host](28-Anatomy.GovLab-Extension-Host)
